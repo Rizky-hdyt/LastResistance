@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 461ff421535bb2e4e89a9a100604020e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8281617781282560332
+    second: Lit and Unlit Industrial Streetlamps_0
+  - first:
+      213: -7709106676693212912
+    second: Lit and Unlit Industrial Streetlamps_1
+  - first:
+      213: 1514247656209938080
+    second: Lit and Unlit Industrial Streetlamps_2
+  - first:
+      213: 4515763613204382711
+    second: Lit and Unlit Industrial Streetlamps_3
+  - first:
+      213: -636223772884513069
+    second: Lit and Unlit Industrial Streetlamps_4
+  - first:
+      213: -2334059765524948612
+    second: Lit and Unlit Industrial Streetlamps_5
+  - first:
+      213: 4507982546065700462
+    second: Lit and Unlit Industrial Streetlamps_6
+  - first:
+      213: 1927780194859985548
+    second: Lit and Unlit Industrial Streetlamps_7
+  - first:
+      213: -1667274064082698516
+    second: Lit and Unlit Industrial Streetlamps_8
+  - first:
+      213: 425263173681456800
+    second: Lit and Unlit Industrial Streetlamps_9
+  - first:
+      213: -3181533536757457140
+    second: Lit and Unlit Industrial Streetlamps_10
+  - first:
+      213: 2247123177889830593
+    second: Lit and Unlit Industrial Streetlamps_11
+  - first:
+      213: -7262457254149890736
+    second: Lit and Unlit Industrial Streetlamps_12
+  - first:
+      213: 1018579177633566343
+    second: Lit and Unlit Industrial Streetlamps_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_0
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 28
+        width: 745
+        height: 841
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49d7e28e773ee270800000000000000
+      internalID: 8281617781282560332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 807
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011eb187250c30590800000000000000
+      internalID: -7709106676693212912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_2
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 28
+        width: 690
+        height: 844
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a67c527830b30510800000000000000
+      internalID: 1514247656209938080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_3
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 813
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f38ea6a4173bae30800000000000000
+      internalID: 4515763613204382711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_4
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 807
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de4f8379ddab27f0800000000000000
+      internalID: -636223772884513069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 709
+        width: 25
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c799a577201cb9fd0800000000000000
+      internalID: -2334059765524948612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_6
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 731
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6638e7cd329f8e30800000000000000
+      internalID: 4507982546065700462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_7
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 703
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8aa9a79fd9d0ca10800000000000000
+      internalID: 1927780194859985548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_8
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 727
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceef0238217acd8e0800000000000000
+      internalID: -1667274064082698516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_9
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6a6537a96d6e500800000000000000
+      internalID: 425263173681456800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 555
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f5494da1ce8d3d0800000000000000
+      internalID: -3181533536757457140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_11
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 217
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c69ba0ef926f2f10800000000000000
+      internalID: 2247123177889830593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 130
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ddfe10b91963b90800000000000000
+      internalID: -7262457254149890736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lit and Unlit Industrial Streetlamps_13
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 96
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e457a8d58b22e00800000000000000
+      internalID: 1018579177633566343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lit and Unlit Industrial Streetlamps_0: 8281617781282560332
+      Lit and Unlit Industrial Streetlamps_1: -7709106676693212912
+      Lit and Unlit Industrial Streetlamps_10: -3181533536757457140
+      Lit and Unlit Industrial Streetlamps_11: 2247123177889830593
+      Lit and Unlit Industrial Streetlamps_12: -7262457254149890736
+      Lit and Unlit Industrial Streetlamps_13: 1018579177633566343
+      Lit and Unlit Industrial Streetlamps_2: 1514247656209938080
+      Lit and Unlit Industrial Streetlamps_3: 4515763613204382711
+      Lit and Unlit Industrial Streetlamps_4: -636223772884513069
+      Lit and Unlit Industrial Streetlamps_5: -2334059765524948612
+      Lit and Unlit Industrial Streetlamps_6: 4507982546065700462
+      Lit and Unlit Industrial Streetlamps_7: 1927780194859985548
+      Lit and Unlit Industrial Streetlamps_8: -1667274064082698516
+      Lit and Unlit Industrial Streetlamps_9: 425263173681456800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

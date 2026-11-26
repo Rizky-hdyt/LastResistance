@@ -1,0 +1,3278 @@
+fileFormatVersion: 2
+guid: bc5e8c58edaa37045a092a2924575124
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9191706883891795454
+    second: Pixel Art Military Loot Chests_0
+  - first:
+      213: -1356208507592842330
+    second: Pixel Art Military Loot Chests_1
+  - first:
+      213: 3337157807564148670
+    second: Pixel Art Military Loot Chests_2
+  - first:
+      213: 5093199857714153292
+    second: Pixel Art Military Loot Chests_3
+  - first:
+      213: -30650845164958351
+    second: Pixel Art Military Loot Chests_4
+  - first:
+      213: 113084117701799857
+    second: Pixel Art Military Loot Chests_5
+  - first:
+      213: -2749522469597091658
+    second: Pixel Art Military Loot Chests_6
+  - first:
+      213: 439739308358276932
+    second: Pixel Art Military Loot Chests_7
+  - first:
+      213: -5139408067637355343
+    second: Pixel Art Military Loot Chests_8
+  - first:
+      213: -1372653797780249197
+    second: Pixel Art Military Loot Chests_9
+  - first:
+      213: -378854397510834470
+    second: Pixel Art Military Loot Chests_10
+  - first:
+      213: 5693581522326469048
+    second: Pixel Art Military Loot Chests_11
+  - first:
+      213: 6894105765303788662
+    second: Pixel Art Military Loot Chests_12
+  - first:
+      213: -1450529989500541532
+    second: Pixel Art Military Loot Chests_13
+  - first:
+      213: -2303594443808643133
+    second: Pixel Art Military Loot Chests_14
+  - first:
+      213: 7003783493261128559
+    second: Pixel Art Military Loot Chests_15
+  - first:
+      213: -3039369214895174144
+    second: Pixel Art Military Loot Chests_16
+  - first:
+      213: -9101369548828716474
+    second: Pixel Art Military Loot Chests_17
+  - first:
+      213: 8324610619738593796
+    second: Pixel Art Military Loot Chests_18
+  - first:
+      213: -4010387108552442877
+    second: Pixel Art Military Loot Chests_19
+  - first:
+      213: 4989535946360951569
+    second: Pixel Art Military Loot Chests_20
+  - first:
+      213: -6470556581396688901
+    second: Pixel Art Military Loot Chests_21
+  - first:
+      213: 5641398461246421697
+    second: Pixel Art Military Loot Chests_22
+  - first:
+      213: -1930367507305756722
+    second: Pixel Art Military Loot Chests_23
+  - first:
+      213: -4717121640846446678
+    second: Pixel Art Military Loot Chests_24
+  - first:
+      213: 6555543744553255057
+    second: Pixel Art Military Loot Chests_25
+  - first:
+      213: 8245771438769123272
+    second: Pixel Art Military Loot Chests_26
+  - first:
+      213: 7670544948076653043
+    second: Pixel Art Military Loot Chests_27
+  - first:
+      213: 2365596135762742694
+    second: Pixel Art Military Loot Chests_28
+  - first:
+      213: -4494237383362375685
+    second: Pixel Art Military Loot Chests_29
+  - first:
+      213: -2466995249038803039
+    second: Pixel Art Military Loot Chests_30
+  - first:
+      213: -154853606493914110
+    second: Pixel Art Military Loot Chests_31
+  - first:
+      213: -6690243672577624105
+    second: Pixel Art Military Loot Chests_32
+  - first:
+      213: 5038238868914776647
+    second: Pixel Art Military Loot Chests_33
+  - first:
+      213: -6509826950126967023
+    second: Pixel Art Military Loot Chests_34
+  - first:
+      213: -4160339495972367327
+    second: Pixel Art Military Loot Chests_35
+  - first:
+      213: -4192942999549155083
+    second: Pixel Art Military Loot Chests_36
+  - first:
+      213: -8562426584803614945
+    second: Pixel Art Military Loot Chests_37
+  - first:
+      213: 482760693855796744
+    second: Pixel Art Military Loot Chests_38
+  - first:
+      213: -8011156725361912332
+    second: Pixel Art Military Loot Chests_39
+  - first:
+      213: 1483498429435917602
+    second: Pixel Art Military Loot Chests_40
+  - first:
+      213: 6312989826543420141
+    second: Pixel Art Military Loot Chests_41
+  - first:
+      213: 473434413827424049
+    second: Pixel Art Military Loot Chests_42
+  - first:
+      213: -3337931453754354803
+    second: Pixel Art Military Loot Chests_43
+  - first:
+      213: 596194667991547374
+    second: Pixel Art Military Loot Chests_44
+  - first:
+      213: 486040157530649870
+    second: Pixel Art Military Loot Chests_45
+  - first:
+      213: -8496204886510943081
+    second: Pixel Art Military Loot Chests_46
+  - first:
+      213: 8316448797062936147
+    second: Pixel Art Military Loot Chests_47
+  - first:
+      213: -1589932305360785818
+    second: Pixel Art Military Loot Chests_48
+  - first:
+      213: 6282454654597815146
+    second: Pixel Art Military Loot Chests_49
+  - first:
+      213: -2775693735961855284
+    second: Pixel Art Military Loot Chests_50
+  - first:
+      213: -6810289499101022613
+    second: Pixel Art Military Loot Chests_51
+  - first:
+      213: 485316390797182057
+    second: Pixel Art Military Loot Chests_52
+  - first:
+      213: -2984507485575933407
+    second: Pixel Art Military Loot Chests_53
+  - first:
+      213: 5492908918660777885
+    second: Pixel Art Military Loot Chests_54
+  - first:
+      213: 7453980717404448027
+    second: Pixel Art Military Loot Chests_55
+  - first:
+      213: 7140488774801279610
+    second: Pixel Art Military Loot Chests_56
+  - first:
+      213: -2005081794056119252
+    second: Pixel Art Military Loot Chests_57
+  - first:
+      213: -1880695237359304842
+    second: Pixel Art Military Loot Chests_58
+  - first:
+      213: 6856520078885812966
+    second: Pixel Art Military Loot Chests_59
+  - first:
+      213: -4221349565769769520
+    second: Pixel Art Military Loot Chests_60
+  - first:
+      213: 6673735195651450685
+    second: Pixel Art Military Loot Chests_61
+  - first:
+      213: -4317139556233695320
+    second: Pixel Art Military Loot Chests_62
+  - first:
+      213: -4618344950377777409
+    second: Pixel Art Military Loot Chests_63
+  - first:
+      213: 6404155981104257564
+    second: Pixel Art Military Loot Chests_64
+  - first:
+      213: -4712227135840114854
+    second: Pixel Art Military Loot Chests_65
+  - first:
+      213: -8734690595630049676
+    second: Pixel Art Military Loot Chests_66
+  - first:
+      213: 561498022874568806
+    second: Pixel Art Military Loot Chests_67
+  - first:
+      213: 2448356225564001327
+    second: Pixel Art Military Loot Chests_68
+  - first:
+      213: 8089662968793996257
+    second: Pixel Art Military Loot Chests_69
+  - first:
+      213: 7391514320728651074
+    second: Pixel Art Military Loot Chests_70
+  - first:
+      213: 4763624842493865858
+    second: Pixel Art Military Loot Chests_71
+  - first:
+      213: 5029628647413326435
+    second: Pixel Art Military Loot Chests_72
+  - first:
+      213: 7400619154003979937
+    second: Pixel Art Military Loot Chests_73
+  - first:
+      213: 5955088460308456927
+    second: Pixel Art Military Loot Chests_74
+  - first:
+      213: -41014036917171267
+    second: Pixel Art Military Loot Chests_75
+  - first:
+      213: -1570036337020551849
+    second: Pixel Art Military Loot Chests_76
+  - first:
+      213: 581921604893493606
+    second: Pixel Art Military Loot Chests_77
+  - first:
+      213: 6162074656412697004
+    second: Pixel Art Military Loot Chests_78
+  - first:
+      213: -6318626694790662633
+    second: Pixel Art Military Loot Chests_79
+  - first:
+      213: -6190385868813504238
+    second: Pixel Art Military Loot Chests_80
+  - first:
+      213: -8862042678552851094
+    second: Pixel Art Military Loot Chests_81
+  - first:
+      213: 783506135813689665
+    second: Pixel Art Military Loot Chests_82
+  - first:
+      213: -2603803854798292607
+    second: Pixel Art Military Loot Chests_83
+  - first:
+      213: -3115691459742533148
+    second: Pixel Art Military Loot Chests_84
+  - first:
+      213: 8993734459018649092
+    second: Pixel Art Military Loot Chests_85
+  - first:
+      213: 3565081865588887406
+    second: Pixel Art Military Loot Chests_86
+  - first:
+      213: 2544024228059986250
+    second: Pixel Art Military Loot Chests_87
+  - first:
+      213: 179286659512400560
+    second: Pixel Art Military Loot Chests_88
+  - first:
+      213: 3306484722744895478
+    second: Pixel Art Military Loot Chests_89
+  - first:
+      213: -3141996360271137313
+    second: Pixel Art Military Loot Chests_90
+  - first:
+      213: 8439793209384886528
+    second: Pixel Art Military Loot Chests_91
+  - first:
+      213: -8050516615004094661
+    second: Pixel Art Military Loot Chests_92
+  - first:
+      213: -455931287904983976
+    second: Pixel Art Military Loot Chests_93
+  - first:
+      213: -1902917291442632525
+    second: Pixel Art Military Loot Chests_94
+  - first:
+      213: 1279255633105328254
+    second: Pixel Art Military Loot Chests_95
+  - first:
+      213: 2371549129969217981
+    second: Pixel Art Military Loot Chests_96
+  - first:
+      213: 1142452786511349944
+    second: Pixel Art Military Loot Chests_97
+  - first:
+      213: -8233145122276602800
+    second: Pixel Art Military Loot Chests_98
+  - first:
+      213: -7417452907860829746
+    second: Pixel Art Military Loot Chests_99
+  - first:
+      213: -4529949588281508851
+    second: Pixel Art Military Loot Chests_100
+  - first:
+      213: -1666726426825367941
+    second: Pixel Art Military Loot Chests_101
+  - first:
+      213: 4907527812910691776
+    second: Pixel Art Military Loot Chests_102
+  - first:
+      213: 5217790931825157403
+    second: Pixel Art Military Loot Chests_103
+  - first:
+      213: -7713406555907079346
+    second: Pixel Art Military Loot Chests_104
+  - first:
+      213: -7947719808912611636
+    second: Pixel Art Military Loot Chests_105
+  - first:
+      213: 7270663510884029794
+    second: Pixel Art Military Loot Chests_106
+  - first:
+      213: -3470400250095719882
+    second: Pixel Art Military Loot Chests_107
+  - first:
+      213: 6229540295102503058
+    second: Pixel Art Military Loot Chests_108
+  - first:
+      213: 6917175902882767964
+    second: Pixel Art Military Loot Chests_109
+  - first:
+      213: -185586545970656411
+    second: Pixel Art Military Loot Chests_110
+  - first:
+      213: 2807180798455291151
+    second: Pixel Art Military Loot Chests_111
+  - first:
+      213: -5585713622166781348
+    second: Pixel Art Military Loot Chests_112
+  - first:
+      213: -7924369114165331539
+    second: Pixel Art Military Loot Chests_113
+  - first:
+      213: 7275172781376191411
+    second: Pixel Art Military Loot Chests_114
+  - first:
+      213: -2737947157771232616
+    second: Pixel Art Military Loot Chests_115
+  - first:
+      213: -8598018605407197902
+    second: Pixel Art Military Loot Chests_116
+  - first:
+      213: -2270747657585910629
+    second: Pixel Art Military Loot Chests_117
+  - first:
+      213: 1655961138000753681
+    second: Pixel Art Military Loot Chests_118
+  - first:
+      213: -7798612367036228477
+    second: Pixel Art Military Loot Chests_119
+  - first:
+      213: -3272328600148275875
+    second: Pixel Art Military Loot Chests_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_0
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 864
+        width: 64
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef512ed06b08f8f70800000000000000
+      internalID: 9191706883891795454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_1
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 871
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3e09f3c87cd2de0800000000000000
+      internalID: -1356208507592842330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_2
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 856
+        width: 91
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf484f4857ff4e20800000000000000
+      internalID: 3337157807564148670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_3
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 864
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c474f11294eaea640800000000000000
+      internalID: 5093199857714153292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_4
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 59
+        width: 856
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d80edf73b139ff0800000000000000
+      internalID: -30650845164958351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_5
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 862
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfaa59e761c19100800000000000000
+      internalID: 113084117701799857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_6
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 840
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8e5b9a1ebb7d9d0800000000000000
+      internalID: -2749522469597091658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_7
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 838
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447987432944a1600800000000000000
+      internalID: 439739308358276932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_8
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 838
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcd2bc97972da8b0800000000000000
+      internalID: -5139408067637355343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_9
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 547
+        width: 299
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395a7bfb4aa53fce0800000000000000
+      internalID: -1372653797780249197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_10
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 822
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6a5c6cee90ebaf0800000000000000
+      internalID: -378854397510834470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_11
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b93ff98a3aa30f40800000000000000
+      internalID: 5693581522326469048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_12
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 825
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674a7e0caa8ccaf50800000000000000
+      internalID: 6894105765303788662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_13
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 793
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5e4c7e8aeaedbe0800000000000000
+      internalID: -1450529989500541532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_14
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 783
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7e83eee0df700e0800000000000000
+      internalID: -2303594443808643133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_15
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 759
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63f29fbaff623160800000000000000
+      internalID: 7003783493261128559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_16
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 547
+        width: 120
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e4ae46dcdf1d5d0800000000000000
+      internalID: -3039369214895174144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_17
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 715
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642d180dd9071b180800000000000000
+      internalID: -9101369548828716474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_18
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 668
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a96f2c045f68370800000000000000
+      internalID: 8324610619738593796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_19
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 652
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cfce63c2e3858c0800000000000000
+      internalID: -4010387108552442877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_20
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 626
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11313ece1846e3540800000000000000
+      internalID: 4989535946360951569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_21
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 557
+        width: 114
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffc8ca5217f336a0800000000000000
+      internalID: -6470556581396688901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_22
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 594
+        width: 98
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca3707d2064a4e40800000000000000
+      internalID: 5641398461246421697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_23
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 634
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec78519caf4f535e0800000000000000
+      internalID: -1930367507305756722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_24
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 598
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf2a0b2cda698eb0800000000000000
+      internalID: -4717121640846446678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_25
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19081ab8d48f9fa50800000000000000
+      internalID: 6555543744553255057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_26
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 614
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf25e28f6dde6270800000000000000
+      internalID: 8245771438769123272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_27
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 582
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9a6cf6dff337a60800000000000000
+      internalID: 7670544948076653043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adcc2ae62944d020800000000000000
+      internalID: 2365596135762742694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 612
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff876c49e241a1c0800000000000000
+      internalID: -4494237383362375685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_30
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 598
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af377644e873cdd0800000000000000
+      internalID: -2466995249038803039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_31
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 602
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cfdb02779d9ddf0800000000000000
+      internalID: -154853606493914110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_32
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 614
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7b43383da7723a0800000000000000
+      internalID: -6690243672577624105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_33
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 612
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a2b3bbe8b6be540800000000000000
+      internalID: 5038238868914776647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_34
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 596
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117ea6021e278a5a0800000000000000
+      internalID: -6509826950126967023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_35
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 596
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1241a8555418346c0800000000000000
+      internalID: -4160339495972367327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_36
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 602
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8696c9e8cafc5c0800000000000000
+      internalID: -4192942999549155083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_37
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 596
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f5b6503662c2980800000000000000
+      internalID: -8562426584803614945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_38
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 594
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ebbc41b4c13b600800000000000000
+      internalID: 482760693855796744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_39
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 579
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f552d83767a2d090800000000000000
+      internalID: -8011156725361912332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_40
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 571
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225b06f26f1769410800000000000000
+      internalID: 1483498429435917602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_41
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 584
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de286c1bcce3c9750800000000000000
+      internalID: 6312989826543420141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_42
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 557
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ff0ac471af19600800000000000000
+      internalID: 473434413827424049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_43
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 549
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d835e5627094da1d0800000000000000
+      internalID: -3337931453754354803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_44
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 571
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed3e9a44eb164800800000000000000
+      internalID: 596194667991547374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_45
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 555
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e057038b2f2ceb600800000000000000
+      internalID: 486040157530649870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_46
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 523
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794c398abaa671a80800000000000000
+      internalID: -8496204886510943081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313
+        width: 86
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35639a55e16f96370800000000000000
+      internalID: 8316448797062936147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_48
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 31
+        width: 799
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e6d0afdfc6fe9e0800000000000000
+      internalID: -1589932305360785818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_49
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 426
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b5dc4f833cf2750800000000000000
+      internalID: 6282454654597815146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_50
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 341
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca77bed041ca79d0800000000000000
+      internalID: -2775693735961855284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_51
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 369
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66b28478cdfc71a0800000000000000
+      internalID: -6810289499101022613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_52
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 299
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9640425afa03cb600800000000000000
+      internalID: 485316390797182057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_53
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 322
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12290c42146e496d0800000000000000
+      internalID: -2984507485575933407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_54
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 321
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97c9501f8bba3c40800000000000000
+      internalID: 5492908918660777885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 67
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15e08738fbd17760800000000000000
+      internalID: 7453980717404448027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_56
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 233
+        width: 63
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ac1b075bc181360800000000000000
+      internalID: 7140488774801279610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_57
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 207
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c9eaf4bb48c24e0800000000000000
+      internalID: -2005081794056119252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_58
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 160
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ffd6e55ad66e5e0800000000000000
+      internalID: -1880695237359304842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_59
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 239
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea72513fa0472f50800000000000000
+      internalID: 6856520078885812966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_60
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 166
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd1b838fe0ca65c0800000000000000
+      internalID: -4221349565769769520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_61
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 104
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37a3dd2dcedd9c50800000000000000
+      internalID: 6673735195651450685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_62
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 112
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af27e062707614c0800000000000000
+      internalID: -4317139556233695320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_63
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 63
+        width: 62
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff673869cb758efb0800000000000000
+      internalID: -4618344950377777409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_64
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 100
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a99e32fe120e850800000000000000
+      internalID: 6404155981104257564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_65
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 112
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a572b4be26eca9eb0800000000000000
+      internalID: -4712227135840114854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_66
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 98
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47696808e2528c680800000000000000
+      internalID: -8734690595630049676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_67
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 82
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668d5831a77dac700800000000000000
+      internalID: 561498022874568806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_68
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 94
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24cb54e30f4af120800000000000000
+      internalID: 2448356225564001327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_69
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 51
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb1997fb91444070800000000000000
+      internalID: 8089662968793996257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_70
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 94
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2457e3fdc1fe39660800000000000000
+      internalID: 7391514320728651074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_71
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 96
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fa2143e8bcb1240800000000000000
+      internalID: 4763624842493865858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_72
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 61
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36223315b94dcc540800000000000000
+      internalID: 5029628647413326435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_73
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 100
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeeb5019e744b660800000000000000
+      internalID: 7400619154003979937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_74
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 96
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5a6ba3769b4a250800000000000000
+      internalID: 5955088460308456927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_75
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 55
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb4fb263f94e6ff0800000000000000
+      internalID: -41014036917171267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_76
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 97
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d3f67154c163ae0800000000000000
+      internalID: -1570036337020551849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_77
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 86
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6694dc2dd96631800800000000000000
+      internalID: 581921604893493606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_78
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 47
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca18aee7046148550800000000000000
+      internalID: 6162074656412697004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_79
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 59
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716b3b4af7abf48a0800000000000000
+      internalID: -6318626694790662633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_80
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 72
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211f5c2b9d4571aa0800000000000000
+      internalID: -6190385868813504238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_81
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 80
+        width: 84
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d81801323b30580800000000000000
+      internalID: -8862042678552851094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_82
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 62
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1419388eda29fda00800000000000000
+      internalID: 783506135813689665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_83
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 80
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18974f9803e6ddbd0800000000000000
+      internalID: -2603803854798292607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_84
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 61
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9f3500027d2c4d0800000000000000
+      internalID: -3115691459742533148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_85
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 88
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e1ff1f6d920dc70800000000000000
+      internalID: 8993734459018649092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_86
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 55
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fcc917117b97130800000000000000
+      internalID: 3565081865588887406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_87
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 63
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49b08d7e803e4320800000000000000
+      internalID: 2544024228059986250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_88
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 71
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baf3355444fc7200800000000000000
+      internalID: 179286659512400560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_89
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 45
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7277a365ef2ed20800000000000000
+      internalID: 3306484722744895478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_90
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 78
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5f77415f26564d0800000000000000
+      internalID: -3141996360271137313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_91
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 55
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001e32f353b202570800000000000000
+      internalID: 8439793209384886528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_92
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 67
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ffc48cac1d64090800000000000000
+      internalID: -8050516615004094661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_93
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 47
+        width: 51
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854ef66c8e43ca9f0800000000000000
+      internalID: -455931287904983976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_94
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b80d963eca7795e0800000000000000
+      internalID: -1902917291442632525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_95
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 63
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7819247834d0c110800000000000000
+      internalID: 1279255633105328254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_96
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 73
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1b3336e5f69e020800000000000000
+      internalID: 2371549129969217981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_97
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 63
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b80aa0a1cecadf00800000000000000
+      internalID: 1142452786511349944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_98
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c8672e12efdbd80800000000000000
+      internalID: -8233145122276602800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_99
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 64
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec954c031e9ef0990800000000000000
+      internalID: -7417452907860829746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_100
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cbd04a9d26221c0800000000000000
+      internalID: -4529949588281508851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_101
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 47
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e515f35299ed8e0800000000000000
+      internalID: -1666726426825367941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_102
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 65
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c534ed6b8a0b1440800000000000000
+      internalID: 4907527812910691776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_103
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 63
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1561bb1531596840800000000000000
+      internalID: 5217790931825157403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_104
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 65
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e434df2da9974f490800000000000000
+      internalID: -7713406555907079346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_105
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 65
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6ad6f41f604b190800000000000000
+      internalID: -7947719808912611636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_106
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 45
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26513a701f596e460800000000000000
+      internalID: 7270663510884029794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_107
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 61
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a2e980c59a6dfc0800000000000000
+      internalID: -3470400250095719882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_108
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 55
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298119394e5c37650800000000000000
+      internalID: 6229540295102503058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_109
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 45
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54283cb5debeff50800000000000000
+      internalID: 6917175902882767964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_110
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 71
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bc35c050aac6df0800000000000000
+      internalID: -185586545970656411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_111
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 47
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d9938201c15f620800000000000000
+      internalID: 2807180798455291151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_112
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5240b51e0f8b72b0800000000000000
+      internalID: -5585713622166781348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_113
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 46
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da93919964cf60290800000000000000
+      internalID: -7924369114165331539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_114
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 47
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbb481691b96f460800000000000000
+      internalID: 7275172781376191411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_115
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 49
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a5147f09bd00ad0800000000000000
+      internalID: -2737947157771232616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_116
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 45
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2352184f1a3bda880800000000000000
+      internalID: -8598018605407197902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_117
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 50
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c9a0f490fac70e0800000000000000
+      internalID: -2270747657585910629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_118
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114f260a1e72bf610800000000000000
+      internalID: 1655961138000753681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_119
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 47
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c56d9fe53c5c390800000000000000
+      internalID: -7798612367036228477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Military Loot Chests_120
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 47
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d8fc7c97a5692d0800000000000000
+      internalID: -3272328600148275875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Military Loot Chests_0: 9191706883891795454
+      Pixel Art Military Loot Chests_1: -1356208507592842330
+      Pixel Art Military Loot Chests_10: -378854397510834470
+      Pixel Art Military Loot Chests_100: -4529949588281508851
+      Pixel Art Military Loot Chests_101: -1666726426825367941
+      Pixel Art Military Loot Chests_102: 4907527812910691776
+      Pixel Art Military Loot Chests_103: 5217790931825157403
+      Pixel Art Military Loot Chests_104: -7713406555907079346
+      Pixel Art Military Loot Chests_105: -7947719808912611636
+      Pixel Art Military Loot Chests_106: 7270663510884029794
+      Pixel Art Military Loot Chests_107: -3470400250095719882
+      Pixel Art Military Loot Chests_108: 6229540295102503058
+      Pixel Art Military Loot Chests_109: 6917175902882767964
+      Pixel Art Military Loot Chests_11: 5693581522326469048
+      Pixel Art Military Loot Chests_110: -185586545970656411
+      Pixel Art Military Loot Chests_111: 2807180798455291151
+      Pixel Art Military Loot Chests_112: -5585713622166781348
+      Pixel Art Military Loot Chests_113: -7924369114165331539
+      Pixel Art Military Loot Chests_114: 7275172781376191411
+      Pixel Art Military Loot Chests_115: -2737947157771232616
+      Pixel Art Military Loot Chests_116: -8598018605407197902
+      Pixel Art Military Loot Chests_117: -2270747657585910629
+      Pixel Art Military Loot Chests_118: 1655961138000753681
+      Pixel Art Military Loot Chests_119: -7798612367036228477
+      Pixel Art Military Loot Chests_12: 6894105765303788662
+      Pixel Art Military Loot Chests_120: -3272328600148275875
+      Pixel Art Military Loot Chests_13: -1450529989500541532
+      Pixel Art Military Loot Chests_14: -2303594443808643133
+      Pixel Art Military Loot Chests_15: 7003783493261128559
+      Pixel Art Military Loot Chests_16: -3039369214895174144
+      Pixel Art Military Loot Chests_17: -9101369548828716474
+      Pixel Art Military Loot Chests_18: 8324610619738593796
+      Pixel Art Military Loot Chests_19: -4010387108552442877
+      Pixel Art Military Loot Chests_2: 3337157807564148670
+      Pixel Art Military Loot Chests_20: 4989535946360951569
+      Pixel Art Military Loot Chests_21: -6470556581396688901
+      Pixel Art Military Loot Chests_22: 5641398461246421697
+      Pixel Art Military Loot Chests_23: -1930367507305756722
+      Pixel Art Military Loot Chests_24: -4717121640846446678
+      Pixel Art Military Loot Chests_25: 6555543744553255057
+      Pixel Art Military Loot Chests_26: 8245771438769123272
+      Pixel Art Military Loot Chests_27: 7670544948076653043
+      Pixel Art Military Loot Chests_28: 2365596135762742694
+      Pixel Art Military Loot Chests_29: -4494237383362375685
+      Pixel Art Military Loot Chests_3: 5093199857714153292
+      Pixel Art Military Loot Chests_30: -2466995249038803039
+      Pixel Art Military Loot Chests_31: -154853606493914110
+      Pixel Art Military Loot Chests_32: -6690243672577624105
+      Pixel Art Military Loot Chests_33: 5038238868914776647
+      Pixel Art Military Loot Chests_34: -6509826950126967023
+      Pixel Art Military Loot Chests_35: -4160339495972367327
+      Pixel Art Military Loot Chests_36: -4192942999549155083
+      Pixel Art Military Loot Chests_37: -8562426584803614945
+      Pixel Art Military Loot Chests_38: 482760693855796744
+      Pixel Art Military Loot Chests_39: -8011156725361912332
+      Pixel Art Military Loot Chests_4: -30650845164958351
+      Pixel Art Military Loot Chests_40: 1483498429435917602
+      Pixel Art Military Loot Chests_41: 6312989826543420141
+      Pixel Art Military Loot Chests_42: 473434413827424049
+      Pixel Art Military Loot Chests_43: -3337931453754354803
+      Pixel Art Military Loot Chests_44: 596194667991547374
+      Pixel Art Military Loot Chests_45: 486040157530649870
+      Pixel Art Military Loot Chests_46: -8496204886510943081
+      Pixel Art Military Loot Chests_47: 8316448797062936147
+      Pixel Art Military Loot Chests_48: -1589932305360785818
+      Pixel Art Military Loot Chests_49: 6282454654597815146
+      Pixel Art Military Loot Chests_5: 113084117701799857
+      Pixel Art Military Loot Chests_50: -2775693735961855284
+      Pixel Art Military Loot Chests_51: -6810289499101022613
+      Pixel Art Military Loot Chests_52: 485316390797182057
+      Pixel Art Military Loot Chests_53: -2984507485575933407
+      Pixel Art Military Loot Chests_54: 5492908918660777885
+      Pixel Art Military Loot Chests_55: 7453980717404448027
+      Pixel Art Military Loot Chests_56: 7140488774801279610
+      Pixel Art Military Loot Chests_57: -2005081794056119252
+      Pixel Art Military Loot Chests_58: -1880695237359304842
+      Pixel Art Military Loot Chests_59: 6856520078885812966
+      Pixel Art Military Loot Chests_6: -2749522469597091658
+      Pixel Art Military Loot Chests_60: -4221349565769769520
+      Pixel Art Military Loot Chests_61: 6673735195651450685
+      Pixel Art Military Loot Chests_62: -4317139556233695320
+      Pixel Art Military Loot Chests_63: -4618344950377777409
+      Pixel Art Military Loot Chests_64: 6404155981104257564
+      Pixel Art Military Loot Chests_65: -4712227135840114854
+      Pixel Art Military Loot Chests_66: -8734690595630049676
+      Pixel Art Military Loot Chests_67: 561498022874568806
+      Pixel Art Military Loot Chests_68: 2448356225564001327
+      Pixel Art Military Loot Chests_69: 8089662968793996257
+      Pixel Art Military Loot Chests_7: 439739308358276932
+      Pixel Art Military Loot Chests_70: 7391514320728651074
+      Pixel Art Military Loot Chests_71: 4763624842493865858
+      Pixel Art Military Loot Chests_72: 5029628647413326435
+      Pixel Art Military Loot Chests_73: 7400619154003979937
+      Pixel Art Military Loot Chests_74: 5955088460308456927
+      Pixel Art Military Loot Chests_75: -41014036917171267
+      Pixel Art Military Loot Chests_76: -1570036337020551849
+      Pixel Art Military Loot Chests_77: 581921604893493606
+      Pixel Art Military Loot Chests_78: 6162074656412697004
+      Pixel Art Military Loot Chests_79: -6318626694790662633
+      Pixel Art Military Loot Chests_8: -5139408067637355343
+      Pixel Art Military Loot Chests_80: -6190385868813504238
+      Pixel Art Military Loot Chests_81: -8862042678552851094
+      Pixel Art Military Loot Chests_82: 783506135813689665
+      Pixel Art Military Loot Chests_83: -2603803854798292607
+      Pixel Art Military Loot Chests_84: -3115691459742533148
+      Pixel Art Military Loot Chests_85: 8993734459018649092
+      Pixel Art Military Loot Chests_86: 3565081865588887406
+      Pixel Art Military Loot Chests_87: 2544024228059986250
+      Pixel Art Military Loot Chests_88: 179286659512400560
+      Pixel Art Military Loot Chests_89: 3306484722744895478
+      Pixel Art Military Loot Chests_9: -1372653797780249197
+      Pixel Art Military Loot Chests_90: -3141996360271137313
+      Pixel Art Military Loot Chests_91: 8439793209384886528
+      Pixel Art Military Loot Chests_92: -8050516615004094661
+      Pixel Art Military Loot Chests_93: -455931287904983976
+      Pixel Art Military Loot Chests_94: -1902917291442632525
+      Pixel Art Military Loot Chests_95: 1279255633105328254
+      Pixel Art Military Loot Chests_96: 2371549129969217981
+      Pixel Art Military Loot Chests_97: 1142452786511349944
+      Pixel Art Military Loot Chests_98: -8233145122276602800
+      Pixel Art Military Loot Chests_99: -7417452907860829746
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

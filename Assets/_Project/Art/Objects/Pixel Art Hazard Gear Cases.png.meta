@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: f8bfdb46deadc7243847667e355f64c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3827693709003461440
+    second: Pixel Art Hazard Gear Cases_0
+  - first:
+      213: 524284586411970063
+    second: Pixel Art Hazard Gear Cases_1
+  - first:
+      213: 8214362356562417348
+    second: Pixel Art Hazard Gear Cases_2
+  - first:
+      213: 567052777596142260
+    second: Pixel Art Hazard Gear Cases_3
+  - first:
+      213: -3097779694915271487
+    second: Pixel Art Hazard Gear Cases_4
+  - first:
+      213: 4066956830575669935
+    second: Pixel Art Hazard Gear Cases_5
+  - first:
+      213: -6096671122811057770
+    second: Pixel Art Hazard Gear Cases_6
+  - first:
+      213: 6898616996780355688
+    second: Pixel Art Hazard Gear Cases_7
+  - first:
+      213: 3788026694912368090
+    second: Pixel Art Hazard Gear Cases_8
+  - first:
+      213: -4551822333146834877
+    second: Pixel Art Hazard Gear Cases_9
+  - first:
+      213: 2094225421960247331
+    second: Pixel Art Hazard Gear Cases_10
+  - first:
+      213: 5681353332146315057
+    second: Pixel Art Hazard Gear Cases_11
+  - first:
+      213: -5653774228138326669
+    second: Pixel Art Hazard Gear Cases_12
+  - first:
+      213: -5408126220811966637
+    second: Pixel Art Hazard Gear Cases_13
+  - first:
+      213: -8535988768193718893
+    second: Pixel Art Hazard Gear Cases_14
+  - first:
+      213: 8783307732691146145
+    second: Pixel Art Hazard Gear Cases_15
+  - first:
+      213: 5323254936089530018
+    second: Pixel Art Hazard Gear Cases_16
+  - first:
+      213: 4770315764761985780
+    second: Pixel Art Hazard Gear Cases_17
+  - first:
+      213: 6095877421926904336
+    second: Pixel Art Hazard Gear Cases_18
+  - first:
+      213: -974571867684243900
+    second: Pixel Art Hazard Gear Cases_19
+  - first:
+      213: 3720139935308002483
+    second: Pixel Art Hazard Gear Cases_20
+  - first:
+      213: 3991202623704456733
+    second: Pixel Art Hazard Gear Cases_21
+  - first:
+      213: 1005671964555573942
+    second: Pixel Art Hazard Gear Cases_22
+  - first:
+      213: 602145785934374005
+    second: Pixel Art Hazard Gear Cases_23
+  - first:
+      213: 8922540134541859157
+    second: Pixel Art Hazard Gear Cases_24
+  - first:
+      213: -3003159000141275549
+    second: Pixel Art Hazard Gear Cases_25
+  - first:
+      213: 6605823310145433899
+    second: Pixel Art Hazard Gear Cases_26
+  - first:
+      213: 8133351539808010354
+    second: Pixel Art Hazard Gear Cases_27
+  - first:
+      213: 3161329205570830932
+    second: Pixel Art Hazard Gear Cases_28
+  - first:
+      213: -2143479784872550017
+    second: Pixel Art Hazard Gear Cases_29
+  - first:
+      213: 5299951777215562043
+    second: Pixel Art Hazard Gear Cases_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_0
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 98
+        width: 900
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043162af523be1530800000000000000
+      internalID: 3827693709003461440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_1
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 727
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e4c46bd02a64700800000000000000
+      internalID: 524284586411970063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_2
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 725
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c65e3faa074ff170800000000000000
+      internalID: 8214362356562417348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_3
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 724
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b244813f739ed700800000000000000
+      internalID: 567052777596142260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_4
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 596
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4482cb7c97205d0800000000000000
+      internalID: -3097779694915271487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_5
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 485
+        width: 124
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2bf4390bbb07830800000000000000
+      internalID: 4066956830575669935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_6
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 567
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69907745ae5446ba0800000000000000
+      internalID: -6096671122811057770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_7
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 553
+        width: 231
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860b09eab9fccbf50800000000000000
+      internalID: 6898616996780355688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_8
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 521
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addd2fd8536c19430800000000000000
+      internalID: 3788026694912368090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_9
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 545
+        width: 86
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348d71064bda4d0c0800000000000000
+      internalID: -4551822333146834877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_10
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 516
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3287883fcee201d10800000000000000
+      internalID: 2094225421960247331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 525
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f101621c838de40800000000000000
+      internalID: 5681353332146315057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 96
+        width: 857
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3758e836b42c981b0800000000000000
+      internalID: -5653774228138326669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_13
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 143
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357e60c0bd972f4b0800000000000000
+      internalID: -5408126220811966637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_14
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 160
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395d611e0731a8980800000000000000
+      internalID: -8535988768193718893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_15
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 160
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a55fffc8d394e970800000000000000
+      internalID: 8783307732691146145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_16
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 146
+        width: 38
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae067a192000e940800000000000000
+      internalID: 5323254936089530018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_17
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 160
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f28511f9e0933240800000000000000
+      internalID: 4770315764761985780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_18
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 146
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012f648c738e89450800000000000000
+      internalID: 6095877421926904336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_19
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 145
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4467792cc00a972f0800000000000000
+      internalID: -974571867684243900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_20
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 115
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b437ce9f8790a330800000000000000
+      internalID: 3720139935308002483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_21
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 125
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ed284d3a9936730800000000000000
+      internalID: 3991202623704456733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_22
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 112
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba77efc25dd4fd00800000000000000
+      internalID: 1005671964555573942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_23
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 114
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574ed99e6604b5800800000000000000
+      internalID: 602145785934374005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_24
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 162
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559988d8afa33db70800000000000000
+      internalID: 8922540134541859157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_25
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 159
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36edf800dc2a256d0800000000000000
+      internalID: -3003159000141275549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_26
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 163
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21b63a2d499cab50800000000000000
+      internalID: 6605823310145433899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_27
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 158
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27002a312287fd070800000000000000
+      internalID: 8133351539808010354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_28
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 110
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4520e1cb92c4fdb20800000000000000
+      internalID: 3161329205570830932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_29
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71e0770e74d042e0800000000000000
+      internalID: -2143479784872550017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Hazard Gear Cases_30
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 112
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3142af9f063d8940800000000000000
+      internalID: 5299951777215562043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Hazard Gear Cases_0: 3827693709003461440
+      Pixel Art Hazard Gear Cases_1: 524284586411970063
+      Pixel Art Hazard Gear Cases_10: 2094225421960247331
+      Pixel Art Hazard Gear Cases_11: 5681353332146315057
+      Pixel Art Hazard Gear Cases_12: -5653774228138326669
+      Pixel Art Hazard Gear Cases_13: -5408126220811966637
+      Pixel Art Hazard Gear Cases_14: -8535988768193718893
+      Pixel Art Hazard Gear Cases_15: 8783307732691146145
+      Pixel Art Hazard Gear Cases_16: 5323254936089530018
+      Pixel Art Hazard Gear Cases_17: 4770315764761985780
+      Pixel Art Hazard Gear Cases_18: 6095877421926904336
+      Pixel Art Hazard Gear Cases_19: -974571867684243900
+      Pixel Art Hazard Gear Cases_2: 8214362356562417348
+      Pixel Art Hazard Gear Cases_20: 3720139935308002483
+      Pixel Art Hazard Gear Cases_21: 3991202623704456733
+      Pixel Art Hazard Gear Cases_22: 1005671964555573942
+      Pixel Art Hazard Gear Cases_23: 602145785934374005
+      Pixel Art Hazard Gear Cases_24: 8922540134541859157
+      Pixel Art Hazard Gear Cases_25: -3003159000141275549
+      Pixel Art Hazard Gear Cases_26: 6605823310145433899
+      Pixel Art Hazard Gear Cases_27: 8133351539808010354
+      Pixel Art Hazard Gear Cases_28: 3161329205570830932
+      Pixel Art Hazard Gear Cases_29: -2143479784872550017
+      Pixel Art Hazard Gear Cases_3: 567052777596142260
+      Pixel Art Hazard Gear Cases_30: 5299951777215562043
+      Pixel Art Hazard Gear Cases_4: -3097779694915271487
+      Pixel Art Hazard Gear Cases_5: 4066956830575669935
+      Pixel Art Hazard Gear Cases_6: -6096671122811057770
+      Pixel Art Hazard Gear Cases_7: 6898616996780355688
+      Pixel Art Hazard Gear Cases_8: 3788026694912368090
+      Pixel Art Hazard Gear Cases_9: -4551822333146834877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
