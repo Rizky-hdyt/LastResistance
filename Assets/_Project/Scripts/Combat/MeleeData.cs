@@ -12,6 +12,9 @@ namespace LastResistance.Combat
     {
         public string weaponName = "Machete";
 
+        [Tooltip("Ikon 32×32 di HUD dan inventory (Art & Audio Guide 6)")]
+        public Sprite icon;
+
         [Tooltip("Damage dasar sebelum modifier karakter. Tabel Data 2: 12")]
         [Min(0)] public int damage = 12;
 

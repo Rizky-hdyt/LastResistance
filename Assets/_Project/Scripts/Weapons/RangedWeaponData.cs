@@ -13,6 +13,9 @@ namespace LastResistance.Weapons
         public WeaponRarity rarity = WeaponRarity.Common;
         public AmmoType ammoType = AmmoType.Pistol;
 
+        [Tooltip("Ikon 32×32 di HUD dan inventory (Art & Audio Guide 6)")]
+        public Sprite icon;
+
         [Header("Tembakan (Tabel Data 3)")]
         [Tooltip("Damage per peluru/butir")]
         [Min(0)] public int damagePerProjectile = 12;
