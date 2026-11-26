@@ -833,7 +833,7 @@ Tile 32 × 32 px dan tinggi pemain 2 tile (7.2). Semua angka adalah nilai awal d
 
 - Jalur wajib harus bisa dilewati Rex dan Kai, yang tidak punya double jump dan dash, dengan batas aman, bukan batas maksimal.
 - Kemampuan Nova hanya membuka jalan pintas atau peti tersembunyi, bukan jalur wajib.
-- Langit-langit di tempat pemain melompat minimal 4 tile di atas lantai, agar lompatan tidak terpotong.
+- Langit-langit di tempat pemain melompat minimal 5 tile di atas lantai (tinggi pemain 2 tile ditambah lompatan 3 tile), agar lompatan tidak terpotong.
 
 #### 9.2 Struktur Area dan Checkpoint
 

@@ -1,0 +1,104 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace LastResistance.Player
+{
+    /// <summary>
+    /// Jalan kiri/kanan dan lompat (GDD 4.1): tinggi lompat bergantung lama Spasi ditahan,
+    /// dengan coyote time dan jump buffer. Semua angka dari PlayerData (Tabel Data 1, GDD 9.1).
+    /// </summary>
+    [RequireComponent(typeof(Rigidbody2D), typeof(Collider2D))]
+    public class PlayerMovement : MonoBehaviour
+    {
+        [SerializeField] PlayerData data;
+
+        [Tooltip("Layer yang dianggap tanah/platform")]
+        [SerializeField] LayerMask groundMask;
+
+        Rigidbody2D body;
+        Collider2D bodyCollider;
+        InputAction moveAction;
+        InputAction jumpAction;
+        ContactFilter2D groundFilter;
+
+        float lastGroundedTime = float.NegativeInfinity;
+        float lastJumpPressedTime = float.NegativeInfinity;
+        bool isJumping;
+        bool movementLocked;
+
+        public PlayerData Data => data;
+        public bool IsGrounded { get; private set; }
+        public Vector2 Velocity => body.linearVelocity;
+
+        void Awake()
+        {
+            body = GetComponent<Rigidbody2D>();
+            bodyCollider = GetComponent<Collider2D>();
+            moveAction = InputSystem.actions.FindAction("Gameplay/Move", true);
+            jumpAction = InputSystem.actions.FindAction("Gameplay/Jump", true);
+
+            // Hanya permukaan yang menghadap ke atas yang dihitung sebagai tanah (bukan dinding atau langit-langit).
+            groundFilter = new ContactFilter2D { useLayerMask = true, layerMask = groundMask, useNormalAngle = true, minNormalAngle = 45f, maxNormalAngle = 135f };
+            ApplyGravity();
+        }
+
+        void OnValidate()
+        {
+            if (data != null && body != null) ApplyGravity();
+        }
+
+        void ApplyGravity()
+        {
+            // Gravitasi lompat diturunkan dari GDD 9.1 (lihat PlayerData.JumpGravity).
+            body.gravityScale = data.JumpGravity / Mathf.Abs(Physics2D.gravity.y);
+        }
+
+        void Update()
+        {
+            if (!movementLocked && jumpAction.WasPressedThisFrame())
+                lastJumpPressedTime = Time.time;
+        }
+
+        void FixedUpdate()
+        {
+            float now = Time.time;
+            Vector2 v = body.linearVelocity;
+
+            IsGrounded = bodyCollider.IsTouching(groundFilter);
+            if (IsGrounded && v.y <= 0.01f)
+            {
+                lastGroundedTime = now;
+                isJumping = false;
+            }
+
+            float move = movementLocked ? 0f : moveAction.ReadValue<float>();
+            v.x = move * data.moveSpeed;
+
+            bool buffered = now - lastJumpPressedTime <= data.jumpBufferTime;
+            bool canJump = now - lastGroundedTime <= data.coyoteTime && !isJumping;
+            if (buffered && canJump)
+            {
+                v.y = data.JumpVelocityForHeight(data.maxJumpHeight, Time.fixedDeltaTime);
+                isJumping = true;
+                lastJumpPressedTime = float.NegativeInfinity;
+                lastGroundedTime = float.NegativeInfinity;
+            }
+
+            // Lompatan pendek: jika Spasi tidak ditahan saat naik, sisa naiknya dibatasi agar total ≥ tinggi minimum.
+            if (isJumping && !jumpAction.IsPressed())
+            {
+                float cutVelocity = data.JumpVelocityForHeight(data.minJumpHeight, Time.fixedDeltaTime);
+                if (v.y > cutVelocity) v.y = cutVelocity;
+            }
+
+            body.linearVelocity = v;
+        }
+
+        /// <summary>Menghentikan input gerak (dipakai sistem lain, misalnya saat mati atau respawn).</summary>
+        public void SetMovementLocked(bool locked)
+        {
+            movementLocked = locked;
+            if (locked) lastJumpPressedTime = float.NegativeInfinity;
+        }
+    }
+}

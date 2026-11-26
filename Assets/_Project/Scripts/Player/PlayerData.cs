@@ -27,8 +27,11 @@ namespace LastResistance.Player
         [Tooltip("Tinggi lompatan biasa maksimal (tombol ditahan penuh), tile. GDD 9.1: 3")]
         [Min(0f)] public float maxJumpHeight = 3f;
 
-        [Tooltip("Celah horizontal maksimal sambil bergerak, tile. GDD 9.1: 4. Dipakai untuk menguji metrik, bukan input fisika")]
-        [Min(0f)] public float maxJumpGap = 4f;
+        [Tooltip("Tinggi lompat minimum saat Spasi ditekan sebentar, tile. Tabel Data 1: 1")]
+        [Min(0f)] public float minJumpHeight = 1f;
+
+        [Tooltip("Celah horizontal maksimal sambil bergerak, tile. GDD 9.1: 4. Bersama tinggi lompat dan kecepatan gerak, menentukan gravitasi lompat")]
+        [Min(0.01f)] public float maxJumpGap = 4f;
 
         [Header("Terkena serangan (GDD A.4, Tabel Data 1)")]
         [Tooltip("Lama kebal setelah terkena serangan, detik. GDD A.4: 1")]
@@ -44,5 +47,25 @@ namespace LastResistance.Player
         [Header("Interaksi (Tabel Data 1)")]
         [Tooltip("Jarak interaksi E dan munculnya penanda [E], tile. Tabel Data 1: 1")]
         [Min(0f)] public float interactRange = 1f;
+
+        // ---- Angka turunan (Tabel Data 1: "Gravitasi dan kecepatan awal lompat"). Bukan angka baru. ----
+
+        /// <summary>Waktu dari lepas landas sampai puncak, detik. Lengkung simetris: celah = kecepatan × 2 × waktu ke puncak.</summary>
+        public float TimeToApex => maxJumpGap / (2f * moveSpeed);
+
+        /// <summary>Gravitasi lompat, tile/detik². h = ½ g t² → g = 2h / t².</summary>
+        public float JumpGravity => 2f * maxJumpHeight / (TimeToApex * TimeToApex);
+
+        /// <summary>
+        /// Kecepatan awal agar puncak lompatan tepat setinggi <paramref name="height"/> tile.
+        /// Rumus kontinu v = √(2gh) dikoreksi untuk integrasi fisika Unity (semi-implicit Euler) dengan langkah dt,
+        /// yang puncaknya ≈ v²/2g − v·dt/2. Diselesaikan untuk v.
+        /// </summary>
+        public float JumpVelocityForHeight(float height, float fixedDeltaTime)
+        {
+            float g = JumpGravity;
+            float a = g * fixedDeltaTime * 0.5f;
+            return a + Mathf.Sqrt(a * a + 2f * g * height);
+        }
     }
 }

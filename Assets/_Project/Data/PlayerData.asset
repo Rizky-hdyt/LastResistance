@@ -17,6 +17,7 @@ MonoBehaviour:
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   maxJumpHeight: 3
+  minJumpHeight: 1
   maxJumpGap: 4
   invulnerabilityAfterHit: 1
   knockbackDistance: 1
