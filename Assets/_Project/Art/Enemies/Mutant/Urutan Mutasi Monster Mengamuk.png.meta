@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 85635b6f8538f2b4da0412b60189beb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3410067464513160747
+    second: Urutan Mutasi Monster Mengamuk_0
+  - first:
+      213: -8943947386777715641
+    second: Urutan Mutasi Monster Mengamuk_1
+  - first:
+      213: 7131038871734612585
+    second: Urutan Mutasi Monster Mengamuk_2
+  - first:
+      213: 4116396816173809579
+    second: Urutan Mutasi Monster Mengamuk_3
+  - first:
+      213: 2879786452748847084
+    second: Urutan Mutasi Monster Mengamuk_4
+  - first:
+      213: 1468942946534076284
+    second: Urutan Mutasi Monster Mengamuk_5
+  - first:
+      213: 5917200001963623264
+    second: Urutan Mutasi Monster Mengamuk_6
+  - first:
+      213: 2166113624522188165
+    second: Urutan Mutasi Monster Mengamuk_7
+  - first:
+      213: 8236049474933945735
+    second: Urutan Mutasi Monster Mengamuk_8
+  - first:
+      213: 459224879572102207
+    second: Urutan Mutasi Monster Mengamuk_9
+  - first:
+      213: 5204797803201339656
+    second: Urutan Mutasi Monster Mengamuk_10
+  - first:
+      213: 8315502481615191135
+    second: Urutan Mutasi Monster Mengamuk_11
+  - first:
+      213: 407270557516000832
+    second: Urutan Mutasi Monster Mengamuk_12
+  - first:
+      213: -4394028737673934627
+    second: Urutan Mutasi Monster Mengamuk_13
+  - first:
+      213: -1708448312431291053
+    second: Urutan Mutasi Monster Mengamuk_14
+  - first:
+      213: 7808407471749130045
+    second: Urutan Mutasi Monster Mengamuk_15
+  - first:
+      213: -4423188675228499006
+    second: Urutan Mutasi Monster Mengamuk_16
+  - first:
+      213: -3636613339768217273
+    second: Urutan Mutasi Monster Mengamuk_17
+  - first:
+      213: 6838032708111937398
+    second: Urutan Mutasi Monster Mengamuk_18
+  - first:
+      213: 8571879351057247064
+    second: Urutan Mutasi Monster Mengamuk_19
+  - first:
+      213: -1092904049024444321
+    second: Urutan Mutasi Monster Mengamuk_20
+  - first:
+      213: 2408729421304931062
+    second: Urutan Mutasi Monster Mengamuk_21
+  - first:
+      213: 9091576890315233778
+    second: Urutan Mutasi Monster Mengamuk_22
+  - first:
+      213: 7983306723569036113
+    second: Urutan Mutasi Monster Mengamuk_23
+  - first:
+      213: 8730376925884485003
+    second: Urutan Mutasi Monster Mengamuk_24
+  - first:
+      213: 2848265606591323492
+    second: Urutan Mutasi Monster Mengamuk_25
+  - first:
+      213: -8291354318152514237
+    second: Urutan Mutasi Monster Mengamuk_26
+  - first:
+      213: 1744650744410268002
+    second: Urutan Mutasi Monster Mengamuk_27
+  - first:
+      213: 7768893047188057748
+    second: Urutan Mutasi Monster Mengamuk_28
+  - first:
+      213: -873216188089876598
+    second: Urutan Mutasi Monster Mengamuk_29
+  - first:
+      213: 2003079146315907740
+    second: Urutan Mutasi Monster Mengamuk_30
+  - first:
+      213: 8305475259107134103
+    second: Urutan Mutasi Monster Mengamuk_31
+  - first:
+      213: 7698604551064866226
+    second: Urutan Mutasi Monster Mengamuk_32
+  - first:
+      213: -6470641072532418024
+    second: Urutan Mutasi Monster Mengamuk_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 303
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b268c6aaa4ef25f20800000000000000
+      internalID: 3410067464513160747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 490
+        width: 327
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cb4512d37b0e380800000000000000
+      internalID: -8943947386777715641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_2
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 15
+        width: 817
+        height: 701
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9627e3d621a86f260800000000000000
+      internalID: 7131038871734612585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_3
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 658
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafb69e3811602930800000000000000
+      internalID: 4116396816173809579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 554
+        width: 85
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7c311658e07f720800000000000000
+      internalID: 2879786452748847084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_5
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 659
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7faa7bb3dbb26410800000000000000
+      internalID: 1468942946534076284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 18
+        width: 631
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0638bf51d0e1e1250800000000000000
+      internalID: 5917200001963623264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_7
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 673
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58567cc6dd49f0e10800000000000000
+      internalID: 2166113624522188165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_8
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 667
+        width: 127
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785faf96c535c4270800000000000000
+      internalID: 8236049474933945735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_9
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 649
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3caaea489e7f5600800000000000000
+      internalID: 459224879572102207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_10
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 646
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801ac8b96082b3840800000000000000
+      internalID: 5204797803201339656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_11
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 637
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c7d891379966370800000000000000
+      internalID: 8315502481615191135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_12
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 614
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e673c0a6ae6a500800000000000000
+      internalID: 407270557516000832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_13
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 610
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd84616c4264503c0800000000000000
+      internalID: -4394028737673934627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_14
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 622
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355da64cf4f5a48e0800000000000000
+      internalID: -1708448312431291053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_15
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 626
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ec1f89390d5c60800000000000000
+      internalID: 7808407471749130045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_16
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 611
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3897eb55dad92c0800000000000000
+      internalID: -4423188675228499006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_17
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 584
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7412ba16f67288dc0800000000000000
+      internalID: -3636613339768217273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_18
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 596
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fa381c48295ee50800000000000000
+      internalID: 6838032708111937398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_19
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 594
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85be541aade65f670800000000000000
+      internalID: 8571879351057247064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_20
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 593
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58df40de8935d0f0800000000000000
+      internalID: -1092904049024444321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_21
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 468
+        width: 49
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2a9ec85a68d6120800000000000000
+      internalID: 2408729421304931062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 23
+        width: 651
+        height: 558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9d3633305cb2e70800000000000000
+      internalID: 9091576890315233778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_23
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 580
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15be15fea276ace60800000000000000
+      internalID: 7983306723569036113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_24
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 578
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d8c9efe87882970800000000000000
+      internalID: 8730376925884485003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_25
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 531
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d96da7a72178720800000000000000
+      internalID: 2848265606591323492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_26
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 516
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3454e975d213fec80800000000000000
+      internalID: -8291354318152514237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_27
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 502
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261e1b5cb9e363810800000000000000
+      internalID: 1744650744410268002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_28
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 504
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e65a7a017a0db60800000000000000
+      internalID: 7768893047188057748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_29
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 435
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f38c0e086b1e3f0800000000000000
+      internalID: -873216188089876598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_30
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 134
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92072deedd5ccb10800000000000000
+      internalID: 2003079146315907740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_31
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 81
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a40ed6eb9f24370800000000000000
+      internalID: 8305475259107134103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_32
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 75
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd4d6cdc00f6da60800000000000000
+      internalID: 7698604551064866226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Mutasi Monster Mengamuk_33
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 17
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81217aa3a3aa336a0800000000000000
+      internalID: -6470641072532418024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Urutan Mutasi Monster Mengamuk_0: 3410067464513160747
+      Urutan Mutasi Monster Mengamuk_1: -8943947386777715641
+      Urutan Mutasi Monster Mengamuk_10: 5204797803201339656
+      Urutan Mutasi Monster Mengamuk_11: 8315502481615191135
+      Urutan Mutasi Monster Mengamuk_12: 407270557516000832
+      Urutan Mutasi Monster Mengamuk_13: -4394028737673934627
+      Urutan Mutasi Monster Mengamuk_14: -1708448312431291053
+      Urutan Mutasi Monster Mengamuk_15: 7808407471749130045
+      Urutan Mutasi Monster Mengamuk_16: -4423188675228499006
+      Urutan Mutasi Monster Mengamuk_17: -3636613339768217273
+      Urutan Mutasi Monster Mengamuk_18: 6838032708111937398
+      Urutan Mutasi Monster Mengamuk_19: 8571879351057247064
+      Urutan Mutasi Monster Mengamuk_2: 7131038871734612585
+      Urutan Mutasi Monster Mengamuk_20: -1092904049024444321
+      Urutan Mutasi Monster Mengamuk_21: 2408729421304931062
+      Urutan Mutasi Monster Mengamuk_22: 9091576890315233778
+      Urutan Mutasi Monster Mengamuk_23: 7983306723569036113
+      Urutan Mutasi Monster Mengamuk_24: 8730376925884485003
+      Urutan Mutasi Monster Mengamuk_25: 2848265606591323492
+      Urutan Mutasi Monster Mengamuk_26: -8291354318152514237
+      Urutan Mutasi Monster Mengamuk_27: 1744650744410268002
+      Urutan Mutasi Monster Mengamuk_28: 7768893047188057748
+      Urutan Mutasi Monster Mengamuk_29: -873216188089876598
+      Urutan Mutasi Monster Mengamuk_3: 4116396816173809579
+      Urutan Mutasi Monster Mengamuk_30: 2003079146315907740
+      Urutan Mutasi Monster Mengamuk_31: 8305475259107134103
+      Urutan Mutasi Monster Mengamuk_32: 7698604551064866226
+      Urutan Mutasi Monster Mengamuk_33: -6470641072532418024
+      Urutan Mutasi Monster Mengamuk_4: 2879786452748847084
+      Urutan Mutasi Monster Mengamuk_5: 1468942946534076284
+      Urutan Mutasi Monster Mengamuk_6: 5917200001963623264
+      Urutan Mutasi Monster Mengamuk_7: 2166113624522188165
+      Urutan Mutasi Monster Mengamuk_8: 8236049474933945735
+      Urutan Mutasi Monster Mengamuk_9: 459224879572102207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

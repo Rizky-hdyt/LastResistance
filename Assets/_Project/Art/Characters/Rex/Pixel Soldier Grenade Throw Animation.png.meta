@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 503cb2882c514464abb60cc173c4656c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6327449941804445427
+    second: Pixel Soldier Grenade Throw Animation_0
+  - first:
+      213: -983613889743756683
+    second: Pixel Soldier Grenade Throw Animation_1
+  - first:
+      213: -5936787360143524100
+    second: Pixel Soldier Grenade Throw Animation_2
+  - first:
+      213: -2417911580701035158
+    second: Pixel Soldier Grenade Throw Animation_3
+  - first:
+      213: -8818423357322386315
+    second: Pixel Soldier Grenade Throw Animation_4
+  - first:
+      213: 7241224202359954258
+    second: Pixel Soldier Grenade Throw Animation_5
+  - first:
+      213: -1477356429217334110
+    second: Pixel Soldier Grenade Throw Animation_6
+  - first:
+      213: -3978676527502152028
+    second: Pixel Soldier Grenade Throw Animation_7
+  - first:
+      213: -1806949316851449497
+    second: Pixel Soldier Grenade Throw Animation_8
+  - first:
+      213: -1503879124171031765
+    second: Pixel Soldier Grenade Throw Animation_9
+  - first:
+      213: -1625227107770562553
+    second: Pixel Soldier Grenade Throw Animation_10
+  - first:
+      213: 8632215745707214489
+    second: Pixel Soldier Grenade Throw Animation_11
+  - first:
+      213: 8914460212615772961
+    second: Pixel Soldier Grenade Throw Animation_12
+  - first:
+      213: 1469752098236202029
+    second: Pixel Soldier Grenade Throw Animation_13
+  - first:
+      213: -4920447303543287469
+    second: Pixel Soldier Grenade Throw Animation_14
+  - first:
+      213: 6148206330047802726
+    second: Pixel Soldier Grenade Throw Animation_15
+  - first:
+      213: -3913055065979239418
+    second: Pixel Soldier Grenade Throw Animation_16
+  - first:
+      213: 5901948603334242120
+    second: Pixel Soldier Grenade Throw Animation_17
+  - first:
+      213: -8970638099049500395
+    second: Pixel Soldier Grenade Throw Animation_18
+  - first:
+      213: -4854782128114350759
+    second: Pixel Soldier Grenade Throw Animation_19
+  - first:
+      213: -1680399568416755723
+    second: Pixel Soldier Grenade Throw Animation_20
+  - first:
+      213: -6126564895678201611
+    second: Pixel Soldier Grenade Throw Animation_21
+  - first:
+      213: -2577365089194720829
+    second: Pixel Soldier Grenade Throw Animation_22
+  - first:
+      213: 3453168381404365009
+    second: Pixel Soldier Grenade Throw Animation_23
+  - first:
+      213: 6678971141470547387
+    second: Pixel Soldier Grenade Throw Animation_24
+  - first:
+      213: 5123306542681825882
+    second: Pixel Soldier Grenade Throw Animation_25
+  - first:
+      213: 4845062493326906893
+    second: Pixel Soldier Grenade Throw Animation_26
+  - first:
+      213: 8235098036358286100
+    second: Pixel Soldier Grenade Throw Animation_27
+  - first:
+      213: 1169961374264393693
+    second: Pixel Soldier Grenade Throw Animation_28
+  - first:
+      213: 2487603261510516728
+    second: Pixel Soldier Grenade Throw Animation_29
+  - first:
+      213: -2833878030665935776
+    second: Pixel Soldier Grenade Throw Animation_30
+  - first:
+      213: -3948123957691692190
+    second: Pixel Soldier Grenade Throw Animation_31
+  - first:
+      213: 8047457753371197321
+    second: Pixel Soldier Grenade Throw Animation_32
+  - first:
+      213: -6502427847309637988
+    second: Pixel Soldier Grenade Throw Animation_33
+  - first:
+      213: 3102852891235422678
+    second: Pixel Soldier Grenade Throw Animation_34
+  - first:
+      213: -8878427546369621758
+    second: Pixel Soldier Grenade Throw Animation_35
+  - first:
+      213: -3988131106406753747
+    second: Pixel Soldier Grenade Throw Animation_36
+  - first:
+      213: -8340551840362381167
+    second: Pixel Soldier Grenade Throw Animation_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 691
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fee153a23e9fc750800000000000000
+      internalID: 6327449941804445427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 707
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572eea1f0608952f0800000000000000
+      internalID: -983613889743756683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 677
+        width: 75
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfebd93b95b4c9da0800000000000000
+      internalID: -5936787360143524100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_3
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 659
+        width: 108
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65f20e5a3ad17ed0800000000000000
+      internalID: -2417911580701035158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_4
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 633
+        width: 148
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574aac3bdaaae9580800000000000000
+      internalID: -8818423357322386315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 508
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b50a0eb0ffd7460800000000000000
+      internalID: 7241224202359954258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_6
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 659
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7cdda7206f7be0800000000000000
+      internalID: -1477356429217334110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_7
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 17
+        width: 578
+        height: 671
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aeac0637c6e8c8c0800000000000000
+      internalID: -3978676527502152028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_8
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 659
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7614fe18b2d6ce6e0800000000000000
+      internalID: -1806949316851449497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_9
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 640
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bf8aa87e5212be0800000000000000
+      internalID: -1503879124171031765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_10
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 642
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708000a6e880279e0800000000000000
+      internalID: -1625227107770562553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_11
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 0
+        width: 522
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996896b3c7acbc770800000000000000
+      internalID: 8632215745707214489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_12
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 630
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bf051255686bb70800000000000000
+      internalID: 8914460212615772961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_13
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 626
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cf04b0fbb956410800000000000000
+      internalID: 1469752098236202029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_14
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 624
+        width: 9
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35116404f3f07bbb0800000000000000
+      internalID: -4920447303543287469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_15
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 610
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dae442511d25550800000000000000
+      internalID: 6148206330047802726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 588
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604c3c5562902b9c0800000000000000
+      internalID: -3913055065979239418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_17
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 0
+        width: 554
+        height: 618
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fa9502cfee7e150800000000000000
+      internalID: 5901948603334242120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_18
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 564
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511b1996d24e18380800000000000000
+      internalID: -8970638099049500395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_19
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 526
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95544df406950acb0800000000000000
+      internalID: -4854782128114350759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_20
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 536
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffacc3ee750ea8e0800000000000000
+      internalID: -1680399568416755723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_21
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 522
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f009b3ffa11afaa0800000000000000
+      internalID: -6126564895678201611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_22
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 515
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c14e0a5b1c5b3cd0800000000000000
+      internalID: -2577365089194720829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_23
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 339
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0c733e85e1cef20800000000000000
+      internalID: 3453168381404365009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_24
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 305
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdef60ddd870bc50800000000000000
+      internalID: 6678971141470547387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_25
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 258
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a522cf7f724a91740800000000000000
+      internalID: 5123306542681825882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_26
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 226
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06915ddaae1d3340800000000000000
+      internalID: 4845062493326906893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_27
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 226
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b07ab5802f84270800000000000000
+      internalID: 8235098036358286100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_28
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 232
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddff4f1dba98c3010800000000000000
+      internalID: 1169961374264393693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_29
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 240
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffff688cfdb58220800000000000000
+      internalID: 2487603261510516728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_30
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 98
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0649f5512fa0ca8d0800000000000000
+      internalID: -2833878030665935776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_31
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 35
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bc394bd227539c0800000000000000
+      internalID: -3948123957691692190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_32
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 33
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f37ae70305eaf60800000000000000
+      internalID: 8047457753371197321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_33
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 37
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96408ff25cb2c5a0800000000000000
+      internalID: -6502427847309637988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_34
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 15
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d19164d34c8f0b20800000000000000
+      internalID: 3102852891235422678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_35
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 43
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201889ebf2d79c480800000000000000
+      internalID: -8878427546369621758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_36
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 17
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a90f483ef47a8c0800000000000000
+      internalID: -3988131106406753747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Grenade Throw Animation_37
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19048749a48604c80800000000000000
+      internalID: -8340551840362381167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Grenade Throw Animation_0: 6327449941804445427
+      Pixel Soldier Grenade Throw Animation_1: -983613889743756683
+      Pixel Soldier Grenade Throw Animation_10: -1625227107770562553
+      Pixel Soldier Grenade Throw Animation_11: 8632215745707214489
+      Pixel Soldier Grenade Throw Animation_12: 8914460212615772961
+      Pixel Soldier Grenade Throw Animation_13: 1469752098236202029
+      Pixel Soldier Grenade Throw Animation_14: -4920447303543287469
+      Pixel Soldier Grenade Throw Animation_15: 6148206330047802726
+      Pixel Soldier Grenade Throw Animation_16: -3913055065979239418
+      Pixel Soldier Grenade Throw Animation_17: 5901948603334242120
+      Pixel Soldier Grenade Throw Animation_18: -8970638099049500395
+      Pixel Soldier Grenade Throw Animation_19: -4854782128114350759
+      Pixel Soldier Grenade Throw Animation_2: -5936787360143524100
+      Pixel Soldier Grenade Throw Animation_20: -1680399568416755723
+      Pixel Soldier Grenade Throw Animation_21: -6126564895678201611
+      Pixel Soldier Grenade Throw Animation_22: -2577365089194720829
+      Pixel Soldier Grenade Throw Animation_23: 3453168381404365009
+      Pixel Soldier Grenade Throw Animation_24: 6678971141470547387
+      Pixel Soldier Grenade Throw Animation_25: 5123306542681825882
+      Pixel Soldier Grenade Throw Animation_26: 4845062493326906893
+      Pixel Soldier Grenade Throw Animation_27: 8235098036358286100
+      Pixel Soldier Grenade Throw Animation_28: 1169961374264393693
+      Pixel Soldier Grenade Throw Animation_29: 2487603261510516728
+      Pixel Soldier Grenade Throw Animation_3: -2417911580701035158
+      Pixel Soldier Grenade Throw Animation_30: -2833878030665935776
+      Pixel Soldier Grenade Throw Animation_31: -3948123957691692190
+      Pixel Soldier Grenade Throw Animation_32: 8047457753371197321
+      Pixel Soldier Grenade Throw Animation_33: -6502427847309637988
+      Pixel Soldier Grenade Throw Animation_34: 3102852891235422678
+      Pixel Soldier Grenade Throw Animation_35: -8878427546369621758
+      Pixel Soldier Grenade Throw Animation_36: -3988131106406753747
+      Pixel Soldier Grenade Throw Animation_37: -8340551840362381167
+      Pixel Soldier Grenade Throw Animation_4: -8818423357322386315
+      Pixel Soldier Grenade Throw Animation_5: 7241224202359954258
+      Pixel Soldier Grenade Throw Animation_6: -1477356429217334110
+      Pixel Soldier Grenade Throw Animation_7: -3978676527502152028
+      Pixel Soldier Grenade Throw Animation_8: -1806949316851449497
+      Pixel Soldier Grenade Throw Animation_9: -1503879124171031765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

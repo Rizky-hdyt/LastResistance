@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 651dbbe28ac60f14a8a42b7943042613
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5239135875737202823
+    second: Pixel Soldier Fall Animation Sprites_0
+  - first:
+      213: 3530954242907613991
+    second: Pixel Soldier Fall Animation Sprites_1
+  - first:
+      213: -4601138176572064364
+    second: Pixel Soldier Fall Animation Sprites_2
+  - first:
+      213: -4718777407928727047
+    second: Pixel Soldier Fall Animation Sprites_3
+  - first:
+      213: 865410169183514909
+    second: Pixel Soldier Fall Animation Sprites_4
+  - first:
+      213: 6279791836034549424
+    second: Pixel Soldier Fall Animation Sprites_5
+  - first:
+      213: 7884797531033457338
+    second: Pixel Soldier Fall Animation Sprites_6
+  - first:
+      213: -2140136840061627028
+    second: Pixel Soldier Fall Animation Sprites_7
+  - first:
+      213: -6060003448696007079
+    second: Pixel Soldier Fall Animation Sprites_8
+  - first:
+      213: 1676687695298464467
+    second: Pixel Soldier Fall Animation Sprites_9
+  - first:
+      213: 11612201383154608
+    second: Pixel Soldier Fall Animation Sprites_10
+  - first:
+      213: -7230237114780514917
+    second: Pixel Soldier Fall Animation Sprites_11
+  - first:
+      213: -8198969678694490275
+    second: Pixel Soldier Fall Animation Sprites_12
+  - first:
+      213: -2743798700593980483
+    second: Pixel Soldier Fall Animation Sprites_13
+  - first:
+      213: -7836013298546067465
+    second: Pixel Soldier Fall Animation Sprites_14
+  - first:
+      213: -2292902432375209789
+    second: Pixel Soldier Fall Animation Sprites_15
+  - first:
+      213: 2593221926178426097
+    second: Pixel Soldier Fall Animation Sprites_16
+  - first:
+      213: 4297432769561151574
+    second: Pixel Soldier Fall Animation Sprites_17
+  - first:
+      213: 8735878454282600179
+    second: Pixel Soldier Fall Animation Sprites_18
+  - first:
+      213: -8306331670565150186
+    second: Pixel Soldier Fall Animation Sprites_19
+  - first:
+      213: -7207257287543184911
+    second: Pixel Soldier Fall Animation Sprites_20
+  - first:
+      213: 6465207602416744411
+    second: Pixel Soldier Fall Animation Sprites_21
+  - first:
+      213: 2356683483227598584
+    second: Pixel Soldier Fall Animation Sprites_22
+  - first:
+      213: 7536659413288604700
+    second: Pixel Soldier Fall Animation Sprites_23
+  - first:
+      213: 4419444550918025704
+    second: Pixel Soldier Fall Animation Sprites_24
+  - first:
+      213: 5012259810150169441
+    second: Pixel Soldier Fall Animation Sprites_25
+  - first:
+      213: -5156596834115657631
+    second: Pixel Soldier Fall Animation Sprites_26
+  - first:
+      213: 6462865385131861940
+    second: Pixel Soldier Fall Animation Sprites_27
+  - first:
+      213: 2513820258539623692
+    second: Pixel Soldier Fall Animation Sprites_28
+  - first:
+      213: -2342205827464862882
+    second: Pixel Soldier Fall Animation Sprites_29
+  - first:
+      213: 8056102885196419000
+    second: Pixel Soldier Fall Animation Sprites_30
+  - first:
+      213: 8638746887817238957
+    second: Pixel Soldier Fall Animation Sprites_31
+  - first:
+      213: -8307971987362215412
+    second: Pixel Soldier Fall Animation Sprites_32
+  - first:
+      213: -2072837290747825367
+    second: Pixel Soldier Fall Animation Sprites_33
+  - first:
+      213: 3313947716103203917
+    second: Pixel Soldier Fall Animation Sprites_34
+  - first:
+      213: -2688967928979477465
+    second: Pixel Soldier Fall Animation Sprites_35
+  - first:
+      213: 2743064594560047
+    second: Pixel Soldier Fall Animation Sprites_36
+  - first:
+      213: -5153382827590551937
+    second: Pixel Soldier Fall Animation Sprites_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 15
+        width: 834
+        height: 852
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fcdacdda9da47b0800000000000000
+      internalID: -5239135875737202823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 842
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72baaa61d28700130800000000000000
+      internalID: 3530954242907613991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 854
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dfeeec4397520c0800000000000000
+      internalID: -4601138176572064364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 866
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9054ad2f8838eb0800000000000000
+      internalID: -4718777407928727047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 864
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11b137b6fd820c00800000000000000
+      internalID: 865410169183514909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 868
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6cc32376d462750800000000000000
+      internalID: 6279791836034549424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 856
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2502b349d6c6d60800000000000000
+      internalID: 7884797531033457338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 854
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65566502e4bc42e0800000000000000
+      internalID: -2140136840061627028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 846
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95615de78fa86eba0800000000000000
+      internalID: -6060003448696007079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 0
+        width: 868
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da888d439ac44710800000000000000
+      internalID: 1676687695298464467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 765
+        width: 70
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3d0825c31492000800000000000000
+      internalID: 11612201383154608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 821
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9589abc6a909ab90800000000000000
+      internalID: -7230237114780514917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 757
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f57396488673e80800000000000000
+      internalID: -8198969678694490275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 735
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbdaeb7e911ce9d0800000000000000
+      internalID: -2743798700593980483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 743
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7bce40c63e04390800000000000000
+      internalID: -7836013298546067465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c085a5d269fd20e0800000000000000
+      internalID: -2292902432375209789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 631
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc8e953a99fcf320800000000000000
+      internalID: 2593221926178426097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 569
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658c0dbc55c83ab30800000000000000
+      internalID: 4297432769561151574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 523
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3feb0846b231c3970800000000000000
+      internalID: 8735878454282600179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 535
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612236dba5bf9bc80800000000000000
+      internalID: -8306331670565150186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1a423ceadaafb90800000000000000
+      internalID: -7207257287543184911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 94
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7743d6f0809b950800000000000000
+      internalID: 6465207602416744411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 96
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8feafc9442f94b020800000000000000
+      internalID: 2356683483227598584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 84
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14db223ec7979860800000000000000
+      internalID: 7536659413288604700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 94
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e131026765055d30800000000000000
+      internalID: 4419444550918025704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 39
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bb7f1cdbf1f8540800000000000000
+      internalID: 5012259810150169441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 47
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e1ac00861078b0800000000000000
+      internalID: -5156596834115657631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 31
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7e3f773d5b0b950800000000000000
+      internalID: 6462865385131861940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 47
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c055f63d432e2e220800000000000000
+      internalID: 2513820258539623692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 46
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536b1f9530de7fd0800000000000000
+      internalID: -2342205827464862882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfc12a14e60dcf60800000000000000
+      internalID: 8056102885196419000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da99bd0468ef2e770800000000000000
+      internalID: 8638746887817238957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 7
+        width: 53
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a0169be7724bc80800000000000000
+      internalID: -8307971987362215412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 21
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923fac7677dcb33e0800000000000000
+      internalID: -2072837290747825367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 0
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c6c86c3e18dfd20800000000000000
+      internalID: 3313947716103203917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ca2c45aeddeaad0800000000000000
+      internalID: -2688967928979477465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 13
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2431ce7dceb90000800000000000000
+      internalID: 2743064594560047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Fall Animation Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 14
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76fdd14f918b78b0800000000000000
+      internalID: -5153382827590551937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Fall Animation Sprites_0: -5239135875737202823
+      Pixel Soldier Fall Animation Sprites_1: 3530954242907613991
+      Pixel Soldier Fall Animation Sprites_10: 11612201383154608
+      Pixel Soldier Fall Animation Sprites_11: -7230237114780514917
+      Pixel Soldier Fall Animation Sprites_12: -8198969678694490275
+      Pixel Soldier Fall Animation Sprites_13: -2743798700593980483
+      Pixel Soldier Fall Animation Sprites_14: -7836013298546067465
+      Pixel Soldier Fall Animation Sprites_15: -2292902432375209789
+      Pixel Soldier Fall Animation Sprites_16: 2593221926178426097
+      Pixel Soldier Fall Animation Sprites_17: 4297432769561151574
+      Pixel Soldier Fall Animation Sprites_18: 8735878454282600179
+      Pixel Soldier Fall Animation Sprites_19: -8306331670565150186
+      Pixel Soldier Fall Animation Sprites_2: -4601138176572064364
+      Pixel Soldier Fall Animation Sprites_20: -7207257287543184911
+      Pixel Soldier Fall Animation Sprites_21: 6465207602416744411
+      Pixel Soldier Fall Animation Sprites_22: 2356683483227598584
+      Pixel Soldier Fall Animation Sprites_23: 7536659413288604700
+      Pixel Soldier Fall Animation Sprites_24: 4419444550918025704
+      Pixel Soldier Fall Animation Sprites_25: 5012259810150169441
+      Pixel Soldier Fall Animation Sprites_26: -5156596834115657631
+      Pixel Soldier Fall Animation Sprites_27: 6462865385131861940
+      Pixel Soldier Fall Animation Sprites_28: 2513820258539623692
+      Pixel Soldier Fall Animation Sprites_29: -2342205827464862882
+      Pixel Soldier Fall Animation Sprites_3: -4718777407928727047
+      Pixel Soldier Fall Animation Sprites_30: 8056102885196419000
+      Pixel Soldier Fall Animation Sprites_31: 8638746887817238957
+      Pixel Soldier Fall Animation Sprites_32: -8307971987362215412
+      Pixel Soldier Fall Animation Sprites_33: -2072837290747825367
+      Pixel Soldier Fall Animation Sprites_34: 3313947716103203917
+      Pixel Soldier Fall Animation Sprites_35: -2688967928979477465
+      Pixel Soldier Fall Animation Sprites_36: 2743064594560047
+      Pixel Soldier Fall Animation Sprites_37: -5153382827590551937
+      Pixel Soldier Fall Animation Sprites_4: 865410169183514909
+      Pixel Soldier Fall Animation Sprites_5: 6279791836034549424
+      Pixel Soldier Fall Animation Sprites_6: 7884797531033457338
+      Pixel Soldier Fall Animation Sprites_7: -2140136840061627028
+      Pixel Soldier Fall Animation Sprites_8: -6060003448696007079
+      Pixel Soldier Fall Animation Sprites_9: 1676687695298464467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

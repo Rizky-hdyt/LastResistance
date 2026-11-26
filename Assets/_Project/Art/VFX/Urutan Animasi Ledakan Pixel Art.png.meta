@@ -1,0 +1,1614 @@
+fileFormatVersion: 2
+guid: 2eb19c800c991dc40a67dda52781da91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3972220257054722819
+    second: Urutan Animasi Ledakan Pixel Art_0
+  - first:
+      213: -7692778732412451587
+    second: Urutan Animasi Ledakan Pixel Art_1
+  - first:
+      213: -345779348514869948
+    second: Urutan Animasi Ledakan Pixel Art_2
+  - first:
+      213: -3491294070446365252
+    second: Urutan Animasi Ledakan Pixel Art_3
+  - first:
+      213: -8876703801572066881
+    second: Urutan Animasi Ledakan Pixel Art_4
+  - first:
+      213: 2450775597486810587
+    second: Urutan Animasi Ledakan Pixel Art_5
+  - first:
+      213: -3710948935763476061
+    second: Urutan Animasi Ledakan Pixel Art_6
+  - first:
+      213: 4913915972416904962
+    second: Urutan Animasi Ledakan Pixel Art_7
+  - first:
+      213: -4481097805125810147
+    second: Urutan Animasi Ledakan Pixel Art_8
+  - first:
+      213: -4342964527989646010
+    second: Urutan Animasi Ledakan Pixel Art_9
+  - first:
+      213: -3231652803985982880
+    second: Urutan Animasi Ledakan Pixel Art_10
+  - first:
+      213: 8000924899585909707
+    second: Urutan Animasi Ledakan Pixel Art_11
+  - first:
+      213: 247186123919070018
+    second: Urutan Animasi Ledakan Pixel Art_12
+  - first:
+      213: 5020882176208288713
+    second: Urutan Animasi Ledakan Pixel Art_13
+  - first:
+      213: -3610655282204224370
+    second: Urutan Animasi Ledakan Pixel Art_14
+  - first:
+      213: 4969218502989620890
+    second: Urutan Animasi Ledakan Pixel Art_15
+  - first:
+      213: 681093683772942639
+    second: Urutan Animasi Ledakan Pixel Art_16
+  - first:
+      213: 846129337699273152
+    second: Urutan Animasi Ledakan Pixel Art_17
+  - first:
+      213: -6489046662348034995
+    second: Urutan Animasi Ledakan Pixel Art_18
+  - first:
+      213: -1916701691736564200
+    second: Urutan Animasi Ledakan Pixel Art_19
+  - first:
+      213: 5106158079356922448
+    second: Urutan Animasi Ledakan Pixel Art_20
+  - first:
+      213: 6991867864869967007
+    second: Urutan Animasi Ledakan Pixel Art_21
+  - first:
+      213: 4628083100281779512
+    second: Urutan Animasi Ledakan Pixel Art_22
+  - first:
+      213: 5128043392422562371
+    second: Urutan Animasi Ledakan Pixel Art_23
+  - first:
+      213: 1405905072052471871
+    second: Urutan Animasi Ledakan Pixel Art_24
+  - first:
+      213: -3238282013872609335
+    second: Urutan Animasi Ledakan Pixel Art_25
+  - first:
+      213: -5316625515120050768
+    second: Urutan Animasi Ledakan Pixel Art_26
+  - first:
+      213: 8714158292023786805
+    second: Urutan Animasi Ledakan Pixel Art_27
+  - first:
+      213: -5525817201027075104
+    second: Urutan Animasi Ledakan Pixel Art_28
+  - first:
+      213: -4023077008859868286
+    second: Urutan Animasi Ledakan Pixel Art_29
+  - first:
+      213: -1953973387614014121
+    second: Urutan Animasi Ledakan Pixel Art_30
+  - first:
+      213: -3062081796663671442
+    second: Urutan Animasi Ledakan Pixel Art_31
+  - first:
+      213: 3015369925047438331
+    second: Urutan Animasi Ledakan Pixel Art_32
+  - first:
+      213: 6450809757366788254
+    second: Urutan Animasi Ledakan Pixel Art_33
+  - first:
+      213: 5617202422974761019
+    second: Urutan Animasi Ledakan Pixel Art_34
+  - first:
+      213: -2482873269799697858
+    second: Urutan Animasi Ledakan Pixel Art_35
+  - first:
+      213: -1771103847830791458
+    second: Urutan Animasi Ledakan Pixel Art_36
+  - first:
+      213: -2377193141186210068
+    second: Urutan Animasi Ledakan Pixel Art_37
+  - first:
+      213: -3220346436446990491
+    second: Urutan Animasi Ledakan Pixel Art_38
+  - first:
+      213: 4812799535293361685
+    second: Urutan Animasi Ledakan Pixel Art_39
+  - first:
+      213: -5496752081755439859
+    second: Urutan Animasi Ledakan Pixel Art_40
+  - first:
+      213: -8096913147857634377
+    second: Urutan Animasi Ledakan Pixel Art_41
+  - first:
+      213: -7483621642886219276
+    second: Urutan Animasi Ledakan Pixel Art_42
+  - first:
+      213: 3431209645456799762
+    second: Urutan Animasi Ledakan Pixel Art_43
+  - first:
+      213: 2198543929073528891
+    second: Urutan Animasi Ledakan Pixel Art_44
+  - first:
+      213: -1787658285548467477
+    second: Urutan Animasi Ledakan Pixel Art_45
+  - first:
+      213: 6464636936294292465
+    second: Urutan Animasi Ledakan Pixel Art_46
+  - first:
+      213: -7041335605786417762
+    second: Urutan Animasi Ledakan Pixel Art_47
+  - first:
+      213: 5451167896203742226
+    second: Urutan Animasi Ledakan Pixel Art_48
+  - first:
+      213: -3602573788070964600
+    second: Urutan Animasi Ledakan Pixel Art_49
+  - first:
+      213: -5219957160224693044
+    second: Urutan Animasi Ledakan Pixel Art_50
+  - first:
+      213: -292195978318982830
+    second: Urutan Animasi Ledakan Pixel Art_51
+  - first:
+      213: 5148037698577391338
+    second: Urutan Animasi Ledakan Pixel Art_52
+  - first:
+      213: 8396370488125525558
+    second: Urutan Animasi Ledakan Pixel Art_53
+  - first:
+      213: 3544143983823935837
+    second: Urutan Animasi Ledakan Pixel Art_54
+  - first:
+      213: 1432956874673041153
+    second: Urutan Animasi Ledakan Pixel Art_55
+  - first:
+      213: -945125457163372285
+    second: Urutan Animasi Ledakan Pixel Art_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 586
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df474a0d8b6dfd8c0800000000000000
+      internalID: -3972220257054722819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 516
+        width: 221
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df440ee3082cd3590800000000000000
+      internalID: -7692778732412451587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 532
+        width: 248
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dea19b38b833bf0800000000000000
+      internalID: -345779348514869948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 598
+        width: 15
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5ed946a8e6c8fc0800000000000000
+      internalID: -3491294070446365252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 643
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9ffea5cec9fc480800000000000000
+      internalID: -8876703801572066881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 564
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5a560db67e20220800000000000000
+      internalID: 2450775597486810587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 600
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a14438ba9f008cc0800000000000000
+      internalID: -3710948935763476061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 51
+        width: 395
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f1708ba8cb13440800000000000000
+      internalID: 4913915972416904962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 614
+        width: 110
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1881b1c941ffc1c0800000000000000
+      internalID: -4481097805125810147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 598
+        width: 266
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d1e0595c0bab3c0800000000000000
+      internalID: -4342964527989646010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 626
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a350595ecd623d0800000000000000
+      internalID: -3231652803985982880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 604
+        width: 90
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc365623ecef80f60800000000000000
+      internalID: 8000924899585909707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2431a95587e2e6300800000000000000
+      internalID: 247186123919070018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 594
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb3cfbccb1cda540800000000000000
+      internalID: 5020882176208288713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 596
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8454d1a62064edc0800000000000000
+      internalID: -3610655282204224370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 47
+        width: 403
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96aef186e536f440800000000000000
+      internalID: 4969218502989620890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f296c08c81bb37900800000000000000
+      internalID: 681093683772942639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 574
+        width: 70
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c90a9f462e0ebb00800000000000000
+      internalID: 846129337699273152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 561
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cafc7e07642f5a0800000000000000
+      internalID: -6489046662348034995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 564
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ed6ab67f18665e0800000000000000
+      internalID: -1916701691736564200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_20
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 53
+        width: 357
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a6f0738b7bcd640800000000000000
+      internalID: 5106158079356922448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_21
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 522
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f941b0257ca180160800000000000000
+      internalID: 6991867864869967007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_22
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 25
+        width: 377
+        height: 503
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835b84f1f014a3040800000000000000
+      internalID: 4628083100281779512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_23
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 112
+        width: 308
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ac22ebb487a2740800000000000000
+      internalID: 5128043392422562371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 377
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f388b97d637c28310800000000000000
+      internalID: 1405905072052471871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_25
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 83
+        width: 296
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c726906aaf4f03d0800000000000000
+      internalID: -3238282013872609335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_26
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 242
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdbd7f334d8736b0800000000000000
+      internalID: -5316625515120050768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_27
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 178
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d3a980cc8eee870800000000000000
+      internalID: 8714158292023786805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_28
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 132
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3b90f588a5053b0800000000000000
+      internalID: -5525817201027075104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_29
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 129
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283ddde86c82b28c0800000000000000
+      internalID: -4023077008859868286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_30
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 136
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75533ba7e8712e4e0800000000000000
+      internalID: -1953973387614014121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_31
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 138
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e650cac54dc4185d0800000000000000
+      internalID: -3062081796663671442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_32
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 128
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb49d088feb8d920800000000000000
+      internalID: 3015369925047438331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_33
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90a875eb41e58950800000000000000
+      internalID: 6450809757366788254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_34
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 95
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38cfdca7df44fd40800000000000000
+      internalID: 5617202422974761019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_35
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 110
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32c64b7aef0b8dd0800000000000000
+      internalID: -2482873269799697858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_36
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edad7b12f66cb67e0800000000000000
+      internalID: -1771103847830791458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_37
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 110
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6d919de63820fd0800000000000000
+      internalID: -2377193141186210068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_38
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 111
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fc1e96af70f43d0800000000000000
+      internalID: -3220346436446990491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_39
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 112
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e63549daf7ac240800000000000000
+      internalID: 4812799535293361685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_40
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 118
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df39cca1d97b3b0800000000000000
+      internalID: -5496752081755439859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_41
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 116
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb71cc246cf1af80800000000000000
+      internalID: -8096913147857634377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_42
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 108
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9775604c5d42890800000000000000
+      internalID: -7483621642886219276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_43
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 93
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218b8534efa1e9f20800000000000000
+      internalID: 3431209645456799762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_44
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 79
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30f48b1e0cc28e10800000000000000
+      internalID: 2198543929073528891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_45
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 77
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea891eb246f037e0800000000000000
+      internalID: -1787658285548467477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_46
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 69
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbd0bdda0107b950800000000000000
+      internalID: 6464636936294292465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_47
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 83
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956ac8b296284e90800000000000000
+      internalID: -7041335605786417762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_48
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 99
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ccc30f15076ab40800000000000000
+      internalID: 5451167896203742226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_49
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 87
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88295ec1a36110ec0800000000000000
+      internalID: -3602573788070964600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_50
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 95
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ec0a8e9cfe87b0800000000000000
+      internalID: -5219957160224693044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_51
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 97
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251df7b4e49e1fbf0800000000000000
+      internalID: -292195978318982830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_52
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 94
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee560ae201817740800000000000000
+      internalID: 5148037698577391338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_53
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 79
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e8b4b1976e58470800000000000000
+      internalID: 8396370488125525558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_54
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 77
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59d9a4fc245f2130800000000000000
+      internalID: 3544143983823935837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_55
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 47
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f27557fa2e2e310800000000000000
+      internalID: 1432956874673041153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Animasi Ledakan Pixel Art_56
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 55
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3093999776d32e2f0800000000000000
+      internalID: -945125457163372285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Urutan Animasi Ledakan Pixel Art_0: -3972220257054722819
+      Urutan Animasi Ledakan Pixel Art_1: -7692778732412451587
+      Urutan Animasi Ledakan Pixel Art_10: -3231652803985982880
+      Urutan Animasi Ledakan Pixel Art_11: 8000924899585909707
+      Urutan Animasi Ledakan Pixel Art_12: 247186123919070018
+      Urutan Animasi Ledakan Pixel Art_13: 5020882176208288713
+      Urutan Animasi Ledakan Pixel Art_14: -3610655282204224370
+      Urutan Animasi Ledakan Pixel Art_15: 4969218502989620890
+      Urutan Animasi Ledakan Pixel Art_16: 681093683772942639
+      Urutan Animasi Ledakan Pixel Art_17: 846129337699273152
+      Urutan Animasi Ledakan Pixel Art_18: -6489046662348034995
+      Urutan Animasi Ledakan Pixel Art_19: -1916701691736564200
+      Urutan Animasi Ledakan Pixel Art_2: -345779348514869948
+      Urutan Animasi Ledakan Pixel Art_20: 5106158079356922448
+      Urutan Animasi Ledakan Pixel Art_21: 6991867864869967007
+      Urutan Animasi Ledakan Pixel Art_22: 4628083100281779512
+      Urutan Animasi Ledakan Pixel Art_23: 5128043392422562371
+      Urutan Animasi Ledakan Pixel Art_24: 1405905072052471871
+      Urutan Animasi Ledakan Pixel Art_25: -3238282013872609335
+      Urutan Animasi Ledakan Pixel Art_26: -5316625515120050768
+      Urutan Animasi Ledakan Pixel Art_27: 8714158292023786805
+      Urutan Animasi Ledakan Pixel Art_28: -5525817201027075104
+      Urutan Animasi Ledakan Pixel Art_29: -4023077008859868286
+      Urutan Animasi Ledakan Pixel Art_3: -3491294070446365252
+      Urutan Animasi Ledakan Pixel Art_30: -1953973387614014121
+      Urutan Animasi Ledakan Pixel Art_31: -3062081796663671442
+      Urutan Animasi Ledakan Pixel Art_32: 3015369925047438331
+      Urutan Animasi Ledakan Pixel Art_33: 6450809757366788254
+      Urutan Animasi Ledakan Pixel Art_34: 5617202422974761019
+      Urutan Animasi Ledakan Pixel Art_35: -2482873269799697858
+      Urutan Animasi Ledakan Pixel Art_36: -1771103847830791458
+      Urutan Animasi Ledakan Pixel Art_37: -2377193141186210068
+      Urutan Animasi Ledakan Pixel Art_38: -3220346436446990491
+      Urutan Animasi Ledakan Pixel Art_39: 4812799535293361685
+      Urutan Animasi Ledakan Pixel Art_4: -8876703801572066881
+      Urutan Animasi Ledakan Pixel Art_40: -5496752081755439859
+      Urutan Animasi Ledakan Pixel Art_41: -8096913147857634377
+      Urutan Animasi Ledakan Pixel Art_42: -7483621642886219276
+      Urutan Animasi Ledakan Pixel Art_43: 3431209645456799762
+      Urutan Animasi Ledakan Pixel Art_44: 2198543929073528891
+      Urutan Animasi Ledakan Pixel Art_45: -1787658285548467477
+      Urutan Animasi Ledakan Pixel Art_46: 6464636936294292465
+      Urutan Animasi Ledakan Pixel Art_47: -7041335605786417762
+      Urutan Animasi Ledakan Pixel Art_48: 5451167896203742226
+      Urutan Animasi Ledakan Pixel Art_49: -3602573788070964600
+      Urutan Animasi Ledakan Pixel Art_5: 2450775597486810587
+      Urutan Animasi Ledakan Pixel Art_50: -5219957160224693044
+      Urutan Animasi Ledakan Pixel Art_51: -292195978318982830
+      Urutan Animasi Ledakan Pixel Art_52: 5148037698577391338
+      Urutan Animasi Ledakan Pixel Art_53: 8396370488125525558
+      Urutan Animasi Ledakan Pixel Art_54: 3544143983823935837
+      Urutan Animasi Ledakan Pixel Art_55: 1432956874673041153
+      Urutan Animasi Ledakan Pixel Art_56: -945125457163372285
+      Urutan Animasi Ledakan Pixel Art_6: -3710948935763476061
+      Urutan Animasi Ledakan Pixel Art_7: 4913915972416904962
+      Urutan Animasi Ledakan Pixel Art_8: -4481097805125810147
+      Urutan Animasi Ledakan Pixel Art_9: -4342964527989646010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

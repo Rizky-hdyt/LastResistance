@@ -1,0 +1,1432 @@
+fileFormatVersion: 2
+guid: e83ad2e7f2a6973429d2a7ca6d7f7dca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1037909640299259324
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_0
+  - first:
+      213: -8841840985637353087
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_1
+  - first:
+      213: 2374993935914694975
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_2
+  - first:
+      213: -7646892468140967708
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_3
+  - first:
+      213: -417255098394775488
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_4
+  - first:
+      213: 5218080084759278666
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_5
+  - first:
+      213: -2708409055341869609
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_6
+  - first:
+      213: 3467886806642455115
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_7
+  - first:
+      213: 1937727202970610177
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_8
+  - first:
+      213: -7861327300331476764
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_9
+  - first:
+      213: 7541783186749127108
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_10
+  - first:
+      213: -8960905124092196739
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_11
+  - first:
+      213: -3996427556820344253
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_12
+  - first:
+      213: -2481683663409990783
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_13
+  - first:
+      213: -4128802209423680047
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_14
+  - first:
+      213: -3266526372486581784
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_15
+  - first:
+      213: -6177653919491414911
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_16
+  - first:
+      213: 6193318649519872215
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_17
+  - first:
+      213: -8291772054166895062
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_18
+  - first:
+      213: -3083529410984308219
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_19
+  - first:
+      213: -3725436083645478334
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_20
+  - first:
+      213: 9143266461869417257
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_21
+  - first:
+      213: -3195160221044413708
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_22
+  - first:
+      213: 191414068730067988
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_23
+  - first:
+      213: 53472815081451831
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_24
+  - first:
+      213: 5085687197183743270
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_25
+  - first:
+      213: -7006885040358556666
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_26
+  - first:
+      213: 3834514884840931333
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_27
+  - first:
+      213: 6472063229607445854
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_28
+  - first:
+      213: 4036668836477076665
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_29
+  - first:
+      213: 4037449689297471620
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_30
+  - first:
+      213: -6092706562816384977
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_31
+  - first:
+      213: 503917679427107670
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_32
+  - first:
+      213: -5317929196847031180
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_33
+  - first:
+      213: 8961552742330144040
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_34
+  - first:
+      213: -4507848670618896783
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_35
+  - first:
+      213: 7654521533312922867
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_36
+  - first:
+      213: 2321304327857904209
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_37
+  - first:
+      213: -1318472080530723813
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_38
+  - first:
+      213: -3590725318424585238
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_39
+  - first:
+      213: -6042749438610130940
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_40
+  - first:
+      213: 936651221692425061
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_41
+  - first:
+      213: -8858838850072924671
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_42
+  - first:
+      213: -2550874465817346959
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_43
+  - first:
+      213: 3042320175076953424
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_44
+  - first:
+      213: -6557609177858539963
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_45
+  - first:
+      213: -210917612038353589
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_46
+  - first:
+      213: 4116593615533935040
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_47
+  - first:
+      213: -7129316542761880484
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_48
+  - first:
+      213: -6008790441842328943
+    second: Sprite Monster Mutan_ Recoil dan Mengamuk_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 884
+        height: 844
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a52056eaa9891f0800000000000000
+      internalID: -1037909640299259324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_1
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 25
+        width: 872
+        height: 854
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189889a38787b4580800000000000000
+      internalID: -8841840985637353087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_2
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 731
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39f6e5c66ca5f020800000000000000
+      internalID: 2374993935914694975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_3
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 698
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8f8d0b0d7c0e590800000000000000
+      internalID: -7646892468140967708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_4
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 485
+        width: 77
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040757fd2bc953af0800000000000000
+      internalID: -417255098394775488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_5
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 668
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44fd95c0385a6840800000000000000
+      internalID: 5218080084759278666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_6
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 627
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d585ed505cc96ad0800000000000000
+      internalID: -2708409055341869609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 648
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42ff2f4da8602030800000000000000
+      internalID: 3467886806642455115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_8
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 631
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aaca4ef9034ea10800000000000000
+      internalID: 1937727202970610177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_9
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 618
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e869a0b874f6e290800000000000000
+      internalID: -7861327300331476764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_10
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 569
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9f13ba9dbc9a860800000000000000
+      internalID: 7541783186749127108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_11
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 547
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78c18c344874a380800000000000000
+      internalID: -8960905124092196739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_12
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 521
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3422421af46d988c0800000000000000
+      internalID: -3996427556820344253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_13
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 503
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183be8d4bd94f8dd0800000000000000
+      internalID: -2481683663409990783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 507
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd147f044c83b6c0800000000000000
+      internalID: -4128802209423680047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_15
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 497
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1fd7e2297faa2d0800000000000000
+      internalID: -3266526372486581784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_16
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 457
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1842a67ad70944aa0800000000000000
+      internalID: -6177653919491414911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_17
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 368
+        width: 59
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d81f658f7613f550800000000000000
+      internalID: 6193318649519872215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_18
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 489
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a260fd89f35bdec80800000000000000
+      internalID: -8291772054166895062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_19
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 490
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5029fc3865a1535d0800000000000000
+      internalID: -3083529410984308219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_20
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 450
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a83e0ce979c4cc0800000000000000
+      internalID: -3725436083645478334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_21
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 372
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923287a676863ee70800000000000000
+      internalID: 9143266461869417257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_22
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 378
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa603825b288a3d0800000000000000
+      internalID: -3195160221044413708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_23
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 340
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cfaa3d41a08a200800000000000000
+      internalID: 191414068730067988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_24
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 321
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731f114fd39fdb000800000000000000
+      internalID: 53472815081451831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_25
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 265
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62593ea8f8df39640800000000000000
+      internalID: 5085687197183743270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_26
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 305
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cfd6b0e2b82ce90800000000000000
+      internalID: -7006885040358556666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_27
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 305
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50044ecb8fee63530800000000000000
+      internalID: 3834514884840931333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_28
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 273
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e558e94873361d950800000000000000
+      internalID: 6472063229607445854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_29
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 243
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b40b1a6be0250830800000000000000
+      internalID: 4036668836477076665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_30
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 196
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4884611e917e70830800000000000000
+      internalID: 4037449689297471620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_31
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 209
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2063a269ab527ba0800000000000000
+      internalID: -6092706562816384977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_32
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 184
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bba46a5764ef600800000000000000
+      internalID: 503917679427107670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_33
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c1141329be236b0800000000000000
+      internalID: -5317929196847031180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_34
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 200
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82514822db4dd5c70800000000000000
+      internalID: 8961552742330144040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_35
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 187
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1763b868487e071c0800000000000000
+      internalID: -4507848670618896783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_36
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 182
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4f1b677c25a3a60800000000000000
+      internalID: 7654521533312922867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_37
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 146
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a1c85ccfde63020800000000000000
+      internalID: 2321304327857904209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_38
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 153
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c22b9d0a8d3bde0800000000000000
+      internalID: -1318472080530723813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_39
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 122
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb1d4de85e2b2ec0800000000000000
+      internalID: -3590725318424585238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_40
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 120
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408b3f4c667d32ca0800000000000000
+      internalID: -6042749438610130940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_41
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 114
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563a963d257affc00800000000000000
+      internalID: 936651221692425061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_42
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 103
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e29f280051f0580800000000000000
+      internalID: -8858838850072924671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_43
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 103
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cb75e3039799cd0800000000000000
+      internalID: -2550874465817346959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_44
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 104
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d4770941e783a20800000000000000
+      internalID: 3042320175076953424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_45
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e76e94231bef4a0800000000000000
+      internalID: -6557609177858539963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_46
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d8491ac8ba21df0800000000000000
+      internalID: -210917612038353589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_47
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 35
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c98a8a2514112930800000000000000
+      internalID: 4116593615533935040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_48
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 33
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54bc5980649f0d90800000000000000
+      internalID: -7129316542761880484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Monster Mutan_ Recoil dan Mengamuk_49
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 27
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ab938ddec7c9ca0800000000000000
+      internalID: -6008790441842328943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprite Monster Mutan_ Recoil dan Mengamuk_0: -1037909640299259324
+      Sprite Monster Mutan_ Recoil dan Mengamuk_1: -8841840985637353087
+      Sprite Monster Mutan_ Recoil dan Mengamuk_10: 7541783186749127108
+      Sprite Monster Mutan_ Recoil dan Mengamuk_11: -8960905124092196739
+      Sprite Monster Mutan_ Recoil dan Mengamuk_12: -3996427556820344253
+      Sprite Monster Mutan_ Recoil dan Mengamuk_13: -2481683663409990783
+      Sprite Monster Mutan_ Recoil dan Mengamuk_14: -4128802209423680047
+      Sprite Monster Mutan_ Recoil dan Mengamuk_15: -3266526372486581784
+      Sprite Monster Mutan_ Recoil dan Mengamuk_16: -6177653919491414911
+      Sprite Monster Mutan_ Recoil dan Mengamuk_17: 6193318649519872215
+      Sprite Monster Mutan_ Recoil dan Mengamuk_18: -8291772054166895062
+      Sprite Monster Mutan_ Recoil dan Mengamuk_19: -3083529410984308219
+      Sprite Monster Mutan_ Recoil dan Mengamuk_2: 2374993935914694975
+      Sprite Monster Mutan_ Recoil dan Mengamuk_20: -3725436083645478334
+      Sprite Monster Mutan_ Recoil dan Mengamuk_21: 9143266461869417257
+      Sprite Monster Mutan_ Recoil dan Mengamuk_22: -3195160221044413708
+      Sprite Monster Mutan_ Recoil dan Mengamuk_23: 191414068730067988
+      Sprite Monster Mutan_ Recoil dan Mengamuk_24: 53472815081451831
+      Sprite Monster Mutan_ Recoil dan Mengamuk_25: 5085687197183743270
+      Sprite Monster Mutan_ Recoil dan Mengamuk_26: -7006885040358556666
+      Sprite Monster Mutan_ Recoil dan Mengamuk_27: 3834514884840931333
+      Sprite Monster Mutan_ Recoil dan Mengamuk_28: 6472063229607445854
+      Sprite Monster Mutan_ Recoil dan Mengamuk_29: 4036668836477076665
+      Sprite Monster Mutan_ Recoil dan Mengamuk_3: -7646892468140967708
+      Sprite Monster Mutan_ Recoil dan Mengamuk_30: 4037449689297471620
+      Sprite Monster Mutan_ Recoil dan Mengamuk_31: -6092706562816384977
+      Sprite Monster Mutan_ Recoil dan Mengamuk_32: 503917679427107670
+      Sprite Monster Mutan_ Recoil dan Mengamuk_33: -5317929196847031180
+      Sprite Monster Mutan_ Recoil dan Mengamuk_34: 8961552742330144040
+      Sprite Monster Mutan_ Recoil dan Mengamuk_35: -4507848670618896783
+      Sprite Monster Mutan_ Recoil dan Mengamuk_36: 7654521533312922867
+      Sprite Monster Mutan_ Recoil dan Mengamuk_37: 2321304327857904209
+      Sprite Monster Mutan_ Recoil dan Mengamuk_38: -1318472080530723813
+      Sprite Monster Mutan_ Recoil dan Mengamuk_39: -3590725318424585238
+      Sprite Monster Mutan_ Recoil dan Mengamuk_4: -417255098394775488
+      Sprite Monster Mutan_ Recoil dan Mengamuk_40: -6042749438610130940
+      Sprite Monster Mutan_ Recoil dan Mengamuk_41: 936651221692425061
+      Sprite Monster Mutan_ Recoil dan Mengamuk_42: -8858838850072924671
+      Sprite Monster Mutan_ Recoil dan Mengamuk_43: -2550874465817346959
+      Sprite Monster Mutan_ Recoil dan Mengamuk_44: 3042320175076953424
+      Sprite Monster Mutan_ Recoil dan Mengamuk_45: -6557609177858539963
+      Sprite Monster Mutan_ Recoil dan Mengamuk_46: -210917612038353589
+      Sprite Monster Mutan_ Recoil dan Mengamuk_47: 4116593615533935040
+      Sprite Monster Mutan_ Recoil dan Mengamuk_48: -7129316542761880484
+      Sprite Monster Mutan_ Recoil dan Mengamuk_49: -6008790441842328943
+      Sprite Monster Mutan_ Recoil dan Mengamuk_5: 5218080084759278666
+      Sprite Monster Mutan_ Recoil dan Mengamuk_6: -2708409055341869609
+      Sprite Monster Mutan_ Recoil dan Mengamuk_7: 3467886806642455115
+      Sprite Monster Mutan_ Recoil dan Mengamuk_8: 1937727202970610177
+      Sprite Monster Mutan_ Recoil dan Mengamuk_9: -7861327300331476764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1666 @@
+fileFormatVersion: 2
+guid: 6f912d65159247344bb7fb9ed201d5db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -727445013588930348
+    second: Sprite Glow Pulse Pixel Art_0
+  - first:
+      213: 2330517197902633567
+    second: Sprite Glow Pulse Pixel Art_1
+  - first:
+      213: 7051110976436886502
+    second: Sprite Glow Pulse Pixel Art_2
+  - first:
+      213: -1009321851519569710
+    second: Sprite Glow Pulse Pixel Art_3
+  - first:
+      213: 2212696937793041877
+    second: Sprite Glow Pulse Pixel Art_4
+  - first:
+      213: 6584239606164104810
+    second: Sprite Glow Pulse Pixel Art_5
+  - first:
+      213: -6585525125518771330
+    second: Sprite Glow Pulse Pixel Art_6
+  - first:
+      213: -5109065183451972691
+    second: Sprite Glow Pulse Pixel Art_7
+  - first:
+      213: 2406962895581831656
+    second: Sprite Glow Pulse Pixel Art_8
+  - first:
+      213: -3178357134784260280
+    second: Sprite Glow Pulse Pixel Art_9
+  - first:
+      213: 6594178271458452250
+    second: Sprite Glow Pulse Pixel Art_10
+  - first:
+      213: 1779127541426831417
+    second: Sprite Glow Pulse Pixel Art_11
+  - first:
+      213: -6866475643050431469
+    second: Sprite Glow Pulse Pixel Art_12
+  - first:
+      213: -1110041575941905016
+    second: Sprite Glow Pulse Pixel Art_13
+  - first:
+      213: 6629135623142326376
+    second: Sprite Glow Pulse Pixel Art_14
+  - first:
+      213: 2464491582322558974
+    second: Sprite Glow Pulse Pixel Art_15
+  - first:
+      213: 3154957869404447130
+    second: Sprite Glow Pulse Pixel Art_16
+  - first:
+      213: -6818198419180671222
+    second: Sprite Glow Pulse Pixel Art_17
+  - first:
+      213: 2337111686791731977
+    second: Sprite Glow Pulse Pixel Art_18
+  - first:
+      213: -2952666634351927932
+    second: Sprite Glow Pulse Pixel Art_19
+  - first:
+      213: -7616833257019516311
+    second: Sprite Glow Pulse Pixel Art_20
+  - first:
+      213: -5218675927649688417
+    second: Sprite Glow Pulse Pixel Art_21
+  - first:
+      213: -3047504615763164818
+    second: Sprite Glow Pulse Pixel Art_22
+  - first:
+      213: 8438399160521282169
+    second: Sprite Glow Pulse Pixel Art_23
+  - first:
+      213: -8551421422000453865
+    second: Sprite Glow Pulse Pixel Art_24
+  - first:
+      213: -4640161444199753447
+    second: Sprite Glow Pulse Pixel Art_25
+  - first:
+      213: -5053922239867950076
+    second: Sprite Glow Pulse Pixel Art_26
+  - first:
+      213: -4469208594950069650
+    second: Sprite Glow Pulse Pixel Art_27
+  - first:
+      213: 611658838768937180
+    second: Sprite Glow Pulse Pixel Art_28
+  - first:
+      213: 7814461807247894497
+    second: Sprite Glow Pulse Pixel Art_29
+  - first:
+      213: -5480891130482960946
+    second: Sprite Glow Pulse Pixel Art_30
+  - first:
+      213: 467335234842217318
+    second: Sprite Glow Pulse Pixel Art_31
+  - first:
+      213: -115470546597948842
+    second: Sprite Glow Pulse Pixel Art_32
+  - first:
+      213: -3929943278243264947
+    second: Sprite Glow Pulse Pixel Art_33
+  - first:
+      213: -8882816812503436215
+    second: Sprite Glow Pulse Pixel Art_34
+  - first:
+      213: 1928383356010659584
+    second: Sprite Glow Pulse Pixel Art_35
+  - first:
+      213: -4787773069292033472
+    second: Sprite Glow Pulse Pixel Art_36
+  - first:
+      213: 6835535142206692428
+    second: Sprite Glow Pulse Pixel Art_37
+  - first:
+      213: -1622582133322846482
+    second: Sprite Glow Pulse Pixel Art_38
+  - first:
+      213: -8784366320953950667
+    second: Sprite Glow Pulse Pixel Art_39
+  - first:
+      213: -4776448572410962036
+    second: Sprite Glow Pulse Pixel Art_40
+  - first:
+      213: 3538995621382850542
+    second: Sprite Glow Pulse Pixel Art_41
+  - first:
+      213: 4539922388505200686
+    second: Sprite Glow Pulse Pixel Art_42
+  - first:
+      213: 2580785331918998059
+    second: Sprite Glow Pulse Pixel Art_43
+  - first:
+      213: -6363597446024941809
+    second: Sprite Glow Pulse Pixel Art_44
+  - first:
+      213: 5071086239885710547
+    second: Sprite Glow Pulse Pixel Art_45
+  - first:
+      213: -5133440102568981836
+    second: Sprite Glow Pulse Pixel Art_46
+  - first:
+      213: 2482258623508259924
+    second: Sprite Glow Pulse Pixel Art_47
+  - first:
+      213: 5600652882585155053
+    second: Sprite Glow Pulse Pixel Art_48
+  - first:
+      213: -8461219569633383170
+    second: Sprite Glow Pulse Pixel Art_49
+  - first:
+      213: 1339663310356815529
+    second: Sprite Glow Pulse Pixel Art_50
+  - first:
+      213: 6195768903194138764
+    second: Sprite Glow Pulse Pixel Art_51
+  - first:
+      213: 217479499990207716
+    second: Sprite Glow Pulse Pixel Art_52
+  - first:
+      213: 1087196181367655766
+    second: Sprite Glow Pulse Pixel Art_53
+  - first:
+      213: -5112291286961192472
+    second: Sprite Glow Pulse Pixel Art_54
+  - first:
+      213: 287485955976521150
+    second: Sprite Glow Pulse Pixel Art_55
+  - first:
+      213: -661325421459009895
+    second: Sprite Glow Pulse Pixel Art_56
+  - first:
+      213: -7509090224015331681
+    second: Sprite Glow Pulse Pixel Art_57
+  - first:
+      213: 7641561949411371219
+    second: Sprite Glow Pulse Pixel Art_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 707
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d017634d9897e5f0800000000000000
+      internalID: -727445013588930348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 570
+        width: 118
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5adceb3b09a75020800000000000000
+      internalID: 2330517197902633567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 701
+        height: 687
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebd06e13149ad160800000000000000
+      internalID: 7051110976436886502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 681
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0f228af1b2ef1f0800000000000000
+      internalID: -1009321851519569710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 677
+        width: 49
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5bfbc342415be10800000000000000
+      internalID: 2212696937793041877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 23
+        width: 717
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a662879790bef5b50800000000000000
+      internalID: 6584239606164104810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 651
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b3b0a3ac38b94a0800000000000000
+      internalID: -6585525125518771330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 653
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab770ed844f819b0800000000000000
+      internalID: -5109065183451972691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 653
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e163ba3000476120800000000000000
+      internalID: 2406962895581831656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 627
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8471bdb860534e3d0800000000000000
+      internalID: -3178357134784260280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 632
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1361ef433a338b50800000000000000
+      internalID: 6594178271458452250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 630
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9304cdc921bb0b810800000000000000
+      internalID: 1779127541426831417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 585
+        width: 86
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c6b1568c065b0a0800000000000000
+      internalID: -6866475643050431469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 646
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885611461175890f0800000000000000
+      internalID: -1110041575941905016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 630
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86049410abb6ffb50800000000000000
+      internalID: 6629135623142326376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7c6446902a33220800000000000000
+      internalID: 2464491582322558974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 612
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91ec2f6779a8cb20800000000000000
+      internalID: 3154957869404447130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 614
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f2b9089a4e061a0800000000000000
+      internalID: -6818198419180671222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 455
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b92a352b61f6020800000000000000
+      internalID: 2337111686791731977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 482
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d1e4707550607d0800000000000000
+      internalID: -2952666634351927932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_20
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 451
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a58f922829b4690800000000000000
+      internalID: -7616833257019516311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_21
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 39
+        width: 423
+        height: 513
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94ee8eb4e98397b0800000000000000
+      internalID: -5218675927649688417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_22
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 490
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61c216c2b615b5d0800000000000000
+      internalID: -3047504615763164818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_23
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 291
+        width: 116
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97253d3f3573b1570800000000000000
+      internalID: 8438399160521282169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_24
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 447
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7174ff8268f335980800000000000000
+      internalID: -8551421422000453865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_25
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 457
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919920a40c5da9fb0800000000000000
+      internalID: -4640161444199753447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_26
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 451
+        width: 110
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c693aef7cdcd9b0800000000000000
+      internalID: -5053922239867950076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_27
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 403
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62e0e6367e2af1c0800000000000000
+      internalID: -4469208594950069650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_28
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 441
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8ec80297c0d7800800000000000000
+      internalID: 611658838768937180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_29
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 433
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e72ed36c9b827c60800000000000000
+      internalID: 7814461807247894497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_30
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 417
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec559fa4e86ffe3b0800000000000000
+      internalID: -5480891130482960946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_31
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 387
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b4bc78bee4c7600800000000000000
+      internalID: 467335234842217318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 401
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65252005624c56ef0800000000000000
+      internalID: -115470546597948842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_33
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 393
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4640e009690679c0800000000000000
+      internalID: -3929943278243264947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_34
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 313
+        width: 45
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9447dd51c25e9b480800000000000000
+      internalID: -8882816812503436215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_35
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 423
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f7acdf17ef2ca10800000000000000
+      internalID: 1928383356010659584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 357
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aaaab92c96e8db0800000000000000
+      internalID: -4787773069292033472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_37
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 361
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cdde0eef2bcde50800000000000000
+      internalID: 6835535142206692428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 289
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee6564852e6b79e0800000000000000
+      internalID: -1622582133322846482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_39
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 328
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e72a66f59a71680800000000000000
+      internalID: -8784366320953950667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_40
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 326
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fd5818455a6bdb0800000000000000
+      internalID: -4776448572410962036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_41
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 313
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7003a64c90d1130800000000000000
+      internalID: 3538995621382850542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_42
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 289
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2802badb5b010f30800000000000000
+      internalID: 4539922388505200686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_43
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 298
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a0296f59ac0d320800000000000000
+      internalID: 2580785331918998059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_44
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 262
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fa910b6d5ffa7a0800000000000000
+      internalID: -6363597446024941809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_45
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 278
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d452c1411e106640800000000000000
+      internalID: 5071086239885710547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_46
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 264
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba81a2cc6b52c8b0800000000000000
+      internalID: -5133440102568981836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_47
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 242
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4542cd60111c27220800000000000000
+      internalID: 2482258623508259924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_48
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 202
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de571c88f1489bd40800000000000000
+      internalID: 5600652882585155053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_49
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 210
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc2b6181a5b39a80800000000000000
+      internalID: -8461219569633383170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_50
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 174
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae1174dea0779210800000000000000
+      internalID: 1339663310356815529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 112
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c885c49adfacbf550800000000000000
+      internalID: 6195768903194138764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_52
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 79
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec88d6f374a40300800000000000000
+      internalID: 217479499990207716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_53
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 89
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d849faa2f761f00800000000000000
+      internalID: 1087196181367655766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_54
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 74
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e18a5c192e7d09b0800000000000000
+      internalID: -5112291286961192472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_55
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 88
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5e4eb24fa5df300800000000000000
+      internalID: 287485955976521150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_56
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 81
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e0005780082d6f0800000000000000
+      internalID: -661325421459009895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_57
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 85
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e2533e93a5ac790800000000000000
+      internalID: -7509090224015331681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Glow Pulse Pixel Art_58
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 47
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d86ec33b184c0a60800000000000000
+      internalID: 7641561949411371219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprite Glow Pulse Pixel Art_0: -727445013588930348
+      Sprite Glow Pulse Pixel Art_1: 2330517197902633567
+      Sprite Glow Pulse Pixel Art_10: 6594178271458452250
+      Sprite Glow Pulse Pixel Art_11: 1779127541426831417
+      Sprite Glow Pulse Pixel Art_12: -6866475643050431469
+      Sprite Glow Pulse Pixel Art_13: -1110041575941905016
+      Sprite Glow Pulse Pixel Art_14: 6629135623142326376
+      Sprite Glow Pulse Pixel Art_15: 2464491582322558974
+      Sprite Glow Pulse Pixel Art_16: 3154957869404447130
+      Sprite Glow Pulse Pixel Art_17: -6818198419180671222
+      Sprite Glow Pulse Pixel Art_18: 2337111686791731977
+      Sprite Glow Pulse Pixel Art_19: -2952666634351927932
+      Sprite Glow Pulse Pixel Art_2: 7051110976436886502
+      Sprite Glow Pulse Pixel Art_20: -7616833257019516311
+      Sprite Glow Pulse Pixel Art_21: -5218675927649688417
+      Sprite Glow Pulse Pixel Art_22: -3047504615763164818
+      Sprite Glow Pulse Pixel Art_23: 8438399160521282169
+      Sprite Glow Pulse Pixel Art_24: -8551421422000453865
+      Sprite Glow Pulse Pixel Art_25: -4640161444199753447
+      Sprite Glow Pulse Pixel Art_26: -5053922239867950076
+      Sprite Glow Pulse Pixel Art_27: -4469208594950069650
+      Sprite Glow Pulse Pixel Art_28: 611658838768937180
+      Sprite Glow Pulse Pixel Art_29: 7814461807247894497
+      Sprite Glow Pulse Pixel Art_3: -1009321851519569710
+      Sprite Glow Pulse Pixel Art_30: -5480891130482960946
+      Sprite Glow Pulse Pixel Art_31: 467335234842217318
+      Sprite Glow Pulse Pixel Art_32: -115470546597948842
+      Sprite Glow Pulse Pixel Art_33: -3929943278243264947
+      Sprite Glow Pulse Pixel Art_34: -8882816812503436215
+      Sprite Glow Pulse Pixel Art_35: 1928383356010659584
+      Sprite Glow Pulse Pixel Art_36: -4787773069292033472
+      Sprite Glow Pulse Pixel Art_37: 6835535142206692428
+      Sprite Glow Pulse Pixel Art_38: -1622582133322846482
+      Sprite Glow Pulse Pixel Art_39: -8784366320953950667
+      Sprite Glow Pulse Pixel Art_4: 2212696937793041877
+      Sprite Glow Pulse Pixel Art_40: -4776448572410962036
+      Sprite Glow Pulse Pixel Art_41: 3538995621382850542
+      Sprite Glow Pulse Pixel Art_42: 4539922388505200686
+      Sprite Glow Pulse Pixel Art_43: 2580785331918998059
+      Sprite Glow Pulse Pixel Art_44: -6363597446024941809
+      Sprite Glow Pulse Pixel Art_45: 5071086239885710547
+      Sprite Glow Pulse Pixel Art_46: -5133440102568981836
+      Sprite Glow Pulse Pixel Art_47: 2482258623508259924
+      Sprite Glow Pulse Pixel Art_48: 5600652882585155053
+      Sprite Glow Pulse Pixel Art_49: -8461219569633383170
+      Sprite Glow Pulse Pixel Art_5: 6584239606164104810
+      Sprite Glow Pulse Pixel Art_50: 1339663310356815529
+      Sprite Glow Pulse Pixel Art_51: 6195768903194138764
+      Sprite Glow Pulse Pixel Art_52: 217479499990207716
+      Sprite Glow Pulse Pixel Art_53: 1087196181367655766
+      Sprite Glow Pulse Pixel Art_54: -5112291286961192472
+      Sprite Glow Pulse Pixel Art_55: 287485955976521150
+      Sprite Glow Pulse Pixel Art_56: -661325421459009895
+      Sprite Glow Pulse Pixel Art_57: -7509090224015331681
+      Sprite Glow Pulse Pixel Art_58: 7641561949411371219
+      Sprite Glow Pulse Pixel Art_6: -6585525125518771330
+      Sprite Glow Pulse Pixel Art_7: -5109065183451972691
+      Sprite Glow Pulse Pixel Art_8: 2406962895581831656
+      Sprite Glow Pulse Pixel Art_9: -3178357134784260280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

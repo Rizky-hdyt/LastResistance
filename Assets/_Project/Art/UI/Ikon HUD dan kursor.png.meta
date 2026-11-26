@@ -1,0 +1,2186 @@
+fileFormatVersion: 2
+guid: 30984324e040ba241aee63ad9a0e7939
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2319244491533783310
+    second: Ikon HUD dan kursor_0
+  - first:
+      213: 3720649366877027837
+    second: Ikon HUD dan kursor_1
+  - first:
+      213: 4890248345436474719
+    second: Ikon HUD dan kursor_2
+  - first:
+      213: 5210668108439097853
+    second: Ikon HUD dan kursor_3
+  - first:
+      213: 7740557520061341236
+    second: Ikon HUD dan kursor_4
+  - first:
+      213: 8819223041940007322
+    second: Ikon HUD dan kursor_5
+  - first:
+      213: 106139981077555639
+    second: Ikon HUD dan kursor_6
+  - first:
+      213: 5185643058106385354
+    second: Ikon HUD dan kursor_7
+  - first:
+      213: 6609980160017617200
+    second: Ikon HUD dan kursor_8
+  - first:
+      213: 5517912380076258383
+    second: Ikon HUD dan kursor_9
+  - first:
+      213: 2785099576943001313
+    second: Ikon HUD dan kursor_10
+  - first:
+      213: 5497779757846574540
+    second: Ikon HUD dan kursor_11
+  - first:
+      213: 425874669511728785
+    second: Ikon HUD dan kursor_12
+  - first:
+      213: -7162701825663104785
+    second: Ikon HUD dan kursor_13
+  - first:
+      213: 2244778178538616512
+    second: Ikon HUD dan kursor_14
+  - first:
+      213: 1643400226973323499
+    second: Ikon HUD dan kursor_15
+  - first:
+      213: 870731878690636996
+    second: Ikon HUD dan kursor_16
+  - first:
+      213: -8277558755154705147
+    second: Ikon HUD dan kursor_17
+  - first:
+      213: -6865769613335834728
+    second: Ikon HUD dan kursor_18
+  - first:
+      213: 3061513390849081129
+    second: Ikon HUD dan kursor_19
+  - first:
+      213: 6358418909615690260
+    second: Ikon HUD dan kursor_20
+  - first:
+      213: -6831650577687129282
+    second: Ikon HUD dan kursor_21
+  - first:
+      213: -7967061577179353265
+    second: Ikon HUD dan kursor_22
+  - first:
+      213: 7750370487778106364
+    second: Ikon HUD dan kursor_23
+  - first:
+      213: 5485794734396622233
+    second: Ikon HUD dan kursor_24
+  - first:
+      213: -6326372865583477969
+    second: Ikon HUD dan kursor_25
+  - first:
+      213: -2696573749717195709
+    second: Ikon HUD dan kursor_26
+  - first:
+      213: -446835652704631536
+    second: Ikon HUD dan kursor_27
+  - first:
+      213: -5216708899862438230
+    second: Ikon HUD dan kursor_28
+  - first:
+      213: 6269223701695907362
+    second: Ikon HUD dan kursor_29
+  - first:
+      213: -7678581866847827558
+    second: Ikon HUD dan kursor_30
+  - first:
+      213: -1915125608991683075
+    second: Ikon HUD dan kursor_31
+  - first:
+      213: 1854072823939177470
+    second: Ikon HUD dan kursor_32
+  - first:
+      213: 6603479453171680499
+    second: Ikon HUD dan kursor_33
+  - first:
+      213: 4721419026794715045
+    second: Ikon HUD dan kursor_34
+  - first:
+      213: 1465992235802470554
+    second: Ikon HUD dan kursor_35
+  - first:
+      213: 1373826743572751943
+    second: Ikon HUD dan kursor_36
+  - first:
+      213: -6829109966585510667
+    second: Ikon HUD dan kursor_37
+  - first:
+      213: 8998948652941539992
+    second: Ikon HUD dan kursor_38
+  - first:
+      213: -7249429130155737515
+    second: Ikon HUD dan kursor_39
+  - first:
+      213: 5140215163085090207
+    second: Ikon HUD dan kursor_40
+  - first:
+      213: 2524395229373962799
+    second: Ikon HUD dan kursor_41
+  - first:
+      213: 3585415358863647745
+    second: Ikon HUD dan kursor_42
+  - first:
+      213: -6952193970304697070
+    second: Ikon HUD dan kursor_43
+  - first:
+      213: 1764772073120127443
+    second: Ikon HUD dan kursor_44
+  - first:
+      213: 2194192912223383366
+    second: Ikon HUD dan kursor_45
+  - first:
+      213: -8104119759109813685
+    second: Ikon HUD dan kursor_46
+  - first:
+      213: 2187102195020244890
+    second: Ikon HUD dan kursor_47
+  - first:
+      213: 1971285510919167399
+    second: Ikon HUD dan kursor_48
+  - first:
+      213: -472499636243106824
+    second: Ikon HUD dan kursor_49
+  - first:
+      213: 3477979856040449518
+    second: Ikon HUD dan kursor_50
+  - first:
+      213: -5246467764760041092
+    second: Ikon HUD dan kursor_51
+  - first:
+      213: 5602642438011835690
+    second: Ikon HUD dan kursor_52
+  - first:
+      213: 4625353917629669612
+    second: Ikon HUD dan kursor_53
+  - first:
+      213: 4294525975394294694
+    second: Ikon HUD dan kursor_54
+  - first:
+      213: 1998986071600239073
+    second: Ikon HUD dan kursor_55
+  - first:
+      213: -8977967993974871296
+    second: Ikon HUD dan kursor_56
+  - first:
+      213: -5386778426190520361
+    second: Ikon HUD dan kursor_57
+  - first:
+      213: 4762444048712319806
+    second: Ikon HUD dan kursor_58
+  - first:
+      213: -4899163684739581206
+    second: Ikon HUD dan kursor_59
+  - first:
+      213: 1837614234547004821
+    second: Ikon HUD dan kursor_60
+  - first:
+      213: -5334455543090759172
+    second: Ikon HUD dan kursor_61
+  - first:
+      213: -1359362078807800054
+    second: Ikon HUD dan kursor_62
+  - first:
+      213: 3508872125769326786
+    second: Ikon HUD dan kursor_63
+  - first:
+      213: -8801578192703293501
+    second: Ikon HUD dan kursor_64
+  - first:
+      213: -2686026916912128417
+    second: Ikon HUD dan kursor_65
+  - first:
+      213: -4529398033243736059
+    second: Ikon HUD dan kursor_66
+  - first:
+      213: -5788854839545978471
+    second: Ikon HUD dan kursor_67
+  - first:
+      213: -8550837454612707620
+    second: Ikon HUD dan kursor_68
+  - first:
+      213: -4210696717571607219
+    second: Ikon HUD dan kursor_69
+  - first:
+      213: -7661403596611420356
+    second: Ikon HUD dan kursor_70
+  - first:
+      213: -8169878843496464686
+    second: Ikon HUD dan kursor_71
+  - first:
+      213: -67819290365382173
+    second: Ikon HUD dan kursor_72
+  - first:
+      213: 196998267398150559
+    second: Ikon HUD dan kursor_73
+  - first:
+      213: 1663647317673551201
+    second: Ikon HUD dan kursor_74
+  - first:
+      213: 9007077550823334843
+    second: Ikon HUD dan kursor_75
+  - first:
+      213: -792759598182577705
+    second: Ikon HUD dan kursor_76
+  - first:
+      213: -4016609552900939761
+    second: Ikon HUD dan kursor_77
+  - first:
+      213: 7879700255212406612
+    second: Ikon HUD dan kursor_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 758
+        width: 356
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fee8de3c6360dfd0800000000000000
+      internalID: -2319244491533783310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_1
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 661
+        width: 385
+        height: 620
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdbc76e2e662a330800000000000000
+      internalID: 3720649366877027837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_2
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1207
+        width: 168
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dce25e5f6add340800000000000000
+      internalID: 4890248345436474719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_3
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1240
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df118fd8903005840800000000000000
+      internalID: 5210668108439097853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_4
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 515
+        width: 372
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e1cb2ad0cfb6b60800000000000000
+      internalID: 7740557520061341236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1053
+        width: 8
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9926c161ac246a70800000000000000
+      internalID: 8819223041940007322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 934
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9289c10c5197100800000000000000
+      internalID: 106139981077555639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3c66af2ea17f740800000000000000
+      internalID: 5185643058106385354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_8
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 919
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031da323fed5bbb50800000000000000
+      internalID: 6609980160017617200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_9
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 885
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44fc241310939c40800000000000000
+      internalID: 5517912380076258383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_10
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 915
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee37c32f49a6a620800000000000000
+      internalID: 2785099576943001313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_11
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 890
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc537cfaf890c4c40800000000000000
+      internalID: 5497779757846574540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_12
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 885
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e551b61c209e500800000000000000
+      internalID: 425874669511728785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_13
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 837
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe80f41a3a8f89c90800000000000000
+      internalID: -7162701825663104785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 853
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6b75b2cdd072f10800000000000000
+      internalID: 2244778178538616512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_15
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 839
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be09a80acc78ec610800000000000000
+      internalID: 1643400226973323499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 855
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4c6f3c706751c00800000000000000
+      internalID: 870731878690636996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_17
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 853
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50544972b24302d80800000000000000
+      internalID: -8277558755154705147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_18
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 801
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f427fb9e2e7b0a0800000000000000
+      internalID: -6865769613335834728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_19
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 805
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f39a8553eac7a20800000000000000
+      internalID: 3061513390849081129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_20
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 782
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41215c85f44ad3850800000000000000
+      internalID: 6358418909615690260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_21
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 776
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33dd57cef91131a0800000000000000
+      internalID: -6831650577687129282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_22
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 805
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4faf84f4bf4f6190800000000000000
+      internalID: -7967061577179353265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_23
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 786
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb5fa935e8de8b60800000000000000
+      internalID: 7750370487778106364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_24
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9954b66fe35712c40800000000000000
+      internalID: 5485794734396622233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_25
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 780
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b0a36b5653438a0800000000000000
+      internalID: -6326372865583477969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_26
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 772
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344a6713678d39ad0800000000000000
+      internalID: -2696573749717195709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_27
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 774
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0158f8f57558cc9f0800000000000000
+      internalID: -446835652704631536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_28
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 758
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae941715e68a97b0800000000000000
+      internalID: -5216708899862438230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_29
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 378
+        width: 218
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2264b0dadb1c00750800000000000000
+      internalID: 6269223701695907362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_30
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 739
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9987c79972307590800000000000000
+      internalID: -7678581866847827558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_31
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 451
+        width: 152
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd0cc7c76b1c65e0800000000000000
+      internalID: -1915125608991683075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_32
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 744
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb999af86dfab910800000000000000
+      internalID: 1854072823939177470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_33
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 378
+        width: 530
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f483ef639544ab50800000000000000
+      internalID: 6603479453171680499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_34
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 722
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a79ed7f699d58140800000000000000
+      internalID: 4721419026794715045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_35
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 710
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98ac7adb20485410800000000000000
+      internalID: 1465992235802470554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_36
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 641
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746e599f420d01310800000000000000
+      internalID: 1373826743572751943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_37
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 660
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f44795eaa02a31a0800000000000000
+      internalID: -6829109966585510667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_38
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 641
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a7f821f10b2ec70800000000000000
+      internalID: 8998948652941539992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_39
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 601
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eb2b08d9ad46b90800000000000000
+      internalID: -7249429130155737515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_40
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 611
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d63c0f476b55740800000000000000
+      internalID: 5140215163085090207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_41
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 587
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a96871614780320800000000000000
+      internalID: 2524395229373962799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_42
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 563
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1042c45c544f1c130800000000000000
+      internalID: 3585415358863647745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_43
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 553
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d30661b68d48f90800000000000000
+      internalID: -6952193970304697070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_44
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 569
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9dadfa9dabd7810800000000000000
+      internalID: 1764772073120127443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_45
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 571
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f21cd04d6537e10800000000000000
+      internalID: 2194192912223383366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_46
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 553
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a090d3402688f80800000000000000
+      internalID: -8104119759109813685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_47
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 498
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97a8adcbd52a5e10800000000000000
+      internalID: 2187102195020244890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_48
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 500
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad16355ab96b5b10800000000000000
+      internalID: 1971285510919167399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_49
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 487
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f37a3195185179f0800000000000000
+      internalID: -472499636243106824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_50
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 460
+        width: 68
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5514f7044444030800000000000000
+      internalID: 3477979856040449518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_51
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 464
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79a0fb6d5dc037b0800000000000000
+      internalID: -5246467764760041092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_52
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 486
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2559310d9590cd40800000000000000
+      internalID: 5602642438011835690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_53
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 453
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce027c4c1ee803040800000000000000
+      internalID: 4625353917629669612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_54
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 450
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab901a0f98399b30800000000000000
+      internalID: 4294525975394294694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_55
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 422
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e19fa4bd33ddbb10800000000000000
+      internalID: 1998986071600239073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_56
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 436
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b2d424da9d76380800000000000000
+      internalID: -8977967993974871296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_57
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 434
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df1d2fcf815e35b0800000000000000
+      internalID: -5386778426190520361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_58
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 47
+        width: 404
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33cb2a31a9971240800000000000000
+      internalID: 4762444048712319806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_59
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 329
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea7a9ae59ca20cb0800000000000000
+      internalID: -4899163684739581206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_60
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 313
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59520640964808910800000000000000
+      internalID: 1837614234547004821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_61
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 63
+        width: 375
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf936fb52f438f5b0800000000000000
+      internalID: -5334455543090759172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_62
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 279
+        width: 38
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07468b3463922de0800000000000000
+      internalID: -1359362078807800054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_63
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 263
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c020ca8b9402b030800000000000000
+      internalID: 3508872125769326786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_64
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 281
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7781934438ad580800000000000000
+      internalID: -8801578192703293501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_65
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 142
+        width: 228
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e905010c059bad0800000000000000
+      internalID: -2686026916912128417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_66
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 225
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508772e8c785421c0800000000000000
+      internalID: -4529398033243736059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_67
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 239
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991af80b13bd9afa0800000000000000
+      internalID: -5788854839545978471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_68
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 245
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd644b9a3a2555980800000000000000
+      internalID: -8550837454612707620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_69
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 227
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45bd3405a99095c0800000000000000
+      internalID: -4210696717571607219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_70
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 176
+        width: 35
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f731f450a3da590800000000000000
+      internalID: -7661403596611420356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_71
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 120
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2def96b4a72ce9e80800000000000000
+      internalID: -8169878843496464686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_72
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 106
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e13ad8f6be0f0ff0800000000000000
+      internalID: -67819290365382173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_73
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 79
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9952a561e0ebb200800000000000000
+      internalID: 196998267398150559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_74
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 83
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165a679cb66761710800000000000000
+      internalID: 1663647317673551201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_75
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 98
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb368399f419ffc70800000000000000
+      internalID: 9007077550823334843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_76
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 78
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9cb0e785d8ff4f0800000000000000
+      internalID: -792759598182577705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_77
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 65
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0026ed74e22248c0800000000000000
+      internalID: -4016609552900939761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ikon HUD dan kursor_78
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 63
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4578d7832a15a5d60800000000000000
+      internalID: 7879700255212406612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ikon HUD dan kursor_0: -2319244491533783310
+      Ikon HUD dan kursor_1: 3720649366877027837
+      Ikon HUD dan kursor_10: 2785099576943001313
+      Ikon HUD dan kursor_11: 5497779757846574540
+      Ikon HUD dan kursor_12: 425874669511728785
+      Ikon HUD dan kursor_13: -7162701825663104785
+      Ikon HUD dan kursor_14: 2244778178538616512
+      Ikon HUD dan kursor_15: 1643400226973323499
+      Ikon HUD dan kursor_16: 870731878690636996
+      Ikon HUD dan kursor_17: -8277558755154705147
+      Ikon HUD dan kursor_18: -6865769613335834728
+      Ikon HUD dan kursor_19: 3061513390849081129
+      Ikon HUD dan kursor_2: 4890248345436474719
+      Ikon HUD dan kursor_20: 6358418909615690260
+      Ikon HUD dan kursor_21: -6831650577687129282
+      Ikon HUD dan kursor_22: -7967061577179353265
+      Ikon HUD dan kursor_23: 7750370487778106364
+      Ikon HUD dan kursor_24: 5485794734396622233
+      Ikon HUD dan kursor_25: -6326372865583477969
+      Ikon HUD dan kursor_26: -2696573749717195709
+      Ikon HUD dan kursor_27: -446835652704631536
+      Ikon HUD dan kursor_28: -5216708899862438230
+      Ikon HUD dan kursor_29: 6269223701695907362
+      Ikon HUD dan kursor_3: 5210668108439097853
+      Ikon HUD dan kursor_30: -7678581866847827558
+      Ikon HUD dan kursor_31: -1915125608991683075
+      Ikon HUD dan kursor_32: 1854072823939177470
+      Ikon HUD dan kursor_33: 6603479453171680499
+      Ikon HUD dan kursor_34: 4721419026794715045
+      Ikon HUD dan kursor_35: 1465992235802470554
+      Ikon HUD dan kursor_36: 1373826743572751943
+      Ikon HUD dan kursor_37: -6829109966585510667
+      Ikon HUD dan kursor_38: 8998948652941539992
+      Ikon HUD dan kursor_39: -7249429130155737515
+      Ikon HUD dan kursor_4: 7740557520061341236
+      Ikon HUD dan kursor_40: 5140215163085090207
+      Ikon HUD dan kursor_41: 2524395229373962799
+      Ikon HUD dan kursor_42: 3585415358863647745
+      Ikon HUD dan kursor_43: -6952193970304697070
+      Ikon HUD dan kursor_44: 1764772073120127443
+      Ikon HUD dan kursor_45: 2194192912223383366
+      Ikon HUD dan kursor_46: -8104119759109813685
+      Ikon HUD dan kursor_47: 2187102195020244890
+      Ikon HUD dan kursor_48: 1971285510919167399
+      Ikon HUD dan kursor_49: -472499636243106824
+      Ikon HUD dan kursor_5: 8819223041940007322
+      Ikon HUD dan kursor_50: 3477979856040449518
+      Ikon HUD dan kursor_51: -5246467764760041092
+      Ikon HUD dan kursor_52: 5602642438011835690
+      Ikon HUD dan kursor_53: 4625353917629669612
+      Ikon HUD dan kursor_54: 4294525975394294694
+      Ikon HUD dan kursor_55: 1998986071600239073
+      Ikon HUD dan kursor_56: -8977967993974871296
+      Ikon HUD dan kursor_57: -5386778426190520361
+      Ikon HUD dan kursor_58: 4762444048712319806
+      Ikon HUD dan kursor_59: -4899163684739581206
+      Ikon HUD dan kursor_6: 106139981077555639
+      Ikon HUD dan kursor_60: 1837614234547004821
+      Ikon HUD dan kursor_61: -5334455543090759172
+      Ikon HUD dan kursor_62: -1359362078807800054
+      Ikon HUD dan kursor_63: 3508872125769326786
+      Ikon HUD dan kursor_64: -8801578192703293501
+      Ikon HUD dan kursor_65: -2686026916912128417
+      Ikon HUD dan kursor_66: -4529398033243736059
+      Ikon HUD dan kursor_67: -5788854839545978471
+      Ikon HUD dan kursor_68: -8550837454612707620
+      Ikon HUD dan kursor_69: -4210696717571607219
+      Ikon HUD dan kursor_7: 5185643058106385354
+      Ikon HUD dan kursor_70: -7661403596611420356
+      Ikon HUD dan kursor_71: -8169878843496464686
+      Ikon HUD dan kursor_72: -67819290365382173
+      Ikon HUD dan kursor_73: 196998267398150559
+      Ikon HUD dan kursor_74: 1663647317673551201
+      Ikon HUD dan kursor_75: 9007077550823334843
+      Ikon HUD dan kursor_76: -792759598182577705
+      Ikon HUD dan kursor_77: -4016609552900939761
+      Ikon HUD dan kursor_78: 7879700255212406612
+      Ikon HUD dan kursor_8: 6609980160017617200
+      Ikon HUD dan kursor_9: 5517912380076258383
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

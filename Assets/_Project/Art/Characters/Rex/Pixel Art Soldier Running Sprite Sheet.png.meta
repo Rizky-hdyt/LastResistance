@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 1184adeb4559eeb41ae43d44bc50ae09
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1090318336076103889
+    second: Pixel Art Soldier Running Sprite Sheet_0
+  - first:
+      213: 2931812144696040868
+    second: Pixel Art Soldier Running Sprite Sheet_1
+  - first:
+      213: 7594844069364302124
+    second: Pixel Art Soldier Running Sprite Sheet_2
+  - first:
+      213: -7572145043963092455
+    second: Pixel Art Soldier Running Sprite Sheet_3
+  - first:
+      213: -9210924331882333228
+    second: Pixel Art Soldier Running Sprite Sheet_4
+  - first:
+      213: -1259512091607713248
+    second: Pixel Art Soldier Running Sprite Sheet_5
+  - first:
+      213: 7977984845710101322
+    second: Pixel Art Soldier Running Sprite Sheet_6
+  - first:
+      213: -8718433511107213782
+    second: Pixel Art Soldier Running Sprite Sheet_7
+  - first:
+      213: -6331705005696435338
+    second: Pixel Art Soldier Running Sprite Sheet_8
+  - first:
+      213: -6306046983630717252
+    second: Pixel Art Soldier Running Sprite Sheet_9
+  - first:
+      213: 8846019620485592684
+    second: Pixel Art Soldier Running Sprite Sheet_10
+  - first:
+      213: -3329878013871566990
+    second: Pixel Art Soldier Running Sprite Sheet_11
+  - first:
+      213: 8472505610370763364
+    second: Pixel Art Soldier Running Sprite Sheet_12
+  - first:
+      213: 301541429705910283
+    second: Pixel Art Soldier Running Sprite Sheet_13
+  - first:
+      213: 1867652674341588134
+    second: Pixel Art Soldier Running Sprite Sheet_14
+  - first:
+      213: 4856181588063875043
+    second: Pixel Art Soldier Running Sprite Sheet_15
+  - first:
+      213: 7048161584106460927
+    second: Pixel Art Soldier Running Sprite Sheet_16
+  - first:
+      213: 7533519276963964174
+    second: Pixel Art Soldier Running Sprite Sheet_17
+  - first:
+      213: -7067304418176788807
+    second: Pixel Art Soldier Running Sprite Sheet_18
+  - first:
+      213: 2133187456699103936
+    second: Pixel Art Soldier Running Sprite Sheet_19
+  - first:
+      213: 8173326985665545632
+    second: Pixel Art Soldier Running Sprite Sheet_20
+  - first:
+      213: -3230622823648761622
+    second: Pixel Art Soldier Running Sprite Sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 371
+        height: 629
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d049e9ffb6912f00800000000000000
+      internalID: 1090318336076103889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 626
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad98c8bc93efa820800000000000000
+      internalID: 2931812144696040868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 600
+        width: 226
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2101fe117e466960800000000000000
+      internalID: 7594844069364302124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 679
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91268d293365ae690800000000000000
+      internalID: -7572145043963092455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 594
+        width: 230
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbb6292f193c2080800000000000000
+      internalID: -9210924331882333228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 31
+        width: 343
+        height: 639
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ab9650d60558ee0800000000000000
+      internalID: -1259512091607713248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 691
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b0000b2fe77be60800000000000000
+      internalID: 7977984845710101322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 33
+        width: 425
+        height: 679
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26c794f9e6e10780800000000000000
+      internalID: -8718433511107213782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 611
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bb6e818d34128a0800000000000000
+      internalID: -6331705005696435338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 602
+        width: 241
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe74c3edab6c78a0800000000000000
+      internalID: -6306046983630717252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 616
+        width: 31
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66fd230aff53ca70800000000000000
+      internalID: 8846019620485592684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 55
+        width: 331
+        height: 643
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f4dcdb695e9c1d0800000000000000
+      internalID: -3329878013871566990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 610
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a47af96f2649570800000000000000
+      internalID: 8472505610370763364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 15
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082faa255a4f2400800000000000000
+      internalID: 301541429705910283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 321
+        height: 579
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac40f9463c3be910800000000000000
+      internalID: 1867652674341588134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 47
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efe659dc6f946340800000000000000
+      internalID: 4856181588063875043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 31
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff658343e9910d160800000000000000
+      internalID: 7048161584106460927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 63
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05aefb3edf6c8860800000000000000
+      internalID: 7533519276963964174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6160b6314ebed90800000000000000
+      internalID: -7067304418176788807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 55
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca7ed390ba9a9d10800000000000000
+      internalID: 2133187456699103936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 0
+        width: 329
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a585bdd69d7d6170800000000000000
+      internalID: 8173326985665545632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Soldier Running Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 23
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8652198a58a23d0800000000000000
+      internalID: -3230622823648761622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Soldier Running Sprite Sheet_0: 1090318336076103889
+      Pixel Art Soldier Running Sprite Sheet_1: 2931812144696040868
+      Pixel Art Soldier Running Sprite Sheet_10: 8846019620485592684
+      Pixel Art Soldier Running Sprite Sheet_11: -3329878013871566990
+      Pixel Art Soldier Running Sprite Sheet_12: 8472505610370763364
+      Pixel Art Soldier Running Sprite Sheet_13: 301541429705910283
+      Pixel Art Soldier Running Sprite Sheet_14: 1867652674341588134
+      Pixel Art Soldier Running Sprite Sheet_15: 4856181588063875043
+      Pixel Art Soldier Running Sprite Sheet_16: 7048161584106460927
+      Pixel Art Soldier Running Sprite Sheet_17: 7533519276963964174
+      Pixel Art Soldier Running Sprite Sheet_18: -7067304418176788807
+      Pixel Art Soldier Running Sprite Sheet_19: 2133187456699103936
+      Pixel Art Soldier Running Sprite Sheet_2: 7594844069364302124
+      Pixel Art Soldier Running Sprite Sheet_20: 8173326985665545632
+      Pixel Art Soldier Running Sprite Sheet_21: -3230622823648761622
+      Pixel Art Soldier Running Sprite Sheet_3: -7572145043963092455
+      Pixel Art Soldier Running Sprite Sheet_4: -9210924331882333228
+      Pixel Art Soldier Running Sprite Sheet_5: -1259512091607713248
+      Pixel Art Soldier Running Sprite Sheet_6: 7977984845710101322
+      Pixel Art Soldier Running Sprite Sheet_7: -8718433511107213782
+      Pixel Art Soldier Running Sprite Sheet_8: -6331705005696435338
+      Pixel Art Soldier Running Sprite Sheet_9: -6306046983630717252
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

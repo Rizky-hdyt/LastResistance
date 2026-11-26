@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 6a91b04da4dabfb46b02b188b080a063
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2870243763692671808
+    second: Pixel Soldier Knockdown Animation_0
+  - first:
+      213: 1107395258006513811
+    second: Pixel Soldier Knockdown Animation_1
+  - first:
+      213: -3142741338095910220
+    second: Pixel Soldier Knockdown Animation_2
+  - first:
+      213: -8425421533483381724
+    second: Pixel Soldier Knockdown Animation_3
+  - first:
+      213: -4289770962621542383
+    second: Pixel Soldier Knockdown Animation_4
+  - first:
+      213: -5353495579454446493
+    second: Pixel Soldier Knockdown Animation_5
+  - first:
+      213: 3571896417733863754
+    second: Pixel Soldier Knockdown Animation_6
+  - first:
+      213: -8008852971058408735
+    second: Pixel Soldier Knockdown Animation_7
+  - first:
+      213: 8585797908239908956
+    second: Pixel Soldier Knockdown Animation_8
+  - first:
+      213: -5733765763312056305
+    second: Pixel Soldier Knockdown Animation_9
+  - first:
+      213: -5442592603498449675
+    second: Pixel Soldier Knockdown Animation_10
+  - first:
+      213: -8751607334013058049
+    second: Pixel Soldier Knockdown Animation_11
+  - first:
+      213: -4405378327328429492
+    second: Pixel Soldier Knockdown Animation_12
+  - first:
+      213: -2681973280977250417
+    second: Pixel Soldier Knockdown Animation_13
+  - first:
+      213: -4525816194151015025
+    second: Pixel Soldier Knockdown Animation_14
+  - first:
+      213: 7669594128327365180
+    second: Pixel Soldier Knockdown Animation_15
+  - first:
+      213: -3894949175093661472
+    second: Pixel Soldier Knockdown Animation_16
+  - first:
+      213: -3280947171723189169
+    second: Pixel Soldier Knockdown Animation_17
+  - first:
+      213: -3597552844442453919
+    second: Pixel Soldier Knockdown Animation_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 33
+        width: 435
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0439ea1fe7725d720800000000000000
+      internalID: 2870243763692671808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_1
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 555
+        width: 150
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3982e63be124e5f00800000000000000
+      internalID: 1107395258006513811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_2
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 599
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b28bd9676db264d0800000000000000
+      internalID: -3142741338095910220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_3
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 273
+        width: 665
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ccbcd41c3e21b80800000000000000
+      internalID: -8425421533483381724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_4
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 577
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1105825a90ca774c0800000000000000
+      internalID: -4289770962621542383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_5
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 539
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3646eff622094b5b0800000000000000
+      internalID: -5353495579454446493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_6
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 15
+        width: 976
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4964810edce19130800000000000000
+      internalID: 3571896417733863754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_7
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 514
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e25bb1d7a6dad090800000000000000
+      internalID: -8008852971058408735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_8
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 62
+        width: 324
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c508ee145b1e62770800000000000000
+      internalID: 8585797908239908956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_9
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 371
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f080d74ca629d60b0800000000000000
+      internalID: -5733765763312056305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_10
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 339
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f47e4bfcd60874b0800000000000000
+      internalID: -5442592603498449675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_11
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 325
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3c27a6f7b0c8680800000000000000
+      internalID: -8751607334013058049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_12
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 307
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a626280c3fcd2c0800000000000000
+      internalID: -4405378327328429492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_13
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 260
+        width: 65
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87134ab287b7cad0800000000000000
+      internalID: -2681973280977250417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_14
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 49
+        width: 461
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d1be476221131c0800000000000000
+      internalID: -4525816194151015025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_15
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 228
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32df56793fdf6a60800000000000000
+      internalID: 7669594128327365180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_16
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 30
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e077509c5c52f9c0800000000000000
+      internalID: -3894949175093661472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_17
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 29
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44ed963eebb772d0800000000000000
+      internalID: -3280947171723189169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Knockdown Animation_18
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 17
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168bf46afbce21ec0800000000000000
+      internalID: -3597552844442453919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Knockdown Animation_0: 2870243763692671808
+      Pixel Soldier Knockdown Animation_1: 1107395258006513811
+      Pixel Soldier Knockdown Animation_10: -5442592603498449675
+      Pixel Soldier Knockdown Animation_11: -8751607334013058049
+      Pixel Soldier Knockdown Animation_12: -4405378327328429492
+      Pixel Soldier Knockdown Animation_13: -2681973280977250417
+      Pixel Soldier Knockdown Animation_14: -4525816194151015025
+      Pixel Soldier Knockdown Animation_15: 7669594128327365180
+      Pixel Soldier Knockdown Animation_16: -3894949175093661472
+      Pixel Soldier Knockdown Animation_17: -3280947171723189169
+      Pixel Soldier Knockdown Animation_18: -3597552844442453919
+      Pixel Soldier Knockdown Animation_2: -3142741338095910220
+      Pixel Soldier Knockdown Animation_3: -8425421533483381724
+      Pixel Soldier Knockdown Animation_4: -4289770962621542383
+      Pixel Soldier Knockdown Animation_5: -5353495579454446493
+      Pixel Soldier Knockdown Animation_6: 3571896417733863754
+      Pixel Soldier Knockdown Animation_7: -8008852971058408735
+      Pixel Soldier Knockdown Animation_8: 8585797908239908956
+      Pixel Soldier Knockdown Animation_9: -5733765763312056305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

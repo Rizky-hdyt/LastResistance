@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 4a46101f43d19794c8e0bda812b9f333
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5921461488272341210
+    second: Pixel Soldier Medkit Animation Sheet_0
+  - first:
+      213: -6180341568206030394
+    second: Pixel Soldier Medkit Animation Sheet_1
+  - first:
+      213: -8758300832085543661
+    second: Pixel Soldier Medkit Animation Sheet_2
+  - first:
+      213: -2188554319694032484
+    second: Pixel Soldier Medkit Animation Sheet_3
+  - first:
+      213: 5977033935644998262
+    second: Pixel Soldier Medkit Animation Sheet_4
+  - first:
+      213: -696413551618632244
+    second: Pixel Soldier Medkit Animation Sheet_5
+  - first:
+      213: -7669440878941967157
+    second: Pixel Soldier Medkit Animation Sheet_6
+  - first:
+      213: -6880412331201812611
+    second: Pixel Soldier Medkit Animation Sheet_7
+  - first:
+      213: -8906403289381945076
+    second: Pixel Soldier Medkit Animation Sheet_8
+  - first:
+      213: -6304013399051203481
+    second: Pixel Soldier Medkit Animation Sheet_9
+  - first:
+      213: -8926934707901150766
+    second: Pixel Soldier Medkit Animation Sheet_10
+  - first:
+      213: 13915957540021667
+    second: Pixel Soldier Medkit Animation Sheet_11
+  - first:
+      213: -1786531555218347818
+    second: Pixel Soldier Medkit Animation Sheet_12
+  - first:
+      213: -2236310883402813943
+    second: Pixel Soldier Medkit Animation Sheet_13
+  - first:
+      213: 6553456896453340864
+    second: Pixel Soldier Medkit Animation Sheet_14
+  - first:
+      213: 3137262598987440102
+    second: Pixel Soldier Medkit Animation Sheet_15
+  - first:
+      213: 7199572515618785365
+    second: Pixel Soldier Medkit Animation Sheet_16
+  - first:
+      213: -6306034057870309837
+    second: Pixel Soldier Medkit Animation Sheet_17
+  - first:
+      213: -5199759741373894182
+    second: Pixel Soldier Medkit Animation Sheet_18
+  - first:
+      213: -3330148785966656100
+    second: Pixel Soldier Medkit Animation Sheet_19
+  - first:
+      213: -7859251973850059287
+    second: Pixel Soldier Medkit Animation Sheet_20
+  - first:
+      213: -4520089651697956176
+    second: Pixel Soldier Medkit Animation Sheet_21
+  - first:
+      213: -1095915302093548309
+    second: Pixel Soldier Medkit Animation Sheet_22
+  - first:
+      213: 8727579696491596875
+    second: Pixel Soldier Medkit Animation Sheet_23
+  - first:
+      213: -8642638766169389341
+    second: Pixel Soldier Medkit Animation Sheet_24
+  - first:
+      213: 2586031041523194665
+    second: Pixel Soldier Medkit Animation Sheet_25
+  - first:
+      213: 3895511478445580788
+    second: Pixel Soldier Medkit Animation Sheet_26
+  - first:
+      213: -110926852365446003
+    second: Pixel Soldier Medkit Animation Sheet_27
+  - first:
+      213: 6248134651339739628
+    second: Pixel Soldier Medkit Animation Sheet_28
+  - first:
+      213: -2567464532218231208
+    second: Pixel Soldier Medkit Animation Sheet_29
+  - first:
+      213: -7869067091359172568
+    second: Pixel Soldier Medkit Animation Sheet_30
+  - first:
+      213: -6480399658616085285
+    second: Pixel Soldier Medkit Animation Sheet_31
+  - first:
+      213: -7951207758432557486
+    second: Pixel Soldier Medkit Animation Sheet_32
+  - first:
+      213: -4664719728815870905
+    second: Pixel Soldier Medkit Animation Sheet_33
+  - first:
+      213: 4822808022890202404
+    second: Pixel Soldier Medkit Animation Sheet_34
+  - first:
+      213: -5283384676989571404
+    second: Pixel Soldier Medkit Animation Sheet_35
+  - first:
+      213: 6907371591949599617
+    second: Pixel Soldier Medkit Animation Sheet_36
+  - first:
+      213: 595966527988671745
+    second: Pixel Soldier Medkit Animation Sheet_37
+  - first:
+      213: -4225430274506812673
+    second: Pixel Soldier Medkit Animation Sheet_38
+  - first:
+      213: 5674386511144338820
+    second: Pixel Soldier Medkit Animation Sheet_39
+  - first:
+      213: 3242486920450208845
+    second: Pixel Soldier Medkit Animation Sheet_40
+  - first:
+      213: -4101182760168783833
+    second: Pixel Soldier Medkit Animation Sheet_41
+  - first:
+      213: -999687410867307365
+    second: Pixel Soldier Medkit Animation Sheet_42
+  - first:
+      213: 7817826914208993115
+    second: Pixel Soldier Medkit Animation Sheet_43
+  - first:
+      213: 8564207082875953647
+    second: Pixel Soldier Medkit Animation Sheet_44
+  - first:
+      213: -3158591498860668758
+    second: Pixel Soldier Medkit Animation Sheet_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 23
+        width: 546
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8f0afa9d14d2250800000000000000
+      internalID: 5921461488272341210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 691
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9bf7ca6140b3aa0800000000000000
+      internalID: -6180341568206030394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 15
+        width: 572
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3157883fbc3447680800000000000000
+      internalID: -8758300832085543661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 693
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c919df21171b0a1e0800000000000000
+      internalID: -2188554319694032484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 15
+        width: 512
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a339062b0b2f250800000000000000
+      internalID: 5977033935644998262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 18
+        width: 514
+        height: 699
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5d0078097d556f0800000000000000
+      internalID: -696413551618632244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 562
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccedc0b72ca09590800000000000000
+      internalID: -7669440878941967157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 584
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77af72507dd380a0800000000000000
+      internalID: -6880412331201812611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 536
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01c40e7569166480800000000000000
+      internalID: -8906403289381945076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 520
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c0042b635a388a0800000000000000
+      internalID: -6304013399051203481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 521
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9427a1e282d1480800000000000000
+      internalID: -8926934707901150766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 485
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5e1e95d70713000800000000000000
+      internalID: 13915957540021667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 418
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d82f271407f437e0800000000000000
+      internalID: -1786531555218347818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 431
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e6f6b991707f0e0800000000000000
+      internalID: -2236310883402813943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 425
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce6feb535e82fa50800000000000000
+      internalID: 6553456896453340864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 415
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efd3cb36bbc98b20800000000000000
+      internalID: 3137262598987440102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 389
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5588f18de050ae360800000000000000
+      internalID: 7199572515618785365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 316
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33600276f677c78a0800000000000000
+      internalID: -6306034057870309837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 311
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad13802901eb6d7b0800000000000000
+      internalID: -5199759741373894182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 273
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c955243b25fe8c1d0800000000000000
+      internalID: -3330148785966656100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 270
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed216a48f35ee290800000000000000
+      internalID: -7859251973850059287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 267
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bacf95096a6541c0800000000000000
+      internalID: -4520089651697956176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 269
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be49cc2d6d68ac0f0800000000000000
+      internalID: -1095915302093548309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 274
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c0b464e779e1970800000000000000
+      internalID: 8727579696491596875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 260
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6047435dd2f0880800000000000000
+      internalID: -8642638766169389341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 216
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b9f18e78d63e320800000000000000
+      internalID: 2586031041523194665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 228
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1a433ec03af0630800000000000000
+      internalID: 3895511478445580788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 214
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8494b09d98e57ef0800000000000000
+      internalID: -110926852365446003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 189
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce11ae18c55d5b650800000000000000
+      internalID: 6248134651339739628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 169
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c7b76c988e5cd0800000000000000
+      internalID: -2567464532218231208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 175
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828f1d92c257bc290800000000000000
+      internalID: -7869067091359172568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 184
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd420a958def016a0800000000000000
+      internalID: -6480399658616085285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 170
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2562c47cba2a7a190800000000000000
+      internalID: -7951207758432557486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 168
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c6c231f16934fb0800000000000000
+      internalID: -4664719728815870905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 162
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4254640385e0ee240800000000000000
+      internalID: 4822808022890202404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 151
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be6b4cf0a5ada6b0800000000000000
+      internalID: -5283384676989571404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 158
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183c7c5bdd9ebdf50800000000000000
+      internalID: 6907371591949599617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 148
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105a9ce466c454800800000000000000
+      internalID: 595966527988671745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 143
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff217d87d814c55c0800000000000000
+      internalID: -4225430274506812673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485c60bb7787fbe40800000000000000
+      internalID: 5674386511144338820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44f84abca0affc20800000000000000
+      internalID: 3242486920450208845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 35
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7200f25320ca517c0800000000000000
+      internalID: -4101182760168783833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 25
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cf2dca8956022f0800000000000000
+      internalID: -999687410867307365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f4ae868208e7c60800000000000000
+      internalID: 7817826914208993115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1a4bd77fc2ad670800000000000000
+      internalID: 8564207082875953647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Medkit Animation Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 15
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa857d744cd6a24d0800000000000000
+      internalID: -3158591498860668758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Medkit Animation Sheet_0: 5921461488272341210
+      Pixel Soldier Medkit Animation Sheet_1: -6180341568206030394
+      Pixel Soldier Medkit Animation Sheet_10: -8926934707901150766
+      Pixel Soldier Medkit Animation Sheet_11: 13915957540021667
+      Pixel Soldier Medkit Animation Sheet_12: -1786531555218347818
+      Pixel Soldier Medkit Animation Sheet_13: -2236310883402813943
+      Pixel Soldier Medkit Animation Sheet_14: 6553456896453340864
+      Pixel Soldier Medkit Animation Sheet_15: 3137262598987440102
+      Pixel Soldier Medkit Animation Sheet_16: 7199572515618785365
+      Pixel Soldier Medkit Animation Sheet_17: -6306034057870309837
+      Pixel Soldier Medkit Animation Sheet_18: -5199759741373894182
+      Pixel Soldier Medkit Animation Sheet_19: -3330148785966656100
+      Pixel Soldier Medkit Animation Sheet_2: -8758300832085543661
+      Pixel Soldier Medkit Animation Sheet_20: -7859251973850059287
+      Pixel Soldier Medkit Animation Sheet_21: -4520089651697956176
+      Pixel Soldier Medkit Animation Sheet_22: -1095915302093548309
+      Pixel Soldier Medkit Animation Sheet_23: 8727579696491596875
+      Pixel Soldier Medkit Animation Sheet_24: -8642638766169389341
+      Pixel Soldier Medkit Animation Sheet_25: 2586031041523194665
+      Pixel Soldier Medkit Animation Sheet_26: 3895511478445580788
+      Pixel Soldier Medkit Animation Sheet_27: -110926852365446003
+      Pixel Soldier Medkit Animation Sheet_28: 6248134651339739628
+      Pixel Soldier Medkit Animation Sheet_29: -2567464532218231208
+      Pixel Soldier Medkit Animation Sheet_3: -2188554319694032484
+      Pixel Soldier Medkit Animation Sheet_30: -7869067091359172568
+      Pixel Soldier Medkit Animation Sheet_31: -6480399658616085285
+      Pixel Soldier Medkit Animation Sheet_32: -7951207758432557486
+      Pixel Soldier Medkit Animation Sheet_33: -4664719728815870905
+      Pixel Soldier Medkit Animation Sheet_34: 4822808022890202404
+      Pixel Soldier Medkit Animation Sheet_35: -5283384676989571404
+      Pixel Soldier Medkit Animation Sheet_36: 6907371591949599617
+      Pixel Soldier Medkit Animation Sheet_37: 595966527988671745
+      Pixel Soldier Medkit Animation Sheet_38: -4225430274506812673
+      Pixel Soldier Medkit Animation Sheet_39: 5674386511144338820
+      Pixel Soldier Medkit Animation Sheet_4: 5977033935644998262
+      Pixel Soldier Medkit Animation Sheet_40: 3242486920450208845
+      Pixel Soldier Medkit Animation Sheet_41: -4101182760168783833
+      Pixel Soldier Medkit Animation Sheet_42: -999687410867307365
+      Pixel Soldier Medkit Animation Sheet_43: 7817826914208993115
+      Pixel Soldier Medkit Animation Sheet_44: 8564207082875953647
+      Pixel Soldier Medkit Animation Sheet_45: -3158591498860668758
+      Pixel Soldier Medkit Animation Sheet_5: -696413551618632244
+      Pixel Soldier Medkit Animation Sheet_6: -7669440878941967157
+      Pixel Soldier Medkit Animation Sheet_7: -6880412331201812611
+      Pixel Soldier Medkit Animation Sheet_8: -8906403289381945076
+      Pixel Soldier Medkit Animation Sheet_9: -6304013399051203481
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

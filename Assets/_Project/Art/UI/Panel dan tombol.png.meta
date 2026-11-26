@@ -1,0 +1,1172 @@
+fileFormatVersion: 2
+guid: c32977b5ed7d83d47ac8e1932f7608f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5100137124955746348
+    second: Panel dan tombol_0
+  - first:
+      213: -726466374452985527
+    second: Panel dan tombol_1
+  - first:
+      213: -4276136244956900102
+    second: Panel dan tombol_2
+  - first:
+      213: 808546384801797333
+    second: Panel dan tombol_3
+  - first:
+      213: 7334233075963313425
+    second: Panel dan tombol_4
+  - first:
+      213: -3961112709054888137
+    second: Panel dan tombol_5
+  - first:
+      213: 4264384290656545464
+    second: Panel dan tombol_6
+  - first:
+      213: -4752500465507395171
+    second: Panel dan tombol_7
+  - first:
+      213: -6001085594735670292
+    second: Panel dan tombol_8
+  - first:
+      213: 8517492359407350628
+    second: Panel dan tombol_9
+  - first:
+      213: 3839032829623691777
+    second: Panel dan tombol_10
+  - first:
+      213: -1391011930668450241
+    second: Panel dan tombol_11
+  - first:
+      213: 5022285553213686125
+    second: Panel dan tombol_12
+  - first:
+      213: -2957927933972146265
+    second: Panel dan tombol_13
+  - first:
+      213: -1269244868059754441
+    second: Panel dan tombol_14
+  - first:
+      213: 5050423452340733420
+    second: Panel dan tombol_15
+  - first:
+      213: -1816387025735067632
+    second: Panel dan tombol_16
+  - first:
+      213: -8722609894401897267
+    second: Panel dan tombol_17
+  - first:
+      213: -8141507973292143112
+    second: Panel dan tombol_18
+  - first:
+      213: 4096901557163446621
+    second: Panel dan tombol_19
+  - first:
+      213: -4115570587243283980
+    second: Panel dan tombol_20
+  - first:
+      213: 6383537129864311882
+    second: Panel dan tombol_21
+  - first:
+      213: -5478141136460762782
+    second: Panel dan tombol_22
+  - first:
+      213: -1946834947801569177
+    second: Panel dan tombol_23
+  - first:
+      213: 3770860330512465663
+    second: Panel dan tombol_24
+  - first:
+      213: 3940224359568210907
+    second: Panel dan tombol_25
+  - first:
+      213: -2082363951329410788
+    second: Panel dan tombol_26
+  - first:
+      213: 5243868505756480887
+    second: Panel dan tombol_27
+  - first:
+      213: -8400667199560306922
+    second: Panel dan tombol_28
+  - first:
+      213: -6990059880798952326
+    second: Panel dan tombol_29
+  - first:
+      213: 1101705757802361786
+    second: Panel dan tombol_30
+  - first:
+      213: 4479275001360409967
+    second: Panel dan tombol_31
+  - first:
+      213: -1269874364001842809
+    second: Panel dan tombol_32
+  - first:
+      213: 6744125094996602477
+    second: Panel dan tombol_33
+  - first:
+      213: 5994873255256091502
+    second: Panel dan tombol_34
+  - first:
+      213: 388204731011312518
+    second: Panel dan tombol_35
+  - first:
+      213: 7118167362948178210
+    second: Panel dan tombol_36
+  - first:
+      213: -3720291065588035749
+    second: Panel dan tombol_37
+  - first:
+      213: 5341432908269600700
+    second: Panel dan tombol_38
+  - first:
+      213: -2684146353805576028
+    second: Panel dan tombol_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Panel dan tombol_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 439
+        width: 1417
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20f4c681b357c640800000000000000
+      internalID: 5100137124955746348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 916
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941c6717ea21be5f0800000000000000
+      internalID: -726466374452985527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 927
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4db2cbdbc18a4c0800000000000000
+      internalID: -4276136244956900102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_3
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 914
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4998237a8883b00800000000000000
+      internalID: 808546384801797333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_4
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 888
+        width: 99
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11db6b8cf1e68c560800000000000000
+      internalID: 7334233075963313425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_5
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 871
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7378f7d5afc4709c0800000000000000
+      internalID: -3961112709054888137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_6
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 849
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bae65e2be22e2b30800000000000000
+      internalID: 4264384290656545464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 832
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d999d86a10abb0eb0800000000000000
+      internalID: -4752500465507395171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_8
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 831
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb011b527cd7bca0800000000000000
+      internalID: -6001085594735670292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_9
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 832
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463349b5c26343670800000000000000
+      internalID: 8517492359407350628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_10
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 839
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a68cab40cf64530800000000000000
+      internalID: 3839032829623691777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_11
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 839
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e3d2ad40222bce0800000000000000
+      internalID: -1391011930668450241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_12
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 836
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61c0e7f91eb2b540800000000000000
+      internalID: 5022285553213686125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_13
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 821
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a79260473453f6d0800000000000000
+      internalID: -2957927933972146265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 785
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7309f4a648cb26ee0800000000000000
+      internalID: -1269244868059754441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_15
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 143
+        width: 741
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce542122f55b61640800000000000000
+      internalID: 5050423452340733420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 166
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018de6caf95eac6e0800000000000000
+      internalID: -1816387025735067632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 153
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc0ed1f38013f680800000000000000
+      internalID: -8722609894401897267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 218
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd49e342ad830f80800000000000000
+      internalID: -8141507973292143112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_19
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 247
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51d87a824e1bd830800000000000000
+      internalID: 4096901557163446621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_20
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 247
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9715b2b5e82e6c0800000000000000
+      internalID: -4115570587243283980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_21
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 160
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44341cb231e69850800000000000000
+      internalID: 6383537129864311882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_22
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 135
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2613dcb29abb9f3b0800000000000000
+      internalID: -5478141136460762782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_23
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 195
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768a8f30ee37bf4e0800000000000000
+      internalID: -1946834947801569177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_24
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 174
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffebec1ed79c45430800000000000000
+      internalID: 3770860330512465663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_25
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 213
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb7767cd2d7ea630800000000000000
+      internalID: 3940224359568210907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_26
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 150
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c118ee3e405f913e0800000000000000
+      internalID: -2082363951329410788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_27
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 149
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775397e6f96f5c840800000000000000
+      internalID: 5243868505756480887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_28
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 23
+        width: 702
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61faeedc0b5da6b80800000000000000
+      internalID: -8400667199560306922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_29
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 225
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74e446c2915efe90800000000000000
+      internalID: -6990059880798952326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_30
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 205
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3ffc4bc8b0a4f00800000000000000
+      internalID: 1101705757802361786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_31
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 184
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65ef5ba1e4992e30800000000000000
+      internalID: 4479275001360409967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_32
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 189
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7898b487eff706ee0800000000000000
+      internalID: -1269874364001842809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_33
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 165
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ee110ca02f79d50800000000000000
+      internalID: 6744125094996602477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_34
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 177
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b6705a671123350800000000000000
+      internalID: 5994873255256091502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_35
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 175
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b2e04652e236500800000000000000
+      internalID: 388204731011312518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_36
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 177
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2212e40c08fc8c260800000000000000
+      internalID: 7118167362948178210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_37
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 173
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fc09e9cfede5cc0800000000000000
+      internalID: -3720291065588035749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_38
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 269
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfbdf01ee4902a40800000000000000
+      internalID: 5341432908269600700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel dan tombol_39
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 173
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a83248cc1fffbad0800000000000000
+      internalID: -2684146353805576028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Panel dan tombol_0: 5100137124955746348
+      Panel dan tombol_1: -726466374452985527
+      Panel dan tombol_10: 3839032829623691777
+      Panel dan tombol_11: -1391011930668450241
+      Panel dan tombol_12: 5022285553213686125
+      Panel dan tombol_13: -2957927933972146265
+      Panel dan tombol_14: -1269244868059754441
+      Panel dan tombol_15: 5050423452340733420
+      Panel dan tombol_16: -1816387025735067632
+      Panel dan tombol_17: -8722609894401897267
+      Panel dan tombol_18: -8141507973292143112
+      Panel dan tombol_19: 4096901557163446621
+      Panel dan tombol_2: -4276136244956900102
+      Panel dan tombol_20: -4115570587243283980
+      Panel dan tombol_21: 6383537129864311882
+      Panel dan tombol_22: -5478141136460762782
+      Panel dan tombol_23: -1946834947801569177
+      Panel dan tombol_24: 3770860330512465663
+      Panel dan tombol_25: 3940224359568210907
+      Panel dan tombol_26: -2082363951329410788
+      Panel dan tombol_27: 5243868505756480887
+      Panel dan tombol_28: -8400667199560306922
+      Panel dan tombol_29: -6990059880798952326
+      Panel dan tombol_3: 808546384801797333
+      Panel dan tombol_30: 1101705757802361786
+      Panel dan tombol_31: 4479275001360409967
+      Panel dan tombol_32: -1269874364001842809
+      Panel dan tombol_33: 6744125094996602477
+      Panel dan tombol_34: 5994873255256091502
+      Panel dan tombol_35: 388204731011312518
+      Panel dan tombol_36: 7118167362948178210
+      Panel dan tombol_37: -3720291065588035749
+      Panel dan tombol_38: 5341432908269600700
+      Panel dan tombol_39: -2684146353805576028
+      Panel dan tombol_4: 7334233075963313425
+      Panel dan tombol_5: -3961112709054888137
+      Panel dan tombol_6: 4264384290656545464
+      Panel dan tombol_7: -4752500465507395171
+      Panel dan tombol_8: -6001085594735670292
+      Panel dan tombol_9: 8517492359407350628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

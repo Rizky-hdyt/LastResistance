@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: dcc3cde37fee8bb4791ba29dcf8f1105
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5530285253791861138
+    second: Urutan Ledakan Pixel Transparan_0
+  - first:
+      213: 3004001406512567759
+    second: Urutan Ledakan Pixel Transparan_1
+  - first:
+      213: 2218850282964014109
+    second: Urutan Ledakan Pixel Transparan_2
+  - first:
+      213: -2096791898029421970
+    second: Urutan Ledakan Pixel Transparan_3
+  - first:
+      213: -4146216311792055786
+    second: Urutan Ledakan Pixel Transparan_4
+  - first:
+      213: -2927658993898883840
+    second: Urutan Ledakan Pixel Transparan_5
+  - first:
+      213: -8929444206397525629
+    second: Urutan Ledakan Pixel Transparan_6
+  - first:
+      213: -3093049527039284925
+    second: Urutan Ledakan Pixel Transparan_7
+  - first:
+      213: 3223523788169424833
+    second: Urutan Ledakan Pixel Transparan_8
+  - first:
+      213: -7403036945468945070
+    second: Urutan Ledakan Pixel Transparan_9
+  - first:
+      213: -7269095552203631988
+    second: Urutan Ledakan Pixel Transparan_10
+  - first:
+      213: 8435548046559275482
+    second: Urutan Ledakan Pixel Transparan_11
+  - first:
+      213: 76075869079062240
+    second: Urutan Ledakan Pixel Transparan_12
+  - first:
+      213: -3825091947973142097
+    second: Urutan Ledakan Pixel Transparan_13
+  - first:
+      213: 6649778428325882217
+    second: Urutan Ledakan Pixel Transparan_14
+  - first:
+      213: 6095575490437774971
+    second: Urutan Ledakan Pixel Transparan_15
+  - first:
+      213: -1842069287932519002
+    second: Urutan Ledakan Pixel Transparan_16
+  - first:
+      213: -4849607966344864934
+    second: Urutan Ledakan Pixel Transparan_17
+  - first:
+      213: 8946893610159048732
+    second: Urutan Ledakan Pixel Transparan_18
+  - first:
+      213: -247747954346475212
+    second: Urutan Ledakan Pixel Transparan_19
+  - first:
+      213: 8060379820710826064
+    second: Urutan Ledakan Pixel Transparan_20
+  - first:
+      213: -6462265633690419549
+    second: Urutan Ledakan Pixel Transparan_21
+  - first:
+      213: -7290686494735439851
+    second: Urutan Ledakan Pixel Transparan_22
+  - first:
+      213: 7103664729358258562
+    second: Urutan Ledakan Pixel Transparan_23
+  - first:
+      213: 7030621025072656290
+    second: Urutan Ledakan Pixel Transparan_24
+  - first:
+      213: -735211855221571422
+    second: Urutan Ledakan Pixel Transparan_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_0
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 626
+        width: 166
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29948da33258fbc40800000000000000
+      internalID: 5530285253791861138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_1
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 465
+        width: 266
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc594f30d5b50b920800000000000000
+      internalID: 3004001406512567759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 146
+        width: 504
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1458dd8390face10800000000000000
+      internalID: 2218850282964014109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 83
+        width: 469
+        height: 524
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a0a06c0e2b6e2e0800000000000000
+      internalID: -2096791898029421970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_4
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 448
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a44b56b3ea576c0800000000000000
+      internalID: -4146216311792055786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_5
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 245
+        width: 323
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005fd2d08adde57d0800000000000000
+      internalID: -2927658993898883840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_6
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 478
+        width: 6
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3817104fdcd341480800000000000000
+      internalID: -8929444206397525629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_7
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 477
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3492224c7d74315d0800000000000000
+      internalID: -3093049527039284925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_8
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 293
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf2cde6ec14cbc20800000000000000
+      internalID: 3223523788169424833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_9
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 161
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d0b3efe11234990800000000000000
+      internalID: -7403036945468945070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_10
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 165
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82d78ccb1cfe1b90800000000000000
+      internalID: -7269095552203631988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_11
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 307
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9e7e04146111570800000000000000
+      internalID: 8435548046559275482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_12
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 240
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6cf6099964e0100800000000000000
+      internalID: 76075869079062240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_13
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 144
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa99ad7b32b8aeac0800000000000000
+      internalID: -3825091947973142097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_14
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 23
+        width: 520
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9696b6f9f32c84c50800000000000000
+      internalID: 6649778428325882217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_15
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 345
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7efe11ec95d79450800000000000000
+      internalID: 6095575490437774971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_16
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 337
+        width: 79
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad10290eb7af66e0800000000000000
+      internalID: -1842069287932519002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_17
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 283
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b1c1abf3bb2bcb0800000000000000
+      internalID: -4849607966344864934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_18
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 240
+        width: 32
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c180eb4f550c92c70800000000000000
+      internalID: 8946893610159048732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_19
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 189
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43149535c82df8cf0800000000000000
+      internalID: -247747954346475212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_20
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 224
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0501230cdb83cdf60800000000000000
+      internalID: 8060379820710826064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_21
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 81
+        width: 76
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aefaab05ab6156a0800000000000000
+      internalID: -6462265633690419549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_22
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 291
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5186e80c24742da90800000000000000
+      internalID: -7290686494735439851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_23
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 355
+        width: 89
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281dedc3f69459260800000000000000
+      internalID: 7103664729358258562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_24
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 295
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af29dd8298c19160800000000000000
+      internalID: 7030621025072656290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Urutan Ledakan Pixel Transparan_25
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 248
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0ccd686b00cc5f0800000000000000
+      internalID: -735211855221571422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Urutan Ledakan Pixel Transparan_0: 5530285253791861138
+      Urutan Ledakan Pixel Transparan_1: 3004001406512567759
+      Urutan Ledakan Pixel Transparan_10: -7269095552203631988
+      Urutan Ledakan Pixel Transparan_11: 8435548046559275482
+      Urutan Ledakan Pixel Transparan_12: 76075869079062240
+      Urutan Ledakan Pixel Transparan_13: -3825091947973142097
+      Urutan Ledakan Pixel Transparan_14: 6649778428325882217
+      Urutan Ledakan Pixel Transparan_15: 6095575490437774971
+      Urutan Ledakan Pixel Transparan_16: -1842069287932519002
+      Urutan Ledakan Pixel Transparan_17: -4849607966344864934
+      Urutan Ledakan Pixel Transparan_18: 8946893610159048732
+      Urutan Ledakan Pixel Transparan_19: -247747954346475212
+      Urutan Ledakan Pixel Transparan_2: 2218850282964014109
+      Urutan Ledakan Pixel Transparan_20: 8060379820710826064
+      Urutan Ledakan Pixel Transparan_21: -6462265633690419549
+      Urutan Ledakan Pixel Transparan_22: -7290686494735439851
+      Urutan Ledakan Pixel Transparan_23: 7103664729358258562
+      Urutan Ledakan Pixel Transparan_24: 7030621025072656290
+      Urutan Ledakan Pixel Transparan_25: -735211855221571422
+      Urutan Ledakan Pixel Transparan_3: -2096791898029421970
+      Urutan Ledakan Pixel Transparan_4: -4146216311792055786
+      Urutan Ledakan Pixel Transparan_5: -2927658993898883840
+      Urutan Ledakan Pixel Transparan_6: -8929444206397525629
+      Urutan Ledakan Pixel Transparan_7: -3093049527039284925
+      Urutan Ledakan Pixel Transparan_8: 3223523788169424833
+      Urutan Ledakan Pixel Transparan_9: -7403036945468945070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 42b5b6a4c6a99484fad42ad323c96e26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2826014076263318182
+    second: Pixel Soldier Jump Animation Sprites_0
+  - first:
+      213: 2732172800821616473
+    second: Pixel Soldier Jump Animation Sprites_1
+  - first:
+      213: -7174687708959896511
+    second: Pixel Soldier Jump Animation Sprites_2
+  - first:
+      213: -9181653674548128648
+    second: Pixel Soldier Jump Animation Sprites_3
+  - first:
+      213: 8838771644726141702
+    second: Pixel Soldier Jump Animation Sprites_4
+  - first:
+      213: -2737483024442944965
+    second: Pixel Soldier Jump Animation Sprites_5
+  - first:
+      213: 5172858414711232291
+    second: Pixel Soldier Jump Animation Sprites_6
+  - first:
+      213: 4656559760241110158
+    second: Pixel Soldier Jump Animation Sprites_7
+  - first:
+      213: -7429151277965147518
+    second: Pixel Soldier Jump Animation Sprites_8
+  - first:
+      213: -1307751975925359256
+    second: Pixel Soldier Jump Animation Sprites_9
+  - first:
+      213: -8739044888460578693
+    second: Pixel Soldier Jump Animation Sprites_10
+  - first:
+      213: -4762685553522692433
+    second: Pixel Soldier Jump Animation Sprites_11
+  - first:
+      213: -1976326963364956678
+    second: Pixel Soldier Jump Animation Sprites_12
+  - first:
+      213: 7822470899186903346
+    second: Pixel Soldier Jump Animation Sprites_13
+  - first:
+      213: -3035720213646488257
+    second: Pixel Soldier Jump Animation Sprites_14
+  - first:
+      213: -75705797736508914
+    second: Pixel Soldier Jump Animation Sprites_15
+  - first:
+      213: -1907468658255924416
+    second: Pixel Soldier Jump Animation Sprites_16
+  - first:
+      213: 5481836175296739430
+    second: Pixel Soldier Jump Animation Sprites_17
+  - first:
+      213: -5810202269882377928
+    second: Pixel Soldier Jump Animation Sprites_18
+  - first:
+      213: 7221387833421181015
+    second: Pixel Soldier Jump Animation Sprites_19
+  - first:
+      213: 6616219181712962335
+    second: Pixel Soldier Jump Animation Sprites_20
+  - first:
+      213: 238460340429271233
+    second: Pixel Soldier Jump Animation Sprites_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 41
+        width: 885
+        height: 963
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2cde954d4083720800000000000000
+      internalID: 2826014076263318182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 927
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fd4f9cfa0aae520800000000000000
+      internalID: 2732172800821616473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 929
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c8515ba836e6c90800000000000000
+      internalID: -7174687708959896511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 929
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87416e521a6349080800000000000000
+      internalID: -9181653674548128648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 927
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60362b62bff99aa70800000000000000
+      internalID: 8838771644726141702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 595
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b329a6d61b1820ad0800000000000000
+      internalID: -2737483024442944965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 783
+        width: 54
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327d04a325fa9c740800000000000000
+      internalID: 5172858414711232291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 753
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cac803e6c6f9040800000000000000
+      internalID: 4656559760241110158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 751
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2828f36264a56e890800000000000000
+      internalID: -7429151277965147518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 766
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d57a4b18ee9dde0800000000000000
+      internalID: -1307751975925359256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 725
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b703d13b9fca8b680800000000000000
+      internalID: -8739044888460578693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 674
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae256d09ba87edb0800000000000000
+      internalID: -4762685553522692433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 656
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5fa9c091da294e0800000000000000
+      internalID: -1976326963364956678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 637
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239addb66dffe8c60800000000000000
+      internalID: 7822470899186903346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 631
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dc024bc84fed5d0800000000000000
+      internalID: -3035720213646488257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 531
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e025a726af903fef0800000000000000
+      internalID: -75705797736508914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 447
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043f67c8c5f4785e0800000000000000
+      internalID: -1907468658255924416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668b27915f4631c40800000000000000
+      internalID: 5481836175296739430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 239
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8391e7eb1d30e5fa0800000000000000
+      internalID: -5810202269882377928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 127
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750b56459f5873460800000000000000
+      internalID: 7221387833421181015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 127
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f137022aa4881db50800000000000000
+      internalID: 6616219181712962335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Jump Animation Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 7
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c03e4c8a6e2f4300800000000000000
+      internalID: 238460340429271233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Jump Animation Sprites_0: 2826014076263318182
+      Pixel Soldier Jump Animation Sprites_1: 2732172800821616473
+      Pixel Soldier Jump Animation Sprites_10: -8739044888460578693
+      Pixel Soldier Jump Animation Sprites_11: -4762685553522692433
+      Pixel Soldier Jump Animation Sprites_12: -1976326963364956678
+      Pixel Soldier Jump Animation Sprites_13: 7822470899186903346
+      Pixel Soldier Jump Animation Sprites_14: -3035720213646488257
+      Pixel Soldier Jump Animation Sprites_15: -75705797736508914
+      Pixel Soldier Jump Animation Sprites_16: -1907468658255924416
+      Pixel Soldier Jump Animation Sprites_17: 5481836175296739430
+      Pixel Soldier Jump Animation Sprites_18: -5810202269882377928
+      Pixel Soldier Jump Animation Sprites_19: 7221387833421181015
+      Pixel Soldier Jump Animation Sprites_2: -7174687708959896511
+      Pixel Soldier Jump Animation Sprites_20: 6616219181712962335
+      Pixel Soldier Jump Animation Sprites_21: 238460340429271233
+      Pixel Soldier Jump Animation Sprites_3: -9181653674548128648
+      Pixel Soldier Jump Animation Sprites_4: 8838771644726141702
+      Pixel Soldier Jump Animation Sprites_5: -2737483024442944965
+      Pixel Soldier Jump Animation Sprites_6: 5172858414711232291
+      Pixel Soldier Jump Animation Sprites_7: 4656559760241110158
+      Pixel Soldier Jump Animation Sprites_8: -7429151277965147518
+      Pixel Soldier Jump Animation Sprites_9: -1307751975925359256
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

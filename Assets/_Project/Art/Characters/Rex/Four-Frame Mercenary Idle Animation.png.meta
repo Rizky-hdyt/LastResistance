@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: 8c273804a935fd940aa0c1fa545dbe9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4772847913241332078
+    second: Four-Frame Mercenary Idle Animation_0
+  - first:
+      213: 5509282682564727631
+    second: Four-Frame Mercenary Idle Animation_1
+  - first:
+      213: 177332832584386251
+    second: Four-Frame Mercenary Idle Animation_2
+  - first:
+      213: 5827106313748480711
+    second: Four-Frame Mercenary Idle Animation_3
+  - first:
+      213: -2416541046422996577
+    second: Four-Frame Mercenary Idle Animation_4
+  - first:
+      213: 2384338476815933033
+    second: Four-Frame Mercenary Idle Animation_5
+  - first:
+      213: 4351028798845618447
+    second: Four-Frame Mercenary Idle Animation_6
+  - first:
+      213: 6829047342020767094
+    second: Four-Frame Mercenary Idle Animation_7
+  - first:
+      213: 9178996046299993299
+    second: Four-Frame Mercenary Idle Animation_8
+  - first:
+      213: 3607772940689884211
+    second: Four-Frame Mercenary Idle Animation_9
+  - first:
+      213: -493216508985101985
+    second: Four-Frame Mercenary Idle Animation_10
+  - first:
+      213: -5659869425912264790
+    second: Four-Frame Mercenary Idle Animation_11
+  - first:
+      213: 9028120648465457441
+    second: Four-Frame Mercenary Idle Animation_12
+  - first:
+      213: 5190492469208735759
+    second: Four-Frame Mercenary Idle Animation_13
+  - first:
+      213: 1159081236681464677
+    second: Four-Frame Mercenary Idle Animation_14
+  - first:
+      213: -4236945164930770198
+    second: Four-Frame Mercenary Idle Animation_15
+  - first:
+      213: -7443481821030571243
+    second: Four-Frame Mercenary Idle Animation_16
+  - first:
+      213: -4283016901958848646
+    second: Four-Frame Mercenary Idle Animation_17
+  - first:
+      213: -4739353939126244445
+    second: Four-Frame Mercenary Idle Animation_18
+  - first:
+      213: -837286281553552027
+    second: Four-Frame Mercenary Idle Animation_19
+  - first:
+      213: -3524114601368207472
+    second: Four-Frame Mercenary Idle Animation_20
+  - first:
+      213: -2254579422413291831
+    second: Four-Frame Mercenary Idle Animation_21
+  - first:
+      213: -3512874217278252719
+    second: Four-Frame Mercenary Idle Animation_22
+  - first:
+      213: 464902450611471492
+    second: Four-Frame Mercenary Idle Animation_23
+  - first:
+      213: 7869805604537635328
+    second: Four-Frame Mercenary Idle Animation_24
+  - first:
+      213: -6868572435626719662
+    second: Four-Frame Mercenary Idle Animation_25
+  - first:
+      213: 652713156566318979
+    second: Four-Frame Mercenary Idle Animation_26
+  - first:
+      213: 8556198827221053605
+    second: Four-Frame Mercenary Idle Animation_27
+  - first:
+      213: -5610940529132588648
+    second: Four-Frame Mercenary Idle Animation_28
+  - first:
+      213: -3265600864472408955
+    second: Four-Frame Mercenary Idle Animation_29
+  - first:
+      213: 134328290644019849
+    second: Four-Frame Mercenary Idle Animation_30
+  - first:
+      213: 7355067117809437604
+    second: Four-Frame Mercenary Idle Animation_31
+  - first:
+      213: 7742310669144195293
+    second: Four-Frame Mercenary Idle Animation_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_0
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 733
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69c6b3b3ef8c3240800000000000000
+      internalID: 4772847913241332078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_1
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 29
+        width: 483
+        height: 709
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f435b7d0967e47c40800000000000000
+      internalID: 5509282682564727631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 525
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6c43d8543067200800000000000000
+      internalID: 177332832584386251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_3
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 23
+        width: 563
+        height: 705
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c20a6ba15a0ed050800000000000000
+      internalID: 5827106313748480711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_4
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 29
+        width: 477
+        height: 701
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f997eceb8b8b67ed0800000000000000
+      internalID: -2416541046422996577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_5
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 684
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ed8ee363fd61120800000000000000
+      internalID: 2384338476815933033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_6
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 609
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0900bac3a5f16c30800000000000000
+      internalID: 4351028798845618447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_7
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 621
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d297f2066a5ce50800000000000000
+      internalID: 6829047342020767094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_8
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 628
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d41d6e8548526f70800000000000000
+      internalID: 9178996046299993299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_9
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 630
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3344610ff52611230800000000000000
+      internalID: 3607772940689884211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_10
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 617
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51b590c23eb729f0800000000000000
+      internalID: -493216508985101985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_11
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 619
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7c7619eba1471b0800000000000000
+      internalID: -5659869425912264790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_12
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 611
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121272195e35a4d70800000000000000
+      internalID: 9028120648465457441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_13
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 613
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00e68c7665580840800000000000000
+      internalID: 5190492469208735759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_14
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 585
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b18326e32e51010800000000000000
+      internalID: 1159081236681464677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_15
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 599
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea1e7f12d85335c0800000000000000
+      internalID: -4236945164930770198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_16
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 237
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513256598b073b890800000000000000
+      internalID: -7443481821030571243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_17
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 185
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fafbfe1daaf84c0800000000000000
+      internalID: -4283016901958848646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_18
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 135
+        width: 26
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab2889d3be6a3eb0800000000000000
+      internalID: -4739353939126244445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_19
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d51b4209c5164f0800000000000000
+      internalID: -837286281553552027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_20
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 152
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f3ead0174d71fc0800000000000000
+      internalID: -3524114601368207472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_21
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 140
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce7629e5ff16b0e0800000000000000
+      internalID: -2254579422413291831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_22
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 161
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159508ae283cf3fc0800000000000000
+      internalID: -3512874217278252719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_23
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 146
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484c7efc05aa37600800000000000000
+      internalID: 464902450611471492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_24
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 144
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00218d5508a273d60800000000000000
+      internalID: 7869805604537635328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_25
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 144
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2560e64d2cdeda0a0800000000000000
+      internalID: -6868572435626719662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_26
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 136
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ffb5d5827ee0900800000000000000
+      internalID: 652713156566318979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_27
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 102
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0ff1c2089bdb670800000000000000
+      internalID: 8556198827221053605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_28
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 98
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891b539115fe122b0800000000000000
+      internalID: -5610940529132588648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_29
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 75
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cd9eec0514ea2d0800000000000000
+      internalID: -3265600864472408955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_30
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 66
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a4f1f5eda3dd100800000000000000
+      internalID: 134328290644019849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab00382392721660800000000000000
+      internalID: 7355067117809437604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Frame Mercenary Idle Animation_32
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 18
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd08e077886327b60800000000000000
+      internalID: 7742310669144195293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Four-Frame Mercenary Idle Animation_0: 4772847913241332078
+      Four-Frame Mercenary Idle Animation_1: 5509282682564727631
+      Four-Frame Mercenary Idle Animation_10: -493216508985101985
+      Four-Frame Mercenary Idle Animation_11: -5659869425912264790
+      Four-Frame Mercenary Idle Animation_12: 9028120648465457441
+      Four-Frame Mercenary Idle Animation_13: 5190492469208735759
+      Four-Frame Mercenary Idle Animation_14: 1159081236681464677
+      Four-Frame Mercenary Idle Animation_15: -4236945164930770198
+      Four-Frame Mercenary Idle Animation_16: -7443481821030571243
+      Four-Frame Mercenary Idle Animation_17: -4283016901958848646
+      Four-Frame Mercenary Idle Animation_18: -4739353939126244445
+      Four-Frame Mercenary Idle Animation_19: -837286281553552027
+      Four-Frame Mercenary Idle Animation_2: 177332832584386251
+      Four-Frame Mercenary Idle Animation_20: -3524114601368207472
+      Four-Frame Mercenary Idle Animation_21: -2254579422413291831
+      Four-Frame Mercenary Idle Animation_22: -3512874217278252719
+      Four-Frame Mercenary Idle Animation_23: 464902450611471492
+      Four-Frame Mercenary Idle Animation_24: 7869805604537635328
+      Four-Frame Mercenary Idle Animation_25: -6868572435626719662
+      Four-Frame Mercenary Idle Animation_26: 652713156566318979
+      Four-Frame Mercenary Idle Animation_27: 8556198827221053605
+      Four-Frame Mercenary Idle Animation_28: -5610940529132588648
+      Four-Frame Mercenary Idle Animation_29: -3265600864472408955
+      Four-Frame Mercenary Idle Animation_3: 5827106313748480711
+      Four-Frame Mercenary Idle Animation_30: 134328290644019849
+      Four-Frame Mercenary Idle Animation_31: 7355067117809437604
+      Four-Frame Mercenary Idle Animation_32: 7742310669144195293
+      Four-Frame Mercenary Idle Animation_4: -2416541046422996577
+      Four-Frame Mercenary Idle Animation_5: 2384338476815933033
+      Four-Frame Mercenary Idle Animation_6: 4351028798845618447
+      Four-Frame Mercenary Idle Animation_7: 6829047342020767094
+      Four-Frame Mercenary Idle Animation_8: 9178996046299993299
+      Four-Frame Mercenary Idle Animation_9: 3607772940689884211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
