@@ -1,0 +1,45 @@
+using UnityEngine;
+
+namespace LastResistance.Weapons
+{
+    /// <summary>
+    /// Angka satu senjata tembak pada rarity tertentu.
+    /// Sumber: Tabel Data 3, GDD A.4 dan 4.1. Semua nilai awal untuk playtest.
+    /// </summary>
+    [CreateAssetMenu(menuName = "Last Resistance/Ranged Weapon Data", fileName = "Weapon_")]
+    public class RangedWeaponData : ScriptableObject
+    {
+        public string weaponName = "Pistol";
+        public WeaponRarity rarity = WeaponRarity.Common;
+        public AmmoType ammoType = AmmoType.Pistol;
+
+        [Header("Tembakan (Tabel Data 3)")]
+        [Tooltip("Damage per peluru/butir")]
+        [Min(0)] public int damagePerProjectile = 12;
+
+        [Tooltip("Jumlah peluru/butir per tembakan. Shotgun lebih dari 1")]
+        [Min(1)] public int projectilesPerShot = 1;
+
+        [Tooltip("Sudut sebaran total, derajat. 0 untuk pistol dan rifle")]
+        [Min(0f)] public float spreadAngle = 0f;
+
+        [Tooltip("Jeda tembak, detik")]
+        [Min(0f)] public float fireInterval = 0.3f;
+
+        [Tooltip("Otomatis selama klik ditahan (rifle). Jika false, satu tembakan per klik")]
+        public bool automatic;
+
+        [Tooltip("Jangkauan, tile")]
+        [Min(0f)] public float range = 10f;
+
+        [Tooltip("Kecepatan peluru, tile/detik")]
+        [Min(0f)] public float projectileSpeed = 20f;
+
+        [Header("Amunisi dan reload (Tabel Data 3, GDD A.4)")]
+        [Tooltip("Isi magazine")]
+        [Min(1)] public int magazineSize = 12;
+
+        [Tooltip("Lama reload, detik")]
+        [Min(0f)] public float reloadTime = 2f;
+    }
+}

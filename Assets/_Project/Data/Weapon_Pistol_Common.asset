@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1347e69dab327a744b9db6d83de4d1c1, type: 3}
+  m_Name: Weapon_Pistol_Common
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.RangedWeaponData
+  weaponName: Pistol
+  rarity: 0
+  ammoType: 0
+  damagePerProjectile: 12
+  projectilesPerShot: 1
+  spreadAngle: 0
+  fireInterval: 0.3
+  automatic: 0
+  range: 10
+  projectileSpeed: 20
+  magazineSize: 12
+  reloadTime: 2
