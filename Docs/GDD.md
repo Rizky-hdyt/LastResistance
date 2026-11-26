@@ -548,7 +548,7 @@ Bagian ini menjelaskan perilaku musuh, aturan umum boss, dan cara kerja rintanga
 
 | Musuh | Muncul di | Pengali HP | Perilaku | Kemampuan tersembunyi | Tanda |
 | --- | --- | --- | --- | --- | --- |
-| Mutant | Semua area | ×1 | Mendekati pemain yang terlihat, lalu menerjang dan mencakar dari jarak dekat | Mengamuk saat HP tinggal 20% | Benjolan mutasi menyala terang dan tubuh bergetar |
+| Mutant | Semua area | ×1 | Mendekati pemain yang terlihat, lalu menerjang dan mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), Mutant memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing (revisi 26 November 2026) | Mengamuk saat HP tinggal 20% | Benjolan mutasi menyala terang dan tubuh bergetar |
 | Soldier | Semua area | ×1 | Berpatroli, lalu berhenti dan menembak saat pemain terlihat. Tidak mengejar ke platform lain. Menembak lebih lambat di Ruined City dan lebih cepat mulai Abandoned Factory | Soldier terakhir dalam kelompoknya memanggil bantuan | Memegang radio |
 | Robot | Abandoned Factory, The CORE Facility | ×1,5 | Berjalan pelan dan menembakkan laser lurus | Memasang shield yang menahan tembakan | Perisai biru menyelubungi tubuh |
 | Monster | Contaminated Zone, The CORE Facility | ×2,5 | Mengintai, lalu menerjang saat pemain dekat | Serangan khusus setelah menerima damage tertentu | Tubuh bersinar sebelum serangan khusus |
