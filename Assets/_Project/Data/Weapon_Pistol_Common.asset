@@ -16,6 +16,8 @@ MonoBehaviour:
   rarity: 0
   ammoType: 0
   icon: {fileID: 21300000, guid: f5d830f871a339349915e80cc77d8058, type: 3}
+  fireSound: {fileID: 8300000, guid: 8e2070a602ff6e748afa833916538872, type: 3}
+  reloadSound: {fileID: 8300000, guid: e7ef3c5d8063c3f428433cadf4d0b9be, type: 3}
   damagePerProjectile: 12
   projectilesPerShot: 1
   spreadAngle: 0

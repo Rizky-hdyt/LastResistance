@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 71f4b708277dfa74395a12a1addb191f
+guid: 206298f13abc4e44c8d1ad9e43a08d17
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2610388842003934253
-    second: Rex_Jump_1_0
+      213: 3389888852245297605
+    second: BG_Sky_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,9 +49,9 @@ TextureImporter:
   spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 0
-  alignment: 9
-  spritePivot: {x: 0.5608365, y: 0}
-  spritePixelsToUnits: 32
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rex_Jump_1_0
+      name: BG_Sky_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 61
-        height: 82
+        width: 1
+        height: 180
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d2ca94542d6f93420800000000000000
-      internalID: 2610388842003934253
+      spriteID: 5c9332263fd4b0f20800000000000000
+      internalID: 3389888852245297605
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Rex_Jump_1_0: 2610388842003934253
+      BG_Sky_0: 3389888852245297605
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

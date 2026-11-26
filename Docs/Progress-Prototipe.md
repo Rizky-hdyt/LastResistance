@@ -21,6 +21,8 @@ Kontrol: A/D gerak · Spasi lompat · mouse bidik · klik kiri tembak (cadangan 
 | M5 – Senjata | Machete (16 damage), peti senjata awal dengan penanda [E], pistol ke arah kursor, reload R/otomatis yang batal saat ganti senjata atau terkena serangan, ganti senjata 1/2. Senjata, amunisi, dan peti dipulihkan saat respawn | `c805415` |
 | M6 – Musuh | 3 Mutant di S2 (satu sendirian, lalu dua bersamaan): kejar, tanda, terjang, cakar, jeda, mengamuk di HP ≤ 20%, jatuh ke lubang langsung kalah, muncul lagi saat respawn, memanjat puing rendah | `882125d` |
 | M7 – HUD | Bar HP + angka, 3 ikon nyawa, ikon senjata + amunisi "isi / cadangan", timer area, bar reload di atas kepala. HUD selalu di dalam area game | `6f063dc` |
+| Revisi 2 | **Map diperpanjang** sampai x 236: S3 gedung bertingkat (3 platform girder satu arah di ketinggian 2/4/6 tile, fasad gedung runtuh), CP2, S4 (lampu petunjuk + Mutant), CP3, S5 ujian gabungan (lubang 2 dan 3 tile, mobil pijakan, 2 duri, **2 reruntuhan jatuh**), CP4, S6 arena boss 40 tile dengan 2 mobil penghalang (boss belum). Tepi bawah layar **3 tile** di bawah tanah (2 baris tanah bergradasi gelap) | lihat `git log` |
+| Revisi 1 | Rex memakai **desain B** untuk semua animasi. Tepi bawah layar dibatasi 1 tile di bawah tanah (kamera tidak turun saat melompat). **Audio:** BGM Ruined City dan 17 jenis efek suara (lihat `Docs/Sumber-Audio.md`; suara lompat sengaja dihapus). **Latar dirapikan:** bintik putih dibuang, resolusi ×0,5 agar piksel serasi dengan sprite, palet 20–24 warna, kabut untuk lapisan jauh, langit gradasi bertingkat | lihat `git log` |
 
 ### Angka yang terbukti lewat uji otomatis
 
@@ -54,6 +56,7 @@ Screenshot lain per milestone ada di folder `Docs/Screenshots/`.
 | GDD 9.1 | Langit-langit minimal **5 tile** (sebelumnya 4) | Tinggi pemain 2 + lompat 3 = 5. Dengan 4 tile, lompatan penuh terpotong (terbukti lewat uji) |
 | GDD A.4, 4.1 | Saat bergerak menghadap arah gerak; saat diam, menembak, atau melee menghadap ke sisi kursor | Gerak mundur terasa kaku jika selalu menghadap kursor |
 | GDD 5.1 | Mutant memanjat atau melompati rintangan rendah (maks. 2 tile) | Tanpa ini, pemain bisa berlindung di balik puing tanpa risiko |
+| GDD 2 | Tepi bawah layar dibatasi 3 tile di bawah permukaan tanah (1 baris permukaan + 2 baris gelap bergradasi) | Permintaan tim: kamera tidak terlalu dekat, tanah bawah tidak mencolok, dan kamera tidak turun-naik saat melompat |
 | Tabel Data 1 | Tinggi lompat minimum 1 tile, rumus gravitasi lompat, lama dorongan 0,15 detik, interval kedip 0,1 detik | Angka yang belum ada; disetujui |
 | Art & Audio Guide 2.1, 5 | Kecepatan animasi Rex dan faktor parallax 0,9 / 0,7 / 0,5 | Angka yang belum ada; disetujui |
 
@@ -63,18 +66,18 @@ Aset concept/sheet yang ada berukuran besar (karakter ±690 px, padahal GDD 7.2 
 
 | Kelompok | Yang kurang |
 | --- | --- |
-| Rex | Sprite pixel art asli 64 px. Lengan/badan atas untuk bidik ke segala arah (sekarang pistol "melayang" di depan bahu). Animasi reload, terkena serangan, mati, respawn. **Dua desain berbeda** (A dan B) dipakai bercampur: gerak memakai A, tebas machete memakai B |
+| Rex | Sprite pixel art asli 64 px. Lengan/badan atas untuk bidik ke segala arah (sekarang pistol "melayang" di depan bahu). Animasi reload, terkena serangan, mati, respawn. Semua animasi sudah memakai **desain B**, tetapi desain B **tidak punya sheet lompat**: lompat dan jatuh memakai masing-masing 1 frame dari sheet Fall desain B |
 | Mutant | Sprite pixel art asli 72 px dan cakaran khusus. Animasi "berubah mengamuk" sudah ada tetapi belum dipakai (sekarang memakai warna merah dan getar) |
 | Musuh lain (untuk segmen berikutnya) | Dominion Soldier (S3), termasuk animasi memegang radio |
-| Lingkungan | Tileset 32 px asli: sambungan antar-tile masih terlihat. Latar parallax masih punya beberapa titik putih kecil di jendela. Tileset Secret Mission |
+| Lingkungan | Tileset 32 px asli: sambungan antar-tile masih terlihat. Latar parallax sudah dirapikan secara otomatis, tetapi tetap hasil olahan gambar generate; latar final sebaiknya digambar ulang dengan palet area (GDD 7.3). Tileset Secret Mission |
 | Objek | Peti biasa (sheet ada, belum diproses), peti persediaan, peti Secret Mission, pintu Secret Mission. Sprite penanda [E] (sekarang teks) |
 | UI | **Font pixel**. Panel berbingkai logam berkarat (sheet ada, belum dipakai). Bar HP boss |
 | VFX | Percikan kena, tebasan, dan ledakan sudah ada sebagai sheet tetapi belum dipakai |
-| Audio | Belum dipakai sama sekali. Lihat bagian 5 nomor 5 |
+| Audio | BGM Ruined City dan 17 jenis efek suara sudah dipakai (`Docs/Sumber-Audio.md`). Yang belum: langkah kaki, respawn, inventory, pause, notifikasi, suara musuh lain dan boss. Lisensi 3 sumber belum diketahui |
 
 ## 5. Hal yang Perlu Diputuskan Tim
 
-1. **Desain Rex A atau B?** Gerak memakai desain A (bantalan bahu), tebas machete memakai desain B (tali ransel). Pilih satu, lalu animasi lain mengikuti.
+1. **Desain Rex:** sudah diputuskan **desain B** (26 November 2026). Yang masih perlu: sheet lompat untuk desain B.
 2. **Jalur aset final.** Sprite digambar ulang di ukuran GDD 7.2 (sesuai Art & Audio Guide 1), atau hasil perkecil otomatis dirapikan manual?
 3. **Angka usulan yang belum dicatat di Tabel Data:**
    - Mutant: lama terjangan 0,25 detik, kilasan merah 0,1 detik, ruang tambahan saat memanjat 0,25 tile, kecepatan animasi
@@ -86,7 +89,7 @@ Aset concept/sheet yang ada berukuran besar (karakter ±690 px, padahal GDD 7.2 
    - **2 duri, bukan 3:** lompatan penuh hanya melewati ±3,65 tile di atas ujung duri, sedangkan 3 duri + lebar badan butuh 4 tile
    - Senjata tembak pertama yang diambil langsung dipegang
    - Klik kiri saat slot melee aktif = tebas
-5. **Audio:** folder `Assets/AUDIO PGIM` berisi 2.825 file (153 MB), termasuk **5 salinan identik** paket Juhani Junkala (±130 MB) dan 2 salinan Kenney RPG Audio, serta file `.zip`, `.DS_Store`, dan `.url`. Folder ini **belum di-commit**. Usul: simpan satu salinan, hapus duplikatnya, lalu catat sumber dan lisensi tiap file (Art & Audio Guide 8). Sumber `EmptyCity.ogg`, `monster-snarl*.ogg`, `reload.wav`, `pickupCoin.wav`, dan `radio_noise_loop.wav` belum diketahui.
+5. **Audio:** klip yang dipakai sudah disalin ke `Assets/_Project/Audio/` dan sumber serta lisensinya dicatat di `Docs/Sumber-Audio.md`. Masih perlu diputuskan: (a) folder `Assets/AUDIO PGIM` (2.825 file, 153 MB, termasuk **5 salinan identik** paket Junkala) belum di-commit, dan usulnya hanya satu salinan per paket yang disimpan; (b) lisensi `Post Apocalyptic Wastelands`, `reload.wav`, `pickupCoin.wav`, dan `monster-snarl*.ogg` perlu dicek.
 6. **Lompat pendek terasa tinggi?** Tinggi minimum 1 tile hanya tercapai jika Spasi ditekan sangat singkat. Tekanan jari biasa (0,05–0,1 detik) menghasilkan ±1,5–2 tile. Perlu dirasakan saat playtest.
 7. **Patch Unity (PRD 11 #5):** prototipe dibuat dengan **6000.6.3f1**. Jika tim sepakat, keputusan terbuka ini bisa ditutup.
 
@@ -99,7 +102,7 @@ Aset concept/sheet yang ada berukuran besar (karakter ±690 px, padahal GDD 7.2 
 
 ## 7. Langkah Berikutnya (mengikuti PRD 6)
 
-1. Selesaikan sisa Ruined City: S3 (Soldier + peti rifle), S4 (petunjuk Secret Mission), S5, dan arena boss.
+1. Isi segmen yang sudah dibangun: Soldier di S3–S5 (posisinya sudah diberi label di scene), peti rifle di akhir S3, pintu Secret Mission di S4, peti biasa di S2–S5.
 2. Dominion Soldier beserta kemampuan memanggil bantuan.
 3. Storage 6 slot, inventory, peti biasa, dan drop.
 4. The Mutated Brute.

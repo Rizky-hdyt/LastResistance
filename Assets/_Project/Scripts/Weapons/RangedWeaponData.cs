@@ -16,6 +16,10 @@ namespace LastResistance.Weapons
         [Tooltip("Ikon 32×32 di HUD dan inventory (Art & Audio Guide 6)")]
         public Sprite icon;
 
+        [Header("Audio (GDD 8.3)")]
+        public AudioClip fireSound;
+        public AudioClip reloadSound;
+
         [Header("Tembakan (Tabel Data 3)")]
         [Tooltip("Damage per peluru/butir")]
         [Min(0)] public int damagePerProjectile = 12;

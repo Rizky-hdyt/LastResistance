@@ -27,6 +27,7 @@ namespace LastResistance.Lives
         {
             if (IsActive || other.GetComponentInParent<PlayerMovement>() == null) return;
             SetActive(true);
+            LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.Checkpoint);
             if (LivesManager.Instance != null) LivesManager.Instance.SetCheckpoint(this);
         }
 

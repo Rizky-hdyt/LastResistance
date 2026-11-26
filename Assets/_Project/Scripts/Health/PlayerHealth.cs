@@ -41,7 +41,7 @@ namespace LastResistance.Health
             if (dead || IsInvulnerable || rawDamage <= 0) return false;
 
             // Tabel Data: hasil pengali dibulatkan ke bilangan bulat terdekat.
-            int damage = Mathf.RoundToInt(rawDamage * character.damageTakenMultiplier);
+            int damage = LastResistance.Core.GameRound.ToInt(rawDamage * character.damageTakenMultiplier);
             CurrentHP = Mathf.Max(0, CurrentHP - damage);
             invulnerableUntil = Time.time + data.invulnerabilityAfterHit;
 
@@ -55,8 +55,10 @@ namespace LastResistance.Health
             if (CurrentHP == 0)
             {
                 dead = true;
+                LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.PlayerDeath);
                 Died?.Invoke();
             }
+            else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.PlayerHit);
             return true;
         }
 

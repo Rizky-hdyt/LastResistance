@@ -17,7 +17,7 @@ namespace LastResistance.Level
         {
             var health = other.GetComponentInParent<PlayerHealth>();
             if (health == null || AreaContext.Current == null) return;
-            int damage = Mathf.RoundToInt(AreaContext.Current.Data.touchDamage * touchDamageMultiplier);
+            int damage = LastResistance.Core.GameRound.ToInt(AreaContext.Current.Data.touchDamage * touchDamageMultiplier);
             health.TakeDamage(damage, transform.position);
         }
     }

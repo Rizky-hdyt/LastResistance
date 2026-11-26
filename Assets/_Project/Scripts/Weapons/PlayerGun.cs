@@ -1,4 +1,5 @@
 using LastResistance.Combat;
+using LastResistance.Core;
 using LastResistance.Health;
 using LastResistance.Lives;
 using LastResistance.Player;
@@ -107,7 +108,8 @@ namespace LastResistance.Weapons
             if (wantsFire && Time.time >= nextFireTime)
             {
                 if (slot.ammoInMagazine > 0) Shoot(slot, keyboardFire);
-                else TryStartReload(slot);
+                else if (weapons.GetReserve(slot.data.ammoType) > 0) TryStartReload(slot);
+                else { GameAudio.Play(SfxId.GunEmpty); nextFireTime = Time.time + slot.data.fireInterval; }
             }
         }
 
@@ -118,7 +120,7 @@ namespace LastResistance.Weapons
             nextFireTime = Time.time + d.fireInterval;
             if (!keyboardFire) facing.FaceCursorFor(d.fireInterval);
 
-            int damage = Mathf.RoundToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
+            int damage = GameRound.ToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
             float range = d.range * character.rangedRangeMultiplier;
             float baseAngle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
             for (int i = 0; i < d.projectilesPerShot; i++)
@@ -129,6 +131,7 @@ namespace LastResistance.Weapons
                 p.Launch(new Vector2(Mathf.Cos(a), Mathf.Sin(a)), d.projectileSpeed, range, damage, hitMask);
             }
             flashUntil = Time.time + muzzleFlashTime;
+            GameAudio.PlayClip(d.fireSound);
             weapons.NotifyChanged();
 
             if (slot.ammoInMagazine == 0) TryStartReload(slot); // reload otomatis saat magazine habis
@@ -140,6 +143,7 @@ namespace LastResistance.Weapons
             if (weapons.GetReserve(slot.data.ammoType) <= 0) return;
             IsReloading = true;
             reloadEndTime = Time.time + slot.data.reloadTime;
+            GameAudio.PlayClip(slot.data.reloadSound);
             weapons.NotifyChanged();
         }
 

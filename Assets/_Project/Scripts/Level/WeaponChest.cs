@@ -37,6 +37,8 @@ namespace LastResistance.Level
             }
             weapons.AddAmmo(weapon.ammoType, reserveAmmo);
             SetOpened(true);
+            LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.ChestOpen);
+            LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.WeaponPickup);
         }
 
         void SetOpened(bool value)

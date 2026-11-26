@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using LastResistance.Core;
 using LastResistance.Player;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -23,7 +24,7 @@ namespace LastResistance.Combat
         readonly List<Collider2D> hits = new List<Collider2D>();
         readonly HashSet<IDamageable> struck = new HashSet<IDamageable>();
 
-        public int Damage => Mathf.RoundToInt(melee.damage * character.meleeDamageMultiplier);
+        public int Damage => GameRound.ToInt(melee.damage * character.meleeDamageMultiplier);
         public bool IsReady => Time.time >= nextAttackTime;
 
         /// <summary>Kotak serangan terakhir (pusat, ukuran) untuk debug/uji.</summary>
@@ -62,6 +63,7 @@ namespace LastResistance.Combat
                 if (target == null || !struck.Add(target)) continue;
                 target.TakeHit(Damage, transform.position, HitKind.Melee);
             }
+            GameAudio.Play(struck.Count > 0 ? SfxId.MeleeHit : SfxId.MeleeSwing);
             return struck.Count;
         }
 

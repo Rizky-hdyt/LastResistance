@@ -81,6 +81,8 @@ namespace LastResistance.Lives
                 IsGameOver = true;
                 playerMovement.SetMovementLocked(true);
                 Time.timeScale = 0f; // gameplay berhenti selama layar Game Over (GDD 6.10)
+                LastResistance.Core.GameAudio.StopMusic();
+                LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.UiGameOver); // jingle Game Over (GDD 8.2)
                 GameOver?.Invoke();
                 return;
             }

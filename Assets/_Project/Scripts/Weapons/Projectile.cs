@@ -32,7 +32,8 @@ namespace LastResistance.Weapons
             if (hit.collider != null)
             {
                 var target = hit.collider.GetComponentInParent<IDamageable>();
-                target?.TakeHit(damage, transform.position, HitKind.Ranged);
+                if (target != null) target.TakeHit(damage, transform.position, HitKind.Ranged);
+                else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.BulletHit); // kena tanah/dinding
                 Destroy(gameObject);
                 return;
             }

@@ -1,4 +1,5 @@
 using LastResistance.Combat;
+using LastResistance.Core;
 using LastResistance.Health;
 using LastResistance.Level;
 using LastResistance.Lives;
@@ -64,7 +65,7 @@ namespace LastResistance.Enemies
             player = FindAnyObjectByType<PlayerHealth>();
             playerCollider = player.GetComponent<Collider2D>();
             Physics2D.IgnoreCollision(bodyCollider, playerCollider); // pemain tidak mendorong/berdiri di atas Mutant
-            MaxHP = Mathf.RoundToInt(AreaContext.Current.Data.enemyBaseHP * data.hpMultiplier);
+            MaxHP = GameRound.ToInt(AreaContext.Current.Data.enemyBaseHP * data.hpMultiplier);
             HP = MaxHP;
         }
 
@@ -80,13 +81,16 @@ namespace LastResistance.Enemies
             switch (CurrentState)
             {
                 case State.Idle:
-                    if (CanSeePlayer()) CurrentState = State.Chase;
+                    if (CanSeePlayer()) StartChase();
                     break;
 
                 case State.Chase:
                     Facing = dx >= 0f ? 1 : -1;
                     if (Mathf.Abs(dx) <= data.lungeDistance && Mathf.Abs(target.y - (pos.y + 1f)) < 1.5f)
+                    {
                         Enter(State.Telegraph, TelegraphTime);
+                        GameAudio.Play(SfxId.MutantAttack); // tanda suara sebelum menyerang (GDD 5.1)
+                    }
                     else
                     {
                         vx = Facing * Speed;
@@ -109,6 +113,12 @@ namespace LastResistance.Enemies
                     break;
             }
             body.linearVelocity = new Vector2(vx, body.linearVelocity.y);
+        }
+
+        void StartChase()
+        {
+            CurrentState = State.Chase;
+            GameAudio.Play(SfxId.MutantAlert);
         }
 
         void Enter(State s, float duration)
@@ -181,9 +191,14 @@ namespace LastResistance.Enemies
             if (IsDead) return false;
             HP = Mathf.Max(0, HP - damage);
             flashUntil = Time.time + data.hitFlashTime;
-            if (CurrentState == State.Idle) CurrentState = State.Chase; // diserang dari jauh → bereaksi
             if (HP == 0) { Die(true); return true; }
-            if (!IsRaging && HP <= MaxHP * data.rageHpFraction) IsRaging = true;
+            GameAudio.Play(SfxId.MutantHit);
+            if (CurrentState == State.Idle) StartChase(); // diserang dari jauh → bereaksi
+            if (!IsRaging && HP <= MaxHP * data.rageHpFraction)
+            {
+                IsRaging = true;
+                GameAudio.Play(SfxId.MutantRage); // tanda suara mengamuk (GDD 5.1)
+            }
             return true;
         }
 
@@ -197,6 +212,7 @@ namespace LastResistance.Enemies
             body.simulated = false;
             bodyCollider.enabled = false;
             contactTrigger.enabled = false;
+            GameAudio.Play(SfxId.MutantDeath);
             if (playAnimation) Play(AnimDeath);
             else sprite.enabled = false;
         }

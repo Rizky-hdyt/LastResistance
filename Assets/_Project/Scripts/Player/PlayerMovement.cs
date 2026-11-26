@@ -1,3 +1,4 @@
+using LastResistance.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -27,6 +28,8 @@ namespace LastResistance.Player
         bool movementLocked;
         float knockbackUntil = float.NegativeInfinity;
         float knockbackVelocityX;
+        bool wasGrounded = true;
+        float airborneSince;
 
         public PlayerData Data => data;
         public bool IsGrounded { get; private set; }
@@ -73,6 +76,11 @@ namespace LastResistance.Player
                 isJumping = false;
             }
 
+            // Suara mendarat (GDD 8.3); lompatan/jatuh sangat singkat tidak berbunyi.
+            if (!IsGrounded && wasGrounded) airborneSince = now;
+            if (IsGrounded && !wasGrounded && now - airborneSince > 0.15f) GameAudio.Play(SfxId.PlayerLand);
+            wasGrounded = IsGrounded;
+
             bool knockedBack = now < knockbackUntil;
             float move = movementLocked || knockedBack ? 0f : moveAction.ReadValue<float>();
             v.x = knockedBack ? knockbackVelocityX : move * data.moveSpeed;
@@ -85,6 +93,7 @@ namespace LastResistance.Player
                 isJumping = true;
                 lastJumpPressedTime = float.NegativeInfinity;
                 lastGroundedTime = float.NegativeInfinity;
+                GameAudio.Play(SfxId.PlayerJump);
             }
 
             // Lompatan pendek: jika Spasi tidak ditahan saat naik, sisa naiknya dibatasi agar total ≥ tinggi minimum.

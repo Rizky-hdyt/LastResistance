@@ -18,7 +18,11 @@ namespace LastResistance.UI
         void Awake()
         {
             panel.SetActive(false);
-            retryButton.onClick.AddListener(() => LivesManager.Instance.RestartArea());
+            retryButton.onClick.AddListener(() =>
+            {
+                LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.UiClick);
+                LivesManager.Instance.RestartArea();
+            });
         }
 
         void OnEnable()

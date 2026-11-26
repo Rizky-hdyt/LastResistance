@@ -14,12 +14,15 @@ public static class BuildRexVisual
     const string PrefabPath = Root + "/Prefabs/Player_Rex.prefab";
 
     // Kecepatan frame (frame/detik) – usulan; Art & Audio Guide 2.1 hanya menyebut jumlah frame.
+    // Desain B: Jump dan Fall masing-masing 1 frame (sheet lompat desain B tidak ada). Melee ikut dibuat di sini
+    // agar state Melee tidak hilang saat controller dibuat ulang.
     static readonly (string name, int frames, float fps, bool loop)[] Clips =
     {
         ("Idle", 4, 6f, true),
         ("Run", 6, 12f, true),
-        ("Jump", 2, 10f, false),
-        ("Fall", 2, 8f, true),
+        ("Jump", 1, 10f, false),
+        ("Fall", 1, 8f, true),
+        ("Melee", 4, 10f, false),
     };
 
     static AnimationClip MakeClip(string name, int frames, float fps, bool loop)
@@ -59,6 +62,10 @@ public static class BuildRexVisual
             if (name == "Idle") sm.defaultState = state;
         }
         log.AppendLine("Animasi: " + string.Join(", ", Clips.Select(c => $"{c.name} {c.frames}f@{c.fps}fps")));
+        // Simpan dulu lalu muat ulang dari path: rujukan ke controller yang baru dibuat ulang bisa hilang saat prefab disimpan.
+        AssetDatabase.SaveAssets();
+        AssetDatabase.ImportAsset(ctrlPath);
+        ctrl = AssetDatabase.LoadAssetAtPath<AnimatorController>(ctrlPath);
 
         var root = PrefabUtility.LoadPrefabContents(PrefabPath);
         var visual = root.transform.Find("Visual");
@@ -83,6 +90,11 @@ public static class BuildRexVisual
         PrefabUtility.SaveAsPrefabAsset(root, PrefabPath);
         PrefabUtility.UnloadPrefabContents(root);
         AssetDatabase.SaveAssets();
+        // Controller dibuat ulang di path yang sama: paksa impor ulang agar rujukan di prefab tidak terbaca basi (null).
+        AssetDatabase.ImportAsset(ctrlPath, ImportAssetOptions.ForceUpdate);
+        AssetDatabase.ImportAsset(PrefabPath, ImportAssetOptions.ForceUpdate);
+        var check = AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath).transform.Find("Visual").GetComponent<Animator>().runtimeAnimatorController;
+        log.AppendLine("Cek controller di prefab: " + (check == null ? "KOSONG (gagal)" : check.name));
         log.AppendLine("Prefab Player_Rex: sprite Rex + Animator + PlayerAnimator (kotak dan FacingMarker dihapus)");
         return log.ToString();
     }

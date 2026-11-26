@@ -89,12 +89,14 @@ public static class ProcessRexSprites
     {
         var log = new StringBuilder();
         Directory.CreateDirectory(Out);
+        // Desain B (tali ransel), dipilih tim 26 Nov 2026. Desain B tidak punya sheet lompat:
+        // Jump = frame 0 sheet Fall B (lutut terangkat), Fall = frame 1 (kaki lurus).
         var sheets = new (string anim, string file, int frames)[]
         {
-            ("Idle", "Retro Mercenary Idle Animation Sprite Sheet.png", 4),
-            ("Run", "Pixel Art Soldier Running Sprite Sheet.png", 6),
-            ("Jump", "Pixel Soldier Jump Animation Sprites.png", 2),
-            ("Fall", "Pixel Soldier Falling Animation Sprite Sheet.png", 2),
+            ("Idle", "Four-Frame Mercenary Idle Animation.png", 4),
+            ("Run", "Pixel Soldier Running Sprite Sheet.png", 6),
+            ("Jump", "Pixel Soldier Fall Animation Sprites.png", 2),
+            ("Fall", "Pixel Soldier Fall Animation Sprites.png", 2),
         };
 
         // Skala dari tinggi idle (berdiri tegak) → 64 px.
@@ -117,9 +119,24 @@ public static class ProcessRexSprites
             var img = anim == "Idle" ? idle : anim == "Fall" ? fallImg : Load(Src + file);
             float scale = (anim == "Jump" || anim == "Fall") ? airScale : idleScale;
             var frames = Frames(img, n);
-            for (int i = 0; i < frames.Count; i++)
+            if (anim == "Run")
             {
-                var (crop, slotCenter) = frames[i];
+                // Sheet lari desain B digambar lebih kecil dari sheet idle-nya. Pose lari ≈ 0,89 × tinggi berdiri
+                // (rasio desain A: 57 / 64 px), jadi frame lari tertinggi disetel 57 px.
+                int runH = 0;
+                foreach (var f in frames) runH = Mathf.Max(runH, f.crop.height);
+                scale = 57f / runH;
+                log.AppendLine($"Skala sheet lari {scale:0.0000} (frame tertinggi {runH} px → 57 px)");
+            }
+            // Jump dan Fall memakai satu frame masing-masing dari sheet yang sama.
+            int[] pick;
+            if (anim == "Jump") pick = new[] { 0 };
+            else if (anim == "Fall") pick = new[] { 1 };
+            else { pick = new int[frames.Count]; for (int p = 0; p < pick.Length; p++) pick[p] = p; }
+            for (int k = 0; k < pick.Length; k++)
+            {
+                int i = k;
+                var (crop, slotCenter) = frames[pick[k]];
                 int w = Mathf.Max(1, Mathf.RoundToInt(crop.width * scale));
                 int h = Mathf.Max(1, Mathf.RoundToInt(crop.height * scale));
                 string path = $"{Out}Rex_{anim}_{i}.png";
@@ -129,6 +146,10 @@ public static class ProcessRexSprites
                 log.AppendLine($"{anim}_{i}: crop {crop.width}x{crop.height} → {w}x{h}");
             }
         }
+
+        // Frame lama desain A yang tidak dipakai lagi.
+        foreach (var stale in new[] { "Rex_Jump_1.png", "Rex_Fall_1.png" })
+            if (File.Exists(Out + stale)) { AssetDatabase.DeleteAsset(Out + stale); log.AppendLine("Dihapus (desain A): " + stale); }
 
         AssetDatabase.Refresh();
         foreach (var kv in pivots)

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 331ef4c1c9efb494dac52aac500ceaea
+guid: b608800f82c11cc4191c0ed39ebac1dc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4797358520496441841
-    second: Rex_Fall_1_0
+      213: -2090781535496059420
+    second: Girder_L_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,8 +49,8 @@ TextureImporter:
   spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 0
-  alignment: 9
-  spritePivot: {x: 0.55933684, y: 0}
+  alignment: 2
+  spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rex_Fall_1_0
+      name: Girder_L_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 66
-        height: 84
+        width: 32
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f06bd95d7db5c6db0800000000000000
-      internalID: -4797358520496441841
+      spriteID: 4e5cfc9554d0cf2e0800000000000000
+      internalID: -2090781535496059420
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Rex_Fall_1_0: -4797358520496441841
+      Girder_L_0: -2090781535496059420
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
