@@ -1,0 +1,168 @@
+using LastResistance.Combat;
+using LastResistance.Health;
+using LastResistance.Lives;
+using LastResistance.Player;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace LastResistance.Weapons
+{
+    /// <summary>
+    /// Menembak senjata tembak aktif ke arah kursor (GDD A.4), reload manual (R) atau otomatis saat magazine habis,
+    /// reload batal saat ganti senjata atau terkena serangan. Saat melee aktif, klik kiri melakukan melee.
+    /// Cadangan J menembak ke arah hadap karakter (GDD 6.1).
+    /// </summary>
+    public class PlayerGun : MonoBehaviour, ICheckpointState
+    {
+        [SerializeField] PlayerWeapons weapons;
+        [SerializeField] CharacterData character;
+        [SerializeField] PlayerFacing facing;
+        [SerializeField] PlayerHealth health;
+        [SerializeField] PlayerAnimator playerAnimator;
+        [SerializeField] MeleeAttack melee;
+
+        [Header("Visual")]
+        [Tooltip("Titik putar lengan/senjata (sekitar bahu)")]
+        [SerializeField] Transform aimPivot;
+        [SerializeField] SpriteRenderer gunSprite;
+        [SerializeField] Transform muzzle;
+        [SerializeField] SpriteRenderer muzzleFlash;
+        [Tooltip("Lama kilatan moncong tampil, detik (usulan)")]
+        [SerializeField] float muzzleFlashTime = 0.05f;
+
+        [Header("Peluru")]
+        [SerializeField] Projectile projectilePrefab;
+        [Tooltip("Layer yang menghentikan peluru: tanah dan musuh")]
+        [SerializeField] LayerMask hitMask;
+
+        InputAction fireAction, reloadAction;
+        float nextFireTime;
+        float reloadEndTime;
+        float flashUntil;
+
+        public bool IsReloading { get; private set; }
+        /// <summary>0..1 kemajuan reload (untuk bar reload).</summary>
+        public float ReloadProgress => !IsReloading ? 0f : 1f - Mathf.Clamp01((reloadEndTime - Time.time) / CurrentReloadTime);
+        public Vector2 AimDirection { get; private set; } = Vector2.right;
+
+        float CurrentReloadTime => weapons.ActiveRanged != null ? weapons.ActiveRanged.data.reloadTime : 1f;
+
+        void Awake()
+        {
+            fireAction = InputSystem.actions.FindAction("Gameplay/Fire", true);
+            reloadAction = InputSystem.actions.FindAction("Gameplay/Reload", true);
+        }
+
+        void OnEnable()
+        {
+            weapons.ActiveSlotChanged += CancelReload;
+            health.Damaged += OnDamaged;
+        }
+
+        void OnDisable()
+        {
+            weapons.ActiveSlotChanged -= CancelReload;
+            health.Damaged -= OnDamaged;
+        }
+
+        void OnDamaged(int _) => CancelReload();
+
+        void Update()
+        {
+            var slot = weapons.ActiveRanged;
+            bool keyboardFire = fireAction.activeControl != null && fireAction.activeControl.device is Keyboard;
+
+            // Arah bidik: ke kursor; tembakan dari J ke arah hadap.
+            Vector2 toCursor = facing.CursorWorldPosition - (Vector2)aimPivot.position;
+            AimDirection = keyboardFire || toCursor.sqrMagnitude < 0.01f ? new Vector2(facing.Direction, 0f) : toCursor.normalized;
+
+            bool meleePlaying = playerAnimator != null && playerAnimator.IsMeleePlaying;
+            gunSprite.enabled = slot != null && !meleePlaying;
+            if (slot != null)
+            {
+                float angle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
+                aimPivot.rotation = Quaternion.Euler(0f, 0f, angle);
+                aimPivot.localScale = new Vector3(1f, AimDirection.x < 0f ? -1f : 1f, 1f); // senjata tidak terbalik saat membidik ke kiri
+            }
+            muzzleFlash.enabled = Time.time < flashUntil && gunSprite.enabled;
+
+            if (slot == null)
+            {
+                facing.SetForceCursor(false);
+                if (fireAction.WasPressedThisFrame()) melee.TryAttack(); // slot melee aktif: klik kiri = melee
+                return;
+            }
+
+            if (!keyboardFire) facing.SetForceCursor(fireAction.IsPressed());
+
+            if (IsReloading)
+            {
+                if (Time.time >= reloadEndTime) FinishReload(slot);
+                return;
+            }
+
+            if (reloadAction.WasPressedThisFrame()) TryStartReload(slot);
+
+            bool wantsFire = slot.data.automatic ? fireAction.IsPressed() : fireAction.WasPressedThisFrame();
+            if (wantsFire && Time.time >= nextFireTime)
+            {
+                if (slot.ammoInMagazine > 0) Shoot(slot, keyboardFire);
+                else TryStartReload(slot);
+            }
+        }
+
+        void Shoot(RangedWeaponSlot slot, bool keyboardFire)
+        {
+            var d = slot.data;
+            slot.ammoInMagazine--;
+            nextFireTime = Time.time + d.fireInterval;
+            if (!keyboardFire) facing.FaceCursorFor(d.fireInterval);
+
+            int damage = Mathf.RoundToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
+            float range = d.range * character.rangedRangeMultiplier;
+            float baseAngle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
+            for (int i = 0; i < d.projectilesPerShot; i++)
+            {
+                float t = d.projectilesPerShot == 1 ? 0.5f : i / (float)(d.projectilesPerShot - 1);
+                float a = (baseAngle + Mathf.Lerp(-d.spreadAngle * 0.5f, d.spreadAngle * 0.5f, t)) * Mathf.Deg2Rad;
+                var p = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity);
+                p.Launch(new Vector2(Mathf.Cos(a), Mathf.Sin(a)), d.projectileSpeed, range, damage, hitMask);
+            }
+            flashUntil = Time.time + muzzleFlashTime;
+            weapons.NotifyChanged();
+
+            if (slot.ammoInMagazine == 0) TryStartReload(slot); // reload otomatis saat magazine habis
+        }
+
+        void TryStartReload(RangedWeaponSlot slot)
+        {
+            if (IsReloading || slot.ammoInMagazine >= slot.data.magazineSize) return;
+            if (weapons.GetReserve(slot.data.ammoType) <= 0) return;
+            IsReloading = true;
+            reloadEndTime = Time.time + slot.data.reloadTime;
+            weapons.NotifyChanged();
+        }
+
+        void FinishReload(RangedWeaponSlot slot)
+        {
+            IsReloading = false;
+            int need = slot.data.magazineSize - slot.ammoInMagazine;
+            slot.ammoInMagazine += weapons.TakeAmmo(slot.data.ammoType, need);
+        }
+
+        public void CancelReload()
+        {
+            if (!IsReloading) return;
+            IsReloading = false;
+            weapons.NotifyChanged();
+        }
+
+        public void SaveState() { }
+
+        public void RestoreState()
+        {
+            IsReloading = false;
+            nextFireTime = 0f;
+        }
+    }
+}

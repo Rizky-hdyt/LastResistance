@@ -44,9 +44,30 @@ namespace LastResistance.Lives
 
         void OnEnable() => playerHealth.Died += LoseLife;
         void OnDisable() => playerHealth.Died -= LoseLife;
-        void Start() => LivesChanged?.Invoke(Lives);
 
-        public void SetCheckpoint(Checkpoint checkpoint) => CurrentCheckpoint = checkpoint;
+        void Start()
+        {
+            SaveAllStates(); // kondisi saat masuk area = titik pulih sebelum checkpoint pertama
+            LivesChanged?.Invoke(Lives);
+        }
+
+        public void SetCheckpoint(Checkpoint checkpoint)
+        {
+            CurrentCheckpoint = checkpoint;
+            SaveAllStates();
+        }
+
+        static void SaveAllStates()
+        {
+            foreach (var mb in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include))
+                if (mb is ICheckpointState s) s.SaveState();
+        }
+
+        static void RestoreAllStates()
+        {
+            foreach (var mb in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include))
+                if (mb is ICheckpointState s) s.RestoreState();
+        }
 
         /// <summary>Kehilangan 1 nyawa (HP habis atau jatuh ke lubang).</summary>
         public void LoseLife()
@@ -71,6 +92,7 @@ namespace LastResistance.Lives
             Vector2 pos = CurrentCheckpoint != null ? CurrentCheckpoint.RespawnPosition : (Vector2)areaStart.position;
             playerMovement.Teleport(pos);
             playerHealth.RestoreFull();
+            RestoreAllStates(); // senjata, amunisi, peti kembali seperti saat checkpoint dilewati (GDD A.8)
             Respawned?.Invoke();
         }
 
