@@ -19,6 +19,8 @@
 | Lama dash Nova | 0,25 detik | Sama dengan waktu kebal dash. Dengan jarak 3 tile (GDD 9.1), kecepatan dash 12 tile/detik |
 | Jarak terdorong saat terkena serangan | 1 tile | |
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |
+| Lama dorongan saat terkena serangan | 0,15 detik | Disetujui tim 26 November 2026. Selama itu input gerak dikunci; jarak dorongan tetap 1 tile |
+| Interval kedip selama kebal | 0,1 detik | Disetujui tim 26 November 2026 |
 | Tinggi lompat minimum (Spasi ditekan sebentar) | 1 tile | Disetujui tim 26 November 2026. Tinggi maksimal 3 tile ada di GDD 9.1 |
 | Gravitasi dan kecepatan awal lompat | Dihitung, bukan angka baru | Dari GDD 9.1 (tinggi 3 tile, celah 4 tile) dan kecepatan gerak 5,5 tile/detik, dengan lengkung lompat simetris: waktu ke puncak = 4 ÷ (2 × 5,5) ≈ 0,364 detik, gravitasi = 2 × 3 ÷ 0,364² ≈ 45,4 tile/detik², kecepatan awal ≈ 16,5 tile/detik (di Unity sedikit dikoreksi untuk langkah fisika 0,02 detik). Jika tinggi lompat, celah, atau kecepatan gerak diubah, angka ini ikut berubah |
 

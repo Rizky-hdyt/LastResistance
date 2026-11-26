@@ -25,6 +25,8 @@ namespace LastResistance.Player
         float lastJumpPressedTime = float.NegativeInfinity;
         bool isJumping;
         bool movementLocked;
+        float knockbackUntil = float.NegativeInfinity;
+        float knockbackVelocityX;
 
         public PlayerData Data => data;
         public bool IsGrounded { get; private set; }
@@ -71,8 +73,9 @@ namespace LastResistance.Player
                 isJumping = false;
             }
 
-            float move = movementLocked ? 0f : moveAction.ReadValue<float>();
-            v.x = move * data.moveSpeed;
+            bool knockedBack = now < knockbackUntil;
+            float move = movementLocked || knockedBack ? 0f : moveAction.ReadValue<float>();
+            v.x = knockedBack ? knockbackVelocityX : move * data.moveSpeed;
 
             bool buffered = now - lastJumpPressedTime <= data.jumpBufferTime;
             bool canJump = now - lastGroundedTime <= data.coyoteTime && !isJumping;
@@ -92,6 +95,25 @@ namespace LastResistance.Player
             }
 
             body.linearVelocity = v;
+        }
+
+        /// <summary>Terdorong sejauh PlayerData.knockbackDistance ke arah <paramref name="direction"/> (−1 kiri, 1 kanan).</summary>
+        public void ApplyKnockback(float direction)
+        {
+            knockbackVelocityX = Mathf.Sign(direction) * data.knockbackDistance / data.knockbackDuration;
+            knockbackUntil = Time.time + data.knockbackDuration;
+        }
+
+        /// <summary>Pindah langsung ke posisi (tengah badan) dan hentikan semua gerak, misalnya saat respawn.</summary>
+        public void Teleport(Vector2 position)
+        {
+            body.position = position;
+            transform.position = position;
+            body.linearVelocity = Vector2.zero;
+            isJumping = false;
+            knockbackUntil = float.NegativeInfinity;
+            lastJumpPressedTime = float.NegativeInfinity;
+            lastGroundedTime = float.NegativeInfinity;
         }
 
         /// <summary>Menghentikan input gerak (dipakai sistem lain, misalnya saat mati atau respawn).</summary>

@@ -44,7 +44,7 @@ Pemain memilih salah satu karakter: Rex, Nova, atau Kai. Pemain berperan sebagai
 - Pemain selalu punya 1 melee weapon permanen yang tidak bisa dibuang.
 - Pemain memulai permainan hanya dengan melee, tanpa senjata tembak. Setelah melewati rintangan pertama di Ruined City, pemain menemukan peti berisi pistol dan sedikit amunisi (sekitar 1 magazine, nilai awal).
 - Maksimal 2 ranged weapon. Jika kedua slot penuh saat pemain mencoba mengambil senjata baru, muncul notifikasi "slot senjata penuh". Pemain membuka inventory dan memilih senjata yang dibuang, lalu menekan E lagi untuk mengambil senjata baru. Senjata yang dibuang jatuh sebagai pickup di lokasi pemain, lengkap dengan sisa amunisi magazine-nya, dan hanya bisa diambil lagi selama pemain belum melewati checkpoint berikutnya.
-- Pemain membidik dengan mouse dan menembak dengan klik kiri mouse. Arah bidik mengikuti kursor ke segala arah, termasuk ke bawah dan diagonal bawah. Karakter otomatis menghadap ke sisi kursor, jadi kursor di belakang karakter membuatnya berbalik.
+- Pemain membidik dengan mouse dan menembak dengan klik kiri mouse. Arah bidik mengikuti kursor ke segala arah, termasuk ke bawah dan diagonal bawah. Saat bergerak, karakter menghadap arah geraknya. Saat diam, menembak, atau menyerang melee, karakter menghadap ke sisi kursor, jadi kursor di belakang karakter membuatnya berbalik (revisi 26 November 2026, agar gerak mundur tidak terasa kaku).
 - Setiap ranged weapon memakai jenis amunisinya sendiri (amunisi pistol, shotgun, dan rifle). Setiap Unique Weapon memakai amunisi khusus sesuai Unique Weapon-nya. Amunisi khusus ini hanya didapat dari peti Secret Mission bersamaan dengan senjatanya, sebanyak 3 magazine (nilai awal), dan tidak dijatuhkan musuh maupun ditemukan di peti biasa. Setelah amunisi khususnya habis, Unique Weapon tidak bisa dipakai lagi dan dapat dibuang untuk mengosongkan slot.
 - Reload dilakukan dengan tombol R, atau otomatis saat magazine habis, dan membutuhkan 2–4 detik tergantung senjata. Amunisi untuk reload diambil dari storage. Reload batal jika pemain mengganti senjata atau terkena serangan.
 - Ranged weapon memiliki tingkat rarity Common, Uncommon, Rare, dan Unique. Rarity membedakan damage, fire rate, jangkauan, magazine, dan efek khusus. Angka rinci setiap senjata dicatat di dokumen pendukung Tabel Data.
@@ -470,7 +470,7 @@ Pemain mengendalikan satu penyintas, yaitu Rex, Nova, atau Kai. Ketiganya memaka
 
 | Aksi | Keterangan |
 | --- | --- |
-| Bergerak | Kiri dan kanan. Karakter otomatis menghadap ke sisi kursor |
+| Bergerak | Kiri dan kanan. Karakter menghadap arah gerak; saat diam, menembak, atau melee menghadap ke sisi kursor (A.4) |
 | Lompat | Semua karakter. Tinggi lompat bergantung pada lama tombol ditahan, dengan coyote time dan jump buffer sekitar 0,1 detik (nilai awal). Nova bisa double jump |
 | Dash | Khusus Nova. Kebal 0,25 detik, cooldown 0,8 detik |
 | Melee | Tanpa amunisi, jeda 0,4 detik |

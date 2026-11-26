@@ -40,6 +40,12 @@ namespace LastResistance.Player
         [Tooltip("Jarak terdorong saat terkena serangan, tile. Tabel Data 1: 1")]
         [Min(0f)] public float knockbackDistance = 1f;
 
+        [Tooltip("Lama dorongan (input gerak dikunci), detik. USULAN, belum ada di Tabel Data: 0,15")]
+        [Min(0.01f)] public float knockbackDuration = 0.15f;
+
+        [Tooltip("Interval kedip selama kebal, detik. USULAN, belum ada di Tabel Data: 0,1")]
+        [Min(0.01f)] public float hitFlashInterval = 0.1f;
+
         [Header("Nyawa (GDD A.8)")]
         [Tooltip("Nyawa per area. GDD A.8: 3")]
         [Min(1)] public int livesPerArea = 3;

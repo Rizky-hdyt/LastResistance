@@ -49,6 +49,8 @@ Ketiga karakter memakai set animasi yang sama. Perbedaannya ada pada siluet, war
 
 Total animasi untuk 3 karakter cukup besar, jadi untuk MVP **satu karakter dulu** dibuat lengkap. Dua karakter lain menyusul **(usulan)**.
 
+Kecepatan animasi prototipe (disetujui tim 26 November 2026): idle 6, lari 12, lompat 10, jatuh 8 frame per detik. Melee memakai 4 frame dalam jeda melee 0,4 detik (10 frame per detik).
+
 ## 3. Musuh
 
 Perilaku dan tanda kemampuan tersembunyi ada di GDD 5.1.
@@ -90,7 +92,7 @@ Teks di kartu konsep sebaiknya disamakan dengan GDD:
 
 ## 5. Lingkungan dan Objek
 
-Suasana dan objek khas tiap area ada di GDD 7.3. Selain tileset dan latar parallax per area, dibutuhkan:
+Suasana dan objek khas tiap area ada di GDD 7.3. Latar parallax memakai 3 lapisan dengan faktor gerak horizontal 0,9 (paling jauh), 0,7, dan 0,5 (paling dekat), disetujui tim 26 November 2026. Selain tileset dan latar parallax per area, dibutuhkan:
 
 * **Objek umum:** peti biasa, peti senjata (untuk peti senjata awal dan peti senjata tetap), peti persediaan, peti Secret Mission, checkpoint, pintu tersembunyi Secret Mission, pintu arena boss, tuas, panel puzzle, generator, keycard, dan fuse.
 * **Rintangan** sebagai sprite terpisah, lengkap dengan keadaan tanda dan aktif (GDD 5.3): duri, lubang, reruntuhan jatuh (retak, jatuh, hancur), aliran listrik (padam, memercik, aktif), gas beracun (kabut dan semburan), turret (diam, lampu merah, menembak, hancur, mati), dan platform bergerak.

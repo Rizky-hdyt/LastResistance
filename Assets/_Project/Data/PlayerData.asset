@@ -21,5 +21,7 @@ MonoBehaviour:
   maxJumpGap: 4
   invulnerabilityAfterHit: 1
   knockbackDistance: 1
+  knockbackDuration: 0.15
+  hitFlashInterval: 0.1
   livesPerArea: 3
   interactRange: 1
