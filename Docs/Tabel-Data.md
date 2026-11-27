@@ -139,7 +139,7 @@ Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander
 | Rintangan | Damage | Waktu dan jangkauan |
 | --- | --- | --- |
 | Duri | Damage sentuhan area | — |
-| Reruntuhan jatuh | 1,5 × damage sentuhan area | Area pemicu selebar 2 tile, tanda 0,8 detik, jatuh 12 tile/detik |
+| Duri jatuh | 1,5 × damage sentuhan area | Area pemicu selebar 2 tile, tanda 0,8 detik, jatuh 12 tile/detik |
 | Aliran listrik | Damage sentuhan area | Yang berselang: aktif 2 detik, mati 2 detik, tanda 0,5 detik |
 | Gas beracun | 4 HP setiap 0,5 detik | Semburan berselang: aktif 2 detik, mati 3 detik, tanda 0,5 detik |
 | Turret | Damage sentuhan area per peluru | HP = HP dasar musuh area (C.4). Jangkauan 10 tile. 3 peluru per rentetan dengan jeda 0,2 detik antar peluru, lalu jeda 2 detik. Tanda lampu merah 0,5 detik. Peluru 10 tile/detik |

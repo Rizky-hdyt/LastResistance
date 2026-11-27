@@ -22,7 +22,7 @@ public static class TestM7
         var hpText = Find<Text>("UI/HUD/KiriAtas/HP_Text").text;
         var fill = Find<Image>("UI/HUD/KiriAtas/HP_Fill");
         int livesShown = 0;
-        for (int i = 1; i <= 3; i++) if (Find<Image>($"UI/HUD/KiriAtas/Nyawa_{i}").enabled) livesShown++;
+        for (int i = 1; i <= 3; i++) if (Find<Image>($"UI/HUD/KiriAtas/Nyawa_{i}").sprite.name == "Hud_Heart") livesShown++; // hati penuh
         var icon = Find<Image>("UI/HUD/KiriBawah/IkonSenjata").sprite;
         var ammo = Find<Text>("UI/HUD/KiriBawah/Amunisi").text;
         var timer = Find<Text>("UI/HUD/KananAtas/Timer").text;

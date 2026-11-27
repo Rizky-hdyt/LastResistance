@@ -17,6 +17,9 @@ namespace LastResistance.Level
         {
             var health = other.GetComponentInParent<PlayerHealth>();
             if (health == null || AreaContext.Current == null) return;
+            // Duri berdiri di atas pijakannya (pivot di dasar). Pemain yang kakinya masih di bawah dasar duri datang dari
+            // bawah pijakan (misalnya melompat menembus platform satu arah), jadi terhalang dan tidak terluka.
+            if (other.bounds.min.y < transform.position.y - 0.1f) return;
             int damage = LastResistance.Core.GameRound.ToInt(AreaContext.Current.Data.touchDamage * touchDamageMultiplier);
             health.TakeDamage(damage, transform.position);
         }

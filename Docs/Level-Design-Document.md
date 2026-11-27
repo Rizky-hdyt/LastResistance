@@ -14,7 +14,7 @@
 
 Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD 9.3.
 
-**Fokus belajar:** gerak, lompat, melee, menembak, bidik ke segala arah, tukar senjata, peti dan storage, serta menghindari duri, lubang, dan reruntuhan jatuh.
+**Fokus belajar:** gerak, lompat, melee, menembak, bidik ke segala arah, tukar senjata, peti dan storage, serta menghindari duri, lubang, dan duri jatuh. Platform bergerak dikenalkan sekali di S5 **(usulan)** sebagai persiapan Abandoned Factory.
 
 ### 1.1 Peta Segmen
 
@@ -32,12 +32,12 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 | **S0 Start** | Jalan datar dan aman, beberapa platform rendah dari mobil | – | – | Pemain mencoba gerak, lompat, dan melee tanpa ancaman. Petunjuk tombol muncul di layar (GDD 6.5) |
 | **S1 Rintangan pertama** | Satu lubang kecil, lalu deretan duri pendek | – | **Peti senjata awal** tepat setelah duri | Rintangan pertama dulu, baru pemain mendapat pistol (GDD A.4) |
 | **CP1** | Checkpoint pertama | | | Mengamankan pistol |
-| **S2 Mutant** | Jalan dengan reruntuhan rendah | 3 Mutant (datang satu per satu, lalu dua bersamaan) | 1 peti biasa di jalur utama | Mengajarkan melee untuk menghemat amunisi dan mengenalkan Mutant yang mengamuk |
-| **S3 Soldier** | Gedung rusak bertingkat, Soldier di platform yang lebih tinggi | 2 Soldier yang berjaga sendiri-sendiri di ketinggian berbeda, jadi tidak memanggil bantuan | 1 peti biasa tersembunyi di atap gedung, dan **peti senjata tetap** (rifle) di akhir segmen **(usulan)** | Mengajarkan bidik ke atas dan diagonal tanpa gangguan Soldier bantuan. Soldier di Ruined City menembak lambat sehingga mudah dihindari. Rifle di akhir segmen mengenalkan tukar senjata (tombol 1/2/3) |
+| **S2 Mutant** | Jalan dengan reruntuhan rendah, trotoar runtuh setinggi 1 tile, dan satu lubang kecil di antara Mutant pertama dan pasangan Mutant **(usulan)** | 3 Mutant (datang satu per satu, lalu dua bersamaan) | 1 peti biasa di jalur utama | Mengajarkan melee untuk menghemat amunisi dan mengenalkan Mutant yang mengamuk. Lubang kecil mengajarkan bahwa Mutant yang mengejar bisa dipancing jatuh (GDD 5.3) |
+| **S3 Soldier** | Gedung rusak bertingkat, Soldier di platform yang lebih tinggi. Lantai bawah gedung berduri, jadi pemain memilih melompati duri atau naik lewat platform; duri jatuh di pintu keluar gedung **(usulan)** | 2 Soldier yang berjaga sendiri-sendiri di ketinggian berbeda, jadi tidak memanggil bantuan | 1 peti biasa tersembunyi di atap gedung, dan **peti senjata tetap** (rifle) di akhir segmen **(usulan)** | Mengajarkan bidik ke atas dan diagonal tanpa gangguan Soldier bantuan. Soldier di Ruined City menembak lambat sehingga mudah dihindari. Rifle di akhir segmen mengenalkan tukar senjata (tombol 1/2/3) |
 | **CP2** | Checkpoint | | | Mengamankan rifle |
 | **S4 Petunjuk Secret Mission** | Lampu yang masih menyala, kabel menjuntai ke gorong-gorong, dan catatan di dinding. Pintu gorong-gorong dibuka dengan E | 1 Mutant, 1 Soldier yang berjaga sendiri (tidak memanggil bantuan) | 1 peti biasa dekat petunjuk | Memancing rasa penasaran. Masuk Secret Mission bersifat opsional |
 | **CP3** | Checkpoint wajib tepat setelah pintu Secret Mission | | | Unique Weapon aman setelah titik ini |
-| **S5 Ujian gabungan** | Lubang beruntun dengan platform mobil, duri, dan reruntuhan jatuh dari gedung. Pintu gedung di ujung kanan segmen menjadi titik masuk Soldier bantuan | 2 Soldier dalam satu kelompok, di tanah yang datar dan jauh dari lubang | 1 peti biasa tersembunyi yang dicapai lewat jalur atas (Nova lebih mudah) | Menguji semua yang sudah dipelajari sebelum boss, sekaligus mengenalkan Soldier bantuan. Pemain belajar mengalahkan Soldier terakhir sebelum radionya selesai, dibantu petunjuk sekali tampil (GDD 6.5) |
+| **S5 Ujian gabungan** | Lubang beruntun dengan platform mobil, duri, lubang lebar 8 tile yang hanya bisa diseberangi dengan platform bergerak **(usulan)**, lalu 3 duri jatuh beruntun dari gedung dan jalur atas berduri. Pintu gedung di ujung kanan segmen menjadi titik masuk Soldier bantuan | 2 Soldier dalam satu kelompok, di tanah yang datar dan jauh dari lubang | 1 peti biasa tersembunyi yang dicapai lewat jalur atas (Nova lebih mudah) | Menguji semua yang sudah dipelajari sebelum boss, sekaligus mengenalkan Soldier bantuan. Pemain belajar mengalahkan Soldier terakhir sebelum radionya selesai, dibantu petunjuk sekali tampil (GDD 6.5) |
 | **CP4** | Checkpoint tepat sebelum arena boss | | | Kalah di boss tidak mengulang seluruh level |
 | **S6 Arena boss** | Persimpangan jalan yang lebar dan datar, dengan 2 mobil terbalik sebagai penghalang untuk berlindung dari Charge Attack | The Mutated Brute | Peti persediaan muncul setelah boss kalah | Pertarungan fokus pada pola boss |
 
@@ -46,12 +46,38 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 
 **Catatan playtest:** jika 5 Soldier bantuan di S5 masih terasa terlalu berat untuk level pertama, jumlahnya di GDD 5.1 diturunkan setelah playtest.
 
+#### 1.2a Tata Letak Prototipe (tile) **(usulan)**
+
+Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas lompatan mengikuti GDD 9.1: naik maksimal 3 tile, celah maksimal 4 tile (aman 3 tile).
+
+| Segmen | x | Isi |
+| --- | --- | --- |
+| S0 | 0–30 | Datar, 2 mobil terbalik (x 10, 19) sebagai platform rendah |
+| S1 | 30–48 | Lubang 2 tile (x 34–35), 2 duri (x 40–41), peti pistol (x 44,5) |
+| CP1 | 48 | |
+| S2 | 49–100 | Puing rendah (x 57), Mutant 1 (x 64), puing rendah (x 69), **lubang pancingan 2 tile (x 74–75)**, **trotoar runtuh 1 tile (x 80–86)**, puing rendah (x 89), Mutant 2 dan 3 (x 92, 94) |
+| S3 | 101–136 | Fasad gedung (x 105–130), pintu masuk di x 105, lantai platform satu arah di y 2,5 / 5 / 7,5 (Rex tidak mentok), **2 duri di lantai bawah gedung (x 112–113)**, bisa dilompati atau dihindari lewat platform, **duri jatuh di pintu keluar (x 128)** |
+| CP2 | 137 | |
+| S4 | 138–162 | Lampu padam (x 140) dan lampu menyala (x 146), pintu Secret Mission (x 151), Mutant 4 (x 156). Tanpa rintangan: jeda sebelum ujian |
+| CP3 | 162 | |
+| S5 | 163–231 | Lubang 2 tile (x 168–169), mobil pijakan (x 172), lubang 3 tile (x 175–177), 2 duri (x 182–183), duri jatuh dari gedung kecil (x 184–190) di x 187, **lubang 8 tile (x 192–199) dengan platform bergerak 3 tile**, **3 duri jatuh beruntun (x 205, 208, 211)** di bawah fasad (x 202–216), **jalur atas** (platform y 2,5 di x 214–219 dan y 5 di x 219–227, duri di x 222) ke peti tersembunyi, Soldier dan pintu bantuan di ujung kanan |
+| CP4 | 232 | |
+| S6 | 234–274 | Arena boss 40 tile, mobil penghalang (x 244, 264). Tembok kanan di x 275 |
+
+**Acuan desain dari game sejenis:**
+
+- **Super Mario (pola *kishōtenketsu*):** setiap rintangan dikenalkan dengan aman, dikembangkan, diberi kejutan, lalu diuji bersama yang lain. Di Ruined City: lubang dan duri dikenalkan di S1, dikembangkan di S2 (lubang sebagai senjata melawan Mutant) dan S3 (duri sebagai pilihan jalur), lalu diuji bersama di S5.
+- **Mega Man dan Celeste:** mekanik baru muncul pertama kali di tempat yang aman. Platform bergerak muncul di atas lubang yang lebar, tetapi tepi lubangnya rata dengan tanah dan platform berhenti 1 detik di setiap ujung (Tabel Data 8), sehingga pemain sempat membaca polanya.
+- **Metal Slug dan Contra:** mobil rongsok menjadi pijakan sekaligus perlindungan, dan rintangan diletakkan dekat posisi musuh agar pemain harus membagi perhatian.
+- **Castlevania:** duri jatuh beruntun dengan irama tetap. Pemain yang terus berlari selamat, sedangkan pemain yang ragu-ragu di tengah deretan terkena.
+- **Jeda napas:** S4 sengaja tanpa rintangan sebelum ujian S5, mengikuti irama tegang–santai yang umum di game aksi.
+
 ### 1.3 Secret Mission – Shelter B-12
 
 * **Pintu masuk:** gorong-gorong di S4 yang mengarah ke bekas bunker penyintas Shelter B-12 (GDD A.7).
 * **Alur:**
   1. Turun lewat tangga dan platform ke lorong bawah.
-  2. Lorong bercabang. Cabang atas berisi duri dan reruntuhan jatuh, cabang bawah berisi lubang.
+  2. Lorong bercabang. Cabang atas berisi duri dan duri jatuh, cabang bawah berisi lubang.
   3. Kedua cabang bertemu di ruang tengah yang dijaga 3 Mutant yang rapat.
   4. Naik ke ruang peti di ujung, yang tidak berisi musuh (GDD 9.4).
 * **Hadiah:** peti Secret Mission berisi Wasteland Shotgun (isi peti di GDD 4.3).

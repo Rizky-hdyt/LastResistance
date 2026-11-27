@@ -56,7 +56,7 @@ Pemain memilih salah satu karakter: Rex, Nova, atau Kai. Pemain berperan sebagai
   - Jika jenis item itu belum ada dan semua slot terisi, item tidak dapat diambil dan muncul pesan "storage penuh". Pemain harus memakai atau membuang item terlebih dahulu.
 - Item dibuang dengan memilih item di inventory lalu menekan G, atau dengan menyeret (drag) item keluar dari inventory menggunakan mouse. Item yang dibuang jatuh sebagai pickup di lokasi pemain dan hanya bisa diambil lagi selama pemain belum melewati checkpoint berikutnya.
 - HP awal: Rex 150, Nova 100, Kai 90. HP habis berarti pemain kehilangan 1 nyawa dan kembali ke checkpoint terakhir dengan HP penuh. Jika ketiga nyawa habis, area diulang dari awal dengan storage, amunisi, dan senjata seperti saat pertama masuk area tersebut, nyawa kembali menjadi 3, dan timer area kembali ke nol.
-- Jatuh ke lubang langsung menghilangkan 1 nyawa. Rintangan lain (duri, reruntuhan jatuh, listrik, gas beracun, turret) hanya mengurangi HP. Cara kerja setiap rintangan ada di Design Document bagian 5.3.
+- Jatuh ke lubang langsung menghilangkan 1 nyawa. Rintangan lain (duri, duri jatuh, listrik, gas beracun, turret) hanya mengurangi HP. Cara kerja setiap rintangan ada di Design Document bagian 5.3.
 - Serangan melee tidak memakai amunisi dan memiliki jeda 0,4 detik antar serangan (nilai awal).
 - Setelah terkena serangan, pemain kebal 1 detik dan terdorong sedikit ke belakang.
 - Medkit memulihkan 50 HP dan butuh sekitar 3 detik untuk dipakai. Saat C ditekan, pemain berjongkok sebentar untuk membuka dan memakai medkit dan tidak bisa bergerak, lalu berdiri dan proses berlanjut dengan bar progres di atas karakter. Selama sisa proses itu pemain bisa bergerak, tetapi lebih lambat, dan tetap bisa terkena serangan. Jika pemain terkena serangan atau mati sebelum proses selesai, pemulihan dibatalkan dan medkit tidak dikonsumsi.
@@ -72,7 +72,7 @@ Pemain memilih salah satu karakter: Rex, Nova, atau Kai. Pemain berperan sebagai
 ### 6. Conflict
 
 - Musuh: Mutant, Soldier, Robot, Monster, satu mini boss (Core Sentinel) di Final Area, dan 4 boss.
-- Hambatan: duri, lubang, reruntuhan jatuh, listrik, gas beracun, turret, dan puzzle.
+- Hambatan: duri, lubang, duri jatuh, listrik, gas beracun, turret, dan puzzle.
 - Dilema pemain: slot terakhir untuk medkit atau amunisi, senjata mana yang dibuang, serta memburu Secret Mission atau mengejar waktu.
 
 ### 7. Boundaries
@@ -90,7 +90,7 @@ Secret Mission bersifat opsional dan ditemukan melalui petunjuk lingkungan. Kont
 
 Konsep tiap Secret Mission (aturan umumnya di bagian 9 Level Specs, susunannya di Level Design Document):
 
-- **Ruined City – Shelter B-12:** bekas bunker penyintas yang dimasuki lewat gorong-gorong bawah kota. Jalurnya bercabang dengan lubang dan reruntuhan jatuh, dijaga Mutant. Hadiah: Wasteland Shotgun.
+- **Ruined City – Shelter B-12:** bekas bunker penyintas yang dimasuki lewat gorong-gorong bawah kota. Jalurnya bercabang dengan lubang dan duri jatuh, dijaga Mutant. Hadiah: Wasteland Shotgun.
 - **Abandoned Factory – Hidden Armory:** gudang senjata tersembunyi di ruang mesin pabrik. Jalurnya vertikal dan dinaiki dengan platform bergerak, dihalangi aliran listrik dan turret, dijaga Robot. Hadiah: Thunder Launcher.
 - **Contaminated Zone – CORE Laboratory:** laboratorium bawah tanah dengan lorong gelap yang dipenuhi gas beracun, dijaga Monster. Hadiah: CORE Rifle.
 
@@ -125,7 +125,7 @@ Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titi
 ### 1. Challenge
 
 - **Musuh dan boss:** pemain menghadapi Mutant, Soldier, Robot, dan Monster dengan perilaku berbeda, serta empat boss dengan pola serangan dan fase yang berbeda, ditambah mini boss Core Sentinel di Final Area.
-- **Rintangan lingkungan:** duri, lubang, reruntuhan jatuh, listrik, gas beracun, dan turret menuntut ketepatan gerak, sedangkan puzzle menuntut pemain mencari cara membuka jalur.
+- **Rintangan lingkungan:** duri, lubang, duri jatuh, listrik, gas beracun, dan turret menuntut ketepatan gerak, sedangkan puzzle menuntut pemain mencari cara membuka jalur.
 - **Sumber daya terbatas:** amunisi dan 6 slot storage memaksa pemain memilih senjata dan item yang dibawa serta kapan memakai melee untuk menghemat amunisi.
 - **Secret Mission:** pemain ditantang menemukan Secret Mission yang bersifat opsional lewat petunjuk lingkungan.
 - **Dilema:** pemain harus memilih antara menjelajah untuk mendapat Unique Weapon atau mengejar Time Record tercepat. Mengambil risiko menjelajah dapat membantu saat melawan boss, tetapi menambah waktu.
@@ -203,7 +203,7 @@ Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titi
 Kesulitan dikembangkan bertahap dari Level 1 sampai Final Area:
 
 - Level 1 (Ruined City): pengenalan movement, melee, shooting, musuh dasar, dan trap dasar.
-- Level 2 (Abandoned Factory): menambah puzzle, platform bergerak, Soldier yang menembak lebih cepat, dan turret.
+- Level 2 (Abandoned Factory): menambah puzzle, lebih banyak platform bergerak (sudah dikenalkan sekali di S5 Ruined City, **usulan**), Soldier yang menembak lebih cepat, dan turret.
 - Level 3 (Contaminated Zone): menambah area beracun, musuh mutasi, dan bahaya lingkungan.
 - Final Area (The CORE Facility): menggabungkan semua mekanik sebelumnya, ditambah mini boss Core Sentinel dan pertarungan melawan The Commander.
 
@@ -592,7 +592,7 @@ Sebagian rintangan aktif terus, dan sebagian aktif berselang dengan tanda pering
 | --- | --- | --- | --- |
 | Duri | Aktif terus | Mengurangi HP dan mendorong pemain | Tidak |
 | Lubang | Aktif terus | Pemain kehilangan 1 nyawa. Musuh yang jatuh langsung kalah | Tidak |
-| Reruntuhan jatuh | Dipicu saat pemain melewati titik di bawahnya. Debu dan kerikil berjatuhan sebagai tanda sebelum jatuh. Jatuh sekali, lalu hancur | Mengurangi HP | Tidak |
+| Duri jatuh | Lempeng duri tergantung di bagian gedung yang runtuh dengan ujung menghadap ke bawah **(usulan)**. Dipicu saat pemain melewati titik di bawahnya. Debu dan kerikil berjatuhan sebagai tanda sebelum jatuh. Jatuh sekali, lalu hancur | Mengurangi HP | Tidak |
 | Aliran listrik | Ada yang aktif terus (kabel putus, genangan air) dan ada yang berselang. Yang berselang memercik sebagai tanda sebelum aktif. Sebagian bisa dimatikan lewat puzzle | Mengurangi HP dan mendorong pemain | Tidak |
 | Gas beracun | Ada kabut yang diam (aktif terus) dan semburan pipa yang berselang. Semburan didahului desis | Mengurangi HP terus-menerus selama pemain berada di dalam gas, tanpa dorongan dan tanpa kebal 1 detik | Tidak |
 | Turret | Aktif saat pemain berada di jangkauannya dan terlihat. Menembak beruntun, lalu jeda. Lampu merah menyala sebagai tanda | Setiap peluru mengurangi HP | Ya, selama aktif, dengan tembakan, melee, atau granat. Thunder Launcher mematikannya sesaat (4.1). Turret yang mati (dimatikan lewat puzzle atau hanya hiasan) tidak menyerang dan tidak bisa dihancurkan |
@@ -766,7 +766,7 @@ Kode warna final ditentukan saat membuat tileset Ruined City **(keputusan terbuk
 - Hentakan dan debu saat Wasteland Shotgun mendorong musuh **(usulan)**.
 - Tanda kemampuan tersembunyi musuh (5.1), ancang-ancang serangan boss, dan efek perpindahan fase.
 - Benturan saat boss menabrak penghalang setelah Charge.
-- Tanda rintangan (5.3): debu sebelum reruntuhan jatuh, percikan sebelum listrik aktif, desis dan kabut sebelum gas menyembur, dan lampu merah sebelum turret menembak.
+- Tanda rintangan (5.3): debu sebelum duri jatuh, percikan sebelum listrik aktif, desis dan kabut sebelum gas menyembur, dan lampu merah sebelum turret menembak.
 - Darah atau cairan mutasi sederhana yang tidak berlebihan **(usulan)**.
 - Checkpoint berupa tiang atau suar yang menyala saat dilewati **(usulan)**, dan cahaya singkat saat peti dibuka.
 - Retakan dan runtuhan arena saat Core Overload.
@@ -811,7 +811,7 @@ Daftar animasi, ukuran frame, pengaturan impor di Unity, daftar aset, dan status
 | Item | Membuka peti, mengambil item, mengambil senjata, membuang item, memakai medkit (proses), medkit selesai, medkit batal |
 | Musuh | Suara khas Mutant, Soldier, Robot, dan Monster; serangan, terkena, dan mati; Mutant mengamuk; Soldier memanggil bantuan lewat radio; shield Robot aktif, menahan tembakan, dan pecah karena melee; ancang-ancang serangan khusus Monster |
 | Boss | Ancang-ancang serangan, setiap jenis serangan, tabrakan Charge ke penghalang, perpindahan fase, kalah, dan retakan arena saat Core Overload |
-| Rintangan dan puzzle | Retakan sebelum reruntuhan jatuh, reruntuhan jatuh, percikan dan aliran listrik, desis dan semburan gas, turret menembak dan hancur, pintu terbuka, tuas, panel puzzle aktif, checkpoint aktif, masuk dan keluar pintu Secret Mission |
+| Rintangan dan puzzle | Retakan sebelum duri jatuh, duri jatuh, percikan dan aliran listrik, desis dan semburan gas, turret menembak dan hancur, pintu terbuka, tuas, panel puzzle aktif, checkpoint aktif, masuk dan keluar pintu Secret Mission |
 | UI | Hover dan klik tombol, buka dan tutup inventory, pause, notifikasi "storage penuh", "\[nama item\] penuh", dan "slot senjata penuh", mengetik username |
 
 Format file, penamaan, dan status aset audio ada di Art & Audio Guide.
@@ -848,7 +848,7 @@ Jumlah musuh mengikuti C.4 dan hanya menghitung musuh di jalur utama, tanpa musu
 
 | Area | Musuh jalur utama | Rintangan dan puzzle | Peti biasa | Peti lain | Secret Mission (hadiah) | Boss |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ruined City | 9: Mutant dan Soldier | Duri, lubang, reruntuhan jatuh. Tanpa puzzle | 4 | Peti senjata awal (pistol), peti senjata tetap (rifle), peti Secret Mission, peti persediaan | Shelter B-12 (Wasteland Shotgun) | The Mutated Brute |
+| Ruined City | 9: Mutant dan Soldier | Duri, lubang, duri jatuh, platform bergerak **(usulan, hanya di S5)**. Tanpa puzzle | 4 | Peti senjata awal (pistol), peti senjata tetap (rifle), peti Secret Mission, peti persediaan | Shelter B-12 (Wasteland Shotgun) | The Mutated Brute |
 | Abandoned Factory | 12: Soldier, Robot, dan Mutant | Platform bergerak, listrik, turret, dan puzzle panel listrik | 5 | Peti senjata tetap (shotgun), peti Secret Mission, peti persediaan | Hidden Armory (Thunder Launcher) | Iron Beast |
 | Contaminated Zone | 15: Monster, Mutant, dan Soldier | Gas beracun dan bahaya lingkungan, ditambah rintangan sebelumnya | 5 | Peti Secret Mission, peti persediaan | CORE Laboratory (CORE Rifle) | The Mutant Guardian |
 | The CORE Facility | 18: semua jenis musuh | Semua rintangan dan puzzle | 5 | Peti persediaan setelah Core Sentinel | Tidak ada | Core Sentinel (mini boss), lalu The Commander |

@@ -91,7 +91,7 @@ public static class TestM6
             var chest = Object.FindAnyObjectByType<WeaponChest>();
             if (weapons.GetRanged(0) == null) chest.Interact(move.gameObject);
             weapons.Select(WeaponSlot.Ranged1);
-            move.Teleport(new Vector2(81f, 1.02f)); await Wait(0.05f);
+            move.Teleport(new Vector2(86f, 2.02f)); await Wait(0.05f); // di ujung trotoar runtuh, menembak melewati puing x 89
             Cursor(new Vector2(m2.transform.position.x, 1.5f)); await Wait(0.1f);
             int m2a = m2.HP;
             InputSystem.QueueStateEvent(mouse, new MouseState { position = mouse.position.ReadValue() }.WithButton(MouseButton.Left, true));

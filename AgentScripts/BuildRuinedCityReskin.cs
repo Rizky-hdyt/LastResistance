@@ -3,6 +3,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using LastResistance.Core;
+using LastResistance.Level;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -92,8 +93,10 @@ public static class BuildRuinedCityReskin
     static int Hash(int x, int y) { unchecked { int h = x * 73856093 ^ y * 19349663; return h & 0x7fffffff; } }
 
     // Tata letak tanah (BuildM3 + BuildLevelExtension).
-    const int LevelMinX = -1, LevelMaxX = 236, FloorBottomY = -6, WallTopY = 12;
-    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 158, 159, 165, 166, 167 };
+    // Sama dengan BuildRuinedCityLayout (LDD 1.2a).
+    const int LevelMinX = -1, LevelMaxX = 275, FloorBottomY = -6, WallTopY = 12;
+    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 74, 75, 168, 169, 175, 176, 177, 192, 193, 194, 195, 196, 197, 198, 199 };
+    static bool Raised(int x) => x >= 80 && x <= 86; // trotoar runtuh S2, permukaan di y = 1
     static Color RowTint(int y) => y >= -1 ? Color.white : y == -2 ? new Color(0.55f, 0.52f, 0.55f) : y == -3 ? new Color(0.3f, 0.28f, 0.32f) : new Color(0.16f, 0.15f, 0.18f);
 
     static int CountTiles(Tilemap t) { int n = 0; foreach (var p in t.cellBounds.allPositionsWithin) if (t.HasTile(p)) n++; return n; }
@@ -118,6 +121,84 @@ public static class BuildRuinedCityReskin
                 decor.SetColor(p, new Color(shade * rowDark, shade * 0.95f * rowDark, shade * 1.05f * rowDark));
             }
         }
+    }
+
+    const string BuildP = Root + "/Art/Environment/RuinedCity/Pixel/Building/";
+
+    static Tile MakeTileFromSprite(string name, string spritePath)
+    {
+        string path = Out + "TileAssets/" + name + ".asset";
+        var t = AssetDatabase.LoadAssetAtPath<Tile>(path);
+        if (t == null) { t = ScriptableObject.CreateInstance<Tile>(); AssetDatabase.CreateAsset(t, path); }
+        t.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(spritePath);
+        t.colliderType = Tile.ColliderType.None;
+        t.flags = TileFlags.None;
+        EditorUtility.SetDirty(t);
+        return t;
+    }
+
+    static SpriteRenderer Deco(Transform parent, string name, string sprite, Vector3 pos, int order, Color color)
+    {
+        var go = new GameObject(name); go.transform.SetParent(parent, false); go.transform.position = pos;
+        var sr = go.AddComponent<SpriteRenderer>();
+        sr.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(BuildP + sprite + ".png"); sr.sortingOrder = order; sr.color = color;
+        return sr;
+    }
+
+    static void Flicker(GameObject go, LightFlicker.Mode mode, SpriteRenderer[] lights, SpriteRenderer[] offs)
+    {
+        var f = go.AddComponent<LightFlicker>();
+        var so = new SerializedObject(f);
+        so.FindProperty("mode").enumValueIndex = (int)mode;
+        var l = so.FindProperty("lights"); l.arraySize = lights.Length; for (int i = 0; i < lights.Length; i++) l.GetArrayElementAtIndex(i).objectReferenceValue = lights[i];
+        var o = so.FindProperty("offSprites"); o.arraySize = offs.Length; for (int i = 0; i < offs.Length; i++) o.GetArrayElementAtIndex(i).objectReferenceValue = offs[i];
+        so.ApplyModifiedPropertiesWithoutUndo();
+    }
+
+    // Gedung rusak (dekorasi tanpa collider) dari x0 sampai x1 (eksklusif). Atap runtuh bergerigi, jendela di baris
+    // 1 / 4 / 7 / 10 setiap 3 kolom, pintu 2 × 3 tile (lebih tinggi dari Rex) di kolom doors. Kembalikan jumlah jendela menyala.
+    static int Building(Tilemap decor, (Tile wall, Tile wallD, Tile win, Tile winBroken, Transform parent) p, int x0, int x1, int minH, int maxH, int[] doors, int[] lampDoors)
+    {
+        int lit = 0;
+        bool NearDoor(int x) { foreach (var d in doors) if (x >= d - 1 && x <= d + 2) return true; return false; }
+        for (int x = x0; x < x1; x++)
+        {
+            int hash = Hash(x, 7);
+            int h = minH + hash % (maxH - minH + 1);
+            if (x == x0 || x == x1 - 1) h = Mathf.Max(3, h - 3);               // tepi gedung lebih runtuh
+            float shade = 0.42f + 0.06f * ((hash >> 3) % 3) / 2f;
+            for (int y = 0; y < h; y++)
+            {
+                var cell = new Vector3Int(x, y, 0);
+                bool windowSpot = (x - x0) % 3 == 1 && (y == 1 || y == 4 || y == 7 || y == 10) && y < h - 1 && !NearDoor(x) && x > x0 && x < x1 - 1;
+                int roll = Hash(x, y * 31 + 5) % 100;
+                Tile t = windowSpot ? (roll < 20 ? p.winBroken : p.win) : (Hash(x, y) % 11 == 0 ? p.wallD : p.wall);
+                decor.SetTile(cell, t);
+                decor.SetTileFlags(cell, TileFlags.None);
+                bool flip = !windowSpot && ((x * 31 + y * 17) & 1) == 1;
+                decor.SetTransformMatrix(cell, Matrix4x4.Scale(new Vector3(flip ? -1f : 1f, 1f, 1f)));
+                float rowDark = y == h - 1 ? 0.8f : 1f;
+                decor.SetColor(cell, new Color(shade * rowDark, shade * 0.95f * rowDark, shade * 1.08f * rowDark));
+                if (windowSpot && roll >= 55)                                     // ±45% jendela menyala
+                {
+                    var l = Deco(p.parent, $"Jendela_{x}_{y}", "Window_Lit", new Vector3(x + 0.5f, y + 0.5f, 0f), -1, new Color(1f, 1f, 1f, 0.92f));
+                    var mode = roll >= 85 ? LightFlicker.Mode.Flicker : roll >= 75 ? LightFlicker.Mode.Dying : LightFlicker.Mode.Steady;
+                    Flicker(l.gameObject, mode, new[] { l }, new SpriteRenderer[0]);
+                    lit++;
+                }
+            }
+        }
+        foreach (var d in doors)
+        {
+            var door = Deco(p.parent, $"Pintu_{d}", "Door_Ruined", new Vector3(d, 0f, 0f), -1, new Color(0.9f, 0.88f, 0.92f));
+            if (System.Array.IndexOf(lampDoors, d) < 0) continue;
+            var pos = new Vector3(d + 1f, 3.35f, 0f);
+            var off = Deco(p.parent, $"LampuDinding_{d}_Mati", "WallLamp_Off", pos, 0, Color.white);
+            var on = Deco(off.transform, "Nyala", "WallLamp_On", pos, 1, Color.white);
+            var glow = Deco(off.transform, "Pendar", "Lamp_Glow", pos + new Vector3(0f, -0.1f, 0f), 0, Color.white);
+            Flicker(off.gameObject, d % 2 == 0 ? LightFlicker.Mode.Flicker : LightFlicker.Mode.Dying, new[] { on, glow }, new SpriteRenderer[0]);
+        }
+        return lit;
     }
 
     public static string Run()
@@ -155,7 +236,7 @@ public static class BuildRuinedCityReskin
             if (x < LevelMinX || x > LevelMaxX || y < FloorBottomY) return false;
             if (x == LevelMinX || x == LevelMaxX) return y <= WallTopY;      // tembok batas kiri dan kanan
             if (Holes.Contains(x)) return false;
-            return y <= -1;
+            return y <= (Raised(x) ? 0 : -1);
         }
         int counted = 0, walls = 0, edges = 0;
         for (int x = LevelMinX; x <= LevelMaxX; x++)
@@ -189,9 +270,18 @@ public static class BuildRuinedCityReskin
         // ---- Fasad gedung (dekorasi tanpa collider), sama dengan BuildLevelExtension.Facade ----
         var decor = level.Find("Decor").GetComponent<Tilemap>();
         decor.ClearAllTiles();
-        Facade(decor, decoWall, decoWallD, 95, 114, 6, 8);
-        Facade(decor, decoWall, decoWallD, 176, 190, 6, 7);
-        log.AppendLine($"Fasad: {CountTiles(decor)} sel tile tembok baru");
+        // Gedung rusak sungguhan: jendela gelap/pecah/menyala (sebagian berkedip), pintu 2 × 3 tile, lampu dinding.
+        var winDark = MakeTileFromSprite("RC_DecorWindowDark", BuildP + "Wall_Window_Dark.png");
+        var winBroken = MakeTileFromSprite("RC_DecorWindowBroken", BuildP + "Wall_Window_Broken.png");
+        var bangunanOld = level.Find("Bangunan"); if (bangunanOld != null) Object.DestroyImmediate(bangunanOld.gameObject);
+        var bangunan = new GameObject("Bangunan").transform; bangunan.SetParent(level, false);
+        var parts = (decoWall, decoWallD, winDark, winBroken, bangunan);
+        int lit = 0;
+        lit += Building(decor, parts, 105, 131, 9, 11, new[] { 105, 128 }, new[] { 105 });   // S3: masuk di kiri, keluar di kanan
+        lit += Building(decor, parts, 184, 191, 7, 8, new[] { 185 }, new int[0]);           // S5: gedung kecil (duri jatuh x 187)
+        lit += Building(decor, parts, 202, 217, 7, 9, new[] { 208 }, new[] { 208 });        // S5: deretan duri jatuh
+        lit += Building(decor, parts, 226, 232, 7, 8, new[] { 228 }, new[] { 228 });        // S5: pintu masuk Soldier bantuan (LDD)
+        log.AppendLine($"Gedung: {CountTiles(decor)} sel tembok/jendela, {lit} jendela menyala, pintu dan lampu dinding di {bangunan.childCount} objek");
 
         // ---- Platform satu arah (girder S3 dan balok reruntuhan jatuh) ----
         var oldL = AssetDatabase.LoadAssetAtPath<Sprite>(OldP32 + "Girder_L.png");

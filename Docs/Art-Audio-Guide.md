@@ -97,7 +97,7 @@ Teks di kartu konsep sebaiknya disamakan dengan GDD:
 Suasana dan objek khas tiap area ada di GDD 7.3. Latar parallax memakai 3 lapisan dengan faktor gerak horizontal 0,9 (paling jauh), 0,7, dan 0,5 (paling dekat), disetujui tim 26 November 2026. Selain tileset dan latar parallax per area, dibutuhkan:
 
 * **Objek umum:** peti biasa, peti senjata (untuk peti senjata awal dan peti senjata tetap), peti persediaan, peti Secret Mission, checkpoint, pintu tersembunyi Secret Mission, pintu arena boss, tuas, panel puzzle, generator, keycard, dan fuse.
-* **Rintangan** sebagai sprite terpisah, lengkap dengan keadaan tanda dan aktif (GDD 5.3): duri, lubang, reruntuhan jatuh (retak, jatuh, hancur), aliran listrik (padam, memercik, aktif), gas beracun (kabut dan semburan), turret (diam, lampu merah, menembak, hancur, mati), dan platform bergerak.
+* **Rintangan** sebagai sprite terpisah, lengkap dengan keadaan tanda dan aktif (GDD 5.3): duri, lubang, duri jatuh (retak, jatuh, hancur), aliran listrik (padam, memercik, aktif), gas beracun (kabut dan semburan), turret (diam, lampu merah, menembak, hancur, mati), dan platform bergerak.
 * **Penghalang arena boss:** mobil terbalik di Ruined City, mesin di Abandoned Factory, dan pilar di area lain.
 * **Arena Core Sentinel:** panel lantai listrik (padam, memercik, aktif) dan dudukan turret di dinding.
 * **Pembeda peti:** peti biasa memakai kotak amunisi militer hijau dari sheet Ruined City, peti persediaan memakai *Armored Crate* dari sheet The CORE Facility, peti Secret Mission berwarna khusus dan bercahaya, dan peti senjata memakai satu desain yang sama.
@@ -142,7 +142,7 @@ MVP mengikuti GDD Design Guidelines: satu level, satu boss, satu Secret Mission,
 3. Mutant dan Dominion Soldier, termasuk animasi mengamuk dan memegang radio.
 4. The Mutated Brute.
 5. Tileset Secret Mission Ruined City dan Wasteland Shotgun.
-6. Peti, checkpoint, duri, lubang, reruntuhan jatuh, dan mobil penghalang di arena boss.
+6. Peti, checkpoint, duri, lubang, duri jatuh, dan mobil penghalang di arena boss.
 7. HUD, Inventory, Pause, Game Over, Area Result, dan penanda [E].
 8. 3 BGM (Main Menu, Ruined City, Boss Battle) dan SFX dasar. Sebagian sudah ada (tembak, melee, terkena, mati, UI). Yang masih perlu dibuat: lompat, reload, peti, checkpoint, radio Soldier, dan reruntuhan.
 

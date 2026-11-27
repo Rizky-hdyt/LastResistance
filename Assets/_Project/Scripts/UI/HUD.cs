@@ -23,6 +23,9 @@ namespace LastResistance.UI
         [SerializeField] Image hpFill;
         [SerializeField] Text hpText;
         [SerializeField] Image[] lifeIcons;
+        [Tooltip("Ikon nyawa penuh dan kosong. Jika kosong tidak diisi, ikon nyawa yang hilang disembunyikan")]
+        [SerializeField] Sprite lifeFull;
+        [SerializeField] Sprite lifeEmpty;
         [Tooltip("Bar HP berubah merah saat HP di bawah bagian ini (GDD 7.5 'menipis'). USULAN: 30%")]
         [Range(0f, 1f)] [SerializeField] float lowHpFraction = 0.3f;
         [SerializeField] Color hpColor = new Color(0.36f, 0.72f, 0.24f);
@@ -31,6 +34,8 @@ namespace LastResistance.UI
         [Header("Senjata")]
         [SerializeField] Image weaponIcon;
         [SerializeField] Text ammoText;
+        [Tooltip("Ikon peluru di samping amunisi; disembunyikan saat memegang senjata melee")]
+        [SerializeField] Image ammoIcon;
 
         [Header("Timer")]
         [SerializeField] Text timerText;
@@ -44,7 +49,11 @@ namespace LastResistance.UI
             hpText.text = health.CurrentHP.ToString();
 
             // Nyawa: ikon berkurang saat nyawa hilang (GDD 4.2)
-            for (int i = 0; i < lifeIcons.Length; i++) lifeIcons[i].enabled = i < lives.Lives;
+            for (int i = 0; i < lifeIcons.Length; i++)
+            {
+                if (lifeEmpty != null) lifeIcons[i].sprite = i < lives.Lives ? lifeFull : lifeEmpty; // nyawa hilang = hati kosong
+                else lifeIcons[i].enabled = i < lives.Lives;
+            }
 
             // Senjata aktif dan amunisi
             var r = weapons.ActiveRanged;
@@ -52,11 +61,13 @@ namespace LastResistance.UI
             {
                 weaponIcon.sprite = weapons.Melee.icon;
                 ammoText.text = "";
+                if (ammoIcon != null) ammoIcon.enabled = false;
             }
             else
             {
                 weaponIcon.sprite = r.data.icon;
                 ammoText.text = $"{r.ammoInMagazine} / {weapons.GetReserve(r.data.ammoType)}";
+                if (ammoIcon != null) ammoIcon.enabled = true;
             }
 
             // Timer area

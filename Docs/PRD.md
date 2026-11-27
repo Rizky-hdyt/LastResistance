@@ -42,7 +42,7 @@ Aturan setiap fitur ditulis di GDD. Tabel ini hanya menunjukkan letak aturannya 
 | Nyawa, checkpoint, respawn, dan Game Over | Ya | A.8, 2, 9.2, 6.10 | — |
 | Musuh dan kemampuan tersembunyi | Mutant dan Soldier | 5.1 | Tabel Data 6 |
 | Boss | The Mutated Brute | Game Elements, 5.2, 9.5 | Level Design Document 1.4, Tabel Data 7 |
-| Rintangan dan puzzle | Duri, lubang, reruntuhan jatuh | 5.3 | Tabel Data 8, Level Design Document |
+| Rintangan dan puzzle | Duri, lubang, duri jatuh | 5.3 | Tabel Data 8, Level Design Document |
 | Secret Mission dan Unique Weapon | Gorong-gorong Bawah Kota dan Wasteland Shotgun | A.7, 4.1, 9.4 | Level Design Document 1.3 |
 | Level | Ruined City | Game Levels, C.4, 9 | Level Design Document |
 | Kontrol | Ya | 6.1 | — |
@@ -88,7 +88,7 @@ Versi pertama yang harus bisa dimainkan:
 5. Basic enemy: Mutant dan Dominion Soldier, termasuk kemampuan tersembunyinya
 6. HP, damage, dan kebal setelah terkena serangan
 7. Item storage 6 slot, peti senjata awal, peti senjata tetap (rifle), dan peti biasa
-8. Basic trap: duri, lubang, reruntuhan jatuh
+8. Basic trap: duri, lubang, duri jatuh
 9. Nyawa, checkpoint, respawn, dan Game Over
 10. Satu level: Ruined City
 11. Satu boss: The Mutated Brute
@@ -192,7 +192,7 @@ Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup meru
 | Time Record | Berhenti saat final boss kalah | Split time per area dan total, Ranking lokal Top 10 (GDD A.8) |
 | Pause | Ada Restart | Lanjutkan, Settings, Main Menu tanpa Restart (GDD 6.7) |
 | Main Menu | Ada Character Select | Start Game → Username → Pilih Karakter (GDD 3.1) |
-| Trap | Termasuk mine dan ledakan kendaraan | Duri, lubang, reruntuhan jatuh, listrik, gas beracun, turret (GDD 5.3) |
+| Trap | Termasuk mine dan ledakan kendaraan | Duri, lubang, duri jatuh, listrik, gas beracun, turret (GDD 5.3) |
 | Cerita | Tiga orang dipilih | Pemain memilih satu karakter, dan cerita sama untuk ketiganya (GDD B.5) |
 | Ukuran dan metrik | Tidak dijelaskan | Resolusi, ukuran sprite, dan metrik lompat (GDD Technical Specs, 7.2, 9.1) |
 

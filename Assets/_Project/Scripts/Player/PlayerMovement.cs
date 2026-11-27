@@ -87,6 +87,14 @@ namespace LastResistance.Player
             float move = movementLocked || knockedBack ? 0f : moveAction.ReadValue<float>();
             v.x = knockedBack ? knockbackVelocityX : move * (SlowedByMedkit ? data.medkitMoveSpeed : data.moveSpeed);
 
+            // Berdiri di platform bergerak: ikut terbawa (GDD 5.3).
+            var platform = GroundPlatform();
+            if (platform != null && !isJumping)
+            {
+                v.x += platform.Velocity.x;
+                if (platform.Velocity.y < 0f && v.y <= 0f) v.y = platform.Velocity.y;
+            }
+
             bool buffered = now - lastJumpPressedTime <= data.jumpBufferTime;
             bool canJump = now - lastGroundedTime <= data.coyoteTime && !isJumping;
             if (buffered && canJump)
@@ -125,6 +133,21 @@ namespace LastResistance.Player
             knockbackUntil = float.NegativeInfinity;
             lastJumpPressedTime = float.NegativeInfinity;
             lastGroundedTime = float.NegativeInfinity;
+        }
+
+        readonly ContactPoint2D[] contacts = new ContactPoint2D[8];
+
+        // Platform bergerak yang sedang dipijak (kontak dengan normal ke atas), atau null.
+        LastResistance.Level.MovingPlatform GroundPlatform()
+        {
+            if (!IsGrounded) return null;
+            int n = bodyCollider.GetContacts(groundFilter, contacts);
+            for (int i = 0; i < n; i++)
+            {
+                var mp = contacts[i].collider.GetComponentInParent<LastResistance.Level.MovingPlatform>();
+                if (mp != null) return mp;
+            }
+            return null;
         }
 
         /// <summary>Menghentikan input gerak (dipakai sistem lain, misalnya saat mati atau respawn).</summary>
