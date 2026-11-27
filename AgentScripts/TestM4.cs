@@ -82,12 +82,12 @@ public static class TestM4
             Place(60f); await Wait(0.2f);
             int l1 = lives.Lives;
             hp.TakeDamage(10000, new Vector2(61f, 1f));
-            await Wait(0.3f);
+            await Wait(2.2f); // animasi mati + bangun
             sb.AppendLine($"HP habis: nyawa {l1} → {lives.Lives}, respawn di ({body.position.x:0.0}, {body.position.y:0.0}) (harap CP1 48,0 1,0), HP {hp.CurrentHP}/{hp.MaxHP}");
 
             // 7. Nyawa terakhir → Game Over.
             hp.TakeDamage(10000, new Vector2(49f, 1f));
-            await Wait(0.3f);
+            await Wait(1.6f); // animasi mati, lalu Game Over
             var panel = GameObject.Find("UI/GameOver/Panel");
             sb.AppendLine($"Nyawa habis: GameOver={lives.IsGameOver}, panel tampil={(panel != null && panel.activeInHierarchy)}, timeScale={Time.timeScale}");
             ScreenshotHook.Pending = true;

@@ -1,0 +1,1900 @@
+fileFormatVersion: 2
+guid: 5867e689d4726454b9c401c32f481bec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6896629088882433803
+    second: LR_Pixel_0
+  - first:
+      213: 2916553108596061593
+    second: LR_Pixel_1
+  - first:
+      213: -7912198864128497311
+    second: LR_Pixel_2
+  - first:
+      213: 3690015461714381571
+    second: LR_Pixel_3
+  - first:
+      213: -31645700847291566
+    second: LR_Pixel_4
+  - first:
+      213: 1415914706869389784
+    second: LR_Pixel_5
+  - first:
+      213: 1558011709787321204
+    second: LR_Pixel_6
+  - first:
+      213: 4796451392090616524
+    second: LR_Pixel_7
+  - first:
+      213: 8501161639005586739
+    second: LR_Pixel_8
+  - first:
+      213: 7380513994536827980
+    second: LR_Pixel_9
+  - first:
+      213: -1173570412875339813
+    second: LR_Pixel_10
+  - first:
+      213: 548921611630625937
+    second: LR_Pixel_11
+  - first:
+      213: 2920308158494944569
+    second: LR_Pixel_12
+  - first:
+      213: -7580153377527868161
+    second: LR_Pixel_13
+  - first:
+      213: -6860722344411789405
+    second: LR_Pixel_14
+  - first:
+      213: -4357949687657929257
+    second: LR_Pixel_15
+  - first:
+      213: -2255472598539642978
+    second: LR_Pixel_16
+  - first:
+      213: 720677032868731184
+    second: LR_Pixel_17
+  - first:
+      213: 6053584682464069581
+    second: LR_Pixel_18
+  - first:
+      213: -5974834226448227711
+    second: LR_Pixel_19
+  - first:
+      213: -3860710557361086051
+    second: LR_Pixel_20
+  - first:
+      213: -5640271064448939489
+    second: LR_Pixel_21
+  - first:
+      213: 5104406542870256057
+    second: LR_Pixel_22
+  - first:
+      213: 2319473399709124550
+    second: LR_Pixel_23
+  - first:
+      213: 3884367548224857548
+    second: LR_Pixel_24
+  - first:
+      213: 5299195141184023942
+    second: LR_Pixel_25
+  - first:
+      213: -5190828029335981912
+    second: LR_Pixel_26
+  - first:
+      213: -7653971721518567064
+    second: LR_Pixel_27
+  - first:
+      213: -5052720877316519919
+    second: LR_Pixel_28
+  - first:
+      213: -3089817912637598036
+    second: LR_Pixel_29
+  - first:
+      213: -3684915782702651824
+    second: LR_Pixel_30
+  - first:
+      213: 1706208588651377112
+    second: LR_Pixel_31
+  - first:
+      213: 6989443306996157605
+    second: LR_Pixel_32
+  - first:
+      213: -4505005642931481873
+    second: LR_Pixel_33
+  - first:
+      213: -7824988568765083447
+    second: LR_Pixel_34
+  - first:
+      213: -8631285110348003065
+    second: LR_Pixel_35
+  - first:
+      213: 697040678507215972
+    second: LR_Pixel_36
+  - first:
+      213: 1369710514739720026
+    second: LR_Pixel_37
+  - first:
+      213: 2374610189726215071
+    second: LR_Pixel_38
+  - first:
+      213: 5932835641303481436
+    second: LR_Pixel_39
+  - first:
+      213: 1621366598737347667
+    second: LR_Pixel_40
+  - first:
+      213: -3569715068877001960
+    second: LR_Pixel_41
+  - first:
+      213: -704794190843943925
+    second: LR_Pixel_42
+  - first:
+      213: 8832250529167260008
+    second: LR_Pixel_43
+  - first:
+      213: 6929114649637945664
+    second: LR_Pixel_44
+  - first:
+      213: 8016337118097272575
+    second: LR_Pixel_45
+  - first:
+      213: -6626862464525387101
+    second: LR_Pixel_46
+  - first:
+      213: 5177834376478545762
+    second: LR_Pixel_47
+  - first:
+      213: -7257773777190000386
+    second: LR_Pixel_48
+  - first:
+      213: 2174034394400202851
+    second: LR_Pixel_49
+  - first:
+      213: -2407455902280460933
+    second: LR_Pixel_50
+  - first:
+      213: 284110997034436396
+    second: LR_Pixel_51
+  - first:
+      213: 2268526803388938209
+    second: LR_Pixel_52
+  - first:
+      213: 6435693159914344984
+    second: LR_Pixel_53
+  - first:
+      213: 3368360382651400715
+    second: LR_Pixel_54
+  - first:
+      213: -4488169189318860655
+    second: LR_Pixel_55
+  - first:
+      213: 660783530403854866
+    second: LR_Pixel_56
+  - first:
+      213: -5220736326176017620
+    second: LR_Pixel_57
+  - first:
+      213: -2720334102763345645
+    second: LR_Pixel_58
+  - first:
+      213: 4182437772276644747
+    second: LR_Pixel_59
+  - first:
+      213: -5118729843576493797
+    second: LR_Pixel_60
+  - first:
+      213: -5361000449321984797
+    second: LR_Pixel_61
+  - first:
+      213: -7049587619933538013
+    second: LR_Pixel_62
+  - first:
+      213: 5586859842935906128
+    second: LR_Pixel_63
+  - first:
+      213: -5986899678892262072
+    second: LR_Pixel_64
+  - first:
+      213: -1219579957507500432
+    second: LR_Pixel_65
+  - first:
+      213: 6259443672306898363
+    second: LR_Pixel_66
+  - first:
+      213: 4386008938536132902
+    second: LR_Pixel_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LR_Pixel_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 107
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0698132604a40a0800000000000000
+      internalID: -6896629088882433803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 119
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995fd66899da97820800000000000000
+      internalID: 2916553108596061593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1692f5fbd09323290800000000000000
+      internalID: -7912198864128497311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 119
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b4f2b0381953330800000000000000
+      internalID: 3690015461714381571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 107
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253345a17629f8ff0800000000000000
+      internalID: -31645700847291566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 107
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9833f8ce656a310800000000000000
+      internalID: 1415914706869389784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473b5c5356b2f9510800000000000000
+      internalID: 1558011709787321204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc23dffd02b609240800000000000000
+      internalID: 4796451392090616524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_8
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 106
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3350b1738713af570800000000000000
+      internalID: 8501161639005586739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cba28df5adc6660800000000000000
+      internalID: 7380513994536827980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_10
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd728a56de3a6bfe0800000000000000
+      internalID: -1173570412875339813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19447c62c492e9700800000000000000
+      internalID: 548921611630625937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d24c53cc4078820800000000000000
+      internalID: 2920308158494944569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4597d1aa2edc690800000000000000
+      internalID: -7580153377527868161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_14
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a700ce9061d9c0a0800000000000000
+      internalID: -6860722344411789405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_15
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5ef1639d37583c0800000000000000
+      internalID: -4357949687657929257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_16
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 107
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97da632f93f2b0e0800000000000000
+      internalID: -2255472598539642978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_17
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0395ced61fb500a00800000000000000
+      internalID: 720677032868731184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_18
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 107
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc744080237a20450800000000000000
+      internalID: 6053584682464069581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18225b45def151da0800000000000000
+      internalID: -5974834226448227711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9164e7f3300c6ac0800000000000000
+      internalID: -3860710557361086051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_21
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a4b9ea95bb9b1b0800000000000000
+      internalID: -5640271064448939489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_22
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b916f8d4be76d640800000000000000
+      internalID: 5104406542870256057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c741a794cc603020800000000000000
+      internalID: 2319473399709124550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_24
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc56ff074bb08e530800000000000000
+      internalID: 3884367548224857548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68defb197e58a8940800000000000000
+      internalID: 5299195141184023942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_26
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 95
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0b945d86976f7b0800000000000000
+      internalID: -5190828029335981912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_27
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86130029541a7c590800000000000000
+      internalID: -7653971721518567064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118495ee12121e9b0800000000000000
+      internalID: -5052720877316519919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_29
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6d890aaf2ce15d0800000000000000
+      internalID: -3089817912637598036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05627c08e9c8cdcc0800000000000000
+      internalID: -3684915782702651824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_31
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d13947ebabada710800000000000000
+      internalID: 1706208588651377112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_32
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5accc33f7ad7ff060800000000000000
+      internalID: 6989443306996157605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_33
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe250fd7c310b71c0800000000000000
+      internalID: -4505005642931481873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0d343fa5e086390800000000000000
+      internalID: -7824988568765083447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_35
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709c6923ce3873880800000000000000
+      internalID: -8631285110348003065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_36
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c7b64ddc26ca900800000000000000
+      internalID: 697040678507215972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_37
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fad24c470320310800000000000000
+      internalID: 1369710514739720026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b67a6e26f44f020800000000000000
+      internalID: 2374610189726215071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_39
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cbbae059aa55250800000000000000
+      internalID: 5932835641303481436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_40
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3544c68c450408610800000000000000
+      internalID: 1621366598737347667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_41
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b2a3ade03d57ec0800000000000000
+      internalID: -3569715068877001960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_42
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04ecf6ea611836f0800000000000000
+      internalID: -704794190843943925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_43
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 83
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869354e9f05729a70800000000000000
+      internalID: 8832250529167260008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_44
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 83
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04100a3df09292060800000000000000
+      internalID: 6929114649637945664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_45
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 82
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe67f3f220cf3f60800000000000000
+      internalID: 8016337118097272575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa389af2b7a804a0800000000000000
+      internalID: -6626862464525387101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2675fcb9eec5bd740800000000000000
+      internalID: 5177834376478545762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8e176f335374b90800000000000000
+      internalID: -7257773777190000386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_49
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360a4bf53c8bb2e10800000000000000
+      internalID: 2174034394400202851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_50
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 71
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75d724bc9ff69ed0800000000000000
+      internalID: -2407455902280460933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_51
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27050f427d51f300800000000000000
+      internalID: 284110997034436396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_52
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 71
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e73377cb1d6b7f10800000000000000
+      internalID: 2268526803388938209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_53
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 69
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8121b18c4dc205950800000000000000
+      internalID: 6435693159914344984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_54
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b028f63fbe1debe20800000000000000
+      internalID: 3368360382651400715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_55
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190ebc2d6e1d6b1c0800000000000000
+      internalID: -4488169189318860655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_56
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a7623be139b2900800000000000000
+      internalID: 660783530403854866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_57
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23fc44d8f73c87b0800000000000000
+      internalID: -5220736326176017620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_58
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319e866eb8e6f3ad0800000000000000
+      internalID: -2720334102763345645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_59
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bb9bf8ef00b0a30800000000000000
+      internalID: 4182437772276644747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19ae64d35e96f8b0800000000000000
+      internalID: -5118729843576493797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_61
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 59
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec1471ce76e995b0800000000000000
+      internalID: -5361000449321984797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_62
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329bed4f865da2e90800000000000000
+      internalID: -7049587619933538013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_63
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fd61c3d63888d40800000000000000
+      internalID: 5586859842935906128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_64
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84df9b546724aeca0800000000000000
+      internalID: -5986899678892262072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_65
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07654918d7e231fe0800000000000000
+      internalID: -1219579957507500432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_66
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 57
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb55b632bd20ed650800000000000000
+      internalID: 6259443672306898363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Pixel_67
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 58
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621622b34eb3edc30800000000000000
+      internalID: 4386008938536132902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LR_Pixel_0: -6896629088882433803
+      LR_Pixel_1: 2916553108596061593
+      LR_Pixel_10: -1173570412875339813
+      LR_Pixel_11: 548921611630625937
+      LR_Pixel_12: 2920308158494944569
+      LR_Pixel_13: -7580153377527868161
+      LR_Pixel_14: -6860722344411789405
+      LR_Pixel_15: -4357949687657929257
+      LR_Pixel_16: -2255472598539642978
+      LR_Pixel_17: 720677032868731184
+      LR_Pixel_18: 6053584682464069581
+      LR_Pixel_19: -5974834226448227711
+      LR_Pixel_2: -7912198864128497311
+      LR_Pixel_20: -3860710557361086051
+      LR_Pixel_21: -5640271064448939489
+      LR_Pixel_22: 5104406542870256057
+      LR_Pixel_23: 2319473399709124550
+      LR_Pixel_24: 3884367548224857548
+      LR_Pixel_25: 5299195141184023942
+      LR_Pixel_26: -5190828029335981912
+      LR_Pixel_27: -7653971721518567064
+      LR_Pixel_28: -5052720877316519919
+      LR_Pixel_29: -3089817912637598036
+      LR_Pixel_3: 3690015461714381571
+      LR_Pixel_30: -3684915782702651824
+      LR_Pixel_31: 1706208588651377112
+      LR_Pixel_32: 6989443306996157605
+      LR_Pixel_33: -4505005642931481873
+      LR_Pixel_34: -7824988568765083447
+      LR_Pixel_35: -8631285110348003065
+      LR_Pixel_36: 697040678507215972
+      LR_Pixel_37: 1369710514739720026
+      LR_Pixel_38: 2374610189726215071
+      LR_Pixel_39: 5932835641303481436
+      LR_Pixel_4: -31645700847291566
+      LR_Pixel_40: 1621366598737347667
+      LR_Pixel_41: -3569715068877001960
+      LR_Pixel_42: -704794190843943925
+      LR_Pixel_43: 8832250529167260008
+      LR_Pixel_44: 6929114649637945664
+      LR_Pixel_45: 8016337118097272575
+      LR_Pixel_46: -6626862464525387101
+      LR_Pixel_47: 5177834376478545762
+      LR_Pixel_48: -7257773777190000386
+      LR_Pixel_49: 2174034394400202851
+      LR_Pixel_5: 1415914706869389784
+      LR_Pixel_50: -2407455902280460933
+      LR_Pixel_51: 284110997034436396
+      LR_Pixel_52: 2268526803388938209
+      LR_Pixel_53: 6435693159914344984
+      LR_Pixel_54: 3368360382651400715
+      LR_Pixel_55: -4488169189318860655
+      LR_Pixel_56: 660783530403854866
+      LR_Pixel_57: -5220736326176017620
+      LR_Pixel_58: -2720334102763345645
+      LR_Pixel_59: 4182437772276644747
+      LR_Pixel_6: 1558011709787321204
+      LR_Pixel_60: -5118729843576493797
+      LR_Pixel_61: -5361000449321984797
+      LR_Pixel_62: -7049587619933538013
+      LR_Pixel_63: 5586859842935906128
+      LR_Pixel_64: -5986899678892262072
+      LR_Pixel_65: -1219579957507500432
+      LR_Pixel_66: 6259443672306898363
+      LR_Pixel_67: 4386008938536132902
+      LR_Pixel_7: 4796451392090616524
+      LR_Pixel_8: 8501161639005586739
+      LR_Pixel_9: 7380513994536827980
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

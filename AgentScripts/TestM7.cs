@@ -55,7 +55,7 @@ public static class TestM7
         float tBefore = timer.Elapsed;
         await W(1.05f);
         hp.TakeDamage(1000, Vector2.zero); // mati → respawn
-        await W(0.2f);
+        await W(2.2f); // animasi mati + bangun
         sb.AppendLine($"Mati dan respawn (timer {AreaTimer.Format(tBefore)} → tidak di-reset): " + Hud());
 
         // Ambil pistol, tembak, reload
@@ -92,7 +92,7 @@ public static class TestM7
         }
 
         // Game Over: timer berhenti
-        while (lives.Lives > 0 && !lives.IsGameOver) { hp.RestoreFull(); hp.TakeDamage(1000, Vector2.zero); await W(0.1f); }
+        while (lives.Lives > 0 && !lives.IsGameOver) { hp.RestoreFull(); hp.TakeDamage(1000, Vector2.zero); await W(2.2f); }
         float g0 = timer.Elapsed;
         await W(1.0f);
         sb.AppendLine($"Game Over: timer {AreaTimer.Format(g0)} → {AreaTimer.Format(timer.Elapsed)} setelah 1 s (harap sama), " + Hud());

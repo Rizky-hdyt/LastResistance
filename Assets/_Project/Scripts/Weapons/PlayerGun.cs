@@ -77,15 +77,13 @@ namespace LastResistance.Weapons
             Vector2 toCursor = facing.CursorWorldPosition - (Vector2)aimPivot.position;
             AimDirection = keyboardFire || toCursor.sqrMagnitude < 0.01f ? new Vector2(facing.Direction, 0f) : toCursor.normalized;
 
-            bool meleePlaying = playerAnimator != null && playerAnimator.IsMeleePlaying;
-            gunSprite.enabled = slot != null && !meleePlaying;
-            if (slot != null)
-            {
-                float angle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
-                aimPivot.rotation = Quaternion.Euler(0f, 0f, angle);
-                aimPivot.localScale = new Vector3(1f, AimDirection.x < 0f ? -1f : 1f, 1f); // senjata tidak terbalik saat membidik ke kiri
-            }
+            if (playerAnimator != null) playerAnimator.SetArmed(slot != null);
+            // Lengan bidik tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.).
+            gunSprite.enabled = slot != null && (playerAnimator == null || playerAnimator.ShowsGunArm);
+            if (slot != null) UpdateArmPose();
             muzzleFlash.enabled = Time.time < flashUntil && gunSprite.enabled;
+
+            if (playerAnimator != null && playerAnimator.BlocksActions) { facing.SetForceCursor(false); return; } // mati/bangun
 
             if (slot == null)
             {
@@ -113,12 +111,30 @@ namespace LastResistance.Weapons
             }
         }
 
+        // Lengan berputar di bahu ke arah bidik. Jika kursor di belakang badan (berlari menjauhi kursor tanpa menembak),
+        // lengan tetap mengarah ke depan: lengan depan tidak bisa menekuk ke belakang bahu. Saat menembak, badan
+        // berbalik ke kursor (GDD A.4), jadi tembakan tetap ke arah kursor.
+        LastResistance.Player.ShoulderAnchor anchor;
+
+        void UpdateArmPose()
+        {
+            Vector2 dir = AimDirection;
+            if (dir.x * facing.Direction < 0f) dir = new Vector2(facing.Direction, 0f);
+            float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+            aimPivot.rotation = Quaternion.Euler(0f, 0f, angle);
+            aimPivot.localScale = new Vector3(1f, dir.x < 0f ? -1f : 1f, 1f); // senjata tidak terbalik saat membidik ke kiri
+            // Bahu ikut sisi hadap pada frame yang sama (ShoulderAnchor memperbarui lagi di LateUpdate).
+            if (anchor == null) anchor = GetComponent<LastResistance.Player.ShoulderAnchor>();
+            if (anchor != null) anchor.Apply();
+        }
+
         void Shoot(RangedWeaponSlot slot, bool keyboardFire)
         {
             var d = slot.data;
             slot.ammoInMagazine--;
             nextFireTime = Time.time + d.fireInterval;
             if (!keyboardFire) facing.FaceCursorFor(d.fireInterval);
+            UpdateArmPose(); // badan bisa baru berbalik ke kursor: putar lengan dulu agar peluru keluar dari laras yang benar
 
             int damage = GameRound.ToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
             float range = d.range * character.rangedRangeMultiplier;

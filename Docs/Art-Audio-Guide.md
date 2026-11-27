@@ -42,7 +42,7 @@ Ketiga karakter memakai set animasi yang sama. Perbedaannya ada pada siluet, war
 | Bidik dan tembak | Bidik mengikuti kursor ke segala arah (GDD A.4). Badan atas, lengan, dan senjata dibuat terpisah dari kaki, lalu diputar mengikuti kursor **(usulan)**. Alternatifnya, 8 arah bidik dengan sprite masing-masing. Pilih salah satu saat prototipe | 2 untuk lengan yang diputar, atau 2 per arah |
 | Reload | Bisa dibatalkan di tengah | 6 |
 | Lempar granat | — | 4 |
-| Pakai medkit | Diulang selama 3 detik, bisa sambil berjalan pelan | 4 |
+| Pakai medkit | Jongkok membuka dan memakai medkit sekali, lalu kembali ke pose biasa dengan bar progres di atas karakter (GDD A.4) | 6 |
 | Terkena serangan | Disertai kedip selama 1 detik kebal | 2 |
 | Mati | — | 6 |
 | Respawn di checkpoint | Muncul dengan efek cahaya singkat **(usulan)** | 4 |
@@ -50,6 +50,8 @@ Ketiga karakter memakai set animasi yang sama. Perbedaannya ada pada siluet, war
 Total animasi untuk 3 karakter cukup besar, jadi untuk MVP **satu karakter dulu** dibuat lengkap. Dua karakter lain menyusul **(usulan)**.
 
 Kecepatan animasi prototipe (disetujui tim 26 November 2026): idle 6, lari 12, lompat 10, jatuh 8 frame per detik. Melee memakai 4 frame dalam jeda melee 0,4 detik (10 frame per detik).
+
+Rex memakai sheet pixel art di `Assets/rex baru` (27 November 2026). Saat memegang senjata tembak, badan atas diambil dari pose bidik tanpa lengan depan, kaki dari sheet idle/lari/lompat, dan lengan + senjata digambar terpisah lalu diputar di bahu (opsi lengan terpisah di tabel di atas). Kecepatan animasi tambahan **(usulan)**: terkena serangan 2 frame × 0,1 detik, mati 7 frame × 0,2 detik, bangun 3 frame × 0,2 detik, medkit jongkok 6 frame × 0,1 detik (sekali). Saat menembak ke belakang sambil bergerak, animasi lari diputar mundur, lempar granat 7 frame × 0,1 detik.
 
 ## 3. Musuh
 

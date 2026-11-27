@@ -59,7 +59,7 @@ Pemain memilih salah satu karakter: Rex, Nova, atau Kai. Pemain berperan sebagai
 - Jatuh ke lubang langsung menghilangkan 1 nyawa. Rintangan lain (duri, reruntuhan jatuh, listrik, gas beracun, turret) hanya mengurangi HP. Cara kerja setiap rintangan ada di Design Document bagian 5.3.
 - Serangan melee tidak memakai amunisi dan memiliki jeda 0,4 detik antar serangan (nilai awal).
 - Setelah terkena serangan, pemain kebal 1 detik dan terdorong sedikit ke belakang.
-- Medkit memulihkan 50 HP dan butuh sekitar 3 detik untuk dipakai. Pemain tetap bisa bergerak saat memakai medkit, tetapi lebih lambat, dan tetap bisa terkena serangan. Jika pemain terkena serangan atau mati sebelum proses selesai, pemulihan dibatalkan dan medkit tidak dikonsumsi.
+- Medkit memulihkan 50 HP dan butuh sekitar 3 detik untuk dipakai. Saat C ditekan, pemain berjongkok sebentar untuk membuka dan memakai medkit dan tidak bisa bergerak, lalu berdiri dan proses berlanjut dengan bar progres di atas karakter. Selama sisa proses itu pemain bisa bergerak, tetapi lebih lambat, dan tetap bisa terkena serangan. Jika pemain terkena serangan atau mati sebelum proses selesai, pemulihan dibatalkan dan medkit tidak dikonsumsi.
 - Secret Mission bersifat opsional dan memberi Unique Weapon yang menempati salah satu slot ranged weapon. Unique Weapon di setiap area: **Wasteland Shotgun** (Ruined City), **Thunder Launcher** (Abandoned Factory), dan **CORE Rifle** (Contaminated Zone).
 
 ### 5. Resources
@@ -310,7 +310,7 @@ Keempat boss memakai struktur tiga fase, sedangkan mini boss memakai dua fase. S
 - Pemain hanya bisa membawa **2 senjata tembak** sekaligus, misalnya shotgun untuk musuh yang mengerubungi dan rifle untuk musuh jauh. Jika slot penuh, muncul notifikasi dan pemain membuka inventory untuk memilih senjata yang dibuang, lalu menekan E untuk mengambil senjata baru. Senjata yang dibuang jatuh sebagai pickup lengkap dengan sisa amunisinya.
 - Setiap senjata tembak memakai amunisinya sendiri, dan setiap Unique Weapon memakai amunisi khusus yang hanya didapat dari peti Secret Mission (3 magazine). Reload dilakukan dengan tombol R atau otomatis saat magazine habis (2–4 detik tergantung senjata), dan batal jika pemain mengganti senjata atau terkena serangan. Senjata tembak memiliki rarity Common, Uncommon, Rare, dan Unique. Ketiga Unique Weapon punya peran berbeda: Wasteland Shotgun untuk jarak dekat, Thunder Launcher untuk area, dan CORE Rifle untuk jarak jauh.
 - **Storage 6 slot** menyimpan amunisi (maks. 60 per jenis), medkit (maks. 3), dan granat (maks. 5). Item penting seperti keycard dan fuse disimpan terpisah dan tidak memakai slot. Item dapat dibuang dengan tombol G atau di-drag keluar dari inventory dengan mouse, lalu jatuh sebagai pickup.
-- **Medkit** memulihkan 50 HP, tetapi butuh sekitar 3 detik untuk dipakai. Selama itu pemain bisa bergerak pelan, dan pemakaian batal jika pemain terkena serangan.
+- **Medkit** memulihkan 50 HP, tetapi butuh sekitar 3 detik untuk dipakai. Pemain berjongkok sebentar lebih dulu (tidak bisa bergerak), lalu berdiri dan bisa bergerak pelan sampai bar progres penuh. Pemakaian batal jika pemain terkena serangan.
 
 #### Game Levels
 
@@ -478,7 +478,7 @@ Pemain mengendalikan satu penyintas, yaitu Rex, Nova, atau Kai. Ketiganya memaka
 | Reload | Manual dengan R atau otomatis saat magazine habis, 2–4 detik. Batal jika ganti senjata atau terkena serangan |
 | Ganti senjata | 1 melee, 2 ranged slot 1, 3 ranged slot 2 |
 | Lempar granat | Ke arah kursor, lintasan melengkung, damage area |
-| Pakai medkit | +50 HP, 3 detik. Pemain bisa bergerak, tetapi lebih lambat, dan tidak bisa menyerang **(usulan)**. Batal jika terkena serangan dan medkit tidak terpakai |
+| Pakai medkit | +50 HP, 3 detik. Diawali jongkok sebentar tanpa bisa bergerak (lama di Tabel Data 1), lalu pemain bisa bergerak, tetapi lebih lambat, dan tidak bisa menyerang **(usulan)**. Batal jika terkena serangan dan medkit tidak terpakai |
 | Interaksi | Membuka peti, mengambil item dan senjata, menarik tuas, panel puzzle, pintu Secret Mission |
 | Buang item | G atau drag keluar inventory. Item jatuh sebagai pickup |
 

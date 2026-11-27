@@ -33,6 +33,8 @@ namespace LastResistance.Player
 
         public PlayerData Data => data;
         public bool IsGrounded { get; private set; }
+        /// <summary>Sedang memakai medkit: kecepatan gerak memakai PlayerData.medkitMoveSpeed (Tabel Data 1).</summary>
+        public bool SlowedByMedkit { get; set; }
         public Vector2 Velocity => body.linearVelocity;
 
         void Awake()
@@ -83,7 +85,7 @@ namespace LastResistance.Player
 
             bool knockedBack = now < knockbackUntil;
             float move = movementLocked || knockedBack ? 0f : moveAction.ReadValue<float>();
-            v.x = knockedBack ? knockbackVelocityX : move * data.moveSpeed;
+            v.x = knockedBack ? knockbackVelocityX : move * (SlowedByMedkit ? data.medkitMoveSpeed : data.moveSpeed);
 
             bool buffered = now - lastJumpPressedTime <= data.jumpBufferTime;
             bool canJump = now - lastGroundedTime <= data.coyoteTime && !isJumping;

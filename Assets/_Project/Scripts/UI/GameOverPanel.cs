@@ -1,28 +1,39 @@
+using LastResistance.Core;
 using LastResistance.Level;
 using LastResistance.Lives;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace LastResistance.UI
 {
     /// <summary>
-    /// Layar Game Over sederhana (GDD 6.10): teks "GAME OVER", nama area, dan tombol Ulangi Area.
-    /// Tombol Main Menu ditambahkan setelah scene MainMenu ada.
+    /// Layar Game Over (GDD 6.10): teks "GAME OVER", nama area, tombol Ulangi Area dan Main Menu.
     /// </summary>
     public class GameOverPanel : MonoBehaviour
     {
         [SerializeField] GameObject panel;
         [SerializeField] Text areaNameText;
         [SerializeField] Button retryButton;
+        [SerializeField] Button mainMenuButton;
+        [SerializeField] string mainMenuScene = "MainMenu";
 
         void Awake()
         {
             panel.SetActive(false);
             retryButton.onClick.AddListener(() =>
             {
-                LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.UiClick);
+                GameAudio.Play(SfxId.UiClick);
                 LivesManager.Instance.RestartArea();
             });
+            if (mainMenuButton != null)
+                mainMenuButton.onClick.AddListener(() =>
+                {
+                    GameAudio.Play(SfxId.UiClick);
+                    Time.timeScale = 1f;
+                    GameplayInput.SetEnabled(true);
+                    SceneManager.LoadScene(mainMenuScene);
+                });
         }
 
         void OnEnable()

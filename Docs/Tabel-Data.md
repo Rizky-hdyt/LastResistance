@@ -21,6 +21,9 @@
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |
 | Lama dorongan saat terkena serangan | 0,15 detik | Disetujui tim 26 November 2026. Selama itu input gerak dikunci; jarak dorongan tetap 1 tile |
 | Interval kedip selama kebal | 0,1 detik | Disetujui tim 26 November 2026 |
+| Lama animasi mati sebelum respawn atau Game Over | 1,4 detik **(usulan)** | 7 frame × 0,2 detik. Timer area tetap berjalan (GDD A.8). Jatuh ke lubang tetap langsung kehilangan nyawa |
+| Lama animasi bangun saat respawn | 0,6 detik **(usulan)** | Gerak, serangan, dan tembakan dikunci selama animasi |
+| Lama jongkok saat mulai memakai medkit | 0,6 detik **(usulan)** | Termasuk dalam 3 detik pemakaian medkit (GDD A.4). Gerak dikunci, lalu berdiri dan berjalan dengan kecepatan medkit sampai selesai |
 | Tinggi lompat minimum (Spasi ditekan sebentar) | 1 tile | Disetujui tim 26 November 2026. Tinggi maksimal 3 tile ada di GDD 9.1 |
 | Gravitasi dan kecepatan awal lompat | Dihitung, bukan angka baru | Dari GDD 9.1 (tinggi 3 tile, celah 4 tile) dan kecepatan gerak 5,5 tile/detik, dengan lengkung lompat simetris: waktu ke puncak = 4 ÷ (2 × 5,5) ≈ 0,364 detik, gravitasi = 2 × 3 ÷ 0,364² ≈ 45,4 tile/detik², kecepatan awal ≈ 16,5 tile/detik (di Unity sedikit dikoreksi untuk langkah fisika 0,02 detik). Jika tinggi lompat, celah, atau kecepatan gerak diubah, angka ini ikut berubah |
 

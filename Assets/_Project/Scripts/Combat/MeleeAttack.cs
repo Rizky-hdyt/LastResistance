@@ -44,6 +44,7 @@ namespace LastResistance.Combat
         public int TryAttack()
         {
             if (!IsReady) return -1;
+            if (playerAnimator != null && playerAnimator.BlocksActions) return -1; // sedang mati atau bangun
             nextAttackTime = Time.time + melee.cooldown;
             facing.FaceCursorFor(melee.cooldown);
             if (playerAnimator != null) playerAnimator.PlayMelee(melee.cooldown);

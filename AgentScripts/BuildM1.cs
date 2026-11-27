@@ -77,6 +77,11 @@ public static class BuildM1
         map.AddAction("Interact", InputActionType.Button).AddBinding("<Keyboard>/e", groups: KbM);
         map.AddAction("SelectMelee", InputActionType.Button).AddBinding("<Keyboard>/1", groups: KbM);
         map.AddAction("SelectRanged1", InputActionType.Button).AddBinding("<Keyboard>/2", groups: KbM);
+        map.AddAction("UseMedkit", InputActionType.Button).AddBinding("<Keyboard>/c", groups: KbM);
+
+        // Peta terpisah agar Esc tetap aktif saat input gameplay dimatikan (pause, settings, Game Over).
+        var system = asset.AddActionMap("System");
+        system.AddAction("Pause", InputActionType.Button).AddBinding("<Keyboard>/escape", groups: KbM);
 
         File.WriteAllText(InputPath, asset.ToJson());
         Object.DestroyImmediate(asset);

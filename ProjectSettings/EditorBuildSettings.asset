@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: 8051256d9f373124084d26225964cac8
+  - enabled: 1
     path: Assets/_Project/Scenes/Level1_RuinedCity.unity
     guid: 610881fb2eff72845a770dfd7f4a6210
   - enabled: 0

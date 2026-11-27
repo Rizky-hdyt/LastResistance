@@ -127,7 +127,7 @@ public static class TestM5
 
             // Respawn sebelum CP1 → senjata hilang, peti tertutup lagi
             var lives = LivesManager.Instance;
-            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await Wait(0.3f);
+            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await Wait(2.2f);
             sb.AppendLine($"Mati sebelum CP1: {Ammo()} (harap Melee, tanpa pistol), peti terbuka={chest.IsOpened} (harap False), nyawa {lives.Lives}");
 
             // Ambil lagi, lewati CP1, tembak 3, mati → kembali ke kondisi saat CP1
@@ -140,7 +140,7 @@ public static class TestM5
             Cursor(new Vector2(60f, 1.45f)); await Wait(0.1f);
             for (int i = 0; i < 3; i++) { await Click(); await Wait(0.3f); }
             string afterShots = Ammo();
-            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await Wait(0.3f);
+            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await Wait(2.2f);
             sb.AppendLine($"Di CP1: {atCp}; tembak 3: {afterShots}; mati → {Ammo()} (harap sama dengan di CP1), peti terbuka={chest.IsOpened}");
         }
         catch (System.Exception e) { sb.AppendLine("ERROR: " + e); }

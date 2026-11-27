@@ -17,6 +17,7 @@ namespace LastResistance.Health
         public int MaxHP => character.maxHP;
         public int CurrentHP { get; private set; }
         public bool IsInvulnerable => Time.time < invulnerableUntil;
+        public bool IsDead => dead;
         public float InvulnerableRemaining => Mathf.Max(0f, invulnerableUntil - Time.time);
 
         /// <summary>(hp sekarang, hp maksimal)</summary>
@@ -60,6 +61,14 @@ namespace LastResistance.Health
             }
             else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.PlayerHit);
             return true;
+        }
+
+        /// <summary>Pulihkan HP (medkit), paling banyak sampai HP maksimal.</summary>
+        public void Heal(int amount)
+        {
+            if (dead || amount <= 0) return;
+            CurrentHP = Mathf.Min(MaxHP, CurrentHP + amount);
+            HealthChanged?.Invoke(CurrentHP, MaxHP);
         }
 
         /// <summary>HP penuh dan status kebal dihapus (respawn, masuk area baru).</summary>

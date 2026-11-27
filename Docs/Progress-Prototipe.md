@@ -21,6 +21,10 @@ Kontrol: A/D gerak · Spasi lompat · mouse bidik · klik kiri tembak (cadangan 
 | M5 – Senjata | Machete (16 damage), peti senjata awal dengan penanda [E], pistol ke arah kursor, reload R/otomatis yang batal saat ganti senjata atau terkena serangan, ganti senjata 1/2. Senjata, amunisi, dan peti dipulihkan saat respawn | `c805415` |
 | M6 – Musuh | 3 Mutant di S2 (satu sendirian, lalu dua bersamaan): kejar, tanda, terjang, cakar, jeda, mengamuk di HP ≤ 20%, jatuh ke lubang langsung kalah, muncul lagi saat respawn, memanjat puing rendah | `882125d` |
 | M7 – HUD | Bar HP + angka, 3 ikon nyawa, ikon senjata + amunisi "isi / cadangan", timer area, bar reload di atas kepala. HUD selalu di dalam area game | `6f063dc` |
+| Revisi 6 | **Latar disejajarkan:** dasar jalan di gambar latar tepat di permukaan tanah. **Lengan saat lari menjauhi kursor:** lengan tetap ke depan; saat menembak ke belakang, badan berbalik ke kursor dan kaki melangkah mundur. **Medkit (C):** jongkok 0,6 detik tanpa bergerak, lalu berdiri dan berjalan 2,75 tile/detik dengan bar progres sampai 3 detik, +50 HP, batal jika terkena serangan (GDD A.4 diubah lebih dulu). Medkit belum bisa didapat dalam game sampai storage dibuat. **Main Menu** memakai latar baru. **Skin UI baru:** pelat logam berbaut, sorotan oranye dengan ujung hazard, panel berpita hazard, slider dan kotak centang baru, digambar 1:1 piksel | lihat `git log` |
+| Revisi 5 | **Lengan presisi:** saat memegang senjata tembak, badan atas diambil dari pose bidik tanpa lengan depan (tidak ada lengan dobel); bahu lengan bidik mengikuti naik-turun badan per frame (komponen `ShoulderAnchor`). **5 animasi baru:** terkena serangan, mati (1,4 detik sebelum respawn), bangun saat respawn (0,6 detik, gerak dikunci), medkit dan lempar granat (siap dipanggil saat sistemnya dibuat). **Lingkungan baru** dari `Assets/bg_ruined_city` dan `Assets/env_ruined_city`: latar 4 lapis (langit, kota jauh, tengah, dekat), tile tanah dengan tepi lubang, tembok batas dan fasad, platform satu arah bergaris. Mobil, tiang checkpoint, dan lampu jalan tetap memakai sprite lama | lihat `git log` |
+| Revisi 4 | **Rex pixel art baru** (10 GIF di `Assets/rex baru` dipecah ke `Art/Characters/Rex/Pixel/`): idle 9 frame, lari 8, lompat 2 + jatuh 2 (dari GIF lompat di tempat, disejajarkan per frame agar tidak melayang), melee 4 frame. **Lengan pistol**: dipotong dari frame bidik (badan, kepala, kaki dibuang), berputar di bahu mengikuti kursor, peluru keluar dari ujung laras | lihat `git log` |
+| Revisi 3 | **Main Menu** (scene pertama di build): latar reruntuhan bergeser pelan dengan kabut, logo, Start Game (sementara langsung ke Ruined City), Ranking (nonaktif, belum tersedia), Settings, Exit, BGM Main Menu. **Settings** (dari Main Menu dan Pause): volume musik dan efek suara, layar penuh/windowed, ubah 11 tombol (klik lalu tekan tombol baru, Esc batal), Default, Kembali. **Pause** (Esc): layar redup, timer berhenti, Lanjutkan / Settings / Main Menu dengan konfirmasi; tidak bisa dibuka saat Game Over. **Game Over** mendapat tombol Main Menu (GDD 6.10). **Font pixel** `LR_Pixel` dipakai di HUD dan semua menu. Panel dan tombol dari sheet UI yang ada | lihat `git log` |
 | Revisi 2 | **Map diperpanjang** sampai x 236: S3 gedung bertingkat (3 platform girder satu arah di ketinggian 2/4/6 tile, fasad gedung runtuh), CP2, S4 (lampu petunjuk + Mutant), CP3, S5 ujian gabungan (lubang 2 dan 3 tile, mobil pijakan, 2 duri, **2 reruntuhan jatuh**), CP4, S6 arena boss 40 tile dengan 2 mobil penghalang (boss belum). Tepi bawah layar **3 tile** di bawah tanah (2 baris tanah bergradasi gelap) | lihat `git log` |
 | Revisi 1 | Rex memakai **desain B** untuk semua animasi. Tepi bawah layar dibatasi 1 tile di bawah tanah (kamera tidak turun saat melompat). **Audio:** BGM Ruined City dan 17 jenis efek suara (lihat `Docs/Sumber-Audio.md`; suara lompat sengaja dihapus). **Latar dirapikan:** bintik putih dibuang, resolusi ×0,5 agar piksel serasi dengan sprite, palet 20–24 warna, kabut untuk lapisan jauh, langit gradasi bertingkat | lihat `git log` |
 
@@ -45,7 +49,9 @@ Skrip uji ada di `AgentScripts/Test*.cs` dan bisa dijalankan ulang lewat Unity C
 | --- | --- |
 | ![Rex berlari dengan latar parallax](Screenshots/M4_Rex_lari_latar.png) Rex berlari, latar parallax senja | ![Penanda E di peti senjata](Screenshots/M5_peti_E.png) Penanda [E] di peti senjata awal |
 | ![Mutant ancang-ancang](Screenshots/M6_mutant_mendekat.png) Mutant memberi tanda sebelum menerjang | ![Mutant mengamuk](Screenshots/M6_mutant_mengamuk.png) Mutant mengamuk (merah menyala) |
-| ![HUD](Screenshots/M7_HUD.png) HUD lengkap saat reload | ![Game Over](Screenshots/M4_game_over.png) Layar Game Over |
+| ![HUD](Screenshots/M7_HUD.png) HUD lengkap saat reload | ![Game Over](Screenshots/Menu_GameOver.png) Layar Game Over |
+| ![Main Menu](Screenshots/Menu_MainMenu.png) Main Menu | ![Settings](Screenshots/Menu_Settings.png) Settings |
+| ![Pause](Screenshots/Menu_Pause.png) Pause | ![Konfirmasi](Screenshots/Menu_PauseConfirm.png) Konfirmasi ke Main Menu |
 
 Screenshot lain per milestone ada di folder `Docs/Screenshots/`.
 
@@ -66,14 +72,14 @@ Aset concept/sheet yang ada berukuran besar (karakter ±690 px, padahal GDD 7.2 
 
 | Kelompok | Yang kurang |
 | --- | --- |
-| Rex | Sprite pixel art asli 64 px. Lengan/badan atas untuk bidik ke segala arah (sekarang pistol "melayang" di depan bahu). Animasi reload, terkena serangan, mati, respawn. Semua animasi sudah memakai **desain B**, tetapi desain B **tidak punya sheet lompat**: lompat dan jatuh memakai masing-masing 1 frame dari sheet Fall desain B |
+| Rex | Sudah memakai **pixel art asli** dari `Assets/rex baru` (tinggi badan ±62 px). Lengan + pistol diputar di bahu, badan bersenjata tanpa lengan depan. Yang kurang: animasi reload; lengan untuk rifle dan shotgun. Medkit sudah memakai alur jongkok lalu berjalan pelan (GDD A.4 diperbarui) |
 | Mutant | Sprite pixel art asli 72 px dan cakaran khusus. Animasi "berubah mengamuk" sudah ada tetapi belum dipakai (sekarang memakai warna merah dan getar) |
 | Musuh lain (untuk segmen berikutnya) | Dominion Soldier (S3), termasuk animasi memegang radio |
-| Lingkungan | Tileset 32 px asli: sambungan antar-tile masih terlihat. Latar parallax sudah dirapikan secara otomatis, tetapi tetap hasil olahan gambar generate; latar final sebaiknya digambar ulang dengan palet area (GDD 7.3). Tileset Secret Mission |
+| Lingkungan | Ruined City dan Main Menu sudah memakai tile dan latar pixel art baru (`Art/Environment/RuinedCity/Pixel/`). Prop baru (bus, papan reklame, pagar, tumpukan puing, peti, duri, checkpoint, lampu) belum dipakai. Tileset Secret Mission |
 | Objek | Peti biasa (sheet ada, belum diproses), peti persediaan, peti Secret Mission, pintu Secret Mission. Sprite penanda [E] (sekarang teks) |
-| UI | **Font pixel**. Panel berbingkai logam berkarat (sheet ada, belum dipakai). Bar HP boss |
+| UI | Font pixel (`Art/UI/Fonts/LR_Pixel`) dan skin UI (`Art/UI/Skin/`: panel, tombol 4 keadaan, slider, kotak centang) dibuat sendiri dalam pixel art. Logo dari sheet yang ada. Jumlah medkit di HUD belum ada (GDD 6.5, usulan). Yang kurang: bar HP boss, ikon item, layar Username/Pilih Karakter/Ranking |
 | VFX | Percikan kena, tebasan, dan ledakan sudah ada sebagai sheet tetapi belum dipakai |
-| Audio | BGM Ruined City dan 17 jenis efek suara sudah dipakai (`Docs/Sumber-Audio.md`). Yang belum: langkah kaki, respawn, inventory, pause, notifikasi, suara musuh lain dan boss. Lisensi 3 sumber belum diketahui |
+| Audio | BGM Ruined City dan 17 jenis efek suara sudah dipakai (`Docs/Sumber-Audio.md`). Ditambah BGM Main Menu, suara hover, buka/tutup Pause. Yang belum: langkah kaki, respawn, inventory, notifikasi, suara musuh lain dan boss. Lisensi 3 sumber belum diketahui |
 
 ## 5. Hal yang Perlu Diputuskan Tim
 
@@ -107,4 +113,4 @@ Aset concept/sheet yang ada berukuran besar (karakter ±690 px, padahal GDD 7.2 
 3. Storage 6 slot, inventory, peti biasa, dan drop.
 4. The Mutated Brute.
 5. Secret Mission Shelter B-12 dan Wasteland Shotgun.
-6. Pause, Area Result, dan audio.
+6. Area Result. Scene Input Username, Pilih Karakter, dan Ranking (Start Game sementara langsung ke Ruined City).

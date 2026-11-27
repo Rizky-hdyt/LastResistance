@@ -44,6 +44,9 @@ namespace LastResistance.Player
         /// <summary>Paksa menghadap kursor selama <paramref name="on"/> true (misalnya tombol tembak ditahan).</summary>
         public void SetForceCursor(bool on) => forceCursor = on;
 
+        /// <summary>Arah hadap dikunci (misalnya selama animasi mati dan bangun), kursor tidak membalik badan.</summary>
+        public bool Frozen { get; set; }
+
         void Update()
         {
             if (cam == null) cam = Camera.main;
@@ -55,6 +58,8 @@ namespace LastResistance.Player
             float dx = world.x - transform.position.x;
             if (dx > 0f) CursorSide = 1;
             else if (dx < 0f) CursorSide = -1;
+
+            if (Frozen) return;
 
             float move = moveAction.ReadValue<float>();
             bool attacking = forceCursor || Time.time < faceCursorUntil;

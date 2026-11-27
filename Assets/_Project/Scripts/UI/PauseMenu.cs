@@ -1,0 +1,95 @@
+using LastResistance.Core;
+using LastResistance.Lives;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+namespace LastResistance.UI
+{
+    /// <summary>
+    /// Menu Pause (GDD 6.7): Esc membuka/menutup, layar diredupkan, timer berhenti. Tombol Lanjutkan, Settings,
+    /// Main Menu (dengan konfirmasi "Progres permainan akan hilang. Lanjut?", usulan). Tidak ada Restart.
+    /// </summary>
+    public class PauseMenu : MonoBehaviour
+    {
+        [SerializeField] GameObject panel;
+        [SerializeField] GameObject buttons;
+        [SerializeField] Button resumeButton;
+        [SerializeField] Button settingsButton;
+        [SerializeField] Button mainMenuButton;
+        [SerializeField] GameObject confirm;
+        [SerializeField] Button confirmYes;
+        [SerializeField] Button confirmNo;
+        [SerializeField] SettingsMenu settings;
+        [SerializeField] string mainMenuScene = "MainMenu";
+
+        InputAction pauseAction;
+
+        public bool IsPaused { get; private set; }
+
+        void Awake()
+        {
+            pauseAction = InputSystem.actions.FindAction("System/Pause", true);
+            resumeButton.onClick.AddListener(Resume);
+            settingsButton.onClick.AddListener(OpenSettings);
+            mainMenuButton.onClick.AddListener(() => { confirm.SetActive(true); Select(confirmNo); });
+            confirmNo.onClick.AddListener(() => { confirm.SetActive(false); Select(mainMenuButton); });
+            confirmYes.onClick.AddListener(GoToMainMenu);
+            settings.Closed += () => { if (IsPaused) { buttons.SetActive(true); Select(settingsButton); } };
+            panel.SetActive(false);
+            confirm.SetActive(false);
+        }
+
+        void Update()
+        {
+            if (!pauseAction.WasPressedThisFrame()) return;
+            if (settings.IsOpen || settings.ClosedFrame == Time.frameCount) return;           // Settings menangani Esc sendiri
+            if (RebindRow.AnyRebinding || RebindRow.EndedFrame == Time.frameCount) return;
+            if (confirm.activeSelf) { confirm.SetActive(false); Select(mainMenuButton); return; }
+            if (IsPaused) Resume();
+            else if (LivesManager.Instance == null || !LivesManager.Instance.IsGameOver) Pause();
+        }
+
+        public void Pause()
+        {
+            IsPaused = true;
+            Time.timeScale = 0f;              // gameplay dan timer area berhenti (GDD 6.7, A.8)
+            GameplayInput.SetEnabled(false);
+            panel.SetActive(true);
+            buttons.SetActive(true);
+            confirm.SetActive(false);
+            GameAudio.Play(SfxId.UiPause);
+            Select(resumeButton);
+        }
+
+        public void Resume()
+        {
+            IsPaused = false;
+            panel.SetActive(false);
+            confirm.SetActive(false);
+            Time.timeScale = 1f;
+            GameplayInput.SetEnabled(true);
+            GameAudio.Play(SfxId.UiResume);
+        }
+
+        void OpenSettings()
+        {
+            buttons.SetActive(false);
+            settings.Open();
+        }
+
+        void GoToMainMenu()
+        {
+            Time.timeScale = 1f;
+            GameplayInput.SetEnabled(true);
+            SceneManager.LoadScene(mainMenuScene); // tidak ada progres yang disimpan selain Time Record (GDD A.8)
+        }
+
+        static void Select(Button b)
+        {
+            if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(b.gameObject);
+        }
+    }
+}

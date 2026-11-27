@@ -50,6 +50,25 @@ namespace LastResistance.Player
         [Tooltip("Nyawa per area. GDD A.8: 3")]
         [Min(1)] public int livesPerArea = 3;
 
+        [Tooltip("Lama animasi mati sebelum respawn atau Game Over, detik. USULAN, belum ada di Tabel Data: 1,4 (7 frame × 0,2 detik)")]
+        [Min(0f)] public float deathDuration = 1.4f;
+
+        [Tooltip("Lama animasi bangun saat respawn, gerak dikunci, detik. USULAN, belum ada di Tabel Data: 0,6 (6 frame × 0,1 detik)")]
+        [Min(0f)] public float respawnRiseDuration = 0.6f;
+
+        [Header("Medkit (GDD A.4, 4.3, Tabel Data 1)")]
+        [Tooltip("HP yang dipulihkan satu medkit. GDD A.4: 50")]
+        [Min(0)] public int medkitHealAmount = 50;
+
+        [Tooltip("Lama total memakai medkit, detik. GDD A.4: 3")]
+        [Min(0.01f)] public float medkitUseDuration = 3f;
+
+        [Tooltip("Lama jongkok di awal pemakaian medkit (gerak dikunci), detik, termasuk dalam lama total. USULAN, Tabel Data 1: 0,6")]
+        [Min(0f)] public float medkitKneelDuration = 0.6f;
+
+        [Tooltip("Batas tumpukan medkit di storage. GDD 4.3: 3")]
+        [Min(1)] public int medkitMaxStack = 3;
+
         [Header("Interaksi (Tabel Data 1)")]
         [Tooltip("Jarak interaksi E dan munculnya penanda [E], tile. Tabel Data 1: 1")]
         [Min(0f)] public float interactRange = 1f;

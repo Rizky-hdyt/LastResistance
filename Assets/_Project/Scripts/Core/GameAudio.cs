@@ -41,11 +41,24 @@ namespace LastResistance.Core
             }
         }
 
-        void OnDestroy() { if (instance == this) instance = null; }
+        void OnDestroy()
+        {
+            if (instance == this) instance = null;
+            LastResistance.Meta.GameSettings.Changed -= ApplySettings;
+        }
 
         void Start()
         {
+            ApplySettings();
+            LastResistance.Meta.GameSettings.Changed += ApplySettings;
             if (music != null) { musicSource.clip = music; musicSource.Play(); }
+        }
+
+        // Volume dari Settings (GDD 6.8).
+        void ApplySettings()
+        {
+            MusicVolume = LastResistance.Meta.GameSettings.MusicVolume;
+            SfxVolume = LastResistance.Meta.GameSettings.SfxVolume;
         }
 
         /// <summary>Putar efek suara dari SoundLibrary.</summary>
@@ -54,7 +67,7 @@ namespace LastResistance.Core
             if (instance == null || instance.library == null) return;
             var e = instance.library.Get(id);
             if (e == null || e.clips == null || e.clips.Length == 0) return;
-            bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver;
+            bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver || id == SfxId.UiHover || id == SfxId.UiPause || id == SfxId.UiResume;
             instance.PlayInternal(e.clips[Random.Range(0, e.clips.Length)], e.volume, !ui);
         }
 

@@ -100,7 +100,7 @@ public static class TestExtension
             sb.AppendLine($"Lewat Reruntuhan_2 sambil berlari: HP {h1} → {hp.CurrentHP} (harap tidak kena), hancur={d2.IsBroken}");
 
             // Respawn: reruntuhan kembali.
-            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await W(0.3f);
+            hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero); await W(2.2f); // animasi mati 1,4 s + bangun 0,6 s
             sb.AppendLine($"Setelah respawn: Reruntuhan_1 hancur={d1.IsBroken}, Reruntuhan_2 hancur={d2.IsBroken} (harap False, kembali seperti awal)");
 
             // Batas view

@@ -128,7 +128,7 @@ public static class TestM6
         // Respawn → semua Mutant muncul lagi
         int lives = LivesManager.Instance.Lives;
         hp.RestoreFull(); hp.TakeDamage(10000, Vector2.zero);
-        await Wait(0.3f);
+        await Wait(2.2f); // animasi mati + bangun
         sb.AppendLine($"Rex mati (nyawa {lives} → {LivesManager.Instance.Lives}): " + string.Join(" | ", mutants.Select(m => $"{m.name} x={m.transform.position.x:0} HP {m.HP} {m.CurrentState} amuk={m.IsRaging}")));
         return sb.ToString();
     }

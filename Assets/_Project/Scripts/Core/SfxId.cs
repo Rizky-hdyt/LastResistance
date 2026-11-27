@@ -23,5 +23,11 @@ namespace LastResistance.Core
         UiGameOver,
         DebrisCrack,
         DebrisCrash,
+        UiHover,
+        UiPause,
+        UiResume,
+        MedkitStart,
+        MedkitDone,
+        MedkitCancel,
     }
 }

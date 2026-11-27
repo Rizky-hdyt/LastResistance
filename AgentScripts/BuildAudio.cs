@@ -23,6 +23,13 @@ public static class BuildAudio
     static readonly (string dst, string src)[] Files =
     {
         ("bgm_ruined_city_loop.ogg", Src + "BGM/Juhani Junkala - Post Apocalyptic Wastelands [Loop Ready].ogg"),
+        ("bgm_main_menu_loop.ogg", Src + "BGM/EmptyCity.ogg"),
+        ("sfx_ui_hover_01.wav", J + "General Sounds/Menu Sounds/sfx_menu_move1.wav"),
+        ("sfx_ui_pause_01.wav", J + "General Sounds/Pause Sounds/sfx_sounds_pause1_in.wav"),
+        ("sfx_ui_resume_01.wav", J + "General Sounds/Pause Sounds/sfx_sounds_pause1_out.wav"),
+        ("sfx_medkit_start_01.ogg", KRpg + "cloth1.ogg"),
+        ("sfx_medkit_done_01.wav", J + "General Sounds/Positive Sounds/sfx_sounds_powerup10.wav"),
+        ("sfx_medkit_cancel_01.wav", J + "General Sounds/Negative Sounds/sfx_sounds_error1.wav"),
         ("sfx_player_land_01.wav", J + "Movement/Jumping and Landing/sfx_movement_jump9_landing.wav"),
         ("sfx_player_hit_01.wav", J + "General Sounds/Simple Damage Sounds/sfx_damage_hit2.wav"),
         ("sfx_player_death_01.wav", J + "Death Screams/Human/sfx_deathscream_human1.wav"),
@@ -72,6 +79,12 @@ public static class BuildAudio
         (SfxId.UiGameOver, "sfx_ui_gameover", 0.9f),
         (SfxId.DebrisCrack, "sfx_debris_crack", 0.9f),
         (SfxId.DebrisCrash, "sfx_debris_crash", 0.8f),
+        (SfxId.UiHover, "sfx_ui_hover", 0.5f),
+        (SfxId.UiPause, "sfx_ui_pause", 0.8f),
+        (SfxId.UiResume, "sfx_ui_resume", 0.8f),
+        (SfxId.MedkitStart, "sfx_medkit_start", 0.9f),
+        (SfxId.MedkitDone, "sfx_medkit_done", 0.8f),
+        (SfxId.MedkitCancel, "sfx_medkit_cancel", 0.7f),
     };
 
     // Geraman Mutant aslinya 17–19 detik: potong bagian paling keras menjadi efek sekali bunyi.
