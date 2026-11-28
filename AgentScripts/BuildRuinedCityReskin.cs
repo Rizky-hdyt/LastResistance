@@ -94,8 +94,8 @@ public static class BuildRuinedCityReskin
 
     // Tata letak tanah (BuildM3 + BuildLevelExtension).
     // Sama dengan BuildRuinedCityLayout (LDD 1.2a).
-    const int LevelMinX = -1, LevelMaxX = 275, FloorBottomY = -6, WallTopY = 12;
-    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 74, 75, 168, 169, 175, 176, 177, 192, 193, 194, 195, 196, 197, 198, 199 };
+    const int LevelMinX = -1, LevelMaxX = 309, FloorBottomY = -6, WallTopY = 12;
+    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 74, 75, 168, 169, 175, 176, 177, 192, 193, 194, 195, 196, 197, 198, 199, 245, 246 };
     static bool Raised(int x) => x >= 80 && x <= 86; // trotoar runtuh S2, permukaan di y = 1
     static Color RowTint(int y) => y >= -1 ? Color.white : y == -2 ? new Color(0.55f, 0.52f, 0.55f) : y == -3 ? new Color(0.3f, 0.28f, 0.32f) : new Color(0.16f, 0.15f, 0.18f);
 
@@ -124,14 +124,15 @@ public static class BuildRuinedCityReskin
     }
 
     const string BuildP = Root + "/Art/Environment/RuinedCity/Pixel/Building/";
+    const int ExitDoorX = 270; // pintu keluar arena boss S6 (sama dengan BuildRuinedCityLayout)
 
-    static Tile MakeTileFromSprite(string name, string spritePath)
+    static Tile MakeTileFromSprite(string name, string spritePath, Tile.ColliderType collider = Tile.ColliderType.None)
     {
         string path = Out + "TileAssets/" + name + ".asset";
         var t = AssetDatabase.LoadAssetAtPath<Tile>(path);
         if (t == null) { t = ScriptableObject.CreateInstance<Tile>(); AssetDatabase.CreateAsset(t, path); }
         t.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(spritePath);
-        t.colliderType = Tile.ColliderType.None;
+        t.colliderType = collider;
         t.flags = TileFlags.None;
         EditorUtility.SetDirty(t);
         return t;
@@ -196,9 +197,54 @@ public static class BuildRuinedCityReskin
             var off = Deco(p.parent, $"LampuDinding_{d}_Mati", "WallLamp_Off", pos, 0, Color.white);
             var on = Deco(off.transform, "Nyala", "WallLamp_On", pos, 1, Color.white);
             var glow = Deco(off.transform, "Pendar", "Lamp_Glow", pos + new Vector3(0f, -0.1f, 0f), 0, Color.white);
-            Flicker(off.gameObject, d % 2 == 0 ? LightFlicker.Mode.Flicker : LightFlicker.Mode.Dying, new[] { on, glow }, new SpriteRenderer[0]);
+            var lampMode = d == ExitDoorX ? LightFlicker.Mode.Steady : d % 2 == 0 ? LightFlicker.Mode.Flicker : LightFlicker.Mode.Dying; // pintu keluar: stabil
+            Flicker(off.gameObject, lampMode, new[] { on, glow }, new SpriteRenderer[0]);
         }
         return lit;
+    }
+
+    // Pintu keluar area 1 = pintu masuk pabrik (area 2 Abandoned Factory), dilihat dari samping dengan pintu menghadap
+    // kiri. Gambar pabrik di DEPAN pemain (urutan 15 > Rex 10): saat masuk, Rex tertutup dinding dan gelapnya pintu.
+    // Tembok kanan level (x 309) tertutup gambar pabrik.
+    static void Factory(Transform parent)
+    {
+        const float X = 303f;                                                     // tepi kiri gambar; kusen pintu di x 304,5
+        Deco(parent, "Pabrik_Dalam", "Factory_Interior", new Vector3(X, 0f, 0f), -1, Color.white);   // di belakang pemain
+        Deco(parent, "Pabrik_PintuKeluar", "Factory_Side", new Vector3(X, 0f, 0f), 15, Color.white);
+        Deco(parent, "Pabrik_CahayaPintu", "Factory_LightSpill", new Vector3(X + 1.5f - 3.5f, 0f, 0f), 2, Color.white);
+        var pos = new Vector3(X + 0.9f, 3.2f, 0f);                                 // lampu di bawah kanopi, menyala stabil
+        var off = Deco(parent, "Pabrik_LampuKanopi", "WallLamp_Off", pos, 16, Color.white);
+        var on = Deco(off.transform, "Nyala", "WallLamp_On", pos, 17, Color.white);
+        var glow = Deco(off.transform, "Pendar", "Lamp_Glow", pos + new Vector3(0f, -0.1f, 0f), 16, Color.white);
+        Flicker(off.gameObject, LightFlicker.Mode.Steady, new[] { on, glow }, new SpriteRenderer[0]);
+
+        // Asap cerobong (dekorasi): partikel sprite kepulan, melayang ke kiri.
+        var smoke = new GameObject("Pabrik_AsapCerobong");
+        smoke.transform.SetParent(parent, false);
+        smoke.transform.position = new Vector3(X + 243f / 32f, 10.1f, 0f);
+        smoke.transform.rotation = Quaternion.Euler(-90f, 0f, 0f);                 // kerucut emisi mengarah ke atas
+        var ps = smoke.AddComponent<ParticleSystem>();
+        ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        var main = ps.main;
+        main.startLifetime = 5f; main.startSpeed = 0.6f; main.maxParticles = 40;
+        main.startSize = new ParticleSystem.MinMaxCurve(0.5f, 0.9f);
+        main.startColor = new Color(0.42f, 0.4f, 0.45f, 0.75f);
+        main.simulationSpace = ParticleSystemSimulationSpace.World;
+        var em = ps.emission; em.rateOverTime = 3f;
+        var sh = ps.shape; sh.shapeType = ParticleSystemShapeType.Cone; sh.angle = 8f; sh.radius = 0.15f;
+        var vel = ps.velocityOverLifetime; vel.enabled = true; vel.space = ParticleSystemSimulationSpace.World;
+        vel.x = new ParticleSystem.MinMaxCurve(-0.35f); vel.y = new ParticleSystem.MinMaxCurve(0f); vel.z = new ParticleSystem.MinMaxCurve(0f);
+        var col = ps.colorOverLifetime; col.enabled = true;
+        var grad = new Gradient();
+        grad.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) }, new[] { new GradientAlphaKey(0.8f, 0f), new GradientAlphaKey(0f, 1f) });
+        col.color = grad;
+        var size = ps.sizeOverLifetime; size.enabled = true; size.size = new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0f, 0.6f, 1f, 1.8f));
+        var tsa = ps.textureSheetAnimation; tsa.enabled = true; tsa.mode = ParticleSystemAnimationMode.Sprites;
+        tsa.SetSprite(0, AssetDatabase.LoadAssetAtPath<Sprite>(BuildP + "Smoke_Puff.png"));
+        var r = smoke.GetComponent<ParticleSystemRenderer>();
+        r.sortingOrder = 14;
+        var matGuid = AssetDatabase.FindAssets("Sprite-Unlit-Default t:Material").FirstOrDefault();
+        if (matGuid != null) r.sharedMaterial = AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(matGuid));
     }
 
     public static string Run()
@@ -225,6 +271,8 @@ public static class BuildRuinedCityReskin
         var decoWallD = MakeTile("RC_DecorWallDamaged", "tile_rc_wall_damaged", Tile.ColliderType.None);
         AssetDatabase.SaveAssets();
 
+        // Tanah berumput kamp pengungsian di S0 (gambar dari BuildNightCamp).
+        var grassTop = MakeTileFromSprite("RC_GrassTop", Root + "/Art/Environment/RuinedCity/Pixel/Camp/tile_grass_top.png", Tile.ColliderType.Grid);
         var level = GameObject.Find("Level").transform;
 
         // ---- Tanah dan tembok batas: dibangun dari tata letak (BuildM3 + BuildLevelExtension) ----
@@ -248,7 +296,7 @@ public static class BuildRuinedCityReskin
                 else
                 {
                     bool up = Solid(x, y + 1), left = Solid(x - 1, y), right = Solid(x + 1, y);
-                    if (!up) nt = !left ? topL : !right ? topR : top;
+                    if (!up) nt = !left ? topL : !right ? topR : (x >= 0 && x <= 27 && grassTop.sprite != null ? grassTop : top); // S0: rumput
                     else nt = !left ? sideL : !right ? sideR : (Hash(x, y) % 7 == 0 ? fillC : fill);
                     if (!left || !right) edges++;
                 }
@@ -281,6 +329,7 @@ public static class BuildRuinedCityReskin
         lit += Building(decor, parts, 184, 191, 7, 8, new[] { 185 }, new int[0]);           // S5: gedung kecil (duri jatuh x 187)
         lit += Building(decor, parts, 202, 217, 7, 9, new[] { 208 }, new[] { 208 });        // S5: deretan duri jatuh
         lit += Building(decor, parts, 226, 232, 7, 8, new[] { 228 }, new[] { 228 });        // S5: pintu masuk Soldier bantuan (LDD)
+        Factory(bangunan);
         log.AppendLine($"Gedung: {CountTiles(decor)} sel tembok/jendela, {lit} jendela menyala, pintu dan lampu dinding di {bangunan.childCount} objek");
 
         // ---- Platform satu arah (girder S3 dan balok reruntuhan jatuh) ----

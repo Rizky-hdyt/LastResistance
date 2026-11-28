@@ -22,7 +22,19 @@ namespace LastResistance.Core
         AudioSource[] pool;
         int next;
 
-        public float MusicVolume { get => musicVolume; set { musicVolume = Mathf.Clamp01(value); if (musicSource) musicSource.volume = musicVolume; } }
+        public float MusicVolume { get => musicVolume; set { musicVolume = Mathf.Clamp01(value); if (musicSource) musicSource.volume = musicVolume * duck; } }
+        float duck = 1f;
+
+        /// <summary>Kecilkan musik sementara (misalnya selama narasi cutscene). 1 = normal.</summary>
+        public static void DuckMusic(float factor)
+        {
+            if (instance == null) return;
+            instance.duck = Mathf.Clamp01(factor);
+            if (instance.musicSource) instance.musicSource.volume = instance.musicVolume * instance.duck;
+        }
+
+        /// <summary>Volume efek suara dari Settings (narasi memakai volume ini).</summary>
+        public static float EffectsVolume => instance != null ? instance.SfxVolume : 1f;
         public float SfxVolume { get => sfxVolume; set => sfxVolume = Mathf.Clamp01(value); }
 
         void Awake()
@@ -69,6 +81,20 @@ namespace LastResistance.Core
             if (e == null || e.clips == null || e.clips.Length == 0) return;
             bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver || id == SfxId.UiHover || id == SfxId.UiPause || id == SfxId.UiResume;
             instance.PlayInternal(e.clips[Random.Range(0, e.clips.Length)], e.volume, !ui);
+        }
+
+        /// <summary>
+        /// Klip acak dari SoundLibrary dan volumenya (sudah dikali volume efek suara), untuk diputar di AudioSource milik
+        /// objek sendiri, misalnya panggilan radio Soldier yang harus terputus saat Soldier itu kalah.
+        /// </summary>
+        public static AudioClip Pick(SfxId id, out float volume)
+        {
+            volume = 0f;
+            if (instance == null || instance.library == null) return null;
+            var e = instance.library.Get(id);
+            if (e == null || e.clips == null || e.clips.Length == 0) return null;
+            volume = e.volume * instance.sfxVolume;
+            return e.clips[Random.Range(0, e.clips.Length)];
         }
 
         /// <summary>Putar klip langsung (misalnya suara tembak dari data senjata).</summary>

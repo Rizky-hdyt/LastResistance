@@ -135,6 +135,7 @@ public static class BuildMenus
         ("Tembak", "Gameplay/Fire", 0), ("Tembak cadangan", "Gameplay/Fire", 1), ("Melee", "Gameplay/Melee", 0),
         ("Melee cadangan", "Gameplay/Melee", 1), ("Reload", "Gameplay/Reload", 0), ("Interaksi", "Gameplay/Interact", 0),
         ("Pilih melee", "Gameplay/SelectMelee", 0), ("Pilih senjata 1", "Gameplay/SelectRanged1", 0), ("Pakai medkit", "Gameplay/UseMedkit", 0),
+        ("Pilih senjata 2", "Gameplay/SelectRanged2", 0), ("Lempar granat", "Gameplay/ThrowGrenade", 0),
     };
 
     static GameObject BuildSettingsPrefab(StringBuilder log)
@@ -166,10 +167,10 @@ public static class BuildMenus
         for (int i = 0; i < Bindings.Length; i++)
         {
             var (label, action, index) = Bindings[i];
-            int col = i < 6 ? 0 : 1, row = i < 6 ? i : i - 6;
-            float x = col == 0 ? 28 : 220, y = -154 - row * 24;
+            int col = i < 7 ? 0 : 1, row = i < 7 ? i : i - 7;   // 2 kolom × 7 baris (sama dengan AddWeaponRebindRows)
+            float x = col == 0 ? 28 : 220, y = -152 - row * 21;
             T("L_" + label, panel, top, new Vector2(0, 0.5f), new Vector2(x, y), label, 1, TextAnchor.MiddleLeft, TextColor, 100);
-            var b = Btn("B_" + label, panel, top, new Vector2(x + 132, y), new Vector2(78, 22), "-");
+            var b = Btn("B_" + label, panel, top, new Vector2(x + 132, y), new Vector2(78, 20), "-");
             var rr = b.gameObject.AddComponent<RebindRow>();
             var so = new SerializedObject(rr);
             so.FindProperty("actionPath").stringValue = action;
@@ -281,8 +282,10 @@ public static class BuildMenus
         EditorSceneManager.SaveScene(scene);
 
         // Build Settings: MainMenu pertama (GDD 3.1), lalu Ruined City.
-        var list = EditorBuildSettings.scenes.Where(s => s.path != MenuScene && s.path != LevelScene).ToList();
+        const string OpeningScene = Root + "/Scenes/Cutscene_Opening.unity";
+        var list = EditorBuildSettings.scenes.Where(s => s.path != MenuScene && s.path != LevelScene && s.path != OpeningScene).ToList();
         list.Insert(0, new EditorBuildSettingsScene(LevelScene, true));
+        if (AssetDatabase.LoadAssetAtPath<SceneAsset>(OpeningScene) != null) list.Insert(0, new EditorBuildSettingsScene(OpeningScene, true)); // GDD Game Flow: opening sebelum Ruined City
         list.Insert(0, new EditorBuildSettingsScene(MenuScene, true));
         EditorBuildSettings.scenes = list.ToArray();
         log.AppendLine("Scene MainMenu: latar bergeser + kabut, logo, Start Game / Ranking (nonaktif) / Settings / Exit, BGM Main Menu. Build: " + string.Join(", ", EditorBuildSettings.scenes.Select(s => System.IO.Path.GetFileNameWithoutExtension(s.path) + (s.enabled ? "" : " (nonaktif)"))));
@@ -293,7 +296,7 @@ public static class BuildMenus
     {
         var scene = EditorSceneManager.OpenScene(LevelScene, OpenSceneMode.Single);
         var ui = scene.GetRootGameObjects().First(g => g.name == "UI").transform;
-        foreach (var n in new[] { "Pause", "SettingsPanel" }) { var o = ui.Find(n); if (o != null) Object.DestroyImmediate(o.gameObject); }
+        foreach (var n in new[] { "Pause", "SettingsPanel", "AreaResult" }) { var o = ui.Find(n); if (o != null) Object.DestroyImmediate(o.gameObject); }
 
         // Font pixel di HUD
         foreach (var t in ui.Find("HUD").GetComponentsInChildren<Text>(true))
@@ -342,6 +345,32 @@ public static class BuildMenus
         SetRefs(pm, ("panel", dim.gameObject), ("buttons", buttons.gameObject), ("resumeButton", resume), ("settingsButton", setBtn),
             ("mainMenuButton", mainBtn), ("confirm", confirm.gameObject), ("confirmYes", yes), ("confirmNo", no), ("settings", settings.GetComponent<SettingsMenu>()));
         // Urutan gambar: HUD < Game Over < Pause < Settings
+
+        // Area Result (GDD 6.9): muncul saat pemain melewati pintu keluar arena.
+        var ar = Stretch("AreaResult", ui);
+        var arGroup = ar.gameObject.AddComponent<CanvasGroup>();
+        var arContent = Stretch("Panel", ar);
+        arContent.gameObject.AddComponent<Image>().color = new Color(0.02f, 0.01f, 0.03f, 0.75f);
+        var arBox = Panel("Kotak", arContent, Vector2.zero, new Vector2(300, 196)).transform;
+        var arTop = new Vector2(0, 1);
+        var arTitle = T("Judul", arBox, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -18), "AREA 1 SELESAI", 2, TextAnchor.UpperCenter, TextColor, 280);
+        Text Row(string label, float y)
+        {
+            T("L_" + label, arBox, arTop, new Vector2(0, 0.5f), new Vector2(26, y), label, 1, TextAnchor.MiddleLeft, HeaderColor, 120);
+            return T("V_" + label, arBox, arTop, new Vector2(0, 0.5f), new Vector2(150, y), "-", 1, TextAnchor.MiddleLeft, TextColor, 130);
+        }
+        var vSplit = Row("Waktu area", -56);
+        var vTotal = Row("Total sementara", -74);
+        var vSecret = Row("Secret Mission", -92);
+        var vGo = Row("Game Over", -110);
+        var vNote = T("Catatan", arBox, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -130), "", 1, TextAnchor.UpperCenter, DisabledText, 280);
+        var arNext = Btn("Lanjut", arBox, new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(124, 24), "Lanjut");
+        var arp = ar.gameObject.AddComponent<AreaResultPanel>();
+        SetRefs(arp, ("root", arContent.gameObject), ("group", arGroup), ("areaTitle", arTitle), ("splitText", vSplit), ("totalText", vTotal),
+            ("secretText", vSecret), ("gameOverText", vGo), ("noteText", vNote), ("continueButton", arNext));
+        var exitDoor = Object.FindAnyObjectByType<LastResistance.Level.AreaExit>();
+        if (exitDoor != null) SetRefs(exitDoor, ("timer", Object.FindAnyObjectByType<LastResistance.Meta.AreaTimer>()), ("resultPanel", arp));
+        log.AppendLine("Level: Area Result (waktu area, total sementara, Secret Mission, Game Over, Lanjut)" + (exitDoor != null ? " tersambung ke pintu keluar" : " — PINTU KELUAR TIDAK DITEMUKAN"));
         pause.SetAsLastSibling(); settings.transform.SetAsLastSibling();
 
         EditorSceneManager.MarkSceneDirty(scene);

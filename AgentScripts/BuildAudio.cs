@@ -54,6 +54,20 @@ public static class BuildAudio
         ("sfx_debris_crack_01.ogg", KImpact + "impactMining_000.ogg"),
         ("sfx_debris_crack_02.ogg", KImpact + "impactMining_001.ogg"),
         ("sfx_debris_crash_01.wav", J + "Explosions/Shortest/sfx_exp_shortest_hard1.wav"),
+        // Soldier (GDD 5.1, 8.3). Panggilan radio sfx_soldier_radio_0x dibuat BuildOpeningAudio.BuildSoldierRadio (VoxCPM2).
+        ("sfx_soldier_fire_01.wav", J + "Weapons/Single Shot Sounds/sfx_weapon_singleshot7.wav"),
+        ("sfx_soldier_fire_02.wav", J + "Weapons/Single Shot Sounds/sfx_weapon_singleshot8.wav"),
+        ("sfx_soldier_aim_01.wav", J + "Weapons/Out of Ammo/sfx_wpn_reload.wav"),
+        ("sfx_soldier_hit_01.wav", J + "General Sounds/Simple Damage Sounds/sfx_damage_hit3.wav"),
+        ("sfx_soldier_death_01.wav", J + "Death Screams/Human/sfx_deathscream_human3.wav"),
+        ("sfx_soldier_death_02.wav", J + "Death Screams/Human/sfx_deathscream_human6.wav"),
+        ("sfx_door_open_01.ogg", KRpg + "doorOpen_1.ogg"),
+        ("sfx_door_open_02.ogg", KRpg + "doorOpen_2.ogg"),
+        // Senjata tambahan dan granat (GDD 8.3).
+        ("sfx_rifle_fire_01.wav", J + "Weapons/Single Shot Sounds/sfx_weapon_singleshot10.wav"),
+        ("sfx_shotgun_fire_01.wav", J + "Weapons/Shotgun/sfx_weapon_shotgun1.wav"),
+        ("sfx_grenade_throw_01.wav", J + "Weapons/Melee/sfx_wpn_sword3.wav"),
+        ("sfx_grenade_explode_01.wav", J + "Explosions/Medium Length/sfx_exp_medium3.wav"),
     };
 
     // ID → (awalan nama file, volume)
@@ -85,6 +99,14 @@ public static class BuildAudio
         (SfxId.MedkitStart, "sfx_medkit_start", 0.9f),
         (SfxId.MedkitDone, "sfx_medkit_done", 0.8f),
         (SfxId.MedkitCancel, "sfx_medkit_cancel", 0.7f),
+        (SfxId.SoldierAim, "sfx_soldier_aim", 0.6f),
+        (SfxId.SoldierFire, "sfx_soldier_fire", 0.7f),
+        (SfxId.SoldierHit, "sfx_soldier_hit", 0.7f),
+        (SfxId.SoldierDeath, "sfx_soldier_death", 0.8f),
+        (SfxId.SoldierRadio, "sfx_soldier_radio", 0.95f),
+        (SfxId.DoorOpen, "sfx_door_open", 0.8f),
+        (SfxId.GrenadeThrow, "sfx_grenade_throw", 0.7f),
+        (SfxId.GrenadeExplode, "sfx_grenade_explode", 1f),
     };
 
     // Geraman Mutant aslinya 17–19 detik: potong bagian paling keras menjadi efek sekali bunyi.

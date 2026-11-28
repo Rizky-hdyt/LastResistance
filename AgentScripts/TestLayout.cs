@@ -22,6 +22,7 @@ public static class TestLayout
     public static async Task<string> Run(string step)
     {
         var sb = new StringBuilder();
+        while (LastResistance.Core.LevelIntro.Active) await Task.Yield(); // animasi masuk level selesai dulu
         var s = InputSystem.settings;
         s.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
         s.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
@@ -38,22 +39,24 @@ public static class TestLayout
             if (step == "run")
             {
                 foreach (var m in mutants) m.gameObject.SetActive(false);
+                foreach (var so in Object.FindObjectsByType<Soldier>(FindObjectsInactive.Exclude)) so.gameObject.SetActive(false); // uji rintangan saja
                 move.Teleport(new Vector2(3f, 1.02f)); Keys(); await W(0.3f);
                 var jumps = new Queue<(float x, string what)>(new[]
                 {
                     (7.6f, "mobil 1"), (16.6f, "mobil 2"), (33.2f, "lubang S1"), (38.7f, "duri S1"),
                     (54.8f, "puing 1"), (66.8f, "puing 2"), (72.6f, "lubang pancingan"), (78.2f, "naik trotoar"), (87.0f, "puing 3"),
                     (110.6f, "duri S3"), (166.6f, "lubang S5 2"), (173.6f, "lubang S5 3 dari mobil"), (180.6f, "duri S5"),
-                    (241.7f, "penghalang 1"), (261.7f, "penghalang 2"),
+                    (233.8f, "puing S5b"), (243.6f, "lubang S5b"), (250.6f, "mobil S5b"),
+                    (271.7f, "penghalang 1"), (291.7f, "penghalang 2"),
                 });
                 Keys(Key.D);
-                float timeout = Time.time + 90f, release = -1f;
+                float timeout = Time.time + 110f, release = -1f;
                 float minFeet = 99f; int lives0 = lives.Lives;
                 var events = new List<string>();
                 var hits = new List<string>();
                 hp.Damaged += d => hits.Add($"-{d} di x={body.position.x:0.0}");
                 bool platformDone = false;
-                while (Time.time < timeout && body.position.x < 272f)
+                while (Time.time < timeout && body.position.x < 302f)
                 {
                     float x = body.position.x;
                     if (!platformDone && x >= 190.3f)
@@ -77,6 +80,16 @@ public static class TestLayout
                 sb.AppendLine($"Jalan penuh: sampai x={body.position.x:0.0} (target ≥ 272), kaki terendah {minFeet:0.00}, nyawa {lives.Lives}, terkena: {(hits.Count == 0 ? "tidak" : string.Join(", ", hits))}");
                 sb.AppendLine("  " + string.Join(", ", events));
             }
+            else if (step == "lure_s5b")
+            {
+                // Mutant_6 (x 250) melihat Rex di kiri lubang pancingan S5b (245–246), mengejar, lalu jatuh.
+                foreach (var m in mutants) if (m.name != "Mutant_6") m.gameObject.SetActive(false);
+                var m6 = mutants.First(m => m.name == "Mutant_6");
+                var r = m6.GetComponentInChildren<SpriteRenderer>();
+                sb.AppendLine($"Mutant: MaxHP {m6.MaxHP}, tinggi gambar {r.bounds.size.y:0.00} tile, jumlah Mutant di level {mutants.Length}");
+                move.Teleport(new Vector2(242.5f, 1.02f)); Keys(); await W(4f);
+                sb.AppendLine($"Pancingan S5b: Mutant_6 mati={m6.IsDead} y={m6.transform.position.y:0.0}, Rex x {body.position.x:0.0} HP {hp.CurrentHP}, nyawa {lives.Lives}");
+            }
             else if (step == "lure")
             {
                 // Rex memancing pasangan Mutant dari ujung trotoar, lalu mundur melompati lubang pancingan.
@@ -94,6 +107,7 @@ public static class TestLayout
             else if (step == "debris")
             {
                 foreach (var m in mutants) m.gameObject.SetActive(false);
+                foreach (var so in Object.FindObjectsByType<Soldier>(FindObjectsInactive.Exclude)) so.gameObject.SetActive(false); // uji rintangan saja
                 int h0 = hp.CurrentHP;
                 move.Teleport(new Vector2(201f, 1.02f)); Keys(); await W(0.3f);
                 Keys(Key.D); while (body.position.x < 214f) await Task.Yield(); Keys(); await W(1.5f);
@@ -110,6 +124,7 @@ public static class TestLayout
             else if (step == "upper")
             {
                 foreach (var m in mutants) m.gameObject.SetActive(false);
+                foreach (var so in Object.FindObjectsByType<Soldier>(FindObjectsInactive.Exclude)) so.gameObject.SetActive(false); // uji rintangan saja
                 move.Teleport(new Vector2(212.5f, 1.02f)); Keys(); await W(0.3f);
                 async Task JumpRight(float until) { Keys(Key.D, Key.Space); await W(0.45f); Keys(Key.D); while (body.position.x < until) await Task.Yield(); Keys(); await W(0.3f); }
                 int h0 = hp.CurrentHP;
@@ -127,6 +142,7 @@ public static class TestLayout
             else if (step == "platform_respawn")
             {
                 foreach (var m in mutants) m.gameObject.SetActive(false);
+                foreach (var so in Object.FindObjectsByType<Soldier>(FindObjectsInactive.Exclude)) so.gameObject.SetActive(false); // uji rintangan saja
                 await W(1.5f);
                 float before = pBody.position.x;
                 lives.SetCheckpoint(Object.FindObjectsByType<Checkpoint>(FindObjectsSortMode.None).First(c => c.name == "Checkpoint_CP3"));

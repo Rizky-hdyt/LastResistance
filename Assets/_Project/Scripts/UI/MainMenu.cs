@@ -19,14 +19,15 @@ namespace LastResistance.UI
         [SerializeField] Button settingsButton;
         [SerializeField] Button exitButton;
         [SerializeField] SettingsMenu settings;
-        [SerializeField] string firstAreaScene = "Level1_RuinedCity";
+        [Tooltip("Scene setelah Start Game: cutscene pembuka, lalu Ruined City (GDD Game Flow). Input Username dan Pilih Karakter menyusul")]
+        [SerializeField] string firstAreaScene = "Cutscene_Opening";
 
         void Awake()
         {
             Time.timeScale = 1f;
             GameplayInput.SetEnabled(true);
             rankingButton.interactable = false;
-            startButton.onClick.AddListener(() => SceneManager.LoadScene(firstAreaScene));
+            startButton.onClick.AddListener(() => { LastResistance.Meta.RunSession.StartNewRun(); SceneManager.LoadScene(firstAreaScene); });
             settingsButton.onClick.AddListener(() => { buttons.SetActive(false); settings.Open(); });
             exitButton.onClick.AddListener(Quit);
             settings.Closed += () => { buttons.SetActive(true); Select(settingsButton); };

@@ -1,0 +1,112 @@
+{
+ "lines": [
+  {
+   "id": "1_1",
+   "text": "Dulu, CORE adalah harapan terakhir umat manusia.",
+   "radio": false,
+   "pauses": [
+    380,
+    0
+   ]
+  },
+  {
+   "id": "1_2",
+   "text": "Sampai suatu malam... CORE meledak. Dunia menyebutnya The Collapse.",
+   "radio": false,
+   "pauses": [
+    520,
+    650,
+    260,
+    0
+   ]
+  },
+  {
+   "id": "1_3",
+   "text": "Energinya menyebar, mengubah manusia dan hewan menjadi makhluk buas.",
+   "radio": false,
+   "pauses": [
+    300,
+    220,
+    0
+   ]
+  },
+  {
+   "id": "2_1",
+   "text": "Kami yang tersisa bersembunyi di kamp, di pinggiran kota.",
+   "radio": false,
+   "pauses": [
+    280,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "2_2",
+   "text": "Lalu malam itu, listrik padam...",
+   "radio": false,
+   "pauses": [
+    420,
+    0
+   ]
+  },
+  {
+   "id": "2_3",
+   "text": "...dan mereka datang.",
+   "radio": false,
+   "pauses": [
+    260,
+    0
+   ]
+  },
+  {
+   "id": "3_1",
+   "text": "Di tengah jeritan, radio tua menangkap sebuah pesan.",
+   "radio": false,
+   "pauses": [
+    320,
+    0
+   ]
+  },
+  {
+   "id": "3_2",
+   "text": "\"Di sini The Dominion. Fasilitas CORE telah kami temukan. Sistem akan segera kami nyalakan kembali.\"",
+   "radio": true,
+   "pauses": [
+    350,
+    300,
+    0
+   ]
+  },
+  {
+   "id": "4_1",
+   "text": "Jika CORE menyala lagi, tak akan ada yang tersisa.",
+   "radio": false,
+   "pauses": [
+    320,
+    0
+   ]
+  },
+  {
+   "id": "4_2",
+   "text": "Seorang penyintas melangkah keluar, menuju kota yang mati.",
+   "radio": false,
+   "pauses": [
+    280,
+    0
+   ]
+  },
+  {
+   "id": "4_3",
+   "text": "Inilah... perlawanan terakhir.",
+   "radio": false,
+   "pauses": [
+    450,
+    0
+   ]
+  }
+ ],
+ "narrators": {
+  "Ava": "out2/Ava",
+  "Ardi": "out2/Ardi"
+ }
+}

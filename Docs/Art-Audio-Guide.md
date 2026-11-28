@@ -51,7 +51,7 @@ Total animasi untuk 3 karakter cukup besar, jadi untuk MVP **satu karakter dulu*
 
 Kecepatan animasi prototipe (disetujui tim 26 November 2026): idle 6, lari 12, lompat 10, jatuh 8 frame per detik. Melee memakai 4 frame dalam jeda melee 0,4 detik (10 frame per detik).
 
-Rex memakai sheet pixel art di `Assets/rex baru` (27 November 2026). Saat memegang senjata tembak, badan atas diambil dari pose bidik tanpa lengan depan, kaki dari sheet idle/lari/lompat, dan lengan + senjata digambar terpisah lalu diputar di bahu (opsi lengan terpisah di tabel di atas). Kecepatan animasi tambahan **(usulan)**: terkena serangan 2 frame × 0,1 detik, mati 7 frame × 0,2 detik, bangun 3 frame × 0,2 detik, medkit jongkok 6 frame × 0,1 detik (sekali). Saat menembak ke belakang sambil bergerak, animasi lari diputar mundur, lempar granat 7 frame × 0,1 detik.
+Rex memakai sheet pixel art di `Assets/rex baru` (27 November 2026). Saat memegang senjata tembak, badan atas diambil dari pose bidik tanpa lengan depan, kaki dari sheet idle/lari/lompat, dan lengan + senjata digambar terpisah lalu diputar di bahu (opsi lengan terpisah di tabel di atas). Kecepatan animasi tambahan **(usulan)**: terkena serangan 2 frame × 0,1 detik, mati 7 frame × 0,2 detik, bangun 3 frame × 0,2 detik, medkit jongkok 6 frame × 0,1 detik (sekali), lempar granat 7 frame × 0,1 detik. Saat menembak ke belakang sambil bergerak, animasi lari diputar mundur.
 
 ## 3. Musuh
 

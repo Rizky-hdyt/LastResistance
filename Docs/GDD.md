@@ -209,7 +209,7 @@ Kesulitan dikembangkan bertahap dari Level 1 sampai Final Area:
 
 Rumus berikut hanya nilai awal untuk playtest (n = nomor area):
 
-- Jumlah musuh = 6 + 3n (9, 12, 15, 18)
+- Jumlah musuh = 6 + 3n (9, 12, 15, 18). Ruined City ditambah 4 Mutant menjadi 13 **(usulan, revisi 28 November 2026)**
 - HP dasar musuh = 20 + 10n (30, 40, 50, 60), dikali pengali per jenis musuh di bagian 5.1
 - Damage sentuhan = 8 + 3n (11, 14, 17, 20)
 - HP boss = 200 + 120n (320, 440, 560, 680). HP mini boss Core Sentinel = setengah HP boss Final Area (340)
@@ -268,7 +268,7 @@ Di The CORE Facility, penyintas melewati Core Sentinel, robot penjaga pintu ruan
 4. Fajar di atas reruntuhan kota. Penyintas mengirim pesan radio ke kamp.
 5. Kamp mulai dibangun kembali, lalu judul Last Resistance muncul sebelum layar ending (6.11).
 
-Penyintas di kedua cutscene digambar sebagai siluet, jadi satu set gambar cukup untuk Rex, Nova, dan Kai **(usulan)**.
+Penyintas di kedua cutscene digambar gelap terkena cahaya bulan (hampir siluet) dari sprite karakter yang dimainkan, jadi tidak perlu gambar khusus untuk Rex, Nova, dan Kai **(usulan; prototipe memakai Rex)**.
 
 #### Modes
 
@@ -308,13 +308,14 @@ Keempat boss memakai struktur tiga fase, sedangkan mini boss memakai dua fase. S
 
 - Pemain selalu membawa **1 senjata melee permanen** yang tidak bisa dibuang, tanpa amunisi.
 - Pemain hanya bisa membawa **2 senjata tembak** sekaligus, misalnya shotgun untuk musuh yang mengerubungi dan rifle untuk musuh jauh. Jika slot penuh, muncul notifikasi dan pemain membuka inventory untuk memilih senjata yang dibuang, lalu menekan E untuk mengambil senjata baru. Senjata yang dibuang jatuh sebagai pickup lengkap dengan sisa amunisinya.
+  - Selama inventory belum dibuat **(usulan, revisi 28 November 2026)**, senjata tembak yang sedang dipegang langsung ditukar dengan senjata baru, dan senjata lama jatuh sebagai pickup yang bisa diambil lagi dengan E. Jika pemain sedang memegang melee, muncul notifikasi "Slot senjata penuh! Pegang senjata yang mau ditukar (2/3), lalu tekan E". Tombol 3 memilih senjata tembak di slot kedua.
 - Setiap senjata tembak memakai amunisinya sendiri, dan setiap Unique Weapon memakai amunisi khusus yang hanya didapat dari peti Secret Mission (3 magazine). Reload dilakukan dengan tombol R atau otomatis saat magazine habis (2–4 detik tergantung senjata), dan batal jika pemain mengganti senjata atau terkena serangan. Senjata tembak memiliki rarity Common, Uncommon, Rare, dan Unique. Ketiga Unique Weapon punya peran berbeda: Wasteland Shotgun untuk jarak dekat, Thunder Launcher untuk area, dan CORE Rifle untuk jarak jauh.
 - **Storage 6 slot** menyimpan amunisi (maks. 60 per jenis), medkit (maks. 3), dan granat (maks. 5). Item penting seperti keycard dan fuse disimpan terpisah dan tidak memakai slot. Item dapat dibuang dengan tombol G atau di-drag keluar dari inventory dengan mouse, lalu jatuh sebagai pickup.
 - **Medkit** memulihkan 50 HP, tetapi butuh sekitar 3 detik untuk dipakai. Pemain berjongkok sebentar lebih dulu (tidak bisa bergerak), lalu berdiri dan bisa bergerak pelan sampai bar progres penuh. Pemakaian batal jika pemain terkena serangan.
 
 #### Game Levels
 
-**Level 1: Ruined City.** Pemain menyusuri jalan kota yang hancur saat senja, dengan mobil terbalik, gedung runtuh, dan lampu jalan yang berkedip. Di sini pemain belajar melompat, melakukan melee, menembak, dan menghindari duri serta lubang sambil menghadapi Mutant dan Soldier dasar yang menembak lebih lambat. Pemain memulai area ini hanya dengan melee, lalu menemukan peti berisi pistol setelah melewati rintangan pertama, dan peti berisi rifle di pertengahan level **(usulan)**. Level ditutup dengan duel melawan boss pertama, **The Mutated Brute**.
+**Level 1: Ruined City.** Pemain berangkat dari kamp pengungsian di tepi hutan, lalu menyusuri jalan kota yang hancur saat malam **(usulan, sebelumnya senja)**, dengan mobil terbalik, gedung runtuh, dan lampu jalan yang berkedip. Di sini pemain belajar melompat, melakukan melee, menembak, dan menghindari duri serta lubang sambil menghadapi Mutant dan Soldier dasar yang menembak lebih lambat. Pemain memulai area ini hanya dengan melee, lalu menemukan peti berisi pistol setelah melewati rintangan pertama, dan peti berisi rifle di pertengahan level **(usulan)**. Level ditutup dengan duel melawan boss pertama, **The Mutated Brute**.
 
 **Level 2: Abandoned Factory.** Suasana berubah menjadi lorong baja berkarat dengan mesin yang masih berdenyut. Pemain menghadapi platform bergerak, Soldier yang menembak lebih cepat, *turret* yang menyapu koridor, dan puzzle panel listrik yang harus diselesaikan untuk membuka pintu. Di jalur utamanya ada peti berisi shotgun **(usulan)**. Boss area ini adalah **Iron Beast**.
 
@@ -403,6 +404,7 @@ Bagian ini menjelaskan cara kerja objek di dalam game (karakter, senjata, item, 
 - **Kalah (kehilangan nyawa):** HP habis atau jatuh ke lubang. Pemain kehilangan 1 nyawa dan kembali ke checkpoint terakhir dengan HP penuh, dengan kondisi seperti saat checkpoint dilewati.
 - **Game Over:** ketiga nyawa di satu area habis. Area diulang dari awal dengan storage, amunisi, dan senjata seperti saat pertama masuk area itu, nyawa kembali 3, dan timer area kembali ke nol. Game Over tidak mengakhiri sesi.
 - **Transisi antar-level:** setelah boss area kalah, timer area berhenti dan split time disimpan ke Ranking. Peti persediaan muncul di arena, dan pemain sempat membukanya serta mengatur storage. Setelah itu pintu keluar arena terbuka, dan layar Area Result ditampilkan saat pemain melewatinya **(usulan: pintu keluar sebagai pemicu)**. Pemain lalu masuk area berikutnya dengan nyawa 3, HP penuh, dan timer area mulai dari nol. Storage, amunisi, senjata, dan Unique Weapon dibawa ke area berikutnya. Key item tidak dibawa ke area berikutnya karena setiap key item hanya dipakai di areanya sendiri.
+- **Masuk area (usulan, revisi 28 November 2026):** saat area dimulai, layar tertutup kabut malam. Kabut tersibak ke kiri dan kanan, karakter terlihat dari dekat, lalu kamera mundur (zoom out) ke pandangan normal. Jadi karakter tidak muncul tiba-tiba. Selama sekitar 3,5 detik itu kendali dan HUD belum aktif, dan timer area belum berjalan. Timer mulai saat pemain bisa mengendalikan karakter (A.8). Versi penuh hanya saat pertama kali masuk area; setelah Ulangi Area, kabut cukup menipis singkat. Angkanya di Tabel Data 11.
 - **Transisi ke Secret Mission:** pemain berinteraksi (E) dengan pintu tersembunyi yang ditemukan lewat petunjuk lingkungan. Setelah keluar, pemain kembali ke pintu masuk, dan checkpoint diletakkan tepat setelahnya.
 - **Arah gerak dan kamera (usulan):** pemain boleh bergerak ke kiri dan ke kanan di antara checkpoint terakhir dan checkpoint berikutnya, tetapi tidak bisa kembali melewati checkpoint yang sudah dilewati. Kamera mengikuti pemain secara horizontal dan vertikal, karena Secret Mission dan jalur atas membutuhkan gerak vertikal. Tepi bawah layar dibatasi 3 tile di bawah permukaan tanah tempat pemain berpijak: satu baris permukaan tanah, lalu dua baris tanah yang makin gelap agar tidak mencolok. Kamera tidak turun saat pemain melompat (revisi 26 November 2026). Saat Boss Battle, pintu arena tertutup dan kamera dibatasi di dalam arena sampai boss kalah.
 - **Akhir sesi:** setelah ending, atau saat memilih Main Menu dari menu Pause, pemain kembali ke Main Menu. Tidak ada progres yang disimpan selain Time Record.
@@ -422,7 +424,7 @@ Flowchart di bawah menunjukkan hubungan antara layar, alur permainan, kontrol pe
 
 #### 3.2 Synopsis
 
-- Setelah memilih karakter, cutscene pembuka menceritakan The Collapse, serangan monster ke kamp, dan pesan radio tentang The Dominion **(usulan: cutscene berupa beberapa gambar diam pixel art dengan teks; isi panelnya ada di Story Synopsis)**.
+- Setelah memilih karakter, cutscene pembuka menceritakan The Collapse, serangan monster ke kamp, dan pesan radio tentang The Dominion **(usulan: cutscene berupa 4 panel pixel art berlapis yang bergerak pelan, misalnya parallax, ledakan CORE berdenyut, monster berjalan, dan radio menyala, dengan narasi dan teks; isi panelnya ada di Story Synopsis. Revisi 28 November 2026)**.
 - Cutscene sama untuk Rex, Nova, dan Kai. Timer berhenti selama cutscene, dan cutscene bisa dilewati dengan menekan Spasi. Teks kecil "\[Spasi\] Lewati" tampil di pojok kanan bawah selama cutscene **(usulan)**.
 
 #### 3.3 Game Play
@@ -524,6 +526,10 @@ Persediaan utama pemain berasal dari peti, bukan dari musuh, supaya lebih masuk 
 - **Peti biasa** tersebar di beberapa titik di setiap area, sebagian di jalur utama dan sebagian di tempat tersembunyi yang perlu dijelajahi. Peti dibuka dengan E dan berisi 1 item acak: amunisi (selalu sesuai salah satu senjata yang sedang dibawa pemain), medkit, atau granat. Jika beruntung, peti berisi barang bagus, yaitu senjata rarity Uncommon atau Rare, dengan peluang **4%**. Jumlah peti biasa per area ada di 9.3, dan letaknya di Level Design Document.
 - **Peti senjata awal** di Ruined City, setelah rintangan pertama, isinya tetap (tidak acak): pistol dan sekitar 1 magazine amunisi (nilai awal).
 - **Peti senjata tetap (usulan):** selain peti senjata awal, ada peti berisi senjata dengan isi tetap di jalur utama: rifle Common di pertengahan Ruined City dan shotgun Common di Abandoned Factory. Setiap peti berisi senjata dan sekitar 1 magazine amunisinya (nilai awal, sama seperti peti senjata awal).
+  - **Prototipe (usulan, revisi 28 November 2026):**
+    - Karena Abandoned Factory belum dibuat, shotgun Common juga diletakkan di Ruined City, di peti tepat setelah CP3.
+    - Peti rifle di akhir S3 juga berisi 3 granat, sampai storage dan peti biasa dibuat.
+    - Setiap senjata atau granat yang didapat memunculkan petunjuk singkat, misalnya "Rifle didapat (tombol 3) + 3 granat (Q)".
 - Jenis isi peti biasa (amunisi, medkit, granat, atau senjata) diundi sekali saat pemain pertama kali masuk area. Isinya tidak berubah saat pemain mati dan mengulang dari checkpoint, maupun setelah Game Over, agar Game Over tidak dipakai untuk mengundi ulang isi peti. Jenis amunisinya baru ditentukan saat peti dibuka, mengikuti salah satu senjata tembak yang sedang dibawa. Jika pemain tidak membawa senjata tembak, amunisi diganti medkit atau granat **(usulan)**. Peti yang dibuka setelah checkpoint tertutup kembali dengan isi yang sama.
 - **Drop musuh disesuaikan dengan jenisnya:**
   - **Soldier** (manusia bersenjata) adalah satu-satunya musuh biasa yang menjatuhkan item. Peluangnya sekitar **30%**, paling banyak 1 item: amunisi, granat, atau medkit. Peluang menjatuhkan senjata 4%, berupa rifle sesuai senjata yang dibawa Soldier, dengan rarity yang ditentukan di Tabel Data **(usulan)**.
@@ -548,7 +554,7 @@ Bagian ini menjelaskan perilaku musuh, aturan umum boss, dan cara kerja rintanga
 
 | Musuh | Muncul di | Pengali HP | Perilaku | Kemampuan tersembunyi | Tanda |
 | --- | --- | --- | --- | --- | --- |
-| Mutant | Semua area | ×1 | Mendekati pemain yang terlihat, lalu menerjang dan mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), Mutant memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing (revisi 26 November 2026) | Mengamuk saat HP tinggal 20% | Benjolan mutasi menyala terang dan tubuh bergetar |
+| Mutant | Semua area | ×1,5 **(usulan, revisi 28 November 2026: Mutant lebih tebal dan lebih besar)** | Mendekati pemain yang terlihat, lalu menerjang dan mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), Mutant memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing (revisi 26 November 2026) | Mengamuk saat HP tinggal 20% | Benjolan mutasi menyala terang dan tubuh bergetar |
 | Soldier | Semua area | ×1 | Berpatroli, lalu berhenti dan menembak saat pemain terlihat. Tidak mengejar ke platform lain. Menembak lebih lambat di Ruined City dan lebih cepat mulai Abandoned Factory | Soldier terakhir dalam kelompoknya memanggil bantuan | Memegang radio |
 | Robot | Abandoned Factory, The CORE Facility | ×1,5 | Berjalan pelan dan menembakkan laser lurus | Memasang shield yang menahan tembakan | Perisai biru menyelubungi tubuh |
 | Monster | Contaminated Zone, The CORE Facility | ×2,5 | Mengintai, lalu menerjang saat pemain dekat | Serangan khusus setelah menerima damage tertentu | Tubuh bersinar sebelum serangan khusus |
@@ -561,6 +567,19 @@ Bagian ini menjelaskan perilaku musuh, aturan umum boss, dan cara kerja rintanga
   - Soldier memegang radio sesaat. Jika ia dikalahkan sebelum selesai, bantuan batal.
   - Jumlah bantuan: 5 Soldier di Ruined City, 6 di Abandoned Factory, serta 7 di Contaminated Zone dan The CORE Facility. Mereka datang bertahap dari titik masuk yang ditentukan di Level Design Document, misalnya pintu gedung di depan pemain, dan tidak pernah muncul dari belakang pemain atau di dekat lubang.
   - Setiap kelompok hanya bisa memanggil bantuan satu kali. Soldier bantuan tidak bisa memanggil bantuan lagi, tidak menjatuhkan item (4.3), dan tidak dihitung dalam jumlah musuh di C.4.
+- **Cara kerja Soldier di prototipe (usulan, revisi 28 November 2026; angkanya di Tabel Data 6):**
+  - **Patroli:** Soldier berjalan bolak-balik di dekat posisi awalnya dan berhenti sebentar di setiap ujung. Ia berbalik di tepi platform atau dinding, jadi tidak pernah turun ke platform lain.
+  - **Menembak:**
+    - Saat pemain terlihat, Soldier berhenti dan menghadap pemain.
+    - Tanda sebelum menembak: senapan diangkat, laras berkilau merah, dan terdengar bunyi kokang.
+    - Peluru lurus ditembakkan ke arah pemain, tetapi tidak lebih miring dari batas sudut bidik. Peluru tertahan tanah dan platform.
+    - Jika pemain lama hilang dari pandangan, Soldier kembali berpatroli.
+  - **Radio:** saat memakai radio, terdengar dua bip lalu seruan minta bantuan. Seruan terputus jika Soldier kalah sebelum radio selesai.
+  - **Soldier bantuan keluar dari dalam gedung:**
+    - Pintu gedung menyala merah-jingga dari dalam (cahaya darurat Dominion) dan berbunyi.
+    - Soldier bantuan melangkah keluar satu per satu, mula-mula berupa siluet gelap yang makin terang. Yang keluar berikutnya melangkah lebih jauh agar tidak bertumpuk di ambang pintu.
+    - Pintu hanya dipakai jika berada di depan pemain (arah level), dalam jarak tertentu. Jika belum ada pintu yang memenuhi, bantuan menunggu.
+    - Mayat Soldier bantuan memudar setelah beberapa detik.
 - **Robot memasang shield:**
   - Pemicu: Robot terkena tembakan senjata tembak dan shield-nya tidak sedang dalam masa tunggu. Tembakan yang memicu shield tetap memberi damage.
   - Shield menahan semua damage dan efek dorong dari senjata tembak, termasuk Wasteland Shotgun dan CORE Rifle. Granat tetap memberi damage **(usulan)**, dan Thunder Launcher langsung membatalkan shield (4.1).
@@ -655,7 +674,7 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 - **Kiri atas:** bar HP dan ikon nyawa (3).
 - **Kanan atas:** timer area dan timer total.
 - **Kiri bawah:** ikon senjata aktif dan amunisi "isi magazine / cadangan" (misalnya 12 / 48).
-- **Kanan bawah:** jumlah granat dan medkit **(usulan)**.
+- **Kanan bawah:** jumlah granat dan medkit **(usulan)**. Prototipe baru menampilkan jumlah granat (ikon + "x3"); medkit menyusul bersama storage.
 - **Atas tengah:** bar HP boss dan nama boss, hanya muncul saat Boss Battle.
 - **Di sekitar karakter:** bar progres reload dan medkit **(usulan)**.
 - **Penanda interaksi:** ikon tombol "\[E\]" muncul di atas peti, pintu, tuas, panel, pickup, dan pintu Secret Mission saat pemain berada tepat di dekatnya.
@@ -734,7 +753,7 @@ Resolusi dasar 640 × 360 dan tile 32 × 32 px (Technical Specs). Ukuran di bawa
 | --- | --- | --- |
 | Pemain (Rex, Nova, Kai) | 64 px | 2 |
 | Soldier dan Robot | 64 px | 2 |
-| Mutant | 72 px | 2,25 |
+| Mutant | 90 px **(usulan, revisi 28 November 2026: lebih besar dan kekar)** | 2,8 |
 | Monster | 96 px | 3 |
 | Core Sentinel (mini boss) | 144 px | 4,5 |
 | The Mutated Brute | 192 px (3× pemain) | 6 |
@@ -749,7 +768,7 @@ Perbandingan ukuran di concept art (Brute 3,5×, Iron Beast 4,5×, Guardian dan 
 
 | Area | Warna utama | Aksen | Objek khas | Suasana |
 | --- | --- | --- | --- | --- |
-| Ruined City | Abu-abu beton, cokelat debu, langit senja oranye keunguan | Kuning lampu jalan yang berkedip, oranye karat | Gedung runtuh, mobil terbalik, jalan rusak, lampu jalan | Kota mati yang sepi dan berkabut saat senja |
+| Ruined City | Abu-abu beton, cokelat debu, langit malam biru gelap berbintang dengan bulan **(usulan, sebelumnya senja oranye keunguan)**. Awal area: hutan dan kamp pengungsian | Kuning lampu jalan yang berkedip, oranye karat | Gedung runtuh, mobil terbalik, jalan rusak, lampu jalan | Kota mati yang sepi dan berkabut saat senja |
 | Abandoned Factory | Cokelat karat, baja abu kebiruan | Oranye percikan mesin, merah lampu peringatan | Lorong baja, mesin, conveyor, platform bergerak, panel listrik | Bising, sempit, dan berbahaya |
 | Contaminated Zone | Hijau toksik, ungu mutasi | Putih kusam laboratorium, hijau terang gas | Pohon dan tanaman mutasi, kabut gas, ruang laboratorium rusak | Asing, beracun, dan mencekam |
 | The CORE Facility | Logam gelap, hitam | Biru-cyan cahaya CORE, berubah merah saat Core Overload | Dinding logam, pipa energi, inti CORE | Puncak ketegangan |
@@ -784,6 +803,11 @@ Daftar animasi, ukuran frame, pengaturan impor di Unity, daftar aset, dan status
 
 - **Suasana musik:** tegang dan gelap, dengan nuansa industri dan elektronik yang sesuai dunia post-apocalyptic. Musik boss lebih cepat dan keras.
 - **Prinsip suara:** setiap aksi penting pemain dan setiap bahaya punya suara yang jelas, supaya pemain bisa bereaksi walaupun tidak melihatnya langsung, misalnya ancang-ancang boss, Soldier yang memanggil bantuan, dan listrik yang akan aktif.
+- **Narasi:** cutscene pembuka dibacakan narator dengan gaya bercerita yang lembut, sesuai teks panel di Story Synopsis. Pesan radio The Dominion dibacakan suara lain dengan efek radio.
+  - Suara prototipe dibuat dengan TTS lokal VoxCPM2 (lisensi Apache-2.0). Ada dua pilihan narator: Sari (wanita, dipakai sekarang) dan Bima (pria). Pesan radio The Dominion memakai suara pria yang dingin. Pilihan akhir menunggu keputusan tim **(usulan, revisi 28 November 2026)**.
+  - Nada narasi biasa seperti orang bercerita (tidak diberatkan), dengan tempo sedang. "CORE" diucapkan "kor". Setiap kalimat dibuat 5 kali, lalu dipilih yang pengucapannya paling jelas menurut pengenal suara bahasa Indonesia **(usulan)**.
+  - Musik dikecilkan selama narasi berbicara, dan narasi memakai volume efek suara **(usulan)**.
+  - Soldier yang memanggil bantuan berseru lewat radio, misalnya "Kontak! Kirim bantuan!" dan "Markas! Butuh bantuan, cepat!" **(usulan)**.
 - **Pengaturan:** volume musik dan volume efek suara diatur terpisah di Settings (6.8).
 
 #### 8.2 Musik (BGM)
@@ -848,7 +872,7 @@ Jumlah musuh mengikuti C.4 dan hanya menghitung musuh di jalur utama, tanpa musu
 
 | Area | Musuh jalur utama | Rintangan dan puzzle | Peti biasa | Peti lain | Secret Mission (hadiah) | Boss |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ruined City | 9: Mutant dan Soldier | Duri, lubang, duri jatuh, platform bergerak **(usulan, hanya di S5)**. Tanpa puzzle | 4 | Peti senjata awal (pistol), peti senjata tetap (rifle), peti Secret Mission, peti persediaan | Shelter B-12 (Wasteland Shotgun) | The Mutated Brute |
+| Ruined City | 13: 8 Mutant dan 5 Soldier **(usulan: 4 Mutant tambahan di segmen S5b, di atas rumus C.4)** | Duri, lubang, duri jatuh, platform bergerak **(usulan, hanya di S5)**. Tanpa puzzle | 4 | Peti senjata awal (pistol), peti senjata tetap (rifle + 3 granat, **usulan**), peti shotgun setelah CP3 **(usulan prototipe)**, peti Secret Mission, peti persediaan | Shelter B-12 (Wasteland Shotgun) | The Mutated Brute |
 | Abandoned Factory | 12: Soldier, Robot, dan Mutant | Platform bergerak, listrik, turret, dan puzzle panel listrik | 5 | Peti senjata tetap (shotgun), peti Secret Mission, peti persediaan | Hidden Armory (Thunder Launcher) | Iron Beast |
 | Contaminated Zone | 15: Monster, Mutant, dan Soldier | Gas beracun dan bahaya lingkungan, ditambah rintangan sebelumnya | 5 | Peti Secret Mission, peti persediaan | CORE Laboratory (CORE Rifle) | The Mutant Guardian |
 | The CORE Facility | 18: semua jenis musuh | Semua rintangan dan puzzle | 5 | Peti persediaan setelah Core Sentinel | Tidak ada | Core Sentinel (mini boss), lalu The Commander |

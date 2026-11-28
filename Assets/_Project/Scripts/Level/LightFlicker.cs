@@ -16,6 +16,8 @@ namespace LastResistance.Level
         [SerializeField] SpriteRenderer[] lights;
         [Tooltip("Sprite yang tampil saat padam (opsional, misalnya bohlam mati)")]
         [SerializeField] SpriteRenderer[] offSprites;
+        [Tooltip("Cahaya 2D yang ikut menyala/padam bersama lampu")]
+        [SerializeField] Behaviour[] lightComponents;
 
         float nextEvent;
         int burstLeft;
@@ -65,6 +67,7 @@ namespace LastResistance.Level
         {
             foreach (var l in lights) if (l != null) l.enabled = on;
             foreach (var o in offSprites) if (o != null) o.enabled = !on;
+            if (lightComponents != null) foreach (var c in lightComponents) if (c != null) c.enabled = on;
         }
 
         void SetAlpha(float a)

@@ -108,6 +108,7 @@ namespace LastResistance.Lives
             if (Lives == 0)
             {
                 IsGameOver = true;
+                if (LastResistance.Level.AreaContext.Current != null) LastResistance.Meta.RunSession.RegisterGameOver(LastResistance.Level.AreaContext.Current.Data.areaName); // GDD 6.9
                 playerMovement.SetMovementLocked(true);
                 Time.timeScale = 0f; // gameplay berhenti selama layar Game Over (GDD 6.10)
                 LastResistance.Core.GameplayInput.SetEnabled(false); // tombol tembak dsb. tidak bekerja di balik layar Game Over

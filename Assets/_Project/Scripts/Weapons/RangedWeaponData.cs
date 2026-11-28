@@ -16,6 +16,14 @@ namespace LastResistance.Weapons
         [Tooltip("Ikon 32×32 di HUD dan inventory (Art & Audio Guide 6)")]
         public Sprite icon;
 
+        [Header("Tampilan (GDD 7.2: senjata dipegang 16 px pistol sampai 40 px rifle)")]
+        [Tooltip("Lengan + senjata yang berputar di bahu karakter (pivot = bahu)")]
+        public Sprite heldSprite;
+        [Tooltip("Ujung laras relatif bahu (AimPivot), tile, untuk lengan di atas")]
+        public Vector2 muzzleOffset = new Vector2(0.77f, -0.13f);
+        [Tooltip("Gambar senjata tergeletak di tanah (pickup). Jika kosong memakai ikon")]
+        public Sprite worldSprite;
+
         [Header("Audio (GDD 8.3)")]
         public AudioClip fireSound;
         public AudioClip reloadSound;

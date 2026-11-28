@@ -13,7 +13,23 @@ namespace LastResistance.Meta
         public float Elapsed { get; private set; }
         public bool IsRunning { get; private set; }
 
-        void Start() => IsRunning = true;
+        bool held;
+
+        void Start() => IsRunning = !held;
+
+        /// <summary>Tahan timer sampai pemain bisa mengendalikan karakter (misalnya selama animasi masuk level). Panggil di Awake.</summary>
+        public void HoldUntilReady()
+        {
+            held = true;
+            IsRunning = false;
+        }
+
+        /// <summary>Pemain mulai bisa mengendalikan karakter: timer berjalan.</summary>
+        public void Release()
+        {
+            held = false;
+            IsRunning = true;
+        }
 
         void Update()
         {

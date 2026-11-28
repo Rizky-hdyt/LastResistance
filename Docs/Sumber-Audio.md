@@ -13,7 +13,9 @@ Klip yang dipakai game disalin dari folder `Assets/AUDIO PGIM` ke `Assets/_Proje
 | RPG Audio | Kenney (kenney.nl) | CC0 | `License.txt` di dalam paket |
 | Post Apocalyptic Wastelands [Loop Ready] | Juhani Junkala | **Perlu dicek** (kemungkinan CC0, OpenGameArt) | Tidak ada file lisensi di folder |
 | `EmptyCity.ogg` (BGM Main Menu) | Tidak diketahui | **Perlu dicek** | — |
-| `reload.wav`, `pickupCoin.wav` | Tidak diketahui | **Perlu dicek** | — |
+| Narasi opening (versi sekarang), pesan radio The Dominion, dan seruan radio Soldier | Dibuat sendiri dengan model TTS lokal **VoxCPM2** (OpenBMB, paket Python `voxcpm` 2.0.3), dijalankan offline di laptop tim | **Apache-2.0**: boleh dipakai, termasuk untuk karya komersial | Model card Hugging Face `openbmb/VoxCPM2` |
+| Narasi opening versi lama (`Voice/Raw/`, `Voice/Raw2/`) | Suara neural Microsoft Edge Read Aloud lewat pustaka npm `msedge-tts` 2.1.1 | **Perlu dicek** (syarat pemakaian layanan Microsoft). Sudah tidak dipakai game | — |
+| `reload.wav`, `pickupCoin.wav`, `radio_noise_loop.wav`, `monsters-snarls-2.ogg` | Tidak diketahui | **Perlu dicek** | — |
 | `monster-snarl-5.ogg`, `monster-snarl-attack.ogg`, `monsters-snarls-3.ogg` | Tidak diketahui | **Perlu dicek** | — |
 
 CC0 tidak mewajibkan kredit, tetapi menyebut Juhani Junkala dan Kenney di layar kredit tetap disarankan.
@@ -45,6 +47,20 @@ CC0 tidak mewajibkan kredit, tetapi menyebut Juhani Junkala dan Kenney di layar 
 | `SFX/sfx_ui_gameover_01.wav` | Jingle Game Over | Junkala `General Sounds/Negative Sounds/sfx_sounds_negative1.wav` |
 | `SFX/sfx_ui_hover_01.wav` | Kursor/pilihan pindah ke tombol | Junkala `General Sounds/Menu Sounds/sfx_menu_move1.wav` |
 | `SFX/sfx_ui_pause_01.wav`, `sfx_ui_resume_01.wav` | Buka dan tutup Pause | Junkala `General Sounds/Pause Sounds/sfx_sounds_pause1_in.wav`, `_out.wav` |
+| `Voice/vo_opening_1_1.wav` … `vo_opening_4_3.wav` | Narasi cutscene pembuka, 11 kalimat (2,2–8,2 detik) | **VoxCPM2**. Naskah di `AgentScripts/_naskah_opening.json`.<br>Cara membuat:<br>1. Suara narator dirancang dari deskripsi (*Voice Design*: narator bercerita yang lembut, pelan, dan hangat) menjadi satu klip acuan.<br>2. Setiap kalimat dibuat utuh meniru klip acuan itu, dengan emosi per kalimat.<br>3. **Revisi nada (28 Nov):** gaya bercerita biasa dengan nada normal (tidak diberatkan) dan tempo sedang; "CORE" ditulis "Kor" agar tidak terbaca "ko-re". Setiap kalimat dibuat 5 kali dan dipilih otomatis yang paling jelas menurut Whisper (`AgentScripts/Tts/voxcpm_best.py`, laporan nilai per kalimat).<br>4. Diolah `AgentScripts/BuildOpeningAudio.cs` (`BuildNarrationVox`, pengolahan `Natural`): jeda "..." diperpanjang 0,3 detik, tanpa penebalan bass, kompresi lembut, gema sangat tipis.<br>Mentah ada di `Voice/Raw3/Sari` (wanita, dipakai) dan `Voice/Raw3/Bima` (pria). Kalimat 3_2 memakai `Voice/Raw3/Radio` dan diberi efek transmisi radio + `SOLDIER/radio_noise_loop.wav`. Semua kalimat dicek dengan pengenal suara Whisper dan terucap sesuai naskah |
+| `SFX/sfx_soldier_radio_01.wav`, `_02` | Soldier memanggil bantuan lewat radio (GDD 5.1 tanda suara) | Dua bip tombol radio (prosedural) + seruan VoxCPM2 "Kontak! Kirim bantuan!" / "Markas! Butuh bantuan, cepat!" (`Voice/Raw3/Soldier`) dengan efek radio + `SOLDIER/radio_noise_loop.wav` |
+| `SFX/sfx_soldier_fire_01.wav`, `_02` | Tembakan Soldier | Junkala `Weapons/Single Shot Sounds/sfx_weapon_singleshot7.wav`, `singleshot8.wav` |
+| `SFX/sfx_soldier_aim_01.wav` | Tanda Soldier membidik (bunyi kokang) | Junkala `Weapons/Out of Ammo/sfx_wpn_reload.wav` |
+| `SFX/sfx_soldier_hit_01.wav` | Soldier terkena serangan | Junkala `General Sounds/Simple Damage Sounds/sfx_damage_hit3.wav` |
+| `SFX/sfx_soldier_death_01.wav`, `_02` | Soldier kalah | Junkala `Death Screams/Human/sfx_deathscream_human3.wav`, `human6.wav` |
+| `SFX/sfx_door_open_01.ogg`, `_02` | Pintu gedung terbuka saat Soldier bantuan keluar | Kenney RPG `doorOpen_1.ogg`, `doorOpen_2.ogg` |
+| `SFX/sfx_rifle_fire_01.wav` | Tembakan rifle | Junkala `Weapons/Single Shot Sounds/sfx_weapon_singleshot10.wav` |
+| `SFX/sfx_shotgun_fire_01.wav` | Tembakan shotgun | Junkala `Weapons/Shotgun/sfx_weapon_shotgun1.wav` |
+| `SFX/sfx_grenade_throw_01.wav` | Lempar granat | Junkala `Weapons/Melee/sfx_wpn_sword3.wav` (desir ayunan) |
+| `SFX/sfx_grenade_explode_01.wav` | Ledakan granat | Junkala `Explosions/Medium Length/sfx_exp_medium3.wav` |
+| `SFX/Cutscene/amb_opening_drone_loop.wav`, `amb_opening_wind_loop.wav`, `sfx_opening_boom.wav`, `sfx_opening_listrik_padam.wav`, `sfx_opening_guntur.wav` | Suasana cutscene: dengung, angin, dentuman CORE, listrik padam, guntur | Dibuat sendiri secara prosedural (derau tersaring), tanpa sumber luar |
+| `SFX/Cutscene/amb_opening_radio_loop.wav` | Statis radio panel 3 | `SOLDIER/radio_noise_loop.wav` + dengung listrik prosedural |
+| `SFX/Cutscene/sfx_opening_geraman.wav` | Geraman monster panel 2 | `MUTANT/monsters-snarls-2.ogg`, bagian terkeras 2,4 detik, diberi gema |
 | `SFX/sfx_medkit_start_01.ogg` | Mulai memakai medkit (membuka perban) | Kenney RPG `cloth1.ogg` |
 | `SFX/sfx_medkit_done_01.wav` | Medkit selesai, HP pulih | Junkala `General Sounds/Positive Sounds/sfx_sounds_powerup10.wav` |
 | `SFX/sfx_medkit_cancel_01.wav` | Medkit batal (terkena serangan) | Junkala `General Sounds/Negative Sounds/sfx_sounds_error1.wav` |

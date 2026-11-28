@@ -2,6 +2,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using LastResistance.Core;
+using LastResistance.Enemies;
 using LastResistance.Level;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -17,7 +18,7 @@ public static class BuildRuinedCityLayout
     const string P32 = Root + "/Art/Environment/RuinedCity/Prototype32/";
     const string NewTiles = Root + "/Art/Environment/RuinedCity/Pixel/Tiles/";
     const int GroundLayer = 6;
-    const int RightWall = 275, FloorBottomY = -6;
+    const int RightWall = 309, FloorBottomY = -6; // S5b 233–261, CP5 262, arena boss 264–304 (40 tile), pintu pabrik di x 304,5
 
     static GameObject Prefab(string path) => AssetDatabase.LoadAssetAtPath<GameObject>(path);
     static Sprite Spr(string path) => AssetDatabase.LoadAssetAtPath<Sprite>(path);
@@ -74,6 +75,44 @@ public static class BuildRuinedCityLayout
         }
         Object.DestroyImmediate(tex);
         return rows;
+    }
+
+    // Pintu gedung tempat Soldier bantuan keluar (GDD 5.1, LDD 1.2a). Gambar pintu Door_Ruined (2 × 3 tile, kiri bawah di x d)
+    // dibuat BuildRuinedCityReskin; di sini hanya bagian dalam yang menyala, cahaya di tanah, dan titik keluar.
+    static ReinforcementDoor ReinforcementDoorAt(Transform parent, int d)
+    {
+        const string BuildingArt = Root + "/Art/Environment/RuinedCity/Pixel/Building/";
+        var go = new GameObject($"PintuBantuan_{d}");
+        go.transform.SetParent(parent, false);
+        go.transform.position = new Vector3(d, 0f, 0f);
+        var inside = new GameObject("DalamMenyala").AddComponent<SpriteRenderer>();
+        inside.transform.SetParent(go.transform, false);
+        inside.sprite = Spr(BuildingArt + "Door_Inside_Lit.png"); inside.sortingOrder = 0; inside.enabled = false;
+        var spill = new GameObject("CahayaTanah").AddComponent<SpriteRenderer>();
+        spill.transform.SetParent(go.transform, false);
+        spill.transform.localPosition = new Vector3(1f, 0f, 0f);
+        spill.sprite = Spr(BuildingArt + "Door_LightSpill_Red.png"); spill.sortingOrder = 2; spill.enabled = false;
+        // Bagian dalam dan cahaya tanah memancarkan cahaya: tidak ikut diredupkan cahaya global malam (unlit).
+        var unlitGuid = AssetDatabase.FindAssets("Sprite-Unlit-Default t:Material").FirstOrDefault();
+        if (unlitGuid != null) { var unlit = AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(unlitGuid)); inside.sharedMaterial = unlit; spill.sharedMaterial = unlit; }
+        var lightGo = new GameObject("CahayaDalam");
+        lightGo.transform.SetParent(go.transform, false);
+        lightGo.transform.localPosition = new Vector3(1f, 1f, 0f);
+        var light = lightGo.AddComponent<UnityEngine.Rendering.Universal.Light2D>();
+        light.lightType = UnityEngine.Rendering.Universal.Light2D.LightType.Point;
+        light.pointLightOuterRadius = 4.5f; light.pointLightInnerRadius = 0.6f; light.falloffIntensity = 0.6f;
+        light.color = new Color(1f, 0.42f, 0.25f); light.intensity = 0f; light.enabled = false;
+        var exitPoint = new GameObject("TitikKeluar");
+        exitPoint.transform.SetParent(go.transform, false);
+        exitPoint.transform.localPosition = new Vector3(1f, 0.02f, 0f);
+        var door = go.AddComponent<ReinforcementDoor>();
+        var so = new SerializedObject(door);
+        so.FindProperty("openOverlay").objectReferenceValue = inside;
+        so.FindProperty("lightSpill").objectReferenceValue = spill;
+        so.FindProperty("doorLight").objectReferenceValue = light;
+        so.FindProperty("spawnPoint").objectReferenceValue = exitPoint.transform;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return door;
     }
 
     static Sprite pL, pM, pR;
@@ -150,6 +189,21 @@ public static class BuildRuinedCityLayout
         var spike = Prefab(Root + "/Prefabs/Level/Spike.prefab");
         var debris = Prefab(Root + "/Prefabs/Level/FallingDebris.prefab");
         var mutant = Prefab(Root + "/Prefabs/Enemies/Mutant.prefab");
+        var soldier = Prefab(Root + "/Prefabs/Enemies/Soldier.prefab");
+        var soldierData = AssetDatabase.LoadAssetAtPath<SoldierData>(Root + "/Data/Enemy_Soldier_RuinedCity.asset");
+        var chest = Prefab(Root + "/Prefabs/Level/WeaponChest.prefab");
+        var rifleData = AssetDatabase.LoadAssetAtPath<LastResistance.Weapons.RangedWeaponData>(Root + "/Data/Weapon_Rifle_Common.asset");
+        var shotgunData = AssetDatabase.LoadAssetAtPath<LastResistance.Weapons.RangedWeaponData>(Root + "/Data/Weapon_Shotgun_Common.asset");
+        // Peti senjata tetap (GDD 4.3): senjata + 1 magazine cadangan (Tabel Data 4), dan granat (usulan).
+        void WeaponChestAt(Transform parent, float x, string name, LastResistance.Weapons.RangedWeaponData w, int grenades)
+        {
+            var c = Place(chest, parent, x, 0f, name);
+            var cso = new SerializedObject(c.GetComponent<WeaponChest>());
+            cso.FindProperty("weapon").objectReferenceValue = w;
+            cso.FindProperty("reserveAmmo").intValue = w != null ? w.magazineSize : 0;
+            cso.FindProperty("grenades").intValue = grenades;
+            cso.ApplyModifiedPropertiesWithoutUndo();
+        }
 
         // ---- S2: Mutant ----
         var s2 = Seg(level, "S2_Mutant");
@@ -175,10 +229,15 @@ public static class BuildRuinedCityLayout
         Place(spike, s3, 112.5f, 0f, "Spike_S3_1");
         Place(spike, s3, 113.5f, 0f, "Spike_S3_2");
         Place(debris, s3, 128f, 0f, "Reruntuhan_S3");
-        Label(s3, "Soldier (nanti)", 113.5f, 5.3f, LabelColor);
-        Label(s3, "Soldier (nanti)", 120f, 7.8f, LabelColor);
+        // 2 Soldier berjaga sendiri-sendiri di ketinggian berbeda: tidak memanggil bantuan (LDD 1.2 S3).
+        Place(soldier, s3, 113.5f, 5.05f, "Soldier_S3_Lantai2");
+        Place(soldier, s3, 120f, 7.55f, "Soldier_S3_Lantai3");
+        Label(s3, "Soldier (berjaga sendiri)", 113.5f, 7.3f, LabelColor);
+        Label(s3, "Soldier (berjaga sendiri)", 120f, 9.8f, LabelColor);
         Label(s3, "Peti biasa di atap (nanti)", 121f, 8.8f, LabelColor);
-        Label(s3, "Peti rifle (nanti)", 133f, 1.2f, LabelColor);
+        // Peti senjata tetap di akhir S3: rifle Common (GDD 4.3, LDD 1.2 S3) + 3 granat (usulan revisi 28 Nov 2026).
+        WeaponChestAt(s3, 133f, "WeaponChest_Rifle", rifleData, 3);
+        Label(s3, "Peti rifle + 3 granat", 133f, 1.6f, LabelColor);
         Label(s3, "S3 Gedung bertingkat", 118f, 12f, Color.white);
 
         var cp2 = Seg(level, "CP2"); Place(checkpoint, cp2, 137f, 0f, "Checkpoint_CP2");
@@ -194,13 +253,18 @@ public static class BuildRuinedCityLayout
         }
         Place(mutant, s4, 156f, 0.02f, "Mutant_4");
         Label(s4, "Pintu Secret Mission (nanti)", 151f, 1.2f, LabelColor);
-        Label(s4, "Soldier (nanti)", 159f, 2.4f, LabelColor);
+        Place(soldier, s4, 159f, 0.02f, "Soldier_S4");                 // berjaga sendiri: tidak memanggil bantuan
+        Label(s4, "Soldier (berjaga sendiri)", 159f, 2.4f, LabelColor);
         Label(s4, "S4 Petunjuk Secret Mission", 150f, 9f, Color.white);
 
         var cp3 = Seg(level, "CP3"); Place(checkpoint, cp3, 162f, 0f, "Checkpoint_CP3");
 
         // ---- S5: ujian gabungan ----
         var s5 = Seg(level, "S5_UjianGabungan");
+        // Peti shotgun Common tepat setelah CP3, sebelum ujian (usulan revisi 28 Nov 2026; GDD menaruh shotgun di
+        // Abandoned Factory yang belum dibuat). Slot sudah penuh (pistol + rifle) → senjata yang dipegang ditukar.
+        WeaponChestAt(s5, 164.5f, "WeaponChest_Shotgun", shotgunData, 0);
+        Label(s5, "Peti shotgun (usulan)", 164.5f, 1.6f, LabelColor);
         Pit(s5, "PitZone_S5_A", 168f, 2f);
         Place(car, s5, 172f, 0f, "Mobil_Pijakan");
         Pit(s5, "PitZone_S5_B", 175f, 3f);
@@ -226,18 +290,63 @@ public static class BuildRuinedCityLayout
         Girder(s5, 219, 227, 5f);
         Place(spike, s5, 222.5f, 5f, "Spike_S5_Atas");
         Label(s5, "Peti biasa tersembunyi (nanti)", 225.5f, 6.3f, LabelColor);
-        Label(s5, "2 Soldier (nanti)", 226f, 1.2f, LabelColor);
-        Label(s5, "Pintu masuk Soldier bantuan (nanti)", 230f, 2.4f, LabelColor);
+        // Kelompok 2 Soldier di tanah datar, jauh dari lubang (LDD 1.2 S5). Soldier terakhir yang tidak segera dikalahkan
+        // memanggil bantuan lewat radio; bantuan keluar dari pintu gedung x 228 (GDD 5.1).
+        var sA = Place(soldier, s5, 222.5f, 0.02f, "Soldier_S5_1");
+        var sB = Place(soldier, s5, 225.5f, 0.02f, "Soldier_S5_2");
+        var door = ReinforcementDoorAt(s5, 228);
+        var squadGo = new GameObject("KelompokSoldier_S5");
+        squadGo.transform.SetParent(s5, false);
+        squadGo.transform.position = new Vector3(224f, 3f, 0f);
+        var squad = squadGo.AddComponent<SoldierSquad>();
+        var sqso = new SerializedObject(squad);
+        sqso.FindProperty("data").objectReferenceValue = soldierData;
+        var members = sqso.FindProperty("members"); members.arraySize = 2;
+        members.GetArrayElementAtIndex(0).objectReferenceValue = sA.GetComponent<Soldier>();
+        members.GetArrayElementAtIndex(1).objectReferenceValue = sB.GetComponent<Soldier>();
+        var doors = sqso.FindProperty("doors"); doors.arraySize = 1;
+        doors.GetArrayElementAtIndex(0).objectReferenceValue = door;
+        sqso.FindProperty("reinforcementPrefab").objectReferenceValue = soldier.GetComponent<Soldier>();
+        sqso.ApplyModifiedPropertiesWithoutUndo();
+        Label(s5, "2 Soldier (kelompok: bisa memanggil bantuan)", 224f, 2.4f, LabelColor);
+        Label(s5, "Pintu Soldier bantuan", 229f, 3.4f, LabelColor);
         Label(s5, "Platform bergerak", 195.5f, 1.4f, LabelColor);
         Label(s5, "S5 Ujian gabungan", 197f, 9f, Color.white);
 
         var cp4 = Seg(level, "CP4"); Place(checkpoint, cp4, 232f, 0f, "Checkpoint_CP4");
 
+        // ---- S5b: gerombolan Mutant sebelum boss (LDD 1.2a, usulan revisi 28 November 2026) ----
+        var s5b = Seg(level, "S5b_GerombolanMutant");
+        Place(rubble, s5b, 236f, 0f, "Rubble_Low_S5b");
+        Place(mutant, s5b, 240f, 0.02f, "Mutant_5");
+        Pit(s5b, "PitZone_S5b_Pancingan", 245f, 2f);        // Mutant 6 yang mengejar jatuh ke sini (GDD 5.3)
+        Place(mutant, s5b, 250f, 0.02f, "Mutant_6");
+        Place(car, s5b, 253f, 0f, "Mobil_S5b");
+        Place(mutant, s5b, 257f, 0.02f, "Mutant_7");
+        Place(mutant, s5b, 259f, 0.02f, "Mutant_8");
+        Label(s5b, "Lubang pancingan", 246f, 1.2f, LabelColor);
+        Label(s5b, "S5b Gerombolan Mutant", 247f, 9f, Color.white);
+
+        var cp5 = Seg(level, "CP5"); Place(checkpoint, cp5, 262f, 0f, "Checkpoint_CP5");
+
         // ---- S6: arena boss 40 tile (GDD 9.5) ----
         var s6 = Seg(level, "S6_ArenaBoss");
-        Place(car, s6, 244f, 0f, "Penghalang_1");
-        Place(car, s6, 264f, 0f, "Penghalang_2");
-        Label(s6, "S6 Arena boss – The Mutated Brute (nanti)", 254f, 9f, Color.white);
+        Place(car, s6, 274f, 0f, "Penghalang_1");
+        Place(car, s6, 294f, 0f, "Penghalang_2");
+        Label(s6, "S6 Arena boss – The Mutated Brute (nanti)", 284f, 9f, Color.white);
+        // Pintu keluar arena (GDD 2, 6.9, 9.5): dilewati → timer berhenti → Area Result. Pintu 2 tile di x 270–271.
+        var exit = new GameObject("PintuKeluar_Area1");
+        exit.transform.SetParent(s6, false);
+        exit.transform.position = new Vector3(306.4f, 0f, 0f); // jauh di dalam lorong pintu: pemain sudah tertutup gelap
+        var exitCol = exit.AddComponent<BoxCollider2D>(); exitCol.isTrigger = true; exitCol.size = new Vector2(1.2f, 3f); exitCol.offset = new Vector2(0.6f, 1.5f);
+        var exitComp = exit.AddComponent<AreaExit>();
+        // Referensi timer dan panel Area Result (dibuat BuildMenus) dipasang ulang karena trigger dibuat baru.
+        var exso = new SerializedObject(exitComp);
+        exso.FindProperty("timer").objectReferenceValue = Object.FindAnyObjectByType<LastResistance.Meta.AreaTimer>(FindObjectsInactive.Include);
+        exso.FindProperty("resultPanel").objectReferenceValue = Object.FindAnyObjectByType<LastResistance.UI.AreaResultPanel>(FindObjectsInactive.Include);
+        exso.ApplyModifiedPropertiesWithoutUndo();
+        log.AppendLine($"Pintu keluar: timer {(exso.FindProperty("timer").objectReferenceValue != null ? "ok" : "TIDAK ADA")}, panel {(exso.FindProperty("resultPanel").objectReferenceValue != null ? "ok" : "TIDAK ADA")}");
+        Label(s6, "Pintu masuk pabrik = keluar area (boss belum ada: sudah terbuka)", 304f, 5.6f, LabelColor);
 
         // ---- Batas kamera, pengaman jatuh, latar bawah ----
         var follow = Camera.main.GetComponent<CameraFollow>();
@@ -257,7 +366,10 @@ public static class BuildRuinedCityLayout
         log.AppendLine("S3: platform y2/4/6, 2 duri lantai bawah, reruntuhan di pintu keluar (128). CP2 137");
         log.AppendLine("S4: lampu, Mutant_4 (156). CP3 162");
         log.AppendLine("S5: lubang 2 + mobil + lubang 3, 2 duri, reruntuhan, lubang 8 + platform bergerak, 3 reruntuhan beruntun, jalur atas berduri. CP4 232");
-        log.AppendLine($"S6: arena 234–274. Tembok kanan {RightWall}, kamera x maks {RightWall + 1}");
+        log.AppendLine($"Soldier: S3 lantai 2 (113,5) dan lantai 3 (120), S4 (159), kelompok S5 (222,5 dan 225,5) + pintu bantuan x 228 (data {(soldierData != null ? "ok" : "TIDAK ADA")})");
+        log.AppendLine($"Peti senjata: rifle + 3 granat x 133 ({(rifleData != null ? "ok" : "DATA TIDAK ADA")}), shotgun x 164,5 ({(shotgunData != null ? "ok" : "DATA TIDAK ADA")})");
+        log.AppendLine("S5b: puing, 4 Mutant (240, 250, 257, 259), lubang pancingan 245–246, mobil 253. CP5 262");
+        log.AppendLine($"S6: arena 264–304. Tembok kanan {RightWall}, kamera x maks {RightWall + 1}");
         return log.ToString();
     }
 }

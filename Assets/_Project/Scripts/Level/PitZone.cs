@@ -13,6 +13,8 @@ namespace LastResistance.Level
         {
             var mutant = other.GetComponentInParent<Mutant>();
             if (mutant != null) { mutant.FallIntoPit(); return; }
+            var soldier = other.GetComponentInParent<Soldier>();
+            if (soldier != null) { soldier.FallIntoPit(); return; }
 
             if (other.GetComponentInParent<PlayerMovement>() == null) return;
             if (LivesManager.Instance != null) LivesManager.Instance.LoseLife();

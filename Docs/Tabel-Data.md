@@ -75,6 +75,10 @@ Magazine hasil pengali dibulatkan ke atas. Unique Weapon tidak memakai pengali r
 | Jarak lempar granat | Sampai posisi kursor, paling jauh 8 tile | |
 | Jeda antar lemparan | 0,5 detik | |
 | Granat melukai pemain | Tidak **(usulan)** | |
+| Jeda dari tombol Q sampai granat lepas | 0,12 detik **(usulan)** | Ayunan lengan animasi lempar |
+| Lama terbang granat ke posisi kursor | 0,4 detik (dekat) sampai 0,9 detik (8 tile) **(usulan)** | Sebelum sumbu 1 detik habis |
+| Gravitasi granat | 30 tile/detik² **(usulan)** | Granat memantul pelan di tanah |
+| Granat dari peti rifle S3 | 3 **(usulan)** | Sampai storage dan peti biasa dibuat |
 
 ## 5. Isi Peti dan Drop Soldier (GDD 4.3)
 
@@ -106,6 +110,21 @@ HP musuh mengikuti rumus C.4 dan pengali di GDD 5.1. Damage serangan sama dengan
 | Lama Soldier memegang radio sebelum bantuan datang | 1,5 detik |
 | Soldier bantuan di layar pada saat yang sama | Paling banyak 3 |
 | Masa tunggu sebelum Robot bisa memasang shield lagi | 3 detik |
+
+**Soldier di prototipe (usulan, revisi 28 November 2026, GDD 5.1):**
+
+| Data | Nilai awal |
+| --- | --- |
+| Jangkauan peluru Soldier | 14 tile |
+| Sudut bidik terbesar dari arah hadap (atas/bawah) | 35° |
+| Jarak patroli dari posisi awal | 2 tile ke kiri dan kanan |
+| Berhenti di ujung patroli | 1 detik |
+| Tetap siaga setelah pemain hilang dari pandangan | 1,5 detik |
+| Jeda antar Soldier bantuan yang keluar dari pintu | 1,2 detik |
+| Jarak pintu bantuan di depan pemain | 3–16 tile |
+| Lama Soldier bantuan keluar dari kegelapan pintu | 0,6 detik |
+| Mayat Soldier bantuan memudar setelah | 2 detik |
+| Damage peluru Soldier | Damage sentuhan area (Ruined City 11, diterima Rex 9) |
 
 ## 7. Boss (GDD 5.2)
 
@@ -149,11 +168,12 @@ Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander
 
 Hasil hitungan dari angka di atas untuk memeriksa rasa permainan saat playtest. Bagian ini bukan angka baru.
 
-- **Musuh biasa di Ruined City (HP 30):** kalah dengan 3 pukulan melee (Rex 2), 3 tembakan pistol (Kai 2), 4 tembakan rifle, atau 1 tembakan shotgun jika semua butir kena.
-- **Mutant mengamuk:** dengan melee atau pistol, Mutant di Ruined City mengamuk setelah pukulan kedua (sisa HP 6), jadi pemain sempat melihat tandanya sebelum Mutant kalah.
+- **Soldier di Ruined City (HP 30):** kalah dengan 3 pukulan melee (Rex 2), 3 tembakan pistol (Kai 2), 4 tembakan rifle, atau 1 tembakan shotgun jika semua butir kena.
+- **Mutant di Ruined City (HP 45, pengali ×1,5, usulan):** kalah dengan 4 pukulan melee (Rex 3) atau 4 tembakan pistol.
+- **Mutant mengamuk:** dengan melee atau pistol, Mutant di Ruined City mengamuk setelah pukulan ketiga (sisa HP 9, batas 20% = 9), jadi pemain sempat melihat tandanya sebelum Mutant kalah. Rex (melee 16) mengalahkannya dengan pukulan ketiga sebelum sempat mengamuk.
 - **The Mutated Brute (HP 320):** butuh sekitar 27 tembakan pistol, 11 tembakan shotgun yang semua butirnya kena, atau 7 tembakan Wasteland Shotgun.
-- **Thunder Launcher di Abandoned Factory:** satu ledakan langsung mengalahkan Soldier atau Mutant (HP 40), sedangkan Robot (HP 60) butuh 2 tembakan, tetapi shield-nya langsung batal.
-- **CORE Rifle di Contaminated Zone:** Mutant atau Soldier (HP 50) kalah dengan 2 tembakan dan Monster (HP 125) dengan 5 tembakan. Setiap tembakan mengenai semua musuh biasa dalam satu garis.
+- **Thunder Launcher di Abandoned Factory:** satu ledakan langsung mengalahkan Soldier (HP 40), sedangkan Mutant (HP 60) dan Robot (HP 60) butuh 2 tembakan, tetapi shield-nya langsung batal.
+- **CORE Rifle di Contaminated Zone:** Soldier (HP 50) kalah dengan 2 tembakan, Mutant (HP 75) dengan 3 tembakan, dan Monster (HP 125) dengan 5 tembakan. Setiap tembakan mengenai semua musuh biasa dalam satu garis.
 - **Pemain di Ruined City:** Nova (HP 100) kalah setelah 10 serangan Soldier atau 5 kali terkena Charge Attack. Kai (HP 90) kalah setelah 9 serangan Soldier, dan Rex (HP 150, damage diterima −15%) setelah 17.
 
 ## 10. Acuan dari Game Lain
@@ -171,3 +191,14 @@ Angka di dokumen ini disusun untuk Last Resistance, dengan acuan berikut sebagai
 | Serangan khusus Monster setiap 35% HP (GDD 5.1) | Monster Hunter: monster mengamuk setelah menerima jumlah damage tertentu (Rathalos: 550), dan batas status kembali ke nol setelah terpicu | [Monster Hunter Wiki](https://monsterhunterwiki.org/wiki/User:Zugzwang/Sandbox/LargeMonsterV4), [Fextralife: MH Rise Combat](https://monsterhunterrise.wiki.fextralife.com/Combat) |
 
 Angka lain, seperti peluang 4%, 3 magazine, dan 3 item di peti persediaan, dipilih dari rentang yang sebelumnya tertulis di GDD.
+
+## 11. Masuk Area (GDD 2 Game Design Definitions, usulan revisi 28 November 2026)
+
+| Data | Nilai awal | Catatan |
+| --- | --- | --- |
+| Kabut tebal diam di awal | 0,4 detik | Layar tertutup penuh |
+| Kabut menipis dan tersibak ke samping | 1,6 detik | Karakter terlihat dari dekat |
+| Zoom out mulai | 1,3 detik setelah area dimuat | Setelah kabut hampir hilang |
+| Lama zoom out | 2,2 detik | Dari 0,4× pandangan normal ke pandangan normal |
+| HUD muncul | 0,5 detik | Setelah kendali aktif |
+| Kabut singkat setelah Ulangi Area | 0,7 detik | Tanpa zoom out |

@@ -82,6 +82,7 @@ public static class BuildM1
         // Peta terpisah agar Esc tetap aktif saat input gameplay dimatikan (pause, settings, Game Over).
         var system = asset.AddActionMap("System");
         system.AddAction("Pause", InputActionType.Button).AddBinding("<Keyboard>/escape", groups: KbM);
+        system.AddAction("Skip", InputActionType.Button).AddBinding("<Keyboard>/space", groups: KbM); // lewati cutscene
 
         File.WriteAllText(InputPath, asset.ToJson());
         Object.DestroyImmediate(asset);

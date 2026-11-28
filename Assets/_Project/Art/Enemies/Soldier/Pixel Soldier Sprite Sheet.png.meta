@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: abb058258a52b4d428ea85180c96bbfb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7452345400911866821
+    second: Pixel Soldier Sprite Sheet_0
+  - first:
+      213: 8509015000580601893
+    second: Pixel Soldier Sprite Sheet_1
+  - first:
+      213: -7424507750303237117
+    second: Pixel Soldier Sprite Sheet_2
+  - first:
+      213: 7394053846091946921
+    second: Pixel Soldier Sprite Sheet_3
+  - first:
+      213: 1877454860395199865
+    second: Pixel Soldier Sprite Sheet_4
+  - first:
+      213: 1695936039157941946
+    second: Pixel Soldier Sprite Sheet_5
+  - first:
+      213: -598425567568212161
+    second: Pixel Soldier Sprite Sheet_6
+  - first:
+      213: -3959161893675597605
+    second: Pixel Soldier Sprite Sheet_7
+  - first:
+      213: 9221059167873216683
+    second: Pixel Soldier Sprite Sheet_8
+  - first:
+      213: 5431540671508993266
+    second: Pixel Soldier Sprite Sheet_9
+  - first:
+      213: -5713466620279692059
+    second: Pixel Soldier Sprite Sheet_10
+  - first:
+      213: -3656259029830888983
+    second: Pixel Soldier Sprite Sheet_11
+  - first:
+      213: -7062428096650781096
+    second: Pixel Soldier Sprite Sheet_12
+  - first:
+      213: 4323460019085064374
+    second: Pixel Soldier Sprite Sheet_13
+  - first:
+      213: 6063192511330838305
+    second: Pixel Soldier Sprite Sheet_14
+  - first:
+      213: 5373716486478644311
+    second: Pixel Soldier Sprite Sheet_15
+  - first:
+      213: -2151209093231288463
+    second: Pixel Soldier Sprite Sheet_16
+  - first:
+      213: 6903541368665740736
+    second: Pixel Soldier Sprite Sheet_17
+  - first:
+      213: -4797495165593217824
+    second: Pixel Soldier Sprite Sheet_18
+  - first:
+      213: -2106897890763066628
+    second: Pixel Soldier Sprite Sheet_19
+  - first:
+      213: 2373017406440120567
+    second: Pixel Soldier Sprite Sheet_20
+  - first:
+      213: 526416493460841654
+    second: Pixel Soldier Sprite Sheet_21
+  - first:
+      213: 8581642857996113336
+    second: Pixel Soldier Sprite Sheet_22
+  - first:
+      213: 9208203213699288430
+    second: Pixel Soldier Sprite Sheet_23
+  - first:
+      213: 7243842247200642352
+    second: Pixel Soldier Sprite Sheet_24
+  - first:
+      213: 3731864444893741468
+    second: Pixel Soldier Sprite Sheet_25
+  - first:
+      213: -7725211773334772096
+    second: Pixel Soldier Sprite Sheet_26
+  - first:
+      213: 7941734951716767522
+    second: Pixel Soldier Sprite Sheet_27
+  - first:
+      213: -1466667554350101681
+    second: Pixel Soldier Sprite Sheet_28
+  - first:
+      213: 5586494585507763705
+    second: Pixel Soldier Sprite Sheet_29
+  - first:
+      213: -6205968007552291759
+    second: Pixel Soldier Sprite Sheet_30
+  - first:
+      213: 4932179376397455398
+    second: Pixel Soldier Sprite Sheet_31
+  - first:
+      213: -3362177193543095997
+    second: Pixel Soldier Sprite Sheet_32
+  - first:
+      213: 4463188666718774695
+    second: Pixel Soldier Sprite Sheet_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 271
+        width: 265
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb2edc68ac0c6760800000000000000
+      internalID: 7452345400911866821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 765
+        height: 879
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528b3127f08161670800000000000000
+      internalID: 8509015000580601893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 497
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c7a0fa989d6f890800000000000000
+      internalID: -7424507750303237117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 527
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abdb623cc4fc9660800000000000000
+      internalID: 7394053846091946921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 499
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dbfa39f3f0e0a10800000000000000
+      internalID: 1877454860395199865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 473
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6cac797dc298710800000000000000
+      internalID: 1695936039157941946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 690
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fc59ced17f1b7f0800000000000000
+      internalID: -598425567568212161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 668
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd00437fb3b3e09c0800000000000000
+      internalID: -3959161893675597605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 521
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba031f93578c7ff70800000000000000
+      internalID: 9221059167873216683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 419
+        width: 47
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f451649675b06b40800000000000000
+      internalID: 5431540671508993266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 15
+        width: 739
+        height: 853
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e46d2e4160b5b0b0800000000000000
+      internalID: -5713466620279692059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 582
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e19d18b8cb524dc0800000000000000
+      internalID: -3656259029830888983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 627
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e546f70173dfd90800000000000000
+      internalID: -7062428096650781096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 628
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b83b2e0bf3000c30800000000000000
+      internalID: 4323460019085064374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 569
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127eea20779c42450800000000000000
+      internalID: 6063192511330838305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 275
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754483c5ca6439a40800000000000000
+      internalID: 5373716486478644311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 289
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fdb503abe5522e0800000000000000
+      internalID: -2151209093231288463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 275
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5198b5c4e4ecf50800000000000000
+      internalID: 6903541368665740736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 241
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4992ba09fdb6db0800000000000000
+      internalID: -4797495165593217824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 245
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf23c0bf78bc2c2e0800000000000000
+      internalID: -2106897890763066628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0aea422c6aee020800000000000000
+      internalID: 2373017406440120567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 201
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4e3a003053e4700800000000000000
+      internalID: 526416493460841654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5502c36be181770800000000000000
+      internalID: 8581642857996113336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 160
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d0824290c1acf70800000000000000
+      internalID: 9208203213699288430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 178
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0359c51f42c478460800000000000000
+      internalID: 7243842247200642352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c914dcbb0fe3ac330800000000000000
+      internalID: 3731864444893741468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 119
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08627b372d88ac490800000000000000
+      internalID: -7725211773334772096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 152
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227c1698cd5b63e60800000000000000
+      internalID: 7941734951716767522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 136
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b0f5b41a955abe0800000000000000
+      internalID: -1466667554350101681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 86
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f555dc1a37378d40800000000000000
+      internalID: 5586494585507763705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 80
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c286e4af8ffd9a0800000000000000
+      internalID: -6205968007552291759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 98
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6209da2d20f927440800000000000000
+      internalID: 4932179376397455398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 86
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349a1f2f7a52751d0800000000000000
+      internalID: -3362177193543095997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Soldier Sprite Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a56255027e60fd30800000000000000
+      internalID: 4463188666718774695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Soldier Sprite Sheet_0: 7452345400911866821
+      Pixel Soldier Sprite Sheet_1: 8509015000580601893
+      Pixel Soldier Sprite Sheet_10: -5713466620279692059
+      Pixel Soldier Sprite Sheet_11: -3656259029830888983
+      Pixel Soldier Sprite Sheet_12: -7062428096650781096
+      Pixel Soldier Sprite Sheet_13: 4323460019085064374
+      Pixel Soldier Sprite Sheet_14: 6063192511330838305
+      Pixel Soldier Sprite Sheet_15: 5373716486478644311
+      Pixel Soldier Sprite Sheet_16: -2151209093231288463
+      Pixel Soldier Sprite Sheet_17: 6903541368665740736
+      Pixel Soldier Sprite Sheet_18: -4797495165593217824
+      Pixel Soldier Sprite Sheet_19: -2106897890763066628
+      Pixel Soldier Sprite Sheet_2: -7424507750303237117
+      Pixel Soldier Sprite Sheet_20: 2373017406440120567
+      Pixel Soldier Sprite Sheet_21: 526416493460841654
+      Pixel Soldier Sprite Sheet_22: 8581642857996113336
+      Pixel Soldier Sprite Sheet_23: 9208203213699288430
+      Pixel Soldier Sprite Sheet_24: 7243842247200642352
+      Pixel Soldier Sprite Sheet_25: 3731864444893741468
+      Pixel Soldier Sprite Sheet_26: -7725211773334772096
+      Pixel Soldier Sprite Sheet_27: 7941734951716767522
+      Pixel Soldier Sprite Sheet_28: -1466667554350101681
+      Pixel Soldier Sprite Sheet_29: 5586494585507763705
+      Pixel Soldier Sprite Sheet_3: 7394053846091946921
+      Pixel Soldier Sprite Sheet_30: -6205968007552291759
+      Pixel Soldier Sprite Sheet_31: 4932179376397455398
+      Pixel Soldier Sprite Sheet_32: -3362177193543095997
+      Pixel Soldier Sprite Sheet_33: 4463188666718774695
+      Pixel Soldier Sprite Sheet_4: 1877454860395199865
+      Pixel Soldier Sprite Sheet_5: 1695936039157941946
+      Pixel Soldier Sprite Sheet_6: -598425567568212161
+      Pixel Soldier Sprite Sheet_7: -3959161893675597605
+      Pixel Soldier Sprite Sheet_8: 9221059167873216683
+      Pixel Soldier Sprite Sheet_9: 5431540671508993266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

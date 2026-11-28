@@ -40,6 +40,10 @@ namespace LastResistance.UI
         [Header("Timer")]
         [SerializeField] Text timerText;
 
+        [Header("Granat (GDD 6.5 kanan bawah, usulan)")]
+        [SerializeField] PlayerGrenade grenades;
+        [SerializeField] Text grenadeText;
+
         void Update()
         {
             // HP
@@ -72,6 +76,9 @@ namespace LastResistance.UI
 
             // Timer area
             timerText.text = AreaTimer.Format(timer.Elapsed);
+
+            // Jumlah granat (Q)
+            if (grenades != null && grenadeText != null) grenadeText.text = "x" + grenades.Count;
         }
     }
 }

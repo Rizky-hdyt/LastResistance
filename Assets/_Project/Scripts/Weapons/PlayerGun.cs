@@ -28,6 +28,8 @@ namespace LastResistance.Weapons
         [SerializeField] SpriteRenderer gunSprite;
         [SerializeField] Transform muzzle;
         [SerializeField] SpriteRenderer muzzleFlash;
+        [Tooltip("Cahaya 2D kilatan moncong (opsional)")]
+        [SerializeField] Behaviour muzzleLight;
         [Tooltip("Lama kilatan moncong tampil, detik (usulan)")]
         [SerializeField] float muzzleFlashTime = 0.05f;
 
@@ -77,11 +79,13 @@ namespace LastResistance.Weapons
             Vector2 toCursor = facing.CursorWorldPosition - (Vector2)aimPivot.position;
             AimDirection = keyboardFire || toCursor.sqrMagnitude < 0.01f ? new Vector2(facing.Direction, 0f) : toCursor.normalized;
 
+            if (slot != null && slot.data != shownWeapon) ShowWeapon(slot.data);
             if (playerAnimator != null) playerAnimator.SetArmed(slot != null);
             // Lengan bidik tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.).
             gunSprite.enabled = slot != null && (playerAnimator == null || playerAnimator.ShowsGunArm);
             if (slot != null) UpdateArmPose();
             muzzleFlash.enabled = Time.time < flashUntil && gunSprite.enabled;
+            if (muzzleLight != null) muzzleLight.enabled = muzzleFlash.enabled;
 
             if (playerAnimator != null && playerAnimator.BlocksActions) { facing.SetForceCursor(false); return; } // mati/bangun
 
@@ -109,6 +113,16 @@ namespace LastResistance.Weapons
                 else if (weapons.GetReserve(slot.data.ammoType) > 0) TryStartReload(slot);
                 else { GameAudio.Play(SfxId.GunEmpty); nextFireTime = Time.time + slot.data.fireInterval; }
             }
+        }
+
+        // Lengan + senjata dan posisi ujung laras mengikuti senjata yang dipegang (pistol, rifle, shotgun).
+        RangedWeaponData shownWeapon;
+
+        void ShowWeapon(RangedWeaponData d)
+        {
+            shownWeapon = d;
+            if (d.heldSprite != null) gunSprite.sprite = d.heldSprite;
+            muzzle.localPosition = new Vector3(d.muzzleOffset.x, d.muzzleOffset.y, muzzle.localPosition.z);
         }
 
         // Lengan berputar di bahu ke arah bidik. Jika kursor di belakang badan (berlari menjauhi kursor tanpa menembak),

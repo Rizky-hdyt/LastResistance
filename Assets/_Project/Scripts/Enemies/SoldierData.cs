@@ -1,0 +1,66 @@
+using UnityEngine;
+
+namespace LastResistance.Enemies
+{
+    /// <summary>
+    /// Angka Dominion Soldier (Tabel Data 6, GDD 5.1). HP = HP dasar area (GDD C.4) × pengali. Satu aset per kelompok area:
+    /// di Ruined City Soldier menembak lebih lambat, mulai Abandoned Factory lebih cepat. Semua nilai awal untuk playtest.
+    /// </summary>
+    [CreateAssetMenu(menuName = "Last Resistance/Soldier Data", fileName = "Enemy_Soldier")]
+    public class SoldierData : ScriptableObject
+    {
+        [Header("HP (GDD 5.1)")]
+        [Tooltip("Pengali HP terhadap HP dasar area. Soldier ×1")]
+        [Min(0.1f)] public float hpMultiplier = 1f;
+
+        [Header("Perilaku (Tabel Data 6)")]
+        [Tooltip("Kecepatan patroli, tile/detik: 2")]
+        [Min(0f)] public float patrolSpeed = 2f;
+        [Tooltip("Mulai bereaksi saat pemain terlihat dalam jarak ini, tile: 12")]
+        [Min(0f)] public float sightRange = 12f;
+        [Tooltip("Kecepatan peluru lurus, tile/detik. Ruined City 6, mulai Abandoned Factory 9")]
+        [Min(0.1f)] public float bulletSpeed = 6f;
+        [Tooltip("Lama tanda (membidik) sebelum menembak, detik: 0,4")]
+        [Min(0f)] public float telegraphTime = 0.4f;
+        [Tooltip("Jeda antar tembakan, detik. Ruined City 2, mulai Abandoned Factory 1,2")]
+        [Min(0.1f)] public float fireInterval = 2f;
+
+        [Header("Memanggil bantuan (GDD 5.1, Tabel Data 6)")]
+        [Tooltip("Soldier terakhir di kelompoknya yang tidak dikalahkan dalam waktu ini memakai radio, detik: 3")]
+        [Min(0f)] public float callDelay = 3f;
+        [Tooltip("Lama memegang radio sebelum bantuan datang, detik: 1,5")]
+        [Min(0f)] public float radioTime = 1.5f;
+        [Tooltip("Jumlah Soldier bantuan: Ruined City 5, Abandoned Factory 6, Contaminated Zone dan The CORE Facility 7")]
+        [Min(0)] public int reinforcementCount = 5;
+        [Tooltip("Soldier bantuan di layar pada saat yang sama, paling banyak: 3")]
+        [Min(1)] public int maxReinforcementsOnScreen = 3;
+
+        [Header("USULAN (belum ada di Tabel Data)")]
+        [Tooltip("Jangkauan peluru, tile. Usulan: 14 (sedikit lebih jauh dari jarak pandang 12)")]
+        [Min(1f)] public float bulletRange = 14f;
+        [Tooltip("Sudut bidik terbesar ke atas/bawah dari arah hadap, derajat. Usulan: 35")]
+        [Range(0f, 80f)] public float maxAimAngle = 35f;
+        [Tooltip("Jarak patroli ke kiri dan kanan dari posisi awal, tile. 0 = berjaga di tempat sambil menoleh. Usulan: 2")]
+        [Min(0f)] public float patrolDistance = 2f;
+        [Tooltip("Berhenti sejenak di ujung patroli, detik. Usulan: 1")]
+        [Min(0f)] public float patrolPause = 1f;
+        [Tooltip("Tetap siaga setelah pemain hilang dari pandangan, detik. Usulan: 1,5")]
+        [Min(0f)] public float loseSightDelay = 1.5f;
+        [Tooltip("Jeda antar Soldier bantuan yang keluar dari pintu, detik. Usulan: 1,2")]
+        [Min(0f)] public float reinforcementInterval = 1.2f;
+        [Tooltip("Lama Soldier bantuan keluar dari kegelapan pintu (siluet gelap → terang), detik. Usulan: 0,6")]
+        [Min(0.05f)] public float emergeFadeTime = 0.6f;
+        [Tooltip("Pintu dipakai hanya jika berada sejauh ini di depan pemain (arah level ke kanan), tile. Usulan: 3")]
+        [Min(0f)] public float doorMinAhead = 3f;
+        [Tooltip("...dan tidak lebih jauh dari ini dari pemain (masih tampak di layar), tile. Usulan: 16")]
+        [Min(1f)] public float doorMaxDistance = 16f;
+        [Tooltip("Lama kilasan warna saat terkena serangan, detik. Usulan: 0,1")]
+        [Min(0f)] public float hitFlashTime = 0.1f;
+        [Tooltip("Lama pose tersentak saat terkena (tidak membatalkan bidikan atau radio), detik. Usulan: 0,2")]
+        [Min(0f)] public float hurtTime = 0.2f;
+        [Tooltip("Lama pose hentakan setelah menembak, detik. Usulan: 0,15")]
+        [Min(0f)] public float shootPoseTime = 0.15f;
+        [Tooltip("Mayat Soldier bantuan memudar dan dihapus setelah ini, detik. Usulan: 2")]
+        [Min(0f)] public float corpseTime = 2f;
+    }
+}

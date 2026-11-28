@@ -49,7 +49,7 @@ namespace LastResistance.UI
             if (RebindRow.AnyRebinding || RebindRow.EndedFrame == Time.frameCount) return;
             if (confirm.activeSelf) { confirm.SetActive(false); Select(mainMenuButton); return; }
             if (IsPaused) Resume();
-            else if (LivesManager.Instance == null || !LivesManager.Instance.IsGameOver) Pause();
+            else if ((LivesManager.Instance == null || !LivesManager.Instance.IsGameOver) && !LastResistance.Level.AreaExit.AreaFinished) Pause();
         }
 
         public void Pause()

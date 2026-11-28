@@ -68,6 +68,150 @@ public static class BuildCityProps
 
     static void Mullions(Img t, Color32 c) { t.Rect(15, 8, 16, 23, c); t.Rect(10, 15, 21, 15, c); }
 
+    // Huruf 5 × 7 untuk papan pabrik.
+    static readonly System.Collections.Generic.Dictionary<char, string[]> Glyph = new System.Collections.Generic.Dictionary<char, string[]>
+    {
+        ['A'] = new[] { ".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#" },
+        ['R'] = new[] { "####.", "#...#", "#...#", "####.", "#.#..", "#..#.", "#...#" },
+        ['E'] = new[] { "#####", "#....", "#....", "####.", "#....", "#....", "#####" },
+        ['2'] = new[] { ".###.", "#...#", "....#", "..##.", ".#...", "#....", "#####" },
+        ['P'] = new[] { "####.", "#...#", "#...#", "####.", "#....", "#....", "#...." },
+        ['B'] = new[] { "####.", "#...#", "#...#", "####.", "#...#", "#...#", "####." },
+        ['I'] = new[] { "###", ".#.", ".#.", ".#.", ".#.", ".#.", "###" },
+        ['K'] = new[] { "#...#", "#..#.", "#.#..", "##...", "#.#..", "#..#.", "#...#" },
+        [' '] = new[] { "..", "..", "..", "..", "..", "..", ".." },
+    };
+
+    static void Text(Img img, string s, int x, int y, Color32 c)
+    {
+        foreach (var ch in s)
+        {
+            var g = Glyph[ch];
+            for (int gy = 0; gy < 7; gy++) for (int gx = 0; gx < g[gy].Length; gx++) if (g[gy][gx] == '#') img.Set(x + gx, y + gy, c);
+            x += g[0].Length + 1;
+        }
+    }
+
+    static int TextWidth(string s) { int w = 0; foreach (var ch in s) w += Glyph[ch][0].Length + 1; return w - 1; }
+
+    static Color32 Blend(Color32 a, Color32 b, float t) => Color32.Lerp(a, b, Mathf.Clamp01(t));
+
+    // Pabrik dilihat dari samping, pintu masuk menghadap kiri (arah datang pemain). 288 × 320 px (9 × 10 tile),
+    // pivot kiri bawah. Digambar DI DEPAN pemain: saat masuk, pemain tertutup dinding dan gelapnya pintu.
+    static void DrawFactory()
+    {
+        const int Wd = 288, Ht = 320, Ground = 319, WallX = 48, DoorTop = 208, InX0 = 52, InX1 = 140, RoofY = 80;
+        var f = new Img(Wd, Ht);
+        Color32 steel = C(70, 80, 92), steelHi = C(98, 108, 120), steelLo = C(46, 52, 62), seam = C(30, 34, 42);
+        // Dinding seng bergelombang (kanan pintu sampai tanah, dan di atas pintu).
+        for (int y = RoofY; y <= Ground; y++)
+            for (int x = WallX; x < Wd; x++)
+            {
+                if (x >= InX0 && x <= InX1 && y >= DoorTop) continue;              // lubang pintu
+                int r = x % 6;
+                var c = r == 0 ? steelHi : r >= 4 ? steelLo : steel;
+                if ((y - RoofY) % 64 == 0) c = seam;                                // sambungan lembaran
+                int streak = Hash(x / 6, 3) % 7;                                    // noda karat menetes
+                if (streak == 0) c = Blend(c, Rust, 0.55f * Mathf.Clamp01(1f - (y - RoofY) / 140f));
+                if (Hash(x, y) % 97 == 0) c = RustDark;
+                f.Set(x, y, Blend(c, C(20, 18, 28), 0.25f));                        // sedikit gelap (senja)
+            }
+        // Atap gergaji dengan kaca di sisi tegak.
+        for (int x = WallX; x < Wd; x++)
+        {
+            int t = (x - WallX) % 60;
+            int top = RoofY - t * 22 / 60;
+            for (int y = top; y < RoofY; y++) f.Set(x, y, y == top ? C(120, 126, 136) : C(58, 64, 74));
+            if (t >= 56) for (int y = RoofY - 22; y < RoofY; y++) f.Set(x, y, (y % 4 == 0) ? C(40, 60, 84) : C(62, 92, 120)); // kaca atap
+            f.Set(x, top - 1, Outline);
+        }
+        // Cerobong dengan pita merah-putih.
+        for (int y = 0; y < RoofY; y++)
+            for (int x = 230; x <= 256; x++)
+            {
+                bool band = (y >= 10 && y <= 20) || (y >= 30 && y <= 38);
+                Color32 c = band ? ((y / 5) % 2 == 0 ? C(160, 44, 36) : C(206, 200, 192)) : C(84, 70, 64);
+                if (x == 230 || x == 256) c = Outline; else if (x <= 233) c = Blend(c, C(255, 255, 255), 0.12f); else if (x >= 253) c = Blend(c, C(0, 0, 0), 0.3f);
+                f.Set(x, y, c);
+            }
+        f.Rect(227, 0, 259, 4, C(30, 30, 36));
+        // Jendela atas (sebagian menyala).
+        for (int k = 0; k < 4; k++)
+        {
+            int x0 = 158 + k * 30, y0 = 104;
+            f.Rect(x0 - 1, y0 - 1, x0 + 18, y0 + 14, Outline);
+            bool lit = k != 2;
+            for (int y = y0; y < y0 + 14; y++) for (int x = x0; x < x0 + 18; x++)
+                    f.Set(x, y, lit ? Blend(C(255, 210, 120), C(220, 130, 50), (y - y0) / 14f) : C(18, 20, 28));
+            f.Rect(x0 + 8, y0, x0 + 9, y0 + 13, Outline);
+            if (!lit) { f.Set(x0 + 3, y0 + 2, C(90, 92, 110)); f.Set(x0 + 14, y0 + 10, C(90, 92, 110)); }
+        }
+        // Papan "AREA 2 / PABRIK".
+        f.Rect(150, 136, 226, 178, Outline);
+        f.Rect(151, 137, 225, 177, C(36, 34, 44));
+        f.Rect(151, 137, 225, 138, C(232, 134, 42));
+        Text(f, "AREA 2", 188 - TextWidth("AREA 2") / 2, 145, C(240, 228, 200));
+        Text(f, "PABRIK", 188 - TextWidth("PABRIK") / 2, 162, C(232, 134, 42));
+        // Pipa mendatar dan menurun.
+        for (int x = InX1 + 1; x < Wd; x++) for (int y = 192; y <= 199; y++) f.Set(x, y, y == 192 ? C(140, 120, 100) : y >= 198 ? C(50, 40, 34) : C(104, 86, 70));
+        for (int y = 199; y <= Ground; y++) for (int x = 262; x <= 268; x++) f.Set(x, y, x == 262 ? C(140, 120, 100) : x >= 267 ? C(50, 40, 34) : C(104, 86, 70));
+        for (int x = InX1 + 10; x < Wd; x += 40) f.Rect(x, 190, x + 3, 201, C(36, 30, 28)); // klem
+        // Pita hazard di kaki dinding.
+        for (int y = Ground - 8; y <= Ground; y++) for (int x = InX1 + 1; x < Wd; x++) f.Set(x, y, ((x + y) % 8) < 4 ? C(214, 168, 40) : C(22, 19, 26));
+        // Lubang pintu: kotak rolling door tergulung di atas, lorong gelap semi tembus dengan cahaya oranye mesin di dalam.
+        for (int y = DoorTop - 12; y < DoorTop; y++) for (int x = InX0; x <= InX1; x++) f.Set(x, y, (y % 3 == 0) ? C(40, 44, 52) : C(66, 72, 82));
+        for (int x = InX0; x <= InX1; x++) { int b = DoorTop + 2 + (x * 5 % 4); for (int y = DoorTop; y <= b; y++) f.Set(x, y, C(84, 72, 62)); f.Set(x, b + 1, Outline); }
+        // Dua lapisan: bagian dalam pabrik yang pekat di BELAKANG pemain (latar kota tidak tembus), dan bayangan di DEPAN
+        // pemain yang makin pekat ke dalam, sehingga pemain perlahan tenggelam dalam gelap saat masuk.
+        var inner = new Img(Wd, Ht);
+        for (int y = DoorTop - 12; y <= Ground; y++)
+            for (int x = InX0; x <= InX1; x++)
+            {
+                float depth = (x - InX0) / (float)(InX1 - InX0);
+                var c = Blend(C(30, 28, 38), C(10, 10, 16), depth);                                                      // lorong makin gelap
+                if (y > Ground - 6) c = Blend(c, C(44, 40, 46), 0.6f);                                                   // lantai
+                if (x > InX1 - 30 && y > 230) c = Blend(c, C(255, 140, 60), 0.4f * (1f - (InX1 - x) / 30f));             // cahaya mesin di dalam
+                if (x >= 96 && x <= 120 && y >= 262) { c = C(16, 16, 22); if (y == 270 && x == 112) c = C(80, 255, 120); } // siluet mesin
+                if (x >= 70 && x <= 74 && y >= 230) c = C(20, 20, 28);                                                    // tiang di dalam
+                inner.Set(x, y, c);
+            }
+        Save(inner, Out + "Factory_Interior.png", new Vector2(0f, 0f));
+        for (int y = DoorTop + 4; y <= Ground; y++)
+            for (int x = InX0; x <= InX1; x++)
+            {
+                if (y <= DoorTop + 2 + (x * 5 % 4) + 1) continue;
+                float depth = Mathf.Clamp01((x - InX0 - 6) / (float)(InX1 - InX0 - 6));
+                float a = Mathf.Round(Mathf.Pow(depth, 0.8f) * 6f) / 6f * 0.92f;                                          // bertingkat (pixel art)
+                if (a > 0f) f.Set(x, y, new Color32(6, 6, 10, (byte)(a * 255)));
+            }
+        // Kusen pintu (tepi dinding) dan kanopi baja bergaris hazard dengan penyangga miring.
+        for (int y = DoorTop - 12; y <= Ground; y++) for (int x = 44; x <= 51; x++) f.Set(x, y, x == 44 ? Outline : x <= 46 ? C(112, 120, 132) : C(76, 84, 96));
+        for (int y = 184; y <= 199; y++) for (int x = 0; x <= 100; x++) f.Set(x, y, y == 184 ? C(130, 138, 150) : y >= 196 ? (((x + y) % 8) < 4 ? C(214, 168, 40) : C(22, 19, 26)) : C(82, 90, 102));
+        f.Rect(0, 183, 100, 183, Outline); f.Rect(0, 200, 100, 200, Outline);
+        for (int i = 0; i < 40; i++) { int x = 8 + i, y = 182 - i; f.Rect(x, y, x + 2, y + 2, C(70, 78, 90)); }       // penyangga
+        Save(f, Out + "Factory_Side.png", new Vector2(0f, 0f));
+
+        // Cahaya oranye yang tumpah ke tanah di depan pintu (di belakang pemain).
+        var spill = new Img(112, 40);
+        for (int y = 0; y < 40; y++) for (int x = 0; x < 112; x++)
+            {
+                float a = Mathf.Clamp01(x / 112f) * Mathf.Clamp01(y / 40f);
+                a = Mathf.Round(a * 4f) / 4f * 0.3f;
+                spill.Set(x, y, a <= 0f ? Clear : C(255, 170, 90, (int)(a * 255)));
+            }
+        Save(spill, Out + "Factory_LightSpill.png", new Vector2(0f, 0f));
+
+        // Kepulan asap 12 × 12 untuk partikel cerobong.
+        var puff = new Img(12, 12);
+        for (int y = 0; y < 12; y++) for (int x = 0; x < 12; x++)
+            {
+                float d = Vector2.Distance(new Vector2(x, y), new Vector2(5.5f, 5.5f)) / 6f;
+                float a = Mathf.Round(Mathf.Clamp01(1f - d) * 3f) / 3f;
+                puff.Set(x, y, a <= 0f ? Clear : C(150, 146, 150, (int)(a * 200)));
+            }
+        Save(puff, Out + "Smoke_Puff.png", new Vector2(0.5f, 0.5f));
+    }
+
     public static string Run()
     {
         Written.Clear();
@@ -161,6 +305,25 @@ public static class BuildCityProps
                 glow.Set(x, y, a <= 0f ? Clear : C(255, 196, 110, (int)(a * 255)));
             }
         Save(glow, Out + "Lamp_Glow.png", new Vector2(0.5f, 0.85f));
+
+        // ---- Papan "KELUAR" 30 × 12: hijau menyala dengan panah putih (penanda pintu keluar arena) ----
+        var sign = new Img(30, 12);
+        sign.Rect(0, 0, 29, 11, Outline);
+        sign.Rect(1, 1, 28, 10, C(34, 150, 84));
+        sign.Rect(1, 1, 28, 1, C(90, 210, 130));
+        string[] arrow = { "....#....", "....##...", "#######..", "########.", "#######..", "....##...", "....#...." };
+        for (int y = 0; y < arrow.Length; y++) for (int x = 0; x < arrow[y].Length; x++) if (arrow[y][x] == '#') sign.Set(10 + x, 2 + y, C(236, 255, 236));
+        Save(sign, Out + "Sign_Exit.png", new Vector2(0.5f, 0.5f));
+        var signGlow = new Img(46, 28);
+        for (int y = 0; y < 28; y++) for (int x = 0; x < 46; x++)
+            {
+                float dx = (x - 22.5f) / 23f, dy = (y - 13.5f) / 14f;
+                float a = Mathf.Round(Mathf.Clamp01(1f - Mathf.Sqrt(dx * dx + dy * dy)) * 3f) / 3f * 0.22f;
+                signGlow.Set(x, y, a <= 0f ? Clear : C(90, 255, 150, (int)(a * 255)));
+            }
+        Save(signGlow, Out + "Sign_Glow.png", new Vector2(0.5f, 0.5f));
+
+        DrawFactory();
 
         // ---- Duri gantung 64 × n: dua lempeng duri paket env dibalik ke bawah ----
         var sp = Load("Assets/env_ruined_city/props/spr_rc_spikes.png");

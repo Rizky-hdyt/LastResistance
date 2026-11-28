@@ -29,5 +29,15 @@ namespace LastResistance.Core
         MedkitStart,
         MedkitDone,
         MedkitCancel,
+        // Soldier (GDD 5.1, 8.3). Ditambah di akhir agar nilai ID lama di SoundLibrary tidak bergeser.
+        SoldierAim,
+        SoldierFire,
+        SoldierHit,
+        SoldierDeath,
+        SoldierRadio,
+        DoorOpen,
+        // Granat (GDD 8.3: lempar granat, ledakan granat).
+        GrenadeThrow,
+        GrenadeExplode,
     }
 }
