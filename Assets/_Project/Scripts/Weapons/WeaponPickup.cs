@@ -7,9 +7,10 @@ using UnityEngine;
 namespace LastResistance.Weapons
 {
     /// <summary>
-    /// Senjata tergeletak (GDD 4.2: senjata yang dibuang jatuh sebagai pickup lengkap dengan sisa amunisinya). Diambil
-    /// dengan E. Jika kedua slot penuh, senjata yang sedang dipegang ditukar (PlayerWeapons.Receive).
-    /// Respawn (GDD A.8): pickup yang muncul setelah checkpoint terakhir dihapus, karena senjata pemain ikut dipulihkan.
+    /// Senjata tergeletak (GDD A.4: senjata yang dibuang jatuh sebagai pickup lengkap dengan sisa amunisi magazine-nya).
+    /// Diambil dengan E. Jika kedua slot penuh muncul "slot senjata penuh": pemain membuang senjata lewat inventory dulu.
+    /// Senjata buangan hanya bisa diambil lagi selama pemain belum melewati checkpoint berikutnya (GDD A.4). Respawn
+    /// (GDD A.8): pickup yang muncul setelah checkpoint terakhir dihapus, karena senjata pemain ikut dipulihkan.
     /// </summary>
     public class WeaponPickup : Interactable, ICheckpointState
     {
@@ -17,6 +18,7 @@ namespace LastResistance.Weapons
 
         RangedWeaponData data;
         int ammo;
+        bool dropped;
         bool existedAtSave;
         bool savedActive = true;
 
@@ -28,6 +30,7 @@ namespace LastResistance.Weapons
         {
             data = weapon;
             ammo = ammoInMagazine;
+            dropped = true;
             sprite.sprite = weapon.worldSprite != null ? weapon.worldSprite : weapon.icon;
         }
 
@@ -35,19 +38,22 @@ namespace LastResistance.Weapons
         {
             var weapons = player.GetComponent<PlayerWeapons>();
             if (weapons == null || data == null) return;
-            var result = weapons.Receive(data, ammo, transform.position, out var replaced);
-            if (result == PlayerWeapons.ReceiveResult.Full)
+            if (!weapons.TryAddWeapon(data, ammo))
             {
-                HintBanner.Show("Slot senjata penuh! Pegang senjata yang mau ditukar (2/3), lalu tekan E");
+                HintBanner.Show(WeaponFullMessage);
                 return;
             }
             GameAudio.Play(SfxId.WeaponPickup);
-            HintBanner.Show(replaced != null ? $"{replaced.weaponName} ditukar dengan {data.weaponName}" : $"{data.weaponName} diambil (tombol {weapons.KeyOf(data)})");
+            HintBanner.Show($"{data.weaponName} diambil (tombol {weapons.KeyOf(data)})");
             gameObject.SetActive(false);
         }
 
+        /// <summary>Notifikasi "slot senjata penuh" (GDD A.4, 6.5) dengan petunjuk cara membuang senjata (GDD 6.6).</summary>
+        public const string WeaponFullMessage = "Slot senjata penuh! Buka inventory (Tab), buang senjata (G), lalu tekan E";
+
         public void SaveState()
         {
+            if (dropped) { Destroy(gameObject); return; } // senjata buangan hilang setelah checkpoint berikutnya (GDD A.4)
             existedAtSave = true;
             savedActive = gameObject.activeSelf;
         }

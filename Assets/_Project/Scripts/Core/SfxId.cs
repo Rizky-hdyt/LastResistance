@@ -39,5 +39,15 @@ namespace LastResistance.Core
         // Granat (GDD 8.3: lempar granat, ledakan granat).
         GrenadeThrow,
         GrenadeExplode,
+        // The Mutated Brute (GDD 5.2 tanda serangan terdengar, 8.3).
+        BruteRoar,
+        BruteGrowl,
+        BruteStomp,
+        BruteSlam,
+        BruteCrash,
+        BruteHit,
+        BruteDeath,
+        BruteGrab,
+        BruteStep,
     }
 }

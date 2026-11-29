@@ -1,0 +1,135 @@
+{
+ "idle": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "loop": true,
+  "keterangan": "Idle"
+ },
+ "walk": {
+  "frames": 6,
+  "durasi_ms_usulan": [
+   140,
+   140,
+   140,
+   140,
+   140,
+   140
+  ],
+  "loop": true,
+  "keterangan": "Walk"
+ },
+ "charge_windup": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   160,
+   140,
+   140,
+   400
+  ],
+  "loop": false,
+  "keterangan": "Ancang-ancang Charge (frame 3 = tanda, ditahan)"
+ },
+ "charge_run": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   90,
+   90,
+   90,
+   90
+  ],
+  "loop": true,
+  "keterangan": "Charge"
+ },
+ "crash": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   80,
+   120,
+   140,
+   250
+  ],
+  "loop": false,
+  "keterangan": "Menabrak penghalang"
+ },
+ "stunned": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   220,
+   220,
+   220,
+   220
+  ],
+  "loop": true,
+  "keterangan": "Terdiam"
+ },
+ "slam": {
+  "frames": 6,
+  "durasi_ms_usulan": [
+   150,
+   150,
+   450,
+   70,
+   250,
+   200
+  ],
+  "loop": false,
+  "keterangan": "Ground Slam (frame 0-2 ancang-ancang, 3-5 hantaman)"
+ },
+ "grab_throw": {
+  "frames": 6,
+  "durasi_ms_usulan": [
+   150,
+   350,
+   120,
+   150,
+   80,
+   250
+  ],
+  "loop": false,
+  "keterangan": "Grab & Throw (frame 0-1 ancang-ancang, 2-5 cengkeram-lempar)"
+ },
+ "roar": {
+  "frames": 4,
+  "durasi_ms_usulan": [
+   160,
+   140,
+   300,
+   300
+  ],
+  "loop": false,
+  "keterangan": "Mengaum / pergantian fase"
+ },
+ "rage": {
+  "frames": 8,
+  "durasi_ms_usulan": [
+   80,
+   80,
+   80,
+   80,
+   80,
+   80,
+   80,
+   80
+  ],
+  "loop": true,
+  "keterangan": "Rage Mode (dari Idle)"
+ },
+ "defeat": {
+  "frames": 6,
+  "durasi_ms_usulan": [
+   200,
+   180,
+   160,
+   160,
+   160,
+   800
+  ],
+  "loop": false,
+  "keterangan": "Kalah"
+ }
+}

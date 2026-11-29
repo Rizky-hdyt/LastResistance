@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2b464d8a76569442b38f021364c55e7, type: 3}
+  m_Name: ItemCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Inventory.ItemCatalog
+  items:
+  - {fileID: 11400000, guid: 928c653b9c66a864c8c1d38ab70f2581, type: 2}
+  - {fileID: 11400000, guid: 5147595c77e7a164ba153c30dc0ba20a, type: 2}
+  - {fileID: 11400000, guid: ac2f2ad361d005b4cafe6a7e328d3b0f, type: 2}
+  - {fileID: 11400000, guid: 72db9682790de054f99ac2b494076ad6, type: 2}
+  - {fileID: 11400000, guid: 800f08c265aa9454695082891d2f37f7, type: 2}

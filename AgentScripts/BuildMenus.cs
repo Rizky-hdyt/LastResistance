@@ -265,7 +265,7 @@ public static class BuildMenus
         ranking.GetComponentInChildren<Text>().color = DisabledText;
         var settingsBtn = Btn("Settings", buttons, new Vector2(0.5f, 1), new Vector2(0, -72), new Vector2(124, 24), "Settings");
         var exit = Btn("Exit", buttons, new Vector2(0.5f, 1), new Vector2(0, -102), new Vector2(124, 24), "Exit");
-        T("Catatan", area, new Vector2(0, 0), new Vector2(0, 0), new Vector2(8, 6), "Kelompok 6  -  Prototipe", 1, TextAnchor.LowerLeft, DisabledText);
+        // Revisi 29 Nov 2026: catatan "Kelompok 6 - Prototipe" dihapus.
         var info = T("Info", ranking.transform, new Vector2(1, 0.5f), new Vector2(0, 0.5f), new Vector2(8, -1), "(belum tersedia)", 1, TextAnchor.MiddleLeft, new Color(0.85f, 0.8f, 0.75f), 110);
         info.gameObject.AddComponent<Shadow>().effectDistance = new Vector2(1, -1);
 

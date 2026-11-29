@@ -1,4 +1,7 @@
+using System.Collections.Generic;
+using LastResistance.Core;
 using LastResistance.Interaction;
+using LastResistance.Inventory;
 using LastResistance.Lives;
 using LastResistance.UI;
 using LastResistance.Weapons;
@@ -7,58 +10,89 @@ using UnityEngine;
 namespace LastResistance.Level
 {
     /// <summary>
-    /// Peti senjata dengan isi tetap (GDD A.4, 4.3): senjata dengan magazine penuh + cadangan amunisi.
-    /// Peti senjata awal Ruined City: pistol + 1 magazine (Tabel Data 4). Peti yang dibuka setelah checkpoint
-    /// tertutup kembali saat respawn dengan isi yang sama (GDD 4.3). Jika kedua slot penuh, senjata yang sedang
-    /// dipegang ditukar dan jatuh sebagai pickup (usulan, sampai inventory dibuat).
+    /// Peti senjata dengan isi tetap (GDD A.4, 4.3): senjata dengan magazine penuh + cadangan amunisi yang masuk storage.
+    /// Peti senjata awal Ruined City: pistol + 1 magazine (Tabel Data 4). Jika kedua slot senjata penuh, muncul
+    /// "slot senjata penuh" dan peti tetap tertutup. Isi yang tidak muat di storage tetap di dalam peti (GDD 4.3) dan bisa
+    /// diambil lagi dengan E. Peti yang dibuka setelah checkpoint tertutup kembali saat respawn dengan isi yang sama.
     /// </summary>
     public class WeaponChest : Interactable, ICheckpointState
     {
         [SerializeField] RangedWeaponData weapon;
         [Tooltip("Cadangan amunisi yang masuk storage. Tabel Data 4: 1 magazine (pistol 12, rifle 30, shotgun 6)")]
         [Min(0)] [SerializeField] int reserveAmmo = 12;
-        [Tooltip("Granat di dalam peti. USULAN (revisi 28 Nov 2026): peti rifle S3 berisi 3 granat sampai storage dan peti biasa dibuat")]
+        [Tooltip("Granat di dalam peti. USULAN (revisi 28 Nov 2026): peti rifle S3 berisi 3 granat sampai peti biasa dibuat")]
         [Min(0)] [SerializeField] int grenades;
         [SerializeField] SpriteRenderer sprite;
         [SerializeField] Sprite closedSprite;
         [SerializeField] Sprite openSprite;
 
-        bool opened;
-        bool savedOpened;
+        bool opened, weaponTaken;
+        int ammoLeft, grenadesLeft;
+        bool savedOpened, savedWeaponTaken;
+        int savedAmmoLeft, savedGrenadesLeft;
 
         public bool IsOpened => opened;
         public RangedWeaponData Weapon => weapon;
-        public override bool CanInteract => !opened;
+        public override bool CanInteract => !weaponTaken || ammoLeft > 0 || grenadesLeft > 0;
+
+        void Awake()
+        {
+            ammoLeft = reserveAmmo;
+            grenadesLeft = grenades;
+        }
 
         public override void Interact(GameObject player)
         {
-            if (opened) return;
+            if (!CanInteract) return;
             var weapons = player.GetComponent<PlayerWeapons>();
-            if (weapons == null) return;
-            var result = weapons.Receive(weapon, weapon.magazineSize, DropPoint(player), out var replaced);
-            if (result == PlayerWeapons.ReceiveResult.Full)
+            var storage = player.GetComponent<PlayerStorage>();
+            if (weapons == null || storage == null) return;
+            var got = new List<string>();
+
+            if (!weaponTaken)
             {
-                // Notifikasi slot penuh (GDD 4.2, 6.5). Pilihan lewat inventory menyusul; sementara pegang senjata yang mau ditukar.
-                HintBanner.Show("Slot senjata penuh! Pegang senjata yang mau ditukar (2/3), lalu tekan E");
-                return;
+                if (!weapons.TryAddWeapon(weapon, weapon.magazineSize))
+                {
+                    HintBanner.Show(WeaponPickup.WeaponFullMessage); // GDD A.4, 6.5
+                    return;
+                }
+                weaponTaken = true;
+                got.Add($"{weapon.weaponName} didapat (tombol {weapons.KeyOf(weapon)})");
+                GameAudio.Play(SfxId.WeaponPickup);
             }
-            weapons.AddAmmo(weapon.ammoType, reserveAmmo);
-            var grenadeBag = player.GetComponent<PlayerGrenade>();
-            if (grenades > 0 && grenadeBag != null) grenadeBag.Add(grenades);
+
+            string full = null;
+            if (ammoLeft > 0)
+            {
+                var r = weapons.AddAmmo(weapon.ammoType, ammoLeft, out int added);
+                ammoLeft -= added;
+                if (added > 0) got.Add($"+{added} amunisi");
+                full ??= FullText(r, storage.Catalog.Ammo(weapon.ammoType));
+            }
+            if (grenadesLeft > 0)
+            {
+                var item = storage.Catalog.First(ItemKind.Grenade);
+                var r = storage.TryAdd(item, grenadesLeft, out int added);
+                grenadesLeft -= added;
+                if (added > 0) got.Add($"+{added} granat (Q)");
+                full ??= FullText(r, item);
+            }
+
+            if (!opened) GameAudio.Play(SfxId.ChestOpen);
             SetOpened(true);
-            LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.ChestOpen);
-            LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.WeaponPickup);
-            string extra = grenades > 0 ? $" + {grenades} granat (Q)" : "";
-            HintBanner.Show(replaced != null ? $"{replaced.weaponName} ditukar dengan {weapon.weaponName}{extra}" : $"{weapon.weaponName} didapat (tombol {weapons.KeyOf(weapon)}){extra}");
+            string msg = string.Join(", ", got);
+            if (full != null) msg = msg.Length > 0 ? $"{msg}. {full}" : full;
+            if (msg.Length > 0) HintBanner.Show(msg);
         }
 
-        // Senjata yang ditukar jatuh di depan kaki pemain, di atas tanah.
-        static Vector2 DropPoint(GameObject player)
+        // Pesan saat isi peti tidak muat (GDD A.4); sisanya tetap di dalam peti.
+        static string FullText(PlayerStorage.AddResult r, ItemData item) => r switch
         {
-            Vector2 p = player.transform.position;
-            var hit = Physics2D.Raycast(p, Vector2.down, 4f, 1 << 6);
-            return hit.collider != null ? hit.point : p + Vector2.down;
-        }
+            PlayerStorage.AddResult.StorageFull => "Storage penuh, sisa isi tetap di peti",
+            PlayerStorage.AddResult.StackFull => $"{(item != null ? item.itemName : "Item")} penuh, sisa isi tetap di peti",
+            PlayerStorage.AddResult.Partial => "Sebagian tidak muat, sisa isi tetap di peti",
+            _ => null
+        };
 
         void SetOpened(bool value)
         {
@@ -67,7 +101,20 @@ namespace LastResistance.Level
             SetPromptVisible(false);
         }
 
-        public void SaveState() => savedOpened = opened;
-        public void RestoreState() => SetOpened(savedOpened);
+        public void SaveState()
+        {
+            savedOpened = opened;
+            savedWeaponTaken = weaponTaken;
+            savedAmmoLeft = ammoLeft;
+            savedGrenadesLeft = grenadesLeft;
+        }
+
+        public void RestoreState()
+        {
+            weaponTaken = savedWeaponTaken;
+            ammoLeft = savedAmmoLeft;
+            grenadesLeft = savedGrenadesLeft;
+            SetOpened(savedOpened);
+        }
     }
 }

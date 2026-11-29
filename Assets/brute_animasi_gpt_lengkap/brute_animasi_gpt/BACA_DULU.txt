@@ -1,0 +1,15 @@
+THE MUTATED BRUTE - SEMUA ANIMASI (GPT), arah East; West = Flip X di Unity
+Acuan: GDD 7.2, GDD Game Elements (serangan Brute), LDD 1.4 (fase & tanda), Art & Audio Guide 1.
+
+11 animasi: idle, walk, charge_windup, charge_run, crash, stunned, slam, grab_throw, roar, rage, defeat.
+Lihat info.json untuk jumlah frame, loop, dan durasi (USULAN, nilai awal untuk playtest).
+
+Ancang-ancang (tanda serangan LDD 1.4) ada di dalam animasinya:
+- slam       : frame 0-2 ancang-ancang (frame 2 = kedua tangan terangkat, ditahan), frame 3-5 hantaman
+- grab_throw : frame 0-1 ancang-ancang (frame 1 = tangan terbuka menjangkau), frame 2-5 cengkeram dan lempar
+Kalau lama tanda perlu diatur dari kode, pecah jadi dua clip di Unity memakai rentang frame di atas.
+rage dibuat dari idle (organ berdenyut merah + bergetar) karena GPT menolak prompt Rage Mode.
+
+Tiap frame 256 x 256, latar transparan, kaki di baris 247 (8 px dari bawah), palet sama.
+Impor: Sprite Mode Multiple, Grid By Cell Size 256 x 256, PPU 32, Filter Point, Compression None,
+Pivot Custom X 0.5 Y 0.03125.

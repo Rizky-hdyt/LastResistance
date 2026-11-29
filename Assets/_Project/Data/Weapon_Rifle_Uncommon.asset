@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1347e69dab327a744b9db6d83de4d1c1, type: 3}
+  m_Name: Weapon_Rifle_Uncommon
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.RangedWeaponData
+  weaponName: Rifle Uncommon
+  rarity: 1
+  ammoType: 1
+  icon: {fileID: 21300000, guid: 96b3561a78c4fec4e8345b03455bd7e4, type: 3}
+  heldSprite: {fileID: 21300000, guid: c23f65d14ee3eea4191471b4a9b4b809, type: 3}
+  muzzleOffset: {x: 1.171875, y: -0.125}
+  worldSprite: {fileID: 21300000, guid: d6ec8e0a05cc96041be362254b52da33, type: 3}
+  fireSound: {fileID: 8300000, guid: 6540f3c95fdc0ec4fa9040e4d45501e0, type: 3}
+  reloadSound: {fileID: 8300000, guid: e7ef3c5d8063c3f428433cadf4d0b9be, type: 3}
+  damagePerProjectile: 9
+  projectilesPerShot: 1
+  spreadAngle: 0
+  fireInterval: 0.12
+  automatic: 1
+  range: 16
+  projectileSpeed: 28
+  magazineSize: 38
+  reloadTime: 3

@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace LastResistance.Meta
@@ -21,6 +23,22 @@ namespace LastResistance.Meta
             TotalTime = 0f;
             currentArea = null;
             gameOvers = 0;
+            chestRolls.Clear();
+        }
+
+        // Hasil undian jenis isi peti biasa per area (GDD 4.3): diundi sekali saat pertama kali masuk area, tetap sama
+        // setelah mati, respawn, dan Game Over (Ulangi Area), agar Game Over tidak dipakai untuk mengundi ulang.
+        static readonly Dictionary<string, int> chestRolls = new Dictionary<string, int>();
+
+        /// <summary>Hasil undian peti <paramref name="key"/>; diundi dengan <paramref name="roll"/> hanya jika belum ada.</summary>
+        public static int ChestRoll(string key, Func<int> roll)
+        {
+            if (!chestRolls.TryGetValue(key, out int value))
+            {
+                value = roll();
+                chestRolls[key] = value;
+            }
+            return value;
         }
 
         public static void RegisterGameOver(string area)
@@ -37,6 +55,7 @@ namespace LastResistance.Meta
             TotalTime += splitTime;
             currentArea = null;
             gameOvers = 0;
+            chestRolls.Clear(); // area berikutnya mengundi petinya sendiri
         }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]

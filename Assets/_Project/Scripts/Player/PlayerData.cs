@@ -66,8 +66,9 @@ namespace LastResistance.Player
         [Tooltip("Lama jongkok di awal pemakaian medkit (gerak dikunci), detik, termasuk dalam lama total. USULAN, Tabel Data 1: 0,6")]
         [Min(0f)] public float medkitKneelDuration = 0.6f;
 
-        [Tooltip("Batas tumpukan medkit di storage. GDD 4.3: 3")]
-        [Min(1)] public int medkitMaxStack = 3;
+        [Header("Storage (GDD A.4)")]
+        [Tooltip("Jumlah slot storage. GDD A.4: 6. Batas tumpukan setiap jenis item ada di ItemData (Data/Items)")]
+        [Min(1)] public int storageSlots = 6;
 
         [Header("Interaksi (Tabel Data 1)")]
         [Tooltip("Jarak interaksi E dan munculnya penanda [E], tile. Tabel Data 1: 1")]

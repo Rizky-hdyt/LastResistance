@@ -465,6 +465,7 @@ GameObject:
   - component: {fileID: 3677947899285145173}
   - component: {fileID: 7388950416412412276}
   - component: {fileID: 7003797918374973251}
+  - component: {fileID: 6651664377109864356}
   m_Layer: 7
   m_Name: Player_Rex
   m_TagString: Untagged
@@ -655,7 +656,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.PlayerWeapons
   melee: {fileID: 11400000, guid: 2132e750325ed0841afc4e9fb1587722, type: 2}
-  maxReservePerType: 60
+  storage: {fileID: 6651664377109864356}
   pickupPrefab: {fileID: 2444568049278911320, guid: 9c268e4ceeab8ad409eb2f3d949cab66, type: 3}
 --- !u!114 &7855631853888234118
 MonoBehaviour:
@@ -793,7 +794,7 @@ MonoBehaviour:
   health: {fileID: 733884941204823516}
   movement: {fileID: 4074339658415038401}
   playerAnimator: {fileID: 6244811350272767087}
-  startingMedkits: 0
+  storage: {fileID: 6651664377109864356}
 --- !u!114 &7003797918374973251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -808,12 +809,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.PlayerGrenade
   data: {fileID: 11400000, guid: 07210c67b8200e445bf26729e72efa98, type: 2}
   grenadePrefab: {fileID: 4636924811306036547, guid: 4fca596dddb82c342958d052380db0d1, type: 3}
+  storage: {fileID: 6651664377109864356}
   facing: {fileID: 3195874585069465705}
   playerAnimator: {fileID: 6244811350272767087}
   health: {fileID: 733884941204823516}
   body: {fileID: 549770208308296408}
   releaseOffset: {x: 0.35, y: 0.7}
-  startingGrenades: 0
+--- !u!114 &6651664377109864356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4729603287892984258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0ae1a17d01a6a943af07323d94b2674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Inventory.PlayerStorage
+  data: {fileID: 11400000, guid: 95b218533adea5745bb6a58980fa2bd4, type: 2}
+  catalog: {fileID: 11400000, guid: c60c891026a0b3848aa596c6de6c0ed3, type: 2}
+  pickupPrefab: {fileID: 6617862899549204209, guid: 953a8835481672f4894968214c59e43b, type: 3}
 --- !u!1 &4797674844307025694
 GameObject:
   m_ObjectHideFlags: 0

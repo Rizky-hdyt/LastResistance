@@ -33,6 +33,10 @@ namespace LastResistance.Enemies
         [SerializeField] SpriteRenderer muzzleFlash;
         [Tooltip("Kilau merah di laras selama tanda membidik (usulan tampilan)")]
         [SerializeField] SpriteRenderer aimGlint;
+        [Tooltip("Warna tubuh: lebih gelap dari sprite asli, bagian merah tetap menyala lewat SpriteGlow (revisi 29 Nov 2026, usulan tampilan)")]
+        [SerializeField] Color bodyTint = new Color(0.62f, 0.62f, 0.7f);
+        [Tooltip("Lapisan menyala: visor, lampu armor, dan garis tepi merah (boleh kosong)")]
+        [SerializeField] SpriteGlow glow;
         [SerializeField] EnemyBullet bulletPrefab;
         [Tooltip("Sumber suara panggilan radio: terputus saat Soldier kalah sebelum radio selesai")]
         [SerializeField] AudioSource radioVoice;
@@ -310,9 +314,16 @@ namespace LastResistance.Enemies
             }
 
             // Warna: keluar dari kegelapan pintu, kilasan saat terkena, mayat Soldier bantuan memudar.
-            Color c = Color.white;
+            // Glow ikut muncul dari kegelapan dan padam setelah Soldier kalah.
+            Color c = bodyTint;
+            float glowK = 1f;
             if (CurrentState == State.Emerge || (IsReinforcement && now - emergeStart < data.emergeFadeTime))
-                c = Color.Lerp(EmergeDark, Color.white, Mathf.Clamp01((now - emergeStart) / data.emergeFadeTime));
+            {
+                glowK = Mathf.Clamp01((now - emergeStart) / data.emergeFadeTime);
+                c = Color.Lerp(EmergeDark, bodyTint, glowK);
+            }
+            if (IsDead) glowK = 1f - Mathf.Clamp01((now - deadAt) / 0.8f);
+            if (glow != null) glow.Brightness = glowK;
             if (!IsDead && now < flashUntil) c = new Color(1f, 0.4f, 0.4f);
             if (IsDead && IsReinforcement) c.a = 1f - Mathf.Clamp01((now - deadAt - (data.corpseTime - 0.6f)) / 0.6f);
             sprite.color = c;

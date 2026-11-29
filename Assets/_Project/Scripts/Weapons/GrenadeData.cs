@@ -22,10 +22,6 @@ namespace LastResistance.Weapons
         [Tooltip("Granat melukai pemain. Tabel Data 4: tidak (usulan)")]
         public bool hurtsPlayer;
 
-        [Header("Storage (GDD A.5)")]
-        [Tooltip("Tumpukan granat paling banyak: 5")]
-        [Min(1)] public int maxCarry = 5;
-
         [Header("USULAN (belum ada di Tabel Data)")]
         [Tooltip("Jeda dari tombol Q sampai granat lepas dari tangan (ayunan lengan), detik. Usulan: 0,12")]
         [Min(0f)] public float releaseDelay = 0.12f;

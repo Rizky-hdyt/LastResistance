@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fb36cff92432c943a2081aabff57422, type: 3}
+  m_Name: ChestLoot
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Level.ChestLootData
+  weaponChance: 0.04
+  uncommonShare: 0.75
+  ammoChance: 0.6
+  medkitChance: 0.2
+  ammoMagazines: 1
+  medkitAmount: 1
+  grenadeAmount: 1
+  uncommonWeapons:
+  - {fileID: 11400000, guid: 7425a7d2fe10dc149977f76dfed0cdc2, type: 2}
+  - {fileID: 11400000, guid: 6f4bddebadfbfbe4ab79bbd6260a39db, type: 2}
+  - {fileID: 11400000, guid: ae3bccfbf681add488585e84b2f19825, type: 2}
+  rareWeapons:
+  - {fileID: 11400000, guid: 6c175b6ebe755404db43437f932094b3, type: 2}
+  - {fileID: 11400000, guid: a75a05fad7130d045b02921c8c695f20, type: 2}
+  - {fileID: 11400000, guid: 88ff29dcaf4968040a2af2b4c282a167, type: 2}
+  supplyMedkits: 1
+  supplyAmmoPickups: 2
+  supplyRareChance: 0.25

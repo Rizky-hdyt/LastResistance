@@ -43,6 +43,7 @@ public static class BuildRuinedCityLayout
 
     static void Label(Transform parent, string text, float x, float y, Color color)
     {
+        return; // revisi 29 Nov 2026: tanpa label penjelas di dalam gim
         var go = new GameObject("Label " + text) { tag = "EditorOnly" };
         go.transform.SetParent(parent, false);
         go.transform.position = new Vector3(x, y, 0f);
@@ -216,7 +217,7 @@ public static class BuildRuinedCityLayout
         Place(mutant, s2, 94f, 0.02f, "Mutant_3");
 
         var labels = level.Find("_Labels");
-        foreach (Transform l in labels) if (l.name == "Label S2 Mutant") l.position = new Vector3(75f, 5f, 0f);
+        if (labels != null) foreach (Transform l in labels) if (l.name == "Label S2 Mutant") l.position = new Vector3(75f, 5f, 0f);
         Label(s2, "Lubang pancingan", 75f, 1.2f, LabelColor);
         Label(s2, "Trotoar runtuh", 83.5f, 2.2f, LabelColor);
 

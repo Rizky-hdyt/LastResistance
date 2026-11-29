@@ -4328,10 +4328,7 @@ MonoBehaviour:
     - Dulu, CORE adalah harapan terakhir umat manusia.
     - Sampai suatu malam... CORE meledak. Dunia menyebutnya The Collapse.
     - Energinya menyebar, mengubah manusia dan hewan menjadi makhluk buas.
-    voice:
-    - {fileID: 8300000, guid: ddf28642b6e2efe4491119f4bb930795, type: 3}
-    - {fileID: 8300000, guid: cd058b5885368b441ab53976fb37ffb0, type: 3}
-    - {fileID: 8300000, guid: ee1452989da21394d984041586622483, type: 3}
+    voice: []
     pan: 2.2
     zoomEnd: 5.2
     flash: 1
@@ -4346,10 +4343,7 @@ MonoBehaviour:
     - Kami yang tersisa bersembunyi di kamp, di pinggiran kota.
     - Lalu malam itu, listrik padam...
     - ...dan mereka datang.
-    voice:
-    - {fileID: 8300000, guid: 0a0cddefe11f3e3498d87104885d36ac, type: 3}
-    - {fileID: 8300000, guid: ef14c5e38eb9a0e4a8d1d395cb0c8e3e, type: 3}
-    - {fileID: 8300000, guid: 718a27541b2182c43b179e55e53f40a5, type: 3}
+    voice: []
     pan: 2.6
     zoomEnd: 5.35
     flash: 0
@@ -4365,9 +4359,7 @@ MonoBehaviour:
     lines:
     - Di tengah jeritan, radio tua menangkap sebuah pesan.
     - '"Di sini The Dominion. Fasilitas CORE telah kami temukan. Sistem akan segera kami nyalakan kembali."'
-    voice:
-    - {fileID: 8300000, guid: 9d01a768c2029114abf8d163496f5ab9, type: 3}
-    - {fileID: 8300000, guid: 67e899e1cce808e4ab441a442e804321, type: 3}
+    voice: []
     pan: 1.6
     zoomEnd: 4.9
     flash: 0
@@ -4380,10 +4372,7 @@ MonoBehaviour:
     - Jika CORE menyala lagi, tak akan ada yang tersisa.
     - Seorang penyintas melangkah keluar, menuju kota yang mati.
     - Inilah... perlawanan terakhir.
-    voice:
-    - {fileID: 8300000, guid: caa2b5e5ba4d58d448bc32b998d0459e, type: 3}
-    - {fileID: 8300000, guid: bdb57b621a36b7f4abfbb97b93c7f536, type: 3}
-    - {fileID: 8300000, guid: 248c44d2dcc117e418f12eaa97bff9f0, type: 3}
+    voice: []
     pan: 4.5
     zoomEnd: 5.3
     flash: 0
@@ -4487,7 +4476,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -4824,7 +4813,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0

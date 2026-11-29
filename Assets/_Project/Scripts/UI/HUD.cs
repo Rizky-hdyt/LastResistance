@@ -1,6 +1,7 @@
 using LastResistance.Health;
 using LastResistance.Lives;
 using LastResistance.Meta;
+using LastResistance.Player;
 using LastResistance.Weapons;
 using UnityEngine;
 using UnityEngine.UI;
@@ -9,7 +10,7 @@ namespace LastResistance.UI
 {
     /// <summary>
     /// HUD dasar (GDD 6.5, gaya 7.5): kiri atas bar HP dan ikon nyawa, kanan atas timer area,
-    /// kiri bawah ikon senjata aktif dan amunisi "isi magazine / cadangan".
+    /// kiri bawah ikon senjata aktif dan amunisi "isi magazine / cadangan di storage", kanan bawah jumlah granat dan medkit.
     /// </summary>
     public class HUD : MonoBehaviour
     {
@@ -40,9 +41,11 @@ namespace LastResistance.UI
         [Header("Timer")]
         [SerializeField] Text timerText;
 
-        [Header("Granat (GDD 6.5 kanan bawah, usulan)")]
+        [Header("Granat dan medkit (GDD 6.5 kanan bawah, usulan)")]
         [SerializeField] PlayerGrenade grenades;
         [SerializeField] Text grenadeText;
+        [SerializeField] PlayerMedkit medkits;
+        [SerializeField] Text medkitText;
 
         void Update()
         {
@@ -77,8 +80,9 @@ namespace LastResistance.UI
             // Timer area
             timerText.text = AreaTimer.Format(timer.Elapsed);
 
-            // Jumlah granat (Q)
+            // Jumlah granat (Q) dan medkit (C) dari storage
             if (grenades != null && grenadeText != null) grenadeText.text = "x" + grenades.Count;
+            if (medkits != null && medkitText != null) medkitText.text = "x" + medkits.Count;
         }
     }
 }

@@ -55,7 +55,8 @@ namespace LastResistance.UI
         public void Pause()
         {
             IsPaused = true;
-            Time.timeScale = 0f;              // gameplay dan timer area berhenti (GDD 6.7, A.8)
+            InventoryPanel.CloseIfOpen();
+            Time.timeScale = 0f;             // gameplay dan timer area berhenti (GDD 6.7, A.8)
             GameplayInput.SetEnabled(false);
             panel.SetActive(true);
             buttons.SetActive(true);

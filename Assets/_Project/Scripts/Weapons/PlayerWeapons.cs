@@ -1,6 +1,6 @@
 using System;
-using System.Collections.Generic;
 using LastResistance.Combat;
+using LastResistance.Inventory;
 using LastResistance.Lives;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -15,38 +15,33 @@ namespace LastResistance.Weapons
     }
 
     /// <summary>
-    /// Loadout pemain (GDD A.4, 4.1): 1 melee permanen + maksimal 2 senjata tembak, dan cadangan amunisi per jenis.
-    /// Tombol 1 = melee, 2 = ranged slot 1, 3 = ranged slot 2.
-    /// Cadangan amunisi di sini sementara; nanti dipindah ke storage 6 slot (GDD A.5).
+    /// Loadout pemain (GDD A.4, 4.1, 6.6): 1 melee permanen + maksimal 2 senjata tembak. Tombol 1 = melee, 2 = ranged slot 1,
+    /// 3 = ranged slot 2. Cadangan amunisi disimpan di storage 6 slot (<see cref="PlayerStorage"/>). Jika kedua slot penuh,
+    /// senjata baru tidak bisa diambil ("slot senjata penuh"); pemain membuang senjata lewat inventory, lalu menekan E lagi.
     /// </summary>
     public class PlayerWeapons : MonoBehaviour, ICheckpointState
     {
-        public enum ReceiveResult { Added, Swapped, Full }
-
         [SerializeField] MeleeData melee;
+        [SerializeField] PlayerStorage storage;
 
-        [Tooltip("Batas tumpukan amunisi per jenis (GDD A.5: 60)")]
-        [Min(1)] [SerializeField] int maxReservePerType = 60;
-
-        [Tooltip("Senjata yang ditukar jatuh sebagai pickup lengkap dengan sisa amunisinya (GDD 4.2)")]
+        [Tooltip("Senjata yang dibuang jatuh sebagai pickup lengkap dengan sisa amunisi magazine-nya (GDD A.4)")]
         [SerializeField] WeaponPickup pickupPrefab;
 
         readonly RangedWeaponSlot[] ranged = new RangedWeaponSlot[2];
-        readonly Dictionary<AmmoType, int> reserve = new Dictionary<AmmoType, int>();
         InputAction selectMelee, selectRanged1, selectRanged2;
 
         // Salinan kondisi saat checkpoint/masuk area.
-        RangedWeaponSlot[] savedRanged = new RangedWeaponSlot[2];
-        Dictionary<AmmoType, int> savedReserve = new Dictionary<AmmoType, int>();
+        readonly RangedWeaponSlot[] savedRanged = new RangedWeaponSlot[2];
         WeaponSlot savedActive;
 
         public MeleeData Melee => melee;
+        public PlayerStorage Storage => storage;
         public WeaponSlot ActiveSlot { get; private set; } = WeaponSlot.Melee;
         public RangedWeaponSlot ActiveRanged => ActiveSlot == WeaponSlot.Melee ? null : ranged[(int)ActiveSlot - 1];
 
         /// <summary>Senjata aktif berganti (reload dibatalkan).</summary>
         public event Action ActiveSlotChanged;
-        /// <summary>Isi loadout atau amunisi berubah (untuk HUD).</summary>
+        /// <summary>Isi loadout atau amunisi magazine berubah (untuk HUD dan inventory).</summary>
         public event Action Changed;
 
         void Awake()
@@ -64,29 +59,6 @@ namespace LastResistance.Weapons
         }
 
         public bool IsFull => ranged[0] != null && ranged[1] != null;
-
-        /// <summary>
-        /// Ambil senjata dari peti atau pickup (GDD 4.2). Ada slot kosong → masuk. Kedua slot penuh → senjata tembak yang
-        /// sedang dipegang ditukar dan senjata lama jatuh sebagai pickup lengkap dengan sisa amunisinya
-        /// (<b>usulan</b>: menggantikan pilihan lewat inventory sampai inventory dibuat). Jika yang dipegang melee → Full.
-        /// </summary>
-        public ReceiveResult Receive(RangedWeaponData data, int ammoInMagazine, Vector2 dropPosition, out RangedWeaponData replaced)
-        {
-            replaced = null;
-            if (TryAddWeapon(data, ammoInMagazine)) return ReceiveResult.Added;
-            if (ActiveSlot == WeaponSlot.Melee) return ReceiveResult.Full;
-            int i = (int)ActiveSlot - 1;
-            var old = ranged[i];
-            ranged[i] = new RangedWeaponSlot(data, ammoInMagazine);
-            if (old != null)
-            {
-                replaced = old.data;
-                if (pickupPrefab != null) Instantiate(pickupPrefab, dropPosition, Quaternion.identity).Init(old.data, old.ammoInMagazine);
-            }
-            ActiveSlotChanged?.Invoke(); // reload batal, lengan berganti senjata
-            Changed?.Invoke();
-            return ReceiveResult.Swapped;
-        }
 
         /// <summary>Nomor tombol slot tempat senjata ini dibawa (2 atau 3), atau 0 jika tidak dibawa.</summary>
         public int KeyOf(RangedWeaponData data)
@@ -122,44 +94,55 @@ namespace LastResistance.Weapons
             return false;
         }
 
+        /// <summary>
+        /// Buang senjata tembak di slot ranged <paramref name="index"/> (0 atau 1) lewat inventory (GDD A.4, 6.6). Senjata jatuh
+        /// sebagai pickup di lokasi pemain lengkap dengan sisa amunisi magazine-nya. Melee tidak bisa dibuang.
+        /// </summary>
+        public bool DropRanged(int index)
+        {
+            if (index < 0 || index >= ranged.Length || ranged[index] == null) return false;
+            var old = ranged[index];
+            ranged[index] = null;
+            if (pickupPrefab != null)
+                Instantiate(pickupPrefab, PlayerStorage.GroundPoint(transform.position), Quaternion.identity).Init(old.data, old.ammoInMagazine);
+            if (ActiveSlot == (WeaponSlot)(index + 1))
+            {
+                // Pegang senjata tembak lain jika ada, jika tidak kembali ke melee.
+                int other = 1 - index;
+                ActiveSlot = ranged[other] != null ? (WeaponSlot)(other + 1) : WeaponSlot.Melee;
+                ActiveSlotChanged?.Invoke();
+            }
+            Changed?.Invoke();
+            return true;
+        }
+
         int CountRanged() { int n = 0; foreach (var r in ranged) if (r != null) n++; return n; }
 
-        public int GetReserve(AmmoType type) => reserve.TryGetValue(type, out int n) ? n : 0;
+        /// <summary>Cadangan amunisi jenis ini di storage (angka kanan "12 / 48" di HUD).</summary>
+        public int GetReserve(AmmoType type) => storage.CountAmmo(type);
 
-        /// <summary>Tambah cadangan amunisi sampai batas tumpukan. Kembalikan jumlah yang benar-benar masuk.</summary>
-        public int AddAmmo(AmmoType type, int amount)
+        /// <summary>Tambah cadangan amunisi ke storage mengikuti aturan mengambil item (GDD A.4).</summary>
+        public PlayerStorage.AddResult AddAmmo(AmmoType type, int amount, out int added)
         {
-            int before = GetReserve(type);
-            int after = Mathf.Min(maxReservePerType, before + amount);
-            reserve[type] = after;
-            Changed?.Invoke();
-            return after - before;
+            added = 0;
+            var item = storage.Catalog.Ammo(type);
+            return item == null ? PlayerStorage.AddResult.StorageFull : storage.TryAdd(item, amount, out added);
         }
 
-        /// <summary>Ambil amunisi dari cadangan untuk reload.</summary>
-        public int TakeAmmo(AmmoType type, int amount)
-        {
-            int have = GetReserve(type);
-            int take = Mathf.Min(have, amount);
-            reserve[type] = have - take;
-            Changed?.Invoke();
-            return take;
-        }
+        /// <summary>Ambil amunisi dari storage untuk reload.</summary>
+        public int TakeAmmo(AmmoType type, int amount) => storage.Remove(storage.Catalog.Ammo(type), amount);
 
         public void NotifyChanged() => Changed?.Invoke();
 
         public void SaveState()
         {
             for (int i = 0; i < ranged.Length; i++) savedRanged[i] = ranged[i]?.Clone();
-            savedReserve = new Dictionary<AmmoType, int>(reserve);
             savedActive = ActiveSlot;
         }
 
         public void RestoreState()
         {
             for (int i = 0; i < ranged.Length; i++) ranged[i] = savedRanged[i]?.Clone();
-            reserve.Clear();
-            foreach (var kv in savedReserve) reserve[kv.Key] = kv.Value;
             ActiveSlot = savedActive;
             ActiveSlotChanged?.Invoke();
             Changed?.Invoke();

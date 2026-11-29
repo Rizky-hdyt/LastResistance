@@ -27,8 +27,8 @@ namespace LastResistance.Enemies
         [SerializeField] ReinforcementDoor[] doors;
         [SerializeField] Soldier reinforcementPrefab;
 
-        [Header("Petunjuk sekali tampil (GDD 6.5)")]
-        [SerializeField] bool showRadioHint = true;
+        [Header("Petunjuk sekali tampil (GDD 6.5). Revisi 29 Nov 2026: dimatikan, tanpa tulisan penjelas di dalam gim")]
+        [SerializeField] bool showRadioHint;
         [SerializeField] string radioHint = "Kalahkan Soldier sebelum bantuan datang!";
 
         static bool hintShown;
@@ -98,7 +98,7 @@ namespace LastResistance.Enemies
             if (!last.StartRadio(data.radioTime)) return;
             caller = last;
             RadioStarted?.Invoke(this);
-            if (showRadioHint && !hintShown)
+            if (showRadioHint && !hintShown && !string.IsNullOrEmpty(radioHint))
             {
                 hintShown = true;
                 HintBanner.Show(radioHint);

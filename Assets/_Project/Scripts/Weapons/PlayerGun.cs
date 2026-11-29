@@ -89,6 +89,14 @@ namespace LastResistance.Weapons
 
             if (playerAnimator != null && playerAnimator.BlocksActions) { facing.SetForceCursor(false); return; } // mati/bangun
 
+            // Inventory terbuka: klik kiri dipakai memilih dan menyeret item, jadi tidak menembak (GDD 6.6). Reload tetap jalan.
+            if (LastResistance.UI.InventoryPanel.IsOpen)
+            {
+                facing.SetForceCursor(false);
+                if (IsReloading && slot != null && Time.time >= reloadEndTime) FinishReload(slot);
+                return;
+            }
+
             if (slot == null)
             {
                 facing.SetForceCursor(false);

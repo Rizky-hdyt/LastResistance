@@ -1,6 +1,7 @@
 using System;
 using LastResistance.Core;
 using LastResistance.Health;
+using LastResistance.Inventory;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -9,7 +10,7 @@ namespace LastResistance.Player
     /// <summary>
     /// Memakai medkit dengan C (GDD A.4, 4.3): jongkok sebentar tanpa bisa bergerak, lalu berdiri dan berjalan pelan
     /// dengan bar progres sampai 3 detik selesai, lalu +50 HP. Batal jika terkena serangan atau mati; medkit tidak terpakai.
-    /// Jumlah medkit di sini sementara, sampai storage 6 slot dibuat (GDD 4.3); nanti diambil dari storage.
+    /// Medkit diambil dari storage 6 slot (GDD A.5: tumpukan maks. 3) dan baru dikonsumsi saat pemulihan selesai.
     /// </summary>
     public class PlayerMedkit : MonoBehaviour
     {
@@ -17,24 +18,21 @@ namespace LastResistance.Player
         [SerializeField] PlayerHealth health;
         [SerializeField] PlayerMovement movement;
         [SerializeField] PlayerAnimator playerAnimator;
-        [Tooltip("Medkit yang dibawa saat masuk area. UJI SAJA sampai storage dibuat; nilai game = 0")]
-        [SerializeField] int startingMedkits;
+        [SerializeField] PlayerStorage storage;
 
         InputAction useAction;
         float startTime;
         bool kneeling;
 
-        public int Count { get; private set; }
+        ItemData Item => storage.Catalog.First(ItemKind.Medkit);
+        public int Count => storage.Count(Item);
         public bool IsUsing { get; private set; }
         /// <summary>0..1 selama dipakai.</summary>
         public float Progress => IsUsing ? Mathf.Clamp01((Time.time - startTime) / data.medkitUseDuration) : 0f;
 
-        public event Action<int> CountChanged;
-
         void Awake()
         {
             useAction = InputSystem.actions.FindAction("Gameplay/UseMedkit", true);
-            Count = Mathf.Min(startingMedkits, data.medkitMaxStack);
         }
 
         void OnEnable() { health.Damaged += OnDamaged; health.Died += Cancel; }
@@ -42,11 +40,11 @@ namespace LastResistance.Player
 
         void OnDamaged(int _) => Cancel(); // GDD A.4: terkena serangan membatalkan pemulihan
 
-        /// <summary>Tambah medkit (nanti dari storage/peti), paling banyak sebatas tumpukan GDD 4.3.</summary>
-        public void Add(int amount)
+        /// <summary>Tambah medkit ke storage. Kembalikan jumlah yang masuk.</summary>
+        public int Add(int amount)
         {
-            Count = Mathf.Clamp(Count + amount, 0, data.medkitMaxStack);
-            CountChanged?.Invoke(Count);
+            storage.TryAdd(Item, amount, out int added);
+            return added;
         }
 
         public bool TryUse()
@@ -86,6 +84,7 @@ namespace LastResistance.Player
                 if (useAction.WasPressedThisFrame()) TryUse();
                 return;
             }
+            if (Count <= 0) { Cancel(); return; } // medkit dibuang lewat inventory saat sedang dipakai
             float t = Time.time - startTime;
             if (kneeling && t >= data.medkitKneelDuration)
             {
@@ -97,8 +96,7 @@ namespace LastResistance.Player
             if (t >= data.medkitUseDuration)
             {
                 health.Heal(data.medkitHealAmount);
-                Count--;
-                CountChanged?.Invoke(Count);
+                storage.Remove(Item, 1);
                 End();
                 GameAudio.Play(SfxId.MedkitDone);
             }

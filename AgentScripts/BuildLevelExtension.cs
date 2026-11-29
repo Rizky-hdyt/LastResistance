@@ -48,6 +48,7 @@ public static class BuildLevelExtension
 
     static void Label(Transform parent, string text, float x, float y, Color color)
     {
+        return; // revisi 29 Nov 2026: tanpa label penjelas di dalam gim
         var go = new GameObject("Label " + text) { tag = "EditorOnly" };
         go.transform.SetParent(parent, false);
         go.transform.position = new Vector3(x, y, 0f);

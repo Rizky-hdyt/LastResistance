@@ -19,6 +19,9 @@ namespace LastResistance.Core
         Camera cam;
 
         public Transform Target { get => target; set => target = value; }
+        public bool UseBounds => useBounds;
+        public Vector2 BoundsMin => boundsMin;
+        public Vector2 BoundsMax => boundsMax;
 
         public void SetBounds(Vector2 min, Vector2 max)
         {
@@ -46,7 +49,28 @@ namespace LastResistance.Core
                 y = ClampAxis(y, boundsMin.y + halfH, boundsMax.y - halfH);
             }
 
+            // Guncangan singkat (hantaman boss, tabrakan), meredup sampai habis. Dibulatkan ke piksel (1/32 tile).
+            if (Time.time < shakeUntil)
+            {
+                float k = (shakeUntil - Time.time) / Mathf.Max(0.01f, shakeDuration);
+                x += Mathf.Round(Random.Range(-1f, 1f) * shakeAmplitude * k * 32f) / 32f;
+                y += Mathf.Round(Random.Range(-1f, 1f) * shakeAmplitude * k * 32f) / 32f;
+            }
+
             transform.position = new Vector3(x, y, transform.position.z);
+        }
+
+        static float shakeUntil = float.NegativeInfinity, shakeAmplitude, shakeDuration;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetShake() => shakeUntil = float.NegativeInfinity; // Editor tanpa domain reload
+
+        /// <summary>Guncang kamera sebesar <paramref name="amplitude"/> tile selama <paramref name="duration"/> detik (usulan tampilan).</summary>
+        public static void Shake(float amplitude, float duration)
+        {
+            shakeAmplitude = amplitude;
+            shakeDuration = duration;
+            shakeUntil = Time.time + duration;
         }
 
         static float ClampAxis(float v, float min, float max)
