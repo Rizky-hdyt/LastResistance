@@ -128,12 +128,14 @@ HP musuh mengikuti rumus C.4 dan pengali di GDD 5.1. Damage serangan sama dengan
 
 ## 7. Boss (GDD 5.2)
 
+**Revisi playtest 29 November 2026 (permintaan tim):** boss lebih tebal, jeda antar serangan lebih singkat, dan damage lebih sakit. Angka awal ditulis dalam kurung. Kecepatan jalan Brute di sela serangan 2 tile/detik (usulan, awal 1,5).
+
 **Berlaku untuk semua boss:**
 
 | Data | Fase 1 | Fase 2 | Fase 3 |
 | --- | --- | --- | --- |
-| Lama tanda sebelum menyerang | 0,8 detik | 0,8 detik | 0,6 detik |
-| Jeda antar serangan | 2 detik | 1,5 detik | 1 detik |
+| Lama tanda sebelum menyerang | 0,65 detik (awal 0,8) | 0,6 detik (awal 0,8) | 0,45 detik (awal 0,6) |
+| Jeda antar serangan | 1,2 detik (awal 2) | 0,9 detik (awal 1,5) | 0,6 detik (awal 1) |
 
 | Data | Nilai awal |
 | --- | --- |
@@ -142,13 +144,13 @@ HP musuh mengikuti rumus C.4 dan pengali di GDD 5.1. Damage serangan sama dengan
 | Damage ke titik lemah saat boss terdiam | ×1,5 |
 | Lama animasi pindah fase (boss kebal) | 1 detik |
 
-**The Mutated Brute** (HP 320 dari C.4, MVP):
+**The Mutated Brute** (HP 480; rumus C.4 memberi 320, dinaikkan ×1,5 agar boss lebih tebal, MVP):
 
 | Serangan | Damage | Data lain |
 | --- | --- | --- |
-| Charge Attack | 20 | Kecepatan 9 tile/detik, lebih cepat dari pemain. Berhenti saat menabrak penghalang atau dinding, lalu terdiam 2 detik |
-| Ground Slam | 18 dalam radius 3 tile | Mengirim gelombang setinggi 1 tile ke kiri dan kanan dengan kecepatan 7 tile/detik. Gelombang memberi 12 damage dan bisa dilompati |
-| Grab & Throw | 25 | Mencengkeram pemain dalam jarak 2 tile di depan Brute, lalu melemparnya sejauh 4 tile |
+| Charge Attack | 26 (awal 20) | Kecepatan 9 tile/detik, lebih cepat dari pemain. Berhenti saat menabrak penghalang atau dinding, lalu terdiam 2 detik |
+| Ground Slam | 23 (awal 18) dalam radius 3 tile | Mengirim gelombang setinggi 1 tile ke kiri dan kanan dengan kecepatan 7 tile/detik. Gelombang memberi 15 damage (awal 12) dan bisa dilompati |
+| Grab & Throw | 32 (awal 25) | Mencengkeram pemain dalam jarak 2 tile di depan Brute, lalu melemparnya sejauh 4 tile |
 | Rage Mode (fase 3) | Semua damage ×1,2 | Tanda serangan memakai angka fase 3 di atas |
 
 Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander diisi saat level itu dirinci.
@@ -158,7 +160,7 @@ Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander
 | Rintangan | Damage | Waktu dan jangkauan |
 | --- | --- | --- |
 | Duri | Damage sentuhan area | — |
-| Duri jatuh | 1,5 × damage sentuhan area | Area pemicu selebar 2 tile, tanda 0,8 detik, jatuh 12 tile/detik |
+| Duri jatuh | 1,5 × damage sentuhan area | Area pemicu mulai 2,5 tile sebelum reruntuhan sampai 1 tile sesudahnya (awal: selebar 2 tile). Lama tanda **acak 0,2–1,2 detik** dan kecepatan jatuh **acak 16–22 tile/detik** setiap kali terpicu (awal tetap 0,8 detik dan 12 tile/detik). Pemain yang terus berlari terkena sekitar 1 dari 3 kali (uji 24 kali: 8 kena) |
 | Aliran listrik | Damage sentuhan area | Yang berselang: aktif 2 detik, mati 2 detik, tanda 0,5 detik |
 | Gas beracun | 4 HP setiap 0,5 detik | Semburan berselang: aktif 2 detik, mati 3 detik, tanda 0,5 detik |
 | Turret | Damage sentuhan area per peluru | HP = HP dasar musuh area (C.4). Jangkauan 10 tile. 3 peluru per rentetan dengan jeda 0,2 detik antar peluru, lalu jeda 2 detik. Tanda lampu merah 0,5 detik. Peluru 10 tile/detik |
@@ -171,7 +173,7 @@ Hasil hitungan dari angka di atas untuk memeriksa rasa permainan saat playtest. 
 - **Soldier di Ruined City (HP 30):** kalah dengan 3 pukulan melee (Rex 2), 3 tembakan pistol (Kai 2), 4 tembakan rifle, atau 1 tembakan shotgun jika semua butir kena.
 - **Mutant di Ruined City (HP 45, pengali ×1,5, usulan):** kalah dengan 4 pukulan melee (Rex 3) atau 4 tembakan pistol.
 - **Mutant mengamuk:** dengan melee atau pistol, Mutant di Ruined City mengamuk setelah pukulan ketiga (sisa HP 9, batas 20% = 9), jadi pemain sempat melihat tandanya sebelum Mutant kalah. Rex (melee 16) mengalahkannya dengan pukulan ketiga sebelum sempat mengamuk.
-- **The Mutated Brute (HP 320):** butuh sekitar 27 tembakan pistol, 11 tembakan shotgun yang semua butirnya kena, atau 7 tembakan Wasteland Shotgun.
+- **The Mutated Brute (HP 480 sejak revisi 29 November 2026, awal 320):** butuh sekitar 40 tembakan pistol, 16 tembakan shotgun yang semua butirnya kena, atau 11 tembakan Wasteland Shotgun.
 - **Thunder Launcher di Abandoned Factory:** satu ledakan langsung mengalahkan Soldier (HP 40), sedangkan Mutant (HP 60) dan Robot (HP 60) butuh 2 tembakan, tetapi shield-nya langsung batal.
 - **CORE Rifle di Contaminated Zone:** Soldier (HP 50) kalah dengan 2 tembakan, Mutant (HP 75) dengan 3 tembakan, dan Monster (HP 125) dengan 5 tembakan. Setiap tembakan mengenai semua musuh biasa dalam satu garis.
 - **Pemain di Ruined City:** Nova (HP 100) kalah setelah 10 serangan Soldier atau 5 kali terkena Charge Attack. Kai (HP 90) kalah setelah 9 serangan Soldier, dan Rex (HP 150, damage diterima −15%) setelah 17.

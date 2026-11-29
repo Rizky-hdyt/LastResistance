@@ -349,6 +349,7 @@ GameObject:
   - component: {fileID: 1459614077649679476}
   - component: {fileID: 8252891556439756261}
   - component: {fileID: 945932533083991809}
+  - component: {fileID: 2115098288925195947}
   m_Layer: 8
   m_Name: Soldier
   m_TagString: Untagged
@@ -370,6 +371,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3223620751502425897}
+  - {fileID: 2909917934815494837}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &8203851572640299670
@@ -609,7 +611,8 @@ MonoBehaviour:
   muzzle: {fileID: 2786555816207196384}
   muzzleFlash: {fileID: 2096105990423718473}
   aimGlint: {fileID: 4233029538034624700}
-  bodyTint: {r: 0.62, g: 0.62, b: 0.7, a: 1}
+  bodyTint: {r: 1, g: 1, b: 1, a: 1}
+  bodyLight: {fileID: 5596062854413359478}
   glow: {fileID: 945932533083991809}
   bulletPrefab: {fileID: 1546127357904152722, guid: d398deff4ba87f04c96207fa1063e259, type: 3}
   radioVoice: {fileID: 1459614077649679476}
@@ -679,6 +682,23 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6b193a2efe91b944dbee1f5cf085521f, type: 3}
   pulseMin: 0.75
   pulseSpeed: 1.6
+--- !u!114 &2115098288925195947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4157050181850520476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f9209acf992b434d9bc9b6cde00c59e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.SoldierDrop
+  soldier: {fileID: 8252891556439756261}
+  data: {fileID: 11400000, guid: 1ed6f5017dc85224b8a2bd235076d69b, type: 2}
+  itemPickupPrefab: {fileID: 6617862899549204209, guid: 953a8835481672f4894968214c59e43b, type: 3}
+  weaponPickupPrefab: {fileID: 2444568049278911320, guid: 9c268e4ceeab8ad409eb2f3d949cab66, type: 3}
+  catalog: {fileID: 11400000, guid: c60c891026a0b3848aa596c6de6c0ed3, type: 2}
 --- !u!1 &5453630363173147618
 GameObject:
   m_ObjectHideFlags: 0
@@ -771,3 +791,107 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &7314652813079980741
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2909917934815494837}
+  - component: {fileID: 5596062854413359478}
+  m_Layer: 0
+  m_Name: CahayaBadan
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2909917934815494837
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7314652813079980741}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4107073406655928693}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5596062854413359478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7314652813079980741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+  m_ComponentVersion: 4
+  m_LightType: 3
+  m_BlendStyleIndex: 0
+  m_Light2DProvider:
+    rid: -2
+  m_SelectionSources:
+    rid: 2445046213287346505
+  m_FalloffIntensity: 0.6
+  m_Color: {r: 0.82, g: 0.88, b: 1, a: 1}
+  m_Intensity: 0.45
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 0
+  m_ApplyToSortingLayers: 00000000i
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 1
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0.3
+  m_ShadowSoftnessFalloffIntensity: 0.5
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_LocalBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_PointLightInnerAngle: 360
+  m_PointLightOuterAngle: 360
+  m_PointLightInnerRadius: 0.3
+  m_PointLightOuterRadius: 2
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 2445046213287346505
+      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_SelectedHashCode: 3
+        m_SelectedSource:
+          rid: -2
+        m_Provider2DCache:
+          rid: -2

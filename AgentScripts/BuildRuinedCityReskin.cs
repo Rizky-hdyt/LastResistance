@@ -95,7 +95,7 @@ public static class BuildRuinedCityReskin
     // Tata letak tanah (BuildM3 + BuildLevelExtension).
     // Sama dengan BuildRuinedCityLayout (LDD 1.2a).
     const int LevelMinX = -1, LevelMaxX = 309, FloorBottomY = -6, WallTopY = 12;
-    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 74, 75, 168, 169, 175, 176, 177, 192, 193, 194, 195, 196, 197, 198, 199, 245, 246 };
+    static readonly HashSet<int> Holes = new HashSet<int> { 34, 35, 74, 75, 168, 169, 175, 176, 177, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 245, 246 }; // 200–201: lubang S5 diperpanjang (BuildRevisi18)
     static bool Raised(int x) => x >= 80 && x <= 86; // trotoar runtuh S2, permukaan di y = 1
     static Color RowTint(int y) => y >= -1 ? Color.white : y == -2 ? new Color(0.55f, 0.52f, 0.55f) : y == -3 ? new Color(0.3f, 0.28f, 0.32f) : new Color(0.16f, 0.15f, 0.18f);
 

@@ -234,7 +234,7 @@ public static class BuildInventory
         float colW = 3 * S + 2 * Gap;                       // 120
         float xs = X0 + colW + ColGap, xk = xs + colW + ColGap;
         float W = xk + 2 * K + KGap + 12, H = 156;
-        var panel = I("Panel", rootRt, new Vector2(0.5f, 0.5f), new Vector2(0, 60), new Vector2(W, H), L<Sprite>(IconsOut + "Inv_Panel.png"), true, true);
+        var panel = I("Panel", rootRt, new Vector2(0.5f, 0.5f), new Vector2(0, 20), new Vector2(W, H), L<Sprite>(IconsOut + "Inv_Panel.png"), true, true);
         var p = panel.transform;
         Vector2 TL = new Vector2(0, 1);
 

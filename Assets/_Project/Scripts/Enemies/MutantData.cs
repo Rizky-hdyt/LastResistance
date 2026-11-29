@@ -47,5 +47,9 @@ namespace LastResistance.Enemies
         [Min(0.01f)] public float lungeDuration = 0.25f;
         [Tooltip("Lama kilasan warna saat terkena serangan, detik. Usulan: 0,1")]
         [Min(0f)] public float hitFlashTime = 0.1f;
+        [Tooltip("Mayat Mutant memudar lalu hilang dari map setelah ini, detik (revisi 29 Nov 2026, permintaan tim): 2")]
+        [Min(0f)] public float corpseTime = 2f;
+        [Tooltip("Lama memudar di akhir corpseTime, detik. Usulan: 0,6")]
+        [Min(0.01f)] public float corpseFadeTime = 0.6f;
     }
 }

@@ -5,8 +5,8 @@ namespace LastResistance.Player
 {
     /// <summary>
     /// Memilih animasi Rex. Aksi (mati, bangun, terkena serangan, melee, granat, medkit) didahulukan selama durasinya;
-    /// selain itu Jump (naik), Fall (turun), Run, Idle. Saat memegang senjata tembak dipakai versi "Gun" (badan tanpa
-    /// lengan depan, karena lengan bidik digambar terpisah dan diputar ke kursor).
+    /// selain itu Jump (naik), Fall (turun), Run, Idle. Saat memegang senjata tembak dipakai versi "Gun" (kaki saja,
+    /// karena badan atas bidik 5 arah digambar terpisah oleh PlayerGun).
     /// </summary>
     public class PlayerAnimator : MonoBehaviour
     {
@@ -41,14 +41,14 @@ namespace LastResistance.Player
         bool armed;
 
         public bool IsMeleePlaying => action == Melee && Time.time < actionUntil;
-        /// <summary>Animasi aksi sedang tampil (lengan bidik disembunyikan).</summary>
+        /// <summary>Animasi aksi sedang tampil (badan atas bidik disembunyikan).</summary>
         public bool IsActionPlaying => action != 0 && Time.time < actionUntil;
         public bool IsDeadPose => action == Death;
         /// <summary>Sedang mati atau bangun saat respawn: tidak boleh menyerang atau menembak.</summary>
         public bool BlocksActions => Busy || action == Death || (action == Rise && Time.time < actionUntil);
         /// <summary>Tangan sedang dipakai (medkit): tidak bisa menyerang, badan memakai pose tanpa senjata.</summary>
         public bool Busy { get; set; }
-        /// <summary>Lengan bidik boleh tampil: memegang senjata tembak dan tidak sedang beraksi.</summary>
+        /// <summary>Badan atas bidik boleh tampil: memegang senjata tembak dan tidak sedang beraksi.</summary>
         public bool ShowsGunArm => armed && !Busy && !IsActionPlaying;
 
         void OnEnable() { if (health != null) health.Damaged += OnDamaged; }

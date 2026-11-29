@@ -273,6 +273,7 @@ public static class BuildRuinedCityLayout
         Place(spike, s5, 183.5f, 0f, "Spike_S5_2");
         Place(debris, s5, 187f, 0f, "Reruntuhan_1");
         // Lubang 8 tile: hanya bisa diseberangi dengan platform bergerak 3 tile (x 192–195 ↔ 196–199), rata dengan tanah.
+        // Revisi 29 Nov 2026 (3): diperpanjang jadi x 192–201 dengan 2 platform (3 lompatan), lihat BuildRevisi18.LongerPit.
         Pit(s5, "PitZone_S5_C", 192f, 8f);
         var mp = Girder(s5, 192, 195, 0f);
         mp.name = "PlatformBergerak_S5";

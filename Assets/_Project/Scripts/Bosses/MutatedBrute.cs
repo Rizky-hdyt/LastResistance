@@ -439,10 +439,36 @@ namespace LastResistance.Bosses
             return true;
         }
 
+        float defeatedAt;
+        bool corpseGone;
+
+        /// <summary>Brute sudah hilang dari arena setelah kalah (mayat memudar).</summary>
+        public bool CorpseGone => corpseGone;
+
+        // Setelah animasi kalah selesai, mayat tergeletak corpseTime detik (memudar di akhir), lalu hilang dari arena.
+        // Boss yang sudah kalah tetap kalah (tidak kembali saat respawn), jadi tidak perlu dikembalikan.
+        void UpdateCorpse()
+        {
+            if (corpseGone) return;
+            float animLength = 0f;
+            if (lookup.TryGetValue("defeat", out var d) && d.durations != null) foreach (var t in d.durations) animLength += t;
+            float since = Time.time - defeatedAt - animLength;
+            float a = 1f - Mathf.Clamp01((since - (data.corpseTime - data.corpseFadeTime)) / data.corpseFadeTime);
+            var c = sprite.color; c.a = a; sprite.color = c;
+            if (bodyLight != null) bodyLight.intensity *= a;
+            if (since < data.corpseTime) return;
+            corpseGone = true;
+            visual.gameObject.SetActive(false);
+            if (bodyLight != null) bodyLight.enabled = false;
+            bodyCollider.enabled = false;
+            body.simulated = false; // pemain tidak menabrak boss yang sudah hilang
+        }
+
         void Die()
         {
             Interrupt();
             IsDefeated = true;
+            defeatedAt = Time.time;
             InBattle = false;
             CurrentAction = "Defeated";
             body.linearVelocity = Vector2.zero;
@@ -493,6 +519,7 @@ namespace LastResistance.Bosses
                 bodyLight.intensity = IsDefeated ? Mathf.MoveTowards(bodyLight.intensity, lightIntensity * 0.4f, Time.deltaTime) : lightIntensity;
             }
             foreach (var w in weakPoints) w.enabled = !IsDefeated;
+            if (IsDefeated) UpdateCorpse();
         }
 
         void PlayAnim(string name, int hold = -1)

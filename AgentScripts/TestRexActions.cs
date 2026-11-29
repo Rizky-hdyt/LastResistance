@@ -19,7 +19,7 @@ public static class TestRexActions
     {
         get
         {
-            var g = Move.transform.Find("AimPivot/Gun").GetComponent<SpriteRenderer>();
+            var g = Move.transform.Find("Visual/BadanAtas").GetComponent<SpriteRenderer>();
             return g.enabled ? $"lengan tampil, bahu y {Move.transform.Find("AimPivot").localPosition.y:0.000}" : "lengan tersembunyi";
         }
     }

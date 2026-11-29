@@ -33,8 +33,10 @@ namespace LastResistance.Enemies
         [SerializeField] SpriteRenderer muzzleFlash;
         [Tooltip("Kilau merah di laras selama tanda membidik (usulan tampilan)")]
         [SerializeField] SpriteRenderer aimGlint;
-        [Tooltip("Warna tubuh: lebih gelap dari sprite asli, bagian merah tetap menyala lewat SpriteGlow (revisi 29 Nov 2026, usulan tampilan)")]
-        [SerializeField] Color bodyTint = new Color(0.62f, 0.62f, 0.7f);
+        [Tooltip("Warna tubuh (revisi 29 Nov 2026: jangan terlalu gelap agar detail armor terlihat; bagian merah menyala lewat SpriteGlow, usulan tampilan)")]
+        [SerializeField] Color bodyTint = new Color(0.92f, 0.92f, 1f);
+        [Tooltip("Cahaya kecil di badan agar detail armor terbaca di malam hari (boleh kosong). Ikut redup saat muncul dari kegelapan dan padam setelah kalah")]
+        [SerializeField] UnityEngine.Rendering.Universal.Light2D bodyLight;
         [Tooltip("Lapisan menyala: visor, lampu armor, dan garis tepi merah (boleh kosong)")]
         [SerializeField] SpriteGlow glow;
         [SerializeField] EnemyBullet bulletPrefab;
@@ -56,6 +58,7 @@ namespace LastResistance.Enemies
 
         const float MuzzleFlashTime = 0.06f;
         static readonly Color EmergeDark = new Color(0.07f, 0.07f, 0.1f);
+        float bodyLightBase = -1f;
 
         Rigidbody2D body;
         PlayerHealth player;
@@ -313,7 +316,7 @@ namespace LastResistance.Enemies
                 if (aimGlint.enabled) aimGlint.color = new Color(1f, 0.25f, 0.2f, 0.55f + 0.45f * Mathf.PingPong(now * 12f, 1f));
             }
 
-            // Warna: keluar dari kegelapan pintu, kilasan saat terkena, mayat Soldier bantuan memudar.
+            // Warna: keluar dari kegelapan pintu, kilasan saat terkena, mayat memudar.
             // Glow ikut muncul dari kegelapan dan padam setelah Soldier kalah.
             Color c = bodyTint;
             float glowK = 1f;
@@ -324,8 +327,18 @@ namespace LastResistance.Enemies
             }
             if (IsDead) glowK = 1f - Mathf.Clamp01((now - deadAt) / 0.8f);
             if (glow != null) glow.Brightness = glowK;
+            if (bodyLight != null)
+            {
+                if (bodyLightBase < 0f) bodyLightBase = bodyLight.intensity;
+                bodyLight.intensity = bodyLightBase * glowK;
+            }
             if (!IsDead && now < flashUntil) c = new Color(1f, 0.4f, 0.4f);
-            if (IsDead && IsReinforcement) c.a = 1f - Mathf.Clamp01((now - deadAt - (data.corpseTime - 0.6f)) / 0.6f);
+            // Mayat memudar lalu hilang dari map setelah corpseTime (semua Soldier). Kembali saat respawn (RestoreState).
+            if (IsDead)
+            {
+                c.a = 1f - Mathf.Clamp01((now - deadAt - (data.corpseTime - data.corpseFadeTime)) / data.corpseFadeTime);
+                if (now - deadAt >= data.corpseTime) sprite.enabled = false;
+            }
             sprite.color = c;
         }
 

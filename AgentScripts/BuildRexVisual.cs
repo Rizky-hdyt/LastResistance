@@ -6,7 +6,7 @@ using UnityEditor.Animations;
 using UnityEngine;
 
 // Sprite dan animasi Rex dari pixel art baru (Art/Characters/Rex/Pixel, hasil ExtractRexGif.ps1 + ProcessRexPixel.cs),
-// plus lengan pistol yang diputar di bahu (Art & Audio Guide 2.1).
+// Bidik 5 arah (badan atas terpisah dari kaki, Art & Audio Guide 2.1) dipasang oleh BuildRexAim5.
 public static class BuildRexVisual
 {
     const string Root = "Assets/_Project";
@@ -136,17 +136,10 @@ public static class BuildRexVisual
         so.FindProperty("hitDuration").floatValue = ClipLength("Hit");
         so.FindProperty("grenadeDuration").floatValue = ClipLength("Grenade");
         so.ApplyModifiedPropertiesWithoutUndo();
-
-        // Lengan + pistol: berputar di bahu. Posisi bahu dan ujung laras diukur oleh ProcessRexPixel.
+        // Bahu (titik asal arah bidik). Badan atas bidik 5 arah + ujung laras dipasang oleh BuildRexAim5.
         var m = EditorPrefs.GetString("LR.RexArm", "").Split(';').Select(float.Parse).ToArray();
         var pivot = root.transform.Find("AimPivot");
         pivot.localPosition = new Vector3(0f, -1f + m[1], 0f); // bahu tepat di tengah badan (selisih x < 1 px)
-        var gun = pivot.Find("Gun");
-        gun.localPosition = Vector3.zero;
-        var gunSr = gun.GetComponent<SpriteRenderer>();
-        gunSr.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(SpriteDir + "Rex_Arm_Pistol.png");
-        gunSr.sortingOrder = sr.sortingOrder + 1;
-        pivot.Find("Muzzle").localPosition = new Vector3(m[2], m[3], 0f);
         log.AppendLine($"Lengan pistol: bahu {pivot.localPosition.y:0.###} dari tengah badan, ujung laras ({m[2]:0.###}, {m[3]:0.###})");
 
         // Bahu mengikuti sprite badan bersenjata yang sedang tampil (naik-turun saat napas dan lari).

@@ -17,10 +17,11 @@ namespace LastResistance.Weapons
         public Sprite icon;
 
         [Header("Tampilan (GDD 7.2: senjata dipegang 16 px pistol sampai 40 px rifle)")]
-        [Tooltip("Lengan + senjata yang berputar di bahu karakter (pivot = bahu)")]
-        public Sprite heldSprite;
-        [Tooltip("Ujung laras relatif bahu (AimPivot), tile, untuk lengan di atas")]
-        public Vector2 muzzleOffset = new Vector2(0.77f, -0.13f);
+        [Tooltip("Badan atas karakter memegang senjata, 5 arah bidik: 0 atas, 1 diagonal atas, 2 depan, 3 diagonal bawah, 4 bawah " +
+                 "(menghadap kanan, pivot = kaki). Dipasang di atas layer kaki")]
+        public Sprite[] aimSprites = new Sprite[5];
+        [Tooltip("Ujung laras tiap arah bidik, tile dari kaki (pivot sprite), menghadap kanan")]
+        public Vector2[] aimMuzzles = new Vector2[5];
         [Tooltip("Gambar senjata tergeletak di tanah (pickup). Jika kosong memakai ikon")]
         public Sprite worldSprite;
 

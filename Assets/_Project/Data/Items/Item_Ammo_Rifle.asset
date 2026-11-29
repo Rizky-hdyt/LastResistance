@@ -16,5 +16,5 @@ MonoBehaviour:
   kind: 0
   ammoType: 1
   icon: {fileID: 21300000, guid: 2a9ad91368fe58f43926b130a3fc6e0c, type: 3}
-  worldSprite: {fileID: 0}
+  worldSprite: {fileID: 21300000, guid: 48e0bc03b5f0d444ea6938d96a55821e, type: 3}
   maxStack: 60

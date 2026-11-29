@@ -16,9 +16,19 @@ MonoBehaviour:
   rarity: 0
   ammoType: 1
   icon: {fileID: 21300000, guid: 96b3561a78c4fec4e8345b03455bd7e4, type: 3}
-  heldSprite: {fileID: 21300000, guid: c23f65d14ee3eea4191471b4a9b4b809, type: 3}
-  muzzleOffset: {x: 1.171875, y: -0.125}
-  worldSprite: {fileID: 21300000, guid: d6ec8e0a05cc96041be362254b52da33, type: 3}
+  aimSprites:
+  - {fileID: 21300000, guid: a036d0d59d7e0cc4f890d519978cbd60, type: 3}
+  - {fileID: 21300000, guid: ae7c5c0a52b45ee4bb3419189faee343, type: 3}
+  - {fileID: 21300000, guid: 7ef24526960f91f4cafabf76d84d04c4, type: 3}
+  - {fileID: 21300000, guid: d66104dd170bcdc488853f8e3ed93d6c, type: 3}
+  - {fileID: 21300000, guid: faf538764b4e4cf4ca1240a2444e3507, type: 3}
+  aimMuzzles:
+  - {x: 0.547, y: 2.422}
+  - {x: 0.828, y: 2.203}
+  - {x: 1.109, y: 1.484}
+  - {x: 0.922, y: 0.641}
+  - {x: 0.453, y: 0.109}
+  worldSprite: {fileID: 21300000, guid: 2468855b4bd5ab547871f5bf77b78e53, type: 3}
   fireSound: {fileID: 8300000, guid: 6540f3c95fdc0ec4fa9040e4d45501e0, type: 3}
   reloadSound: {fileID: 8300000, guid: e7ef3c5d8063c3f428433cadf4d0b9be, type: 3}
   damagePerProjectile: 8

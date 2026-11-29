@@ -82,29 +82,26 @@ public static class BuildWeapons
 
         // ---- Data senjata (Tabel Data 3) ----
         var pistol = L<RangedWeaponData>(Root + "/Data/Weapon_Pistol_Common.asset");
-        pistol.heldSprite = L<Sprite>(RexArt + "Rex_Arm_Pistol.png");
-        pistol.muzzleOffset = new Vector2(0.765625f, -0.125f); // diukur ProcessRexPixel (EditorPrefs LR.RexArm)
+        // Pose bidik (aimSprites, aimMuzzles) diisi BuildRexAim5.
         EditorUtility.SetDirty(pistol);
 
-        var rifleArm = L<Sprite>(RexArt + "Rex_Arm_Rifle.png");
         var rifle = Weapon("Weapon_Rifle_Common", d =>
         {
             d.weaponName = "Rifle"; d.rarity = WeaponRarity.Common; d.ammoType = AmmoType.Rifle;
-            d.icon = L<Sprite>(Icons + "Icon_Rifle.png"); d.heldSprite = rifleArm; d.muzzleOffset = Muzzle(rifleArm); d.worldSprite = L<Sprite>(Wpn + "Rifle_World.png");
+            d.icon = L<Sprite>(Icons + "Icon_Rifle.png"); d.worldSprite = L<Sprite>(Wpn + "Rifle_World.png");
             d.fireSound = L<AudioClip>(Sfx + "sfx_rifle_fire_01.wav"); d.reloadSound = reload;
             d.damagePerProjectile = 8; d.projectilesPerShot = 1; d.spreadAngle = 0f; d.fireInterval = 0.12f; d.automatic = true;
             d.range = 16f; d.projectileSpeed = 28f; d.magazineSize = 30; d.reloadTime = 3f;
         });
-        var shotArm = L<Sprite>(RexArt + "Rex_Arm_Shotgun.png");
         var shotgun = Weapon("Weapon_Shotgun_Common", d =>
         {
             d.weaponName = "Shotgun"; d.rarity = WeaponRarity.Common; d.ammoType = AmmoType.Shotgun;
-            d.icon = L<Sprite>(Icons + "Icon_Shotgun.png"); d.heldSprite = shotArm; d.muzzleOffset = Muzzle(shotArm); d.worldSprite = L<Sprite>(Wpn + "Shotgun_World.png");
+            d.icon = L<Sprite>(Icons + "Icon_Shotgun.png"); d.worldSprite = L<Sprite>(Wpn + "Shotgun_World.png");
             d.fireSound = L<AudioClip>(Sfx + "sfx_shotgun_fire_01.wav"); d.reloadSound = reload;
             d.damagePerProjectile = 6; d.projectilesPerShot = 5; d.spreadAngle = 30f; d.fireInterval = 0.7f; d.automatic = false;
             d.range = 6f; d.projectileSpeed = 22f; d.magazineSize = 6; d.reloadTime = 3.5f;
         });
-        log.AppendLine($"Rifle: 8 dmg, 0,12 s otomatis, 30 peluru, 16 tile, 28 t/s, laras {rifle.muzzleOffset}. Shotgun: 6 × 5 butir, sebaran 30°, 0,7 s, 6 peluru, 6 tile, laras {shotgun.muzzleOffset}");
+        log.AppendLine($"Rifle: 8 dmg, 0,12 s otomatis, 30 peluru, 16 tile, 28 t/s. Shotgun: 6 × 5 butir, sebaran 30°, 0,7 s, 6 peluru, 6 tile");
 
         // ---- Granat (Tabel Data 4) ----
         string gPath = Root + "/Data/Grenade.asset";

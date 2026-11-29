@@ -8,8 +8,9 @@ using UnityEngine;
 namespace LastResistance.Level
 {
     /// <summary>
-    /// Reruntuhan jatuh (GDD 5.3, Tabel Data 8): dipicu saat pemain melewati area selebar 2 tile di bawahnya,
-    /// debu dan kerikil berjatuhan sebagai tanda selama 0,8 s, lalu jatuh 12 tile/detik sekali dan hancur.
+    /// Reruntuhan jatuh (GDD 5.3, Tabel Data 8): dipicu saat pemain masuk area pemicu (mulai 2,5 tile sebelum reruntuhan),
+    /// debu dan kerikil berjatuhan sebagai tanda selama waktu acak 0,2–1,2 s, lalu jatuh 16–22 tile/detik (acak) sekali dan
+    /// hancur (revisi 29 Nov 2026: acak agar pemain yang terus berlari kadang kena, kadang sempat lewat).
     /// Damage = 1,5 × damage sentuhan area. Kembali ke kondisi awal saat pemain respawn (GDD 5.3).
     /// </summary>
     [RequireComponent(typeof(BoxCollider2D))]
@@ -25,10 +26,10 @@ namespace LastResistance.Level
         [Header("Tabel Data 8")]
         [Tooltip("Pengali damage sentuhan area: 1,5")]
         [Min(0f)] [SerializeField] float damageMultiplier = 1.5f;
-        [Tooltip("Lama tanda sebelum jatuh, detik: 0,8")]
-        [Min(0f)] [SerializeField] float warningTime = 0.8f;
-        [Tooltip("Kecepatan jatuh, tile/detik: 12")]
-        [Min(0.1f)] [SerializeField] float fallSpeed = 12f;
+        [Tooltip("Lama tanda sebelum jatuh, detik, diacak tiap kali terpicu (min, maks): 0,2–1,2 (revisi 29 Nov 2026: acak, pemain yang terus berlari kena ±45%; awal tetap 0,8)")]
+        [SerializeField] Vector2 warningTimeRange = new Vector2(0.2f, 1.2f);
+        [Tooltip("Kecepatan jatuh, tile/detik, diacak tiap kali terpicu (min, maks): 16–22 (awal tetap 12)")]
+        [SerializeField] Vector2 fallSpeedRange = new Vector2(16f, 22f);
 
         [Header("Tanda: debu dan kerikil (GDD 5.3)")]
         [SerializeField] Sprite pebbleSprite;
@@ -37,6 +38,7 @@ namespace LastResistance.Level
         [SerializeField] LayerMask groundMask;
 
         State state = State.Idle;
+        float warningTime, fallSpeed; // hasil acak untuk jatuhan kali ini
         Vector3 chunkStartLocal;
         float stateStart;
         float groundY;
@@ -64,6 +66,8 @@ namespace LastResistance.Level
         {
             if (state != State.Idle || other.GetComponentInParent<PlayerMovement>() == null) return;
             state = State.Warning;
+            warningTime = Random.Range(warningTimeRange.x, warningTimeRange.y);
+            fallSpeed = Random.Range(fallSpeedRange.x, fallSpeedRange.y);
             stateStart = Time.time;
             GameAudio.Play(SfxId.DebrisCrack);
         }

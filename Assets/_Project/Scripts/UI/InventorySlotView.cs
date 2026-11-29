@@ -41,6 +41,7 @@ namespace LastResistance.UI
         public void OnPointerClick(PointerEventData e)
         {
             if (e.button == PointerEventData.InputButton.Left) panel.Select(this);
+            else if (e.button == PointerEventData.InputButton.Right) panel.UseItem(this); // klik kanan medkit: pakai
         }
 
         public void OnBeginDrag(PointerEventData e) => panel.BeginDrag(this, e);

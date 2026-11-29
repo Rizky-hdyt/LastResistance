@@ -16,7 +16,7 @@ public static class BuildSoldierGlow
     const string PrefabPath = "Assets/_Project/Prefabs/Enemies/Soldier.prefab";
 
     static readonly Color32 Core = new Color32(255, 58, 40, 255);   // bagian merah yang menyala
-    static readonly Color32 Rim = new Color32(235, 30, 24, 110);    // garis tepi
+    static readonly Color32 Rim = new Color32(190, 34, 28, 42);     // garis tepi (revisi: diredupkan agar tidak terlalu terang)
 
     static bool IsRed(Color32 p) => p.a >= 128 && p.r > 70 && p.r > p.g * 1.5f && p.r > p.b * 1.4f;
 
@@ -107,12 +107,12 @@ public static class BuildSoldierGlow
 
         var ss = new SerializedObject(soldier);
         ss.FindProperty("glow").objectReferenceValue = sg;
-        ss.FindProperty("bodyTint").colorValue = new Color(0.62f, 0.62f, 0.7f);
+        ss.FindProperty("bodyTint").colorValue = new Color(0.92f, 0.92f, 1f); // revisi: 0.62 terlalu gelap, detail hilang (BuildSoldierLight)
         ss.ApplyModifiedPropertiesWithoutUndo();
 
         PrefabUtility.SaveAsPrefabAsset(root, PrefabPath);
         PrefabUtility.UnloadPrefabContents(root);
-        log.AppendLine($"Prefab Soldier: Glow ({frames.Length} frame, material {(unlit != null ? unlit.name : "default")}), bodyTint 0.62/0.62/0.70");
+        log.AppendLine($"Prefab Soldier: Glow ({frames.Length} frame, material {(unlit != null ? unlit.name : "default")}), bodyTint 0.92/0.92/1");
         return log.ToString();
     }
 }

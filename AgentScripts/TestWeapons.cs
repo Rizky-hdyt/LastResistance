@@ -59,8 +59,8 @@ public static class TestWeapons
                 Chest("WeaponChest_Rifle").Interact(move.gameObject);
                 sb.AppendLine($"Peti S3: {Loadout(weapons)}, cadangan rifle {weapons.GetReserve(AmmoType.Rifle)}, granat {grenades.Count}, petunjuk \"{HintBanner.CurrentText}\"");
                 Keys(Key.Digit3); await W(0.1f); Keys(); await W(0.2f);
-                var arm = move.transform.Find("AimPivot/Gun").GetComponent<SpriteRenderer>();
-                sb.AppendLine($"Tombol 3 → dipegang {weapons.ActiveSlot} ({weapons.ActiveRanged?.data.weaponName}), lengan {arm.sprite.name}, laras {move.transform.Find("AimPivot/Muzzle").localPosition}");
+                var arm = move.transform.Find("Visual/BadanAtas").GetComponent<SpriteRenderer>();
+                sb.AppendLine($"Tombol 3 → dipegang {weapons.ActiveSlot} ({weapons.ActiveRanged?.data.weaponName}), lengan {arm.sprite.name}, laras {move.transform.Find("Visual/BadanAtas/Muzzle").localPosition}");
                 int before = weapons.ActiveRanged.ammoInMagazine;
                 Keys(Key.J); await W(1.0f); Keys(); await W(0.2f);
                 sb.AppendLine($"Tahan J 1 detik (otomatis, jeda 0,12): magazine {before} → {weapons.ActiveRanged.ammoInMagazine} (harap ±8–9 tembakan)");

@@ -81,7 +81,9 @@ namespace LastResistance.Player
         {
             if (!IsUsing)
             {
-                if (useAction.WasPressedThisFrame()) TryUse();
+                // Saat inventory terbuka, C ditangani panel inventory (medkit yang dipilih dipakai lalu panel ditutup).
+                if (useAction.WasPressedThisFrame() && !LastResistance.UI.InventoryPanel.IsOpen && !TryUse() && Count <= 0 && !health.IsDead)
+                    LastResistance.UI.HintBanner.Show("Tidak ada medkit");
                 return;
             }
             if (Count <= 0) { Cancel(); return; } // medkit dibuang lewat inventory saat sedang dipakai

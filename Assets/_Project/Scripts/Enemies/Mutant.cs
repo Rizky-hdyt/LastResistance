@@ -40,6 +40,7 @@ namespace LastResistance.Enemies
         float stateUntil;
         bool hitThisLunge;
         float flashUntil;
+        float deadAt;
         int currentAnim;
 
         public State CurrentState { get; private set; } = State.Idle;
@@ -208,6 +209,7 @@ namespace LastResistance.Enemies
         void Die(bool playAnimation)
         {
             CurrentState = State.Dead;
+            deadAt = Time.time;
             body.linearVelocity = Vector2.zero;
             body.simulated = false;
             bodyCollider.enabled = false;
@@ -236,7 +238,15 @@ namespace LastResistance.Enemies
             if (anim != currentAnim) Play(anim);
 
             // Warna: kilasan saat terkena; menyala dan bergetar saat mengamuk (USULAN tampilan, GDD 5.1 tanda mengamuk).
-            if (IsDead) { sprite.color = Color.white; visual.localPosition = Vector3.zero; return; }
+            if (IsDead)
+            {
+                // Mayat memudar lalu hilang dari map setelah corpseTime; kembali saat respawn (RestoreState).
+                float since = Time.time - deadAt;
+                sprite.color = new Color(1f, 1f, 1f, 1f - Mathf.Clamp01((since - (data.corpseTime - data.corpseFadeTime)) / data.corpseFadeTime));
+                if (since >= data.corpseTime) sprite.enabled = false;
+                visual.localPosition = Vector3.zero;
+                return;
+            }
             Color c = Color.white;
             if (IsRaging)
             {

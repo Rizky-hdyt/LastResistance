@@ -1,0 +1,50 @@
+{
+ "kanvas": "96x96",
+ "pivot_unity": {
+  "x": 0.5,
+  "y": 0.1354
+ },
+ "garis_potong_sabuk_y": 55,
+ "titik_moncong_px": {
+  "00_atas": {
+   "x": 62,
+   "y": 3,
+   "offset_unity_dari_pivot": [
+    0.453,
+    2.484
+   ]
+  },
+  "01_diagonal_atas": {
+   "x": 70,
+   "y": 11,
+   "offset_unity_dari_pivot": [
+    0.703,
+    2.234
+   ]
+  },
+  "02_depan": {
+   "x": 79,
+   "y": 30,
+   "offset_unity_dari_pivot": [
+    0.984,
+    1.641
+   ]
+  },
+  "03_diagonal_bawah": {
+   "x": 77,
+   "y": 57,
+   "offset_unity_dari_pivot": [
+    0.922,
+    0.797
+   ]
+  },
+  "04_bawah": {
+   "x": 61,
+   "y": 71,
+   "offset_unity_dari_pivot": [
+    0.422,
+    0.359
+   ]
+  }
+ }
+}

@@ -60,7 +60,19 @@ namespace LastResistance.Enemies
         [Min(0f)] public float hurtTime = 0.2f;
         [Tooltip("Lama pose hentakan setelah menembak, detik. Usulan: 0,15")]
         [Min(0f)] public float shootPoseTime = 0.15f;
-        [Tooltip("Mayat Soldier bantuan memudar dan dihapus setelah ini, detik. Usulan: 2")]
+        [Tooltip("Mayat Soldier memudar lalu hilang dari map setelah ini, detik: 2 (revisi 29 Nov 2026: semua Soldier, sebelumnya hanya Soldier bantuan)")]
         [Min(0f)] public float corpseTime = 2f;
+        [Tooltip("Lama memudar di akhir corpseTime, detik. Usulan: 0,6")]
+        [Min(0.01f)] public float corpseFadeTime = 0.6f;
+
+        [Header("Drop item (GDD 4.3, Tabel Data 5). Soldier bantuan tidak menjatuhkan item")]
+        [Tooltip("Peluang menjatuhkan senjata, diundi lebih dulu: 4%")]
+        [Range(0f, 1f)] public float dropWeaponChance = 0.04f;
+        [Tooltip("Senjata yang dijatuhkan: rifle Common di Ruined City dan Abandoned Factory")]
+        public LastResistance.Weapons.RangedWeaponData dropWeapon;
+        [Tooltip("Jika bukan senjata: peluang menjatuhkan 1 item, 30%")]
+        [Range(0f, 1f)] public float dropItemChance = 0.3f;
+        [Tooltip("Pembagian item (amunisi 60%, medkit 20%, granat 20%) dan jumlahnya sama dengan peti biasa")]
+        public LastResistance.Level.ChestLootData dropLoot;
     }
 }

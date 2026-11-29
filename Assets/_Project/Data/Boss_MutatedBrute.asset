@@ -13,20 +13,20 @@ MonoBehaviour:
   m_Name: Boss_MutatedBrute
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.BruteData
   bossName: The Mutated Brute
-  maxHP: 320
-  chargeDamage: 20
+  maxHP: 480
+  chargeDamage: 26
   chargeSpeed: 9
-  slamDamage: 18
+  slamDamage: 23
   slamRadius: 3
   waveHeight: 1
   waveSpeed: 7
-  waveDamage: 12
+  waveDamage: 15
   ragedSlamCount: 2
-  grabDamage: 25
+  grabDamage: 32
   grabRange: 2
   throwDistance: 4
   rageDamageMultiplier: 1.2
-  walkSpeed: 1.5
+  walkSpeed: 2
   stopDistance: 2.5
   chargePreferDistance: 7
   maxClimbHeight: 1.5

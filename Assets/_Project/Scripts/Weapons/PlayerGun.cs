@@ -22,16 +22,29 @@ namespace LastResistance.Weapons
         [SerializeField] PlayerAnimator playerAnimator;
         [SerializeField] MeleeAttack melee;
 
-        [Header("Visual")]
-        [Tooltip("Titik putar lengan/senjata (sekitar bahu)")]
+        [Header("Visual (badan atas bidik 5 arah)")]
+        [Tooltip("Titik asal arah bidik (bahu, digerakkan ShoulderAnchor)")]
         [SerializeField] Transform aimPivot;
-        [SerializeField] SpriteRenderer gunSprite;
+        [SerializeField] ShoulderAnchor anchor;
+        [Tooltip("Badan atas yang memegang senjata, anak objek Visual (ikut dibalik), dipasang di atas layer kaki")]
+        [SerializeField] SpriteRenderer upperBody;
+        [Tooltip("Kedipan kebal setelah terkena serangan: badan atas ikut berkedip")]
+        [SerializeField] DamageFlash damageFlash;
+        [Tooltip("Ujung laras, anak badan atas; posisinya diganti tiap arah bidik")]
         [SerializeField] Transform muzzle;
         [SerializeField] SpriteRenderer muzzleFlash;
         [Tooltip("Cahaya 2D kilatan moncong (opsional)")]
         [SerializeField] Behaviour muzzleLight;
         [Tooltip("Lama kilatan moncong tampil, detik (usulan)")]
         [SerializeField] float muzzleFlashTime = 0.05f;
+        [Tooltip("Batas sudut (derajat dari mendatar) pindah ke pose diagonal (usulan, BACA_DULU sprite bidik)")]
+        [SerializeField] float diagonalFrom = 22.5f;
+        [Tooltip("Batas sudut (derajat dari mendatar) pindah ke pose lurus atas/bawah (usulan)")]
+        [SerializeField] float verticalFrom = 67.5f;
+        [Tooltip("Hentakan badan atas ke belakang saat menembak, piksel (usulan)")]
+        [SerializeField] int recoilPixels = 1;
+        [Tooltip("Lama hentakan, detik (usulan)")]
+        [SerializeField] float recoilTime = 0.06f;
 
         [Header("Peluru")]
         [SerializeField] Projectile projectilePrefab;
@@ -79,12 +92,12 @@ namespace LastResistance.Weapons
             Vector2 toCursor = facing.CursorWorldPosition - (Vector2)aimPivot.position;
             AimDirection = keyboardFire || toCursor.sqrMagnitude < 0.01f ? new Vector2(facing.Direction, 0f) : toCursor.normalized;
 
-            if (slot != null && slot.data != shownWeapon) ShowWeapon(slot.data);
             if (playerAnimator != null) playerAnimator.SetArmed(slot != null);
-            // Lengan bidik tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.).
-            gunSprite.enabled = slot != null && (playerAnimator == null || playerAnimator.ShowsGunArm);
-            if (slot != null) UpdateArmPose();
-            muzzleFlash.enabled = Time.time < flashUntil && gunSprite.enabled;
+            // Badan atas bersenjata tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.).
+            bool armedPose = slot != null && (playerAnimator == null || playerAnimator.ShowsGunArm);
+            upperBody.enabled = armedPose && (damageFlash == null || !damageFlash.Hidden);
+            if (slot != null) UpdateAimPose(slot.data);
+            muzzleFlash.enabled = Time.time < flashUntil && armedPose;
             if (muzzleLight != null) muzzleLight.enabled = muzzleFlash.enabled;
 
             if (playerAnimator != null && playerAnimator.BlocksActions) { facing.SetForceCursor(false); return; } // mati/bangun
@@ -123,31 +136,38 @@ namespace LastResistance.Weapons
             }
         }
 
-        // Lengan + senjata dan posisi ujung laras mengikuti senjata yang dipegang (pistol, rifle, shotgun).
-        RangedWeaponData shownWeapon;
+        // Badan atas memilih 1 dari 5 pose bidik (atas, diagonal atas, depan, diagonal bawah, bawah) dari sudut kursor,
+        // dibulatkan per 45 derajat. Badan selalu menghadap arah hadap; jika kursor di belakang (berlari menjauhi kursor
+        // tanpa menembak) dipakai tinggi bidik yang sama ke depan. Saat menembak badan berbalik ke kursor (GDD A.4).
+        // Peluru tetap keluar ke arah kursor yang tepat, bukan ke arah pose.
+        static readonly float[] PoseAngles = { 90f, 45f, 0f, -45f, -90f };
+        float recoilUntil;
 
-        void ShowWeapon(RangedWeaponData d)
-        {
-            shownWeapon = d;
-            if (d.heldSprite != null) gunSprite.sprite = d.heldSprite;
-            muzzle.localPosition = new Vector3(d.muzzleOffset.x, d.muzzleOffset.y, muzzle.localPosition.z);
-        }
+        public int AimPose { get; private set; } = 2;
 
-        // Lengan berputar di bahu ke arah bidik. Jika kursor di belakang badan (berlari menjauhi kursor tanpa menembak),
-        // lengan tetap mengarah ke depan: lengan depan tidak bisa menekuk ke belakang bahu. Saat menembak, badan
-        // berbalik ke kursor (GDD A.4), jadi tembakan tetap ke arah kursor.
-        LastResistance.Player.ShoulderAnchor anchor;
-
-        void UpdateArmPose()
+        void UpdateAimPose(RangedWeaponData d)
         {
             Vector2 dir = AimDirection;
-            if (dir.x * facing.Direction < 0f) dir = new Vector2(facing.Direction, 0f);
-            float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
-            aimPivot.rotation = Quaternion.Euler(0f, 0f, angle);
-            aimPivot.localScale = new Vector3(1f, dir.x < 0f ? -1f : 1f, 1f); // senjata tidak terbalik saat membidik ke kiri
-            // Bahu ikut sisi hadap pada frame yang sama (ShoulderAnchor memperbarui lagi di LateUpdate).
-            if (anchor == null) anchor = GetComponent<LastResistance.Player.ShoulderAnchor>();
+            float elevation = Mathf.Atan2(dir.y, Mathf.Abs(dir.x)) * Mathf.Rad2Deg;
+            AimPose = elevation > verticalFrom ? 0 : elevation > diagonalFrom ? 1 : elevation >= -diagonalFrom ? 2
+                    : elevation >= -verticalFrom ? 3 : 4;
+
+            if (d.aimSprites != null && AimPose < d.aimSprites.Length && d.aimSprites[AimPose] != null)
+                upperBody.sprite = d.aimSprites[AimPose];
+
+            // Ikut naik-turun badan (napas, langkah) + hentakan ke belakang sesaat setelah menembak (sumbu lokal: menghadap kanan).
             if (anchor != null) anchor.Apply();
+            Vector2 offset = new Vector2(0f, anchor != null ? anchor.Bob : 0f);
+            if (Time.time < recoilUntil)
+            {
+                float a = PoseAngles[AimPose] * Mathf.Deg2Rad;
+                offset -= new Vector2(Mathf.Round(Mathf.Cos(a)), Mathf.Round(Mathf.Sin(a))) * (recoilPixels / 32f);
+            }
+            upperBody.transform.localPosition = offset;
+
+            Vector2 m = d.aimMuzzles != null && AimPose < d.aimMuzzles.Length ? d.aimMuzzles[AimPose] : Vector2.zero;
+            muzzle.localPosition = new Vector3(m.x, m.y, muzzle.localPosition.z);
+            muzzle.localRotation = Quaternion.Euler(0f, 0f, PoseAngles[AimPose]); // kilatan moncong searah laras
         }
 
         void Shoot(RangedWeaponSlot slot, bool keyboardFire)
@@ -156,11 +176,16 @@ namespace LastResistance.Weapons
             slot.ammoInMagazine--;
             nextFireTime = Time.time + d.fireInterval;
             if (!keyboardFire) facing.FaceCursorFor(d.fireInterval);
-            UpdateArmPose(); // badan bisa baru berbalik ke kursor: putar lengan dulu agar peluru keluar dari laras yang benar
+            UpdateAimPose(d); // badan bisa baru berbalik ke kursor: ganti pose dulu agar peluru keluar dari laras yang benar
+            recoilUntil = Time.time + recoilTime;
 
             int damage = GameRound.ToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
             float range = d.range * character.rangedRangeMultiplier;
-            float baseAngle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
+            // Arah peluru: dari ujung laras ke kursor (kursor terlalu dekat atau di belakang laras: arah bidik dari bahu).
+            Vector2 shotDir = AimDirection;
+            Vector2 fromMuzzle = facing.CursorWorldPosition - (Vector2)muzzle.position;
+            if (!keyboardFire && fromMuzzle.sqrMagnitude > 0.25f && Vector2.Dot(fromMuzzle, AimDirection) > 0f) shotDir = fromMuzzle.normalized;
+            float baseAngle = Mathf.Atan2(shotDir.y, shotDir.x) * Mathf.Rad2Deg;
             for (int i = 0; i < d.projectilesPerShot; i++)
             {
                 float t = d.projectilesPerShot == 1 ? 0.5f : i / (float)(d.projectilesPerShot - 1);

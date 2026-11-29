@@ -19,9 +19,13 @@ namespace LastResistance.UI
     {
         [SerializeField] PlayerWeapons weapons;
         [SerializeField] PlayerStorage storage;
+        [Tooltip("Medkit dipakai dari inventory: pilih medkit lalu C, atau klik kanan medkit")]
+        [SerializeField] LastResistance.Player.PlayerMedkit medkit;
 
         [Header("Tampilan")]
         [SerializeField] GameObject panel;
+        [Tooltip("Lapisan gelap selayar di belakang panel: dunia game diredupkan agar fokus ke inventory (boleh kosong)")]
+        [SerializeField] GameObject dimmer;
         [Tooltip("Area panel: item yang dilepas di luar area ini dibuang")]
         [SerializeField] RectTransform panelArea;
         [SerializeField] InventorySlotView meleeSlot;
@@ -35,7 +39,7 @@ namespace LastResistance.UI
         const string DefaultInfo = "Klik item, lalu G untuk membuang. Atau seret keluar panel.";
 
         static InventoryPanel instance;
-        InputAction toggleAction, dropAction;
+        InputAction toggleAction, dropAction, useMedkitAction;
         InventorySlotView selected, dragging;
 
         /// <summary>Panel inventory sedang terbuka (klik kiri tidak menembak).</summary>
@@ -46,11 +50,13 @@ namespace LastResistance.UI
             instance = this;
             toggleAction = InputSystem.actions.FindAction("Gameplay/Inventory", true);
             dropAction = InputSystem.actions.FindAction("Gameplay/DropItem", true);
+            useMedkitAction = InputSystem.actions.FindAction("Gameplay/UseMedkit", true);
             meleeSlot.Bind(this, InventorySlotView.SlotKind.Melee, 0);
             for (int i = 0; i < rangedSlots.Length; i++) rangedSlots[i].Bind(this, InventorySlotView.SlotKind.Ranged, i);
             for (int i = 0; i < storageSlots.Length; i++) storageSlots[i].Bind(this, InventorySlotView.SlotKind.Storage, i);
             for (int i = 0; i < keySlots.Length; i++) keySlots[i].Bind(this, InventorySlotView.SlotKind.Key, i);
             panel.SetActive(false);
+            if (dimmer != null) dimmer.SetActive(false);
             dragIcon.enabled = false;
         }
 
@@ -78,12 +84,14 @@ namespace LastResistance.UI
             if (!IsOpen) return;
             if (!CanOpen) { SetOpen(false); return; }
             if (dropAction.WasPressedThisFrame() && selected != null) Drop(selected);
+            if (useMedkitAction.WasPressedThisFrame()) UseItem(selected != null && IsMedkit(selected) ? selected : FirstMedkitSlot());
             Refresh();
         }
 
         void SetOpen(bool open)
         {
             panel.SetActive(open);
+            if (dimmer != null) dimmer.SetActive(open);
             selected = null;
             dragging = null;
             dragIcon.enabled = false;
@@ -123,7 +131,9 @@ namespace LastResistance.UI
                     return r == null ? "Slot senjata kosong" : $"{r.data.weaponName} (tombol {v.Index + 2}), magazine {r.ammoInMagazine}/{r.data.magazineSize}. G: buang";
                 case InventorySlotView.SlotKind.Storage:
                     var s = storage.GetSlot(v.Index);
-                    return s == null ? "Slot storage kosong" : $"{s.item.itemName} {s.count}/{s.item.maxStack}. G: buang";
+                    if (s == null) return "Slot storage kosong";
+                    return s.item.kind == ItemKind.Medkit ? $"{s.item.itemName} {s.count}/{s.item.maxStack}. Klik kanan atau C: pakai. G: buang"
+                                                          : $"{s.item.itemName} {s.count}/{s.item.maxStack}. G: buang";
                 default:
                     var keys = storage.KeyItems;
                     return v.Index < keys.Count ? $"{keys[v.Index].itemName} (key item)" : "Key item tidak memakai slot storage";
@@ -144,6 +154,32 @@ namespace LastResistance.UI
             selected = v;
             infoText.text = Describe(v);
             GameAudio.Play(SfxId.UiClick);
+        }
+
+        bool IsMedkit(InventorySlotView v)
+        {
+            if (v == null || v.Kind != InventorySlotView.SlotKind.Storage) return false;
+            var s = storage.GetSlot(v.Index);
+            return s != null && s.item.kind == ItemKind.Medkit;
+        }
+
+        InventorySlotView FirstMedkitSlot()
+        {
+            foreach (var v in storageSlots) if (IsMedkit(v)) return v;
+            return null;
+        }
+
+        /// <summary>Pakai item dari inventory (sekarang hanya medkit): panel ditutup, lalu medkit dipakai seperti tombol C.</summary>
+        public void UseItem(InventorySlotView v)
+        {
+            if (!IsMedkit(v))
+            {
+                infoText.text = v == null ? "Tidak ada medkit" : "Item ini tidak bisa dipakai dari inventory";
+                return;
+            }
+            if (medkit == null) return;
+            SetOpen(false);
+            if (!medkit.TryUse()) HintBanner.Show(medkit.IsUsing ? "Medkit sedang dipakai" : "Medkit tidak bisa dipakai sekarang");
         }
 
         void Drop(InventorySlotView v)

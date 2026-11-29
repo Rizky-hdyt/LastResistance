@@ -10,16 +10,21 @@ namespace LastResistance.Health
         [SerializeField] PlayerData data;
         [SerializeField] SpriteRenderer target;
 
+        /// <summary>Sedang di fase sembunyi kedipan. Bagian badan lain (badan atas bersenjata) ikut disembunyikan.</summary>
+        public bool Hidden { get; private set; }
+
         void Update()
         {
             if (!health.IsInvulnerable)
             {
+                Hidden = false;
                 target.enabled = true;
                 return;
             }
             // Ganti tampil/sembunyi setiap interval kedip.
             int phase = Mathf.FloorToInt(health.InvulnerableRemaining / data.hitFlashInterval);
-            target.enabled = phase % 2 == 0;
+            Hidden = phase % 2 != 0;
+            target.enabled = !Hidden;
         }
     }
 }

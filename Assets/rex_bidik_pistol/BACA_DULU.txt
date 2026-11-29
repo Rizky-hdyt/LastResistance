@@ -1,0 +1,17 @@
+REX - BIDIK PISTOL 5 ARAH (arah East; West = Flip X)
+Acuan: GDD 4.1/aturan bidik (ke segala arah, berbalik mengikuti kursor), GDD 7.2 (Rex 64 px, pistol 16 px),
+Art & Audio Guide 2.1 (badan atas terpisah dari kaki).
+
+Urutan frame 00-04: atas, diagonal atas, depan, diagonal bawah, bawah.
+- aim_pistol/        : badan utuh (berdiri), 96x96
+- aim_pistol_upper/  : badan atas saja (kepala, badan, lengan, pistol), dipasang DI ATAS layer kaki
+- legs_from_idle.png : contoh layer kaki dari Idle PixelLab (di bawah garis sabuk, tangan yang menggantung dihapus)
+- preview_bidik_5_arah.gif : contoh hasil gabungan
+- info_bidik_pistol.json   : titik moncong tiap arah (piksel dan offset Unity dari pivot) untuk spawn peluru
+
+Pemilihan arah (usulan): sudut kursor dibulatkan per 45 derajat (atas >67.5, diag atas 22.5-67.5,
+depan -22.5..22.5, diag bawah -67.5..-22.5, bawah < -67.5). Peluru tetap ke arah kursor yang tepat.
+
+Kanvas 96x96, kaki di baris 82, palet = warna Rex PixelLab + 6 warna pistol.
+Posisi disamakan dengan Idle_east.gif (64x88) yang ditaruh di tengah kanvas 96x96 (geser 16, 8).
+Impor Unity: PPU 32, Filter Point, Compression None, Pivot Custom X 0.5 Y 0.1354.
