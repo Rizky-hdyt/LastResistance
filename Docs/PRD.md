@@ -174,6 +174,8 @@ Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup meru
 3. Kode warna final setiap area, ditentukan saat membuat tileset Ruined City (GDD 7.3).
 4. Letak pasti peti shotgun di Abandoned Factory, ditentukan saat Level 2 dirinci (Level Design Document).
 5. Nomor patch lengkap Unity 6.6 (6000.6.x) yang dipasang tim (GDD Technical Specs).
+6. **(usulan, 30 November 2026)** Layar pilih arena (Level Select) yang menampilkan arena terbuka dan terkunci beserta ciri khas tiap level (Tugas-Selanjutnya.md T1).
+7. **(usulan, 30 November 2026)** Simpan progres arena agar bisa dilanjutkan di lain waktu. Bertentangan dengan GDD A.1, A.8, dan Design Guidelines 1, jadi GDD harus direvisi dulu (Tugas-Selanjutnya.md T2 dan bagian 3).
 
 ## 12. Perubahan dari PRD Lama
 

@@ -158,3 +158,4 @@ Sudah selesai: Soldier dan bantuan (Revisi 13), storage dan inventory (Revisi 15
 2. Secret Mission Shelter B-12 (pintu di S4 x 151) dan Wasteland Shotgun.
 3. Scene Input Username, Pilih Karakter, dan Ranking (Start Game sekarang: opening → Ruined City). Split time setelah boss kalah sudah dihitung, tinggal disimpan ke Ranking.
 4. Playtest Boss Battle: tempo serangan, damage, dan angka usulan Brute (bagian 5 nomor 8).
+5. **Hasil evaluasi 30 November 2026:** perbedaan mekanik antar-level belum terlihat di gim. Rencana: layar pilih arena (terbuka/terkunci), simpan progres (perlu revisi GDD), dan potongan Level 2 yang bisa dimainkan. Rincian di `Docs/Tugas-Selanjutnya.md`.
