@@ -126,3 +126,33 @@ Hal-hal berikut dibuat saat prototipe sebagai detail cara kerja. Tidak ada atura
 10. **Drop item Soldier** (GDD 4.3: peluang 30%, senjata 4%) belum dibuat, karena storage 6 slot dan item pickup belum ada (PRD 6).
 11. **Senjata di Ruined City** (revisi 28 November 2026): shotgun di peti setelah CP3 dan 3 granat di peti rifle adalah usulan prototipe. Saat Abandoned Factory, storage, dan peti biasa dibuat, tim memutuskan apakah dikembalikan sesuai GDD.
 12. **Animasi masuk area** (kabut + zoom out ±3,5 detik): perlu dirasakan saat playtest, terutama setelah Game Over (versi singkat 0,7 detik).
+
+## 9. Revisi Besar 9 Desember 2026 (GDD)
+
+Perubahan desain ini diputuskan tim pada 9 Desember 2026. Sprite karakter dan musuh diganti aset craftpix (paket Raider, Zombie, dan Soldier). Yang sudah direvisi baru **GDD**. PRD, Tabel Data, Level Design Document, Art & Audio Guide, dan CLAUDE.md menyusul, lalu kode.
+
+| Bagian GDD | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| Karakter (A.1, B.4, Game Elements, 4) | Rex, Nova, Kai | **Rex dan Kai**. Nova dihapus, termasuk dash dan double jump (tombol Shift, metrik 9.1, efek dan suara dash) | Disetujui |
+| Senjata (A.4, 4.1) | Mulai dengan melee, pistol dari peti, 2 slot senjata bebas ditukar dan dibuang | **Senjata tetap per karakter**: Rex shotgun (Raider_1), Kai rifle (Raider_2), sejak awal. Pistol, peti senjata awal/tetap, tukar dan buang senjata dihapus. Melee berupa pukulan popor/tinju. Slot 1 amunisi biasa, slot 2 amunisi khusus | Disetujui |
+| Rarity (A.4, 4.1, 4.3) | Senjata Common/Uncommon/Rare/Unique dari peti dan drop | **Tingkat senjata** Common → Uncommon → Rare lewat **kit upgrade** (peti biasa 4%, peti persediaan 25%). Soldier tidak lagi menjatuhkan senjata | Disetujui |
+| Unique Weapon (A.4, A.7, 4.1) | Wasteland Shotgun, Thunder Launcher, CORE Rifle | **Amunisi khusus** 3 magazine dari Secret Mission: Amunisi Kejut (dorong), Amunisi Listrik (sambaran berantai, matikan turret), Amunisi CORE (tembus) | Disetujui |
+| Arah tembak (A.4, 4.1, 6.1, 5.1) | Bidik ke segala arah mengikuti kursor | **Hanya horizontal** untuk pemain, Soldier, turret, dan tembakan lurus boss. Tombol bidik W/S dihapus. Granat tetap melengkung ke arah kursor | Disetujui |
+| Musuh (A.6, 5.1, 7.2) | Mutant, Soldier, Robot, Monster | **Zombie Man, Zombie Woman (cepat, HP rendah), Wild Zombie (menerjang, mengamuk di HP 20%), Soldier dasar, Soldier cepat, Soldier granat** (beberapa titik saja) | Disetujui |
+| Boss (B.4, Game Elements, 5.2, 9.5) | 4 boss + mini boss Core Sentinel | **1 boss final** (The Commander, nama sementara). Sprite, ukuran, dan serangan menyusul | Disetujui |
+| Tujuan area (A.2, A.3, C.4, 5.3, 9.3) | Kalahkan boss area | **Selesaikan puzzle** untuk membuka pintu keluar. Ruined City: selamatkan NPC → kunci gerbang + 1 tuas. Abandoned Factory: fuse → panel listrik. Contaminated Zone: keycard → katup gas. Final: gabungan | Disetujui |
+| NPC (A.4, 5.4 baru) | — | **NPC penyintas** (Raider_3) di setiap main level, tidak bisa mati, memberi key item setelah zombie di sekitarnya dikalahkan. Zona penyelamatan diulang saat respawn | Disetujui |
+| Timer dan transisi (A.8, 2) | Timer berhenti saat boss kalah, peti persediaan di arena boss | Timer berhenti dan split time disimpan saat **melewati pintu keluar area**. Peti persediaan di dekat pintu keluar | Disetujui |
+| Simpan progres dan Pilih Arena (A.1, A.8, 2, 3.1, 6.2, 6.7, 6.9, 6.12, 6.13 baru) | Tidak ada save/continue | **Progres per username + karakter** (arena terbuka + bekal saat masuk tiap arena), disimpan di pintu keluar area. Layar **Pilih Arena** dan **New Game**. Waktu total hanya sah untuk permainan utuh dari Ruined City tanpa kembali ke Main Menu | Disetujui (T1 + T2 di `Tugas-Selanjutnya.md`) |
+| Level Specs (9.1, 9.2, 9.3) | — | Aturan platform untuk tembakan horizontal, checkpoint sebelum/sesudah zona NPC, tabel isi area baru dengan musuh baru per level | Disetujui |
+
+Keputusan terbuka baru dari revisi ini:
+
+1. Jumlah amunisi khusus untuk rifle Kai (3 magazine rifle = 90 peluru, jauh di atas shotgun Rex = 18).
+2. Pengali HP Zombie Woman dan Wild Zombie, serta angka Soldier granat.
+3. Sprite, ukuran, nama final, dan daftar serangan boss final.
+4. Angka efek amunisi khusus pada rifle (Tabel Data).
+
+Keputusan terbuka #7 (Mutant ×1,5), #10 (drop senjata Soldier), dan #11 (senjata di Ruined City) di bagian 8 tidak berlaku lagi karena revisi ini.
+
+**Pembaruan 9 Desember 2026 (sore):** keputusan terbuka baru #1 (amunisi khusus Kai 60 peluru, Rex 18), #2 (Zombie Woman ×1, Wild Zombie ×2, Soldier granat), dan #4 (efek amunisi khusus di rifle dibatasi 0,6 detik) disetujui dan dicatat di Tabel Data 3, 4, dan 6. Tabel Data juga diperbarui untuk Tahap 1 pembuatan game: senjata tetap, kit upgrade, Soldier tanpa drop senjata, sudut bidik Soldier 0°. Yang masih terbuka: #3 sprite dan serangan boss final.

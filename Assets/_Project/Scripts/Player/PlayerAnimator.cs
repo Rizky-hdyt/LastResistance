@@ -4,9 +4,11 @@ using UnityEngine;
 namespace LastResistance.Player
 {
     /// <summary>
-    /// Memilih animasi Rex. Aksi (mati, bangun, terkena serangan, melee, granat, medkit) didahulukan selama durasinya;
-    /// selain itu Jump (naik), Fall (turun), Run, Idle. Saat memegang senjata tembak dipakai versi "Gun" (kaki saja,
-    /// karena badan atas bidik 5 arah digambar terpisah oleh PlayerGun).
+    /// Memilih animasi karakter. Aksi (mati, bangun, terkena serangan, melee, granat, medkit) didahulukan selama durasinya;
+    /// selain itu Jump (naik), Fall (turun), Run, Idle. Saat memegang senjata tembak dipakai versi "Gun". Untuk sprite badan
+    /// penuh (craftpix Raider, revisi 9 Desember 2026) versi "Gun" memakai klip yang sama, dan ada dua pose tambahan:
+    /// Shot (menembak) dan Reload. Keduanya hanya tampil saat berdiri diam di tanah; saat bergerak atau melompat, animasi
+    /// gerak tetap dipakai agar karakter tidak terlihat meluncur.
     /// </summary>
     public class PlayerAnimator : MonoBehaviour
     {
@@ -33,6 +35,8 @@ namespace LastResistance.Player
         static readonly int Rise = Animator.StringToHash("Rise");
         static readonly int Medkit = Animator.StringToHash("Medkit");
         static readonly int Grenade = Animator.StringToHash("Grenade");
+        static readonly int Shot = Animator.StringToHash("Shot");
+        static readonly int Reload = Animator.StringToHash("Reload");
         static readonly int RunSpeed = Animator.StringToHash("RunSpeed"); // pengali kecepatan state Run/GunRun (−1 = mundur)
 
         int current;
@@ -50,6 +54,13 @@ namespace LastResistance.Player
         public bool Busy { get; set; }
         /// <summary>Badan atas bidik boleh tampil: memegang senjata tembak dan tidak sedang beraksi.</summary>
         public bool ShowsGunArm => armed && !Busy && !IsActionPlaying;
+        /// <summary>Pose tembak badan penuh sedang tampil (kilatan sudah digambar di sprite).</summary>
+        public bool IsShotPlaying => action == Shot && Time.time < actionUntil;
+        /// <summary>Sedang reload (diisi PlayerGun): pose Reload tampil saat berdiri diam.</summary>
+        public bool Reloading { get; set; }
+
+        [Tooltip("Controller punya state Shot dan Reload (sprite badan penuh)")]
+        [SerializeField] bool fullBodyGun;
 
         void OnEnable() { if (health != null) health.Damaged += OnDamaged; }
         void OnDisable() { if (health != null) health.Damaged -= OnDamaged; }
@@ -72,6 +83,15 @@ namespace LastResistance.Player
         public void PlayMelee(float duration) => PlayAction(Melee, duration);
         public void PlayHit() => PlayAction(Hit, hitDuration);
         public void PlayGrenade() => PlayAction(Grenade, grenadeDuration);
+
+        /// <summary>Pose menembak selama <paramref name="duration"/> detik (jeda tembak), hanya saat berdiri diam di tanah.</summary>
+        public void PlayShot(float duration)
+        {
+            if (!fullBodyGun || Busy || (IsActionPlaying && action != Shot) || !StandingStill) return;
+            PlayAction(Shot, duration);
+        }
+
+        bool StandingStill => movement.IsGrounded && Mathf.Abs(movement.Velocity.x) <= 0.01f;
         /// <summary>Medkit diulang selama <paramref name="duration"/> detik (GDD: 3 detik).</summary>
         public void PlayMedkit(float duration) => PlayAction(Medkit, duration);
         /// <summary>Pose mati ditahan sampai <see cref="PlayRise"/>.</summary>
@@ -83,6 +103,8 @@ namespace LastResistance.Player
 
         void Update()
         {
+            // Pose tembak berhenti begitu karakter bergerak atau melompat (animasi gerak didahulukan).
+            if (action == Shot && Time.time < actionUntil && !StandingStill) actionUntil = float.NegativeInfinity;
             if (IsActionPlaying) return;
             if (action == Death) return;
             action = 0;
@@ -91,7 +113,8 @@ namespace LastResistance.Player
             bool gun = armed && !Busy;
             int next;
             if (!movement.IsGrounded) next = v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
-            else next = Mathf.Abs(v.x) > 0.01f ? (gun ? GunRun : Run) : (gun ? GunIdle : Idle);
+            else if (Mathf.Abs(v.x) > 0.01f) next = gun ? GunRun : Run;
+            else next = gun ? (fullBodyGun && Reloading ? Reload : GunIdle) : Idle;
 
             // Menembak ke belakang sambil bergerak: badan menghadap kursor, kaki melangkah mundur (animasi lari dibalik).
             bool backwards = facing != null && Mathf.Abs(v.x) > 0.01f && Mathf.Sign(v.x) != facing.Direction;

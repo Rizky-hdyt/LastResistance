@@ -9,9 +9,11 @@ using UnityEngine.InputSystem;
 namespace LastResistance.Weapons
 {
     /// <summary>
-    /// Menembak senjata tembak aktif ke arah kursor (GDD A.4), reload manual (R) atau otomatis saat magazine habis,
-    /// reload batal saat ganti senjata atau terkena serangan. Saat melee aktif, klik kiri melakukan melee.
-    /// Cadangan J menembak ke arah hadap karakter (GDD 6.1).
+    /// Menembak senjata tembak aktif lurus horizontal ke sisi kursor (GDD A.4, revisi 9 Desember 2026: tidak ada bidikan
+    /// atas, bawah, atau diagonal), reload manual (R) atau otomatis saat magazine habis, reload batal saat ganti slot atau
+    /// terkena serangan. Saat melee aktif, klik kiri melakukan melee. Cadangan J menembak ke arah hadap karakter (GDD 6.1).
+    /// Karakter sprite badan penuh (craftpix Raider) tidak memakai badan atas terpisah: pose tembak dan reload dimainkan
+    /// oleh <see cref="PlayerAnimator"/>.
     /// </summary>
     public class PlayerGun : MonoBehaviour, ICheckpointState
     {
@@ -88,17 +90,24 @@ namespace LastResistance.Weapons
             var slot = weapons.ActiveRanged;
             bool keyboardFire = fireAction.activeControl != null && fireAction.activeControl.device is Keyboard;
 
-            // Arah bidik: ke kursor; tembakan dari J ke arah hadap.
-            Vector2 toCursor = facing.CursorWorldPosition - (Vector2)aimPivot.position;
-            AimDirection = keyboardFire || toCursor.sqrMagnitude < 0.01f ? new Vector2(facing.Direction, 0f) : toCursor.normalized;
+            // Arah tembak hanya horizontal (GDD A.4): ke sisi kursor; tembakan dari J ke arah hadap.
+            AimDirection = new Vector2(keyboardFire ? facing.Direction : facing.CursorSide, 0f);
 
-            if (playerAnimator != null) playerAnimator.SetArmed(slot != null);
-            // Badan atas bersenjata tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.).
+            if (playerAnimator != null)
+            {
+                playerAnimator.SetArmed(slot != null);
+                playerAnimator.Reloading = IsReloading;
+            }
+            // Badan atas bersenjata tampil hanya saat badan memakai pose bersenjata (bukan saat melee, terkena serangan, mati, dst.)
+            // dan hanya untuk karakter yang punya sprite badan atas terpisah.
             bool armedPose = slot != null && (playerAnimator == null || playerAnimator.ShowsGunArm);
-            upperBody.enabled = armedPose && (damageFlash == null || !damageFlash.Hidden);
+            bool splitBody = slot != null && HasAimSprites(slot.data);
+            upperBody.enabled = armedPose && splitBody && (damageFlash == null || !damageFlash.Hidden);
             if (slot != null) UpdateAimPose(slot.data);
-            muzzleFlash.enabled = Time.time < flashUntil && armedPose;
-            if (muzzleLight != null) muzzleLight.enabled = muzzleFlash.enabled;
+            // Animasi tembak sprite badan penuh sudah menggambar kilatan sendiri.
+            bool shotAnim = playerAnimator != null && playerAnimator.IsShotPlaying;
+            muzzleFlash.enabled = Time.time < flashUntil && slot != null && !shotAnim && (!splitBody || armedPose);
+            if (muzzleLight != null) muzzleLight.enabled = Time.time < flashUntil && slot != null;
 
             if (playerAnimator != null && playerAnimator.BlocksActions) { facing.SetForceCursor(false); return; } // mati/bangun
 
@@ -136,10 +145,15 @@ namespace LastResistance.Weapons
             }
         }
 
-        // Badan atas memilih 1 dari 5 pose bidik (atas, diagonal atas, depan, diagonal bawah, bawah) dari sudut kursor,
-        // dibulatkan per 45 derajat. Badan selalu menghadap arah hadap; jika kursor di belakang (berlari menjauhi kursor
-        // tanpa menembak) dipakai tinggi bidik yang sama ke depan. Saat menembak badan berbalik ke kursor (GDD A.4).
-        // Peluru tetap keluar ke arah kursor yang tepat, bukan ke arah pose.
+        static bool HasAimSprites(RangedWeaponData d)
+        {
+            if (d.aimSprites == null) return false;
+            foreach (var s in d.aimSprites) if (s != null) return true;
+            return false;
+        }
+
+        // Sejak revisi 9 Desember 2026 arah tembak selalu horizontal, jadi pose yang dipakai selalu "depan" (indeks 2).
+        // Ujung laras diambil dari aimMuzzles[2]. Pose lain dibiarkan untuk sprite badan atas lama.
         static readonly float[] PoseAngles = { 90f, 45f, 0f, -45f, -90f };
         float recoilUntil;
 
@@ -181,11 +195,9 @@ namespace LastResistance.Weapons
 
             int damage = GameRound.ToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
             float range = d.range * character.rangedRangeMultiplier;
-            // Arah peluru: dari ujung laras ke kursor (kursor terlalu dekat atau di belakang laras: arah bidik dari bahu).
-            Vector2 shotDir = AimDirection;
-            Vector2 fromMuzzle = facing.CursorWorldPosition - (Vector2)muzzle.position;
-            if (!keyboardFire && fromMuzzle.sqrMagnitude > 0.25f && Vector2.Dot(fromMuzzle, AimDirection) > 0f) shotDir = fromMuzzle.normalized;
-            float baseAngle = Mathf.Atan2(shotDir.y, shotDir.x) * Mathf.Rad2Deg;
+            // Peluru lurus horizontal (GDD A.4). Shotgun tetap menyebar di sekitar garis mendatar (Tabel Data 3).
+            float baseAngle = AimDirection.x >= 0f ? 0f : 180f;
+            if (playerAnimator != null) playerAnimator.PlayShot(d.fireInterval);
             for (int i = 0; i < d.projectilesPerShot; i++)
             {
                 float t = d.projectilesPerShot == 1 ? 0.5f : i / (float)(d.projectilesPerShot - 1);

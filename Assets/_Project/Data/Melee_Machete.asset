@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21da428ba70376d4ea833ce1e27bf2cf, type: 3}
   m_Name: Melee_Machete
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Combat.MeleeData
-  weaponName: Machete
+  weaponName: Pukulan popor
   icon: {fileID: 21300000, guid: 7743c918d64c67b45ab680bdede9b9e4, type: 3}
   damage: 12
   range: 1.5

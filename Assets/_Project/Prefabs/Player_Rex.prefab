@@ -612,7 +612,8 @@ MonoBehaviour:
   health: {fileID: 733884941204823516}
   facing: {fileID: 3195874585069465705}
   hitDuration: 0.2
-  grenadeDuration: 0.7
+  grenadeDuration: 0.3
+  fullBodyGun: 1
 --- !u!114 &733884941204823516
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -657,7 +658,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.PlayerWeapons
   melee: {fileID: 11400000, guid: 2132e750325ed0841afc4e9fb1587722, type: 2}
   storage: {fileID: 6651664377109864356}
-  pickupPrefab: {fileID: 2444568049278911320, guid: 9c268e4ceeab8ad409eb2f3d949cab66, type: 3}
+  character: {fileID: 11400000, guid: 783ea795c6f57cc4e9cd6a35e48f1ed0, type: 2}
 --- !u!114 &7855631853888234118
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -920,7 +921,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c7e64048db5d5674498e082731850e5e, type: 3}
+  m_Sprite: {fileID: 1132445399847814302, guid: 5dff3828843fb014180d53f0197cf5fe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -941,7 +942,7 @@ Animator:
   m_GameObject: {fileID: 4797674844307025694}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 5db88eb4b0ca1fe4e94ff3c09b69a2e2, type: 2}
+  m_Controller: {fileID: 9100000, guid: 7c9de9f4853f147439b0e40fa82634a6, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

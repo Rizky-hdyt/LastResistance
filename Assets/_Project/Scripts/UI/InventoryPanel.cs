@@ -128,7 +128,8 @@ namespace LastResistance.UI
                     return $"{weapons.Melee.weaponName}: melee permanen, tidak bisa dibuang";
                 case InventorySlotView.SlotKind.Ranged:
                     var r = weapons.GetRanged(v.Index);
-                    return r == null ? "Slot senjata kosong" : $"{r.data.weaponName} (tombol {v.Index + 2}), magazine {r.ammoInMagazine}/{r.data.magazineSize}. G: buang";
+                    if (r == null) return v.Index == 1 ? "Slot amunisi khusus kosong (dari Secret Mission)" : "Slot senjata kosong";
+                    return $"{r.data.weaponName} {r.data.rarity} (tombol {v.Index + 2}), magazine {r.ammoInMagazine}/{r.data.magazineSize}. Senjata tetap, tidak bisa dibuang";
                 case InventorySlotView.SlotKind.Storage:
                     var s = storage.GetSlot(v.Index);
                     if (s == null) return "Slot storage kosong";
@@ -142,9 +143,9 @@ namespace LastResistance.UI
 
         bool HasContent(InventorySlotView v) => v.Kind switch
         {
-            InventorySlotView.SlotKind.Ranged => weapons.GetRanged(v.Index) != null,
+            InventorySlotView.SlotKind.Ranged => weapons.GetRanged(v.Index) != null && weapons.CanDrop(v.Index),
             InventorySlotView.SlotKind.Storage => storage.GetSlot(v.Index) != null,
-            _ => false // melee permanen dan key item tidak bisa dibuang
+            _ => false // melee permanen, senjata tetap, dan key item tidak bisa dibuang
         };
 
         // ---------- Aksi ----------

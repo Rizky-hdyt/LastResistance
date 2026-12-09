@@ -23,7 +23,7 @@ MonoBehaviour:
   reinforcementCount: 5
   maxReinforcementsOnScreen: 3
   bulletRange: 14
-  maxAimAngle: 35
+  maxAimAngle: 0
   patrolDistance: 2
   patrolPause: 1
   loseSightDelay: 1.5
@@ -35,7 +35,6 @@ MonoBehaviour:
   hurtTime: 0.2
   shootPoseTime: 0.15
   corpseTime: 2
-  dropWeaponChance: 0.04
-  dropWeapon: {fileID: 11400000, guid: d2001eead7c82ae4da3fa20cbb024a5f, type: 2}
+  corpseFadeTime: 0.6
   dropItemChance: 0.3
   dropLoot: {fileID: 11400000, guid: f8eeb4631869ae246a15e601394139ba, type: 2}

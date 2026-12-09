@@ -38,7 +38,7 @@ namespace LastResistance.Enemies
         [Header("USULAN (belum ada di Tabel Data)")]
         [Tooltip("Jangkauan peluru, tile. Usulan: 14 (sedikit lebih jauh dari jarak pandang 12)")]
         [Min(1f)] public float bulletRange = 14f;
-        [Tooltip("Sudut bidik terbesar ke atas/bawah dari arah hadap, derajat. Usulan: 35")]
+        [Tooltip("Sudut bidik terbesar ke atas/bawah dari arah hadap, derajat. Revisi GDD 9 Des 2026: 0 (tembakan hanya horizontal)")]
         [Range(0f, 80f)] public float maxAimAngle = 35f;
         [Tooltip("Jarak patroli ke kiri dan kanan dari posisi awal, tile. 0 = berjaga di tempat sambil menoleh. Usulan: 2")]
         [Min(0f)] public float patrolDistance = 2f;
@@ -66,11 +66,7 @@ namespace LastResistance.Enemies
         [Min(0.01f)] public float corpseFadeTime = 0.6f;
 
         [Header("Drop item (GDD 4.3, Tabel Data 5). Soldier bantuan tidak menjatuhkan item")]
-        [Tooltip("Peluang menjatuhkan senjata, diundi lebih dulu: 4%")]
-        [Range(0f, 1f)] public float dropWeaponChance = 0.04f;
-        [Tooltip("Senjata yang dijatuhkan: rifle Common di Ruined City dan Abandoned Factory")]
-        public LastResistance.Weapons.RangedWeaponData dropWeapon;
-        [Tooltip("Jika bukan senjata: peluang menjatuhkan 1 item, 30%")]
+        [Tooltip("Peluang menjatuhkan 1 item, 30%. Soldier tidak menjatuhkan senjata maupun kit upgrade (revisi GDD 9 Des 2026)")]
         [Range(0f, 1f)] public float dropItemChance = 0.3f;
         [Tooltip("Pembagian item (amunisi 60%, medkit 20%, granat 20%) dan jumlahnya sama dengan peti biasa")]
         public LastResistance.Level.ChestLootData dropLoot;

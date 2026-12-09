@@ -15,24 +15,22 @@ namespace LastResistance.Level
 {
     /// <summary>
     /// Peti yang dibuka dengan E (GDD 4.3, Tabel Data 4 dan 5).
-    /// <b>Peti biasa:</b> 1 item acak. Senjata Uncommon/Rare (4%) atau amunisi 60% / medkit 20% / granat 20%. Jenis isi diundi
+    /// <b>Peti biasa:</b> 1 item acak. Kit upgrade (4%) atau amunisi 60% / medkit 20% / granat 20%. Jenis isi diundi
     /// sekali saat pertama kali masuk area dan tetap sama setelah respawn dan Game Over (<see cref="RunSession.ChestRoll"/>).
-    /// Jenis amunisi baru ditentukan saat peti dibuka, mengikuti salah satu senjata tembak yang dibawa. Jika pemain tidak
-    /// membawa senjata tembak, amunisi diganti medkit atau granat (usulan).
-    /// <b>Peti persediaan:</b> muncul setelah boss kalah, berisi 1 medkit dan 2 amunisi sesuai senjata yang dibawa, ditambah
-    /// peluang senjata Rare 25%. Pintu keluar arena terbuka setelah peti ini dibuka (GDD 2, 9.5).
+    /// Amunisi mengikuti senjata tetap pemain. Kit upgrade saat senjata sudah Rare diganti amunisi (GDD 4.3: item biasa).
+    /// <b>Peti persediaan:</b> berisi 1 medkit dan 2 amunisi, ditambah peluang kit upgrade 25% (revisi GDD 9 Desember 2026).
     /// Isi yang tidak muat di storage tetap di dalam peti dan bisa diambil lagi dengan E. Peti yang dibuka setelah checkpoint
     /// tertutup kembali dengan isi yang sama saat respawn.
     /// </summary>
     public class ItemChest : Interactable, ICheckpointState
     {
         public enum Mode { Regular, Supply }
-        enum Kind { Ammo = 0, Medkit = 1, Grenade = 2, Weapon = 3 }
+        enum Kind { Ammo = 0, Medkit = 1, Grenade = 2, Upgrade = 3 }
 
         class Loot
         {
             public ItemData item;
-            public RangedWeaponData weapon;
+            public bool upgrade; // kit upgrade: senjata tetap naik 1 tingkat
             public int amount;
             public Loot Clone() => (Loot)MemberwiseClone();
         }
@@ -68,16 +66,10 @@ namespace LastResistance.Level
             SetOpened(false);
         }
 
-        // Undian jenis isi peti biasa: kind × 100 + indeks senjata (kind × 100 untuk item).
+        // Undian jenis isi peti biasa: kind × 100.
         int RollKind()
         {
-            if (Random.value < data.weaponChance)
-            {
-                bool uncommon = Random.value < data.uncommonShare;
-                var pool = uncommon ? data.uncommonWeapons : data.rareWeapons;
-                int idx = pool != null && pool.Length > 0 ? Random.Range(0, pool.Length) : 0;
-                return (int)Kind.Weapon * 100 + (uncommon ? 0 : 50) + idx;
-            }
+            if (Random.value < data.upgradeChance) return (int)Kind.Upgrade * 100;
             float r = Random.value;
             if (r < data.ammoChance) return (int)Kind.Ammo * 100;
             if (r < data.ammoChance + data.medkitChance) return (int)Kind.Medkit * 100;
@@ -89,46 +81,41 @@ namespace LastResistance.Level
 
         // ---------- Isi ----------
 
-        static List<RangedWeaponData> Carried(PlayerWeapons w)
-        {
-            var list = new List<RangedWeaponData>();
-            for (int i = 0; i < 2; i++) { var r = w.GetRanged(i); if (r != null) list.Add(r.data); }
-            return list;
-        }
-
         Loot AmmoFor(RangedWeaponData weapon, PlayerStorage storage) =>
             new Loot { item = storage.Catalog.Ammo(weapon.ammoType), amount = weapon.magazineSize * data.ammoMagazines };
 
         Loot Item(ItemKind kind, int amount, PlayerStorage storage) => new Loot { item = storage.Catalog.First(kind), amount = amount };
 
-        // Tanpa senjata tembak: amunisi diganti medkit atau granat (usulan).
+        // Tanpa senjata tembak (tidak terjadi lagi sejak senjata tetap): amunisi diganti medkit atau granat (usulan).
         Loot NoWeaponFallback(PlayerStorage storage) =>
             Random.value < 0.5f ? Item(ItemKind.Medkit, data.medkitAmount, storage) : Item(ItemKind.Grenade, data.grenadeAmount, storage);
+
+        Loot Ammo(PlayerWeapons weapons, PlayerStorage storage)
+        {
+            var w = weapons.GetRanged(0); // senjata tetap
+            return w != null ? AmmoFor(w.data, storage) : NoWeaponFallback(storage);
+        }
 
         List<Loot> Resolve(PlayerWeapons weapons, PlayerStorage storage)
         {
             var list = new List<Loot>();
-            var carried = Carried(weapons);
             if (mode == Mode.Supply)
             {
                 if (data.supplyMedkits > 0) list.Add(Item(ItemKind.Medkit, data.supplyMedkits, storage));
-                for (int i = 0; i < data.supplyAmmoPickups; i++)
-                    list.Add(carried.Count > 0 ? AmmoFor(carried[i % carried.Count], storage) : NoWeaponFallback(storage));
-                if (data.rareWeapons != null && data.rareWeapons.Length > 0 && Random.value < data.supplyRareChance)
-                    list.Insert(0, new Loot { weapon = data.rareWeapons[Random.Range(0, data.rareWeapons.Length)] });
+                for (int i = 0; i < data.supplyAmmoPickups; i++) list.Add(Ammo(weapons, storage));
+                if (weapons.CanUpgrade && Random.value < data.supplyUpgradeChance) list.Insert(0, new Loot { upgrade = true });
                 return list;
             }
 
             var kind = (Kind)(roll / 100);
             switch (kind)
             {
-                case Kind.Weapon:
-                    int rest = roll % 100;
-                    var pool = rest >= 50 ? data.rareWeapons : data.uncommonWeapons;
-                    if (pool != null && pool.Length > 0) list.Add(new Loot { weapon = pool[Mathf.Clamp(rest % 50, 0, pool.Length - 1)] });
+                case Kind.Upgrade:
+                    // Senjata sudah Rare: peti berisi item biasa (GDD 4.3), yaitu amunisi.
+                    list.Add(weapons.CanUpgrade ? new Loot { upgrade = true } : Ammo(weapons, storage));
                     break;
                 case Kind.Ammo:
-                    list.Add(carried.Count > 0 ? AmmoFor(carried[Random.Range(0, carried.Count)], storage) : NoWeaponFallback(storage));
+                    list.Add(Ammo(weapons, storage));
                     break;
                 case Kind.Medkit:
                     list.Add(Item(ItemKind.Medkit, data.medkitAmount, storage));
@@ -162,11 +149,13 @@ namespace LastResistance.Level
             for (int i = 0; i < contents.Count; i++)
             {
                 var l = contents[i];
-                if (l.weapon != null)
+                if (l.upgrade)
                 {
-                    if (!weapons.TryAddWeapon(l.weapon, l.weapon.magazineSize)) { problem ??= WeaponPickup.WeaponFullMessage; continue; }
-                    got.Add($"{l.weapon.weaponName} didapat (tombol {weapons.KeyOf(l.weapon)})");
-                    GameAudio.Play(SfxId.WeaponPickup);
+                    if (weapons.TryUpgrade())
+                    {
+                        got.Add(UpgradeMessage(weapons));
+                        GameAudio.Play(SfxId.WeaponPickup);
+                    }
                     contents.RemoveAt(i--);
                     continue;
                 }
@@ -191,6 +180,13 @@ namespace LastResistance.Level
             if (first && mode == Mode.Supply) Opened?.Invoke();
         }
 
+        /// <summary>Notifikasi kit upgrade (GDD 6.5, usulan): "Kit upgrade: Shotgun naik ke Uncommon".</summary>
+        public static string UpgradeMessage(PlayerWeapons weapons)
+        {
+            var w = weapons.GetRanged(0)?.data;
+            return w == null ? "Kit upgrade" : $"Kit upgrade: {w.weaponName} naik ke {w.rarity}";
+        }
+
         void SetOpened(bool value)
         {
             opened = value;
@@ -202,11 +198,11 @@ namespace LastResistance.Level
         public string Describe()
         {
             var parts = new List<string>();
-            foreach (var l in contents) parts.Add(l.weapon != null ? l.weapon.weaponName : $"{l.item?.itemName} x{l.amount}");
+            foreach (var l in contents) parts.Add(l.upgrade ? "Kit upgrade" : $"{l.item?.itemName} x{l.amount}");
             return string.Join(", ", parts);
         }
 
-        /// <summary>Jenis isi hasil undian peti biasa: Ammo, Medkit, Grenade, atau Weapon.</summary>
+        /// <summary>Jenis isi hasil undian peti biasa: Ammo, Medkit, Grenade, atau Upgrade.</summary>
         public string RolledKind => mode == Mode.Supply ? "Supply" : ((Kind)(roll / 100)).ToString();
 
         public void SaveState()

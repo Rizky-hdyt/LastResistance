@@ -4,7 +4,7 @@
 
 **Acuan GDD:** A.4 Rules, A.5 Resources, C.4 Penyetelan Sistem, Design Document 4.1 Player Definitions, 4.2 Player Properties, 4.3 Player Rewards, 5 Musuh, Boss, dan Rintangan, dan 9.1 Metrik Gerak dan Ukuran Level.
 
-**Status:** Semua angka di dokumen ini adalah **nilai awal** untuk playtest dan belum dikunci. Angka yang sudah ada di GDD tidak diulang di sini, misalnya HP karakter, nyawa, medkit (50 HP, 3 detik), kebal setelah terkena serangan, dash Nova, batas tumpukan storage, peluang peti dan drop, rumus C.4, pengali HP musuh, pemicu kemampuan tersembunyi, dan metrik lompat. Jika yang berubah hanya angka, ubah di dokumen ini. Jika yang berubah adalah aturan, ubah GDD lebih dulu.
+**Status:** Semua angka di dokumen ini adalah **nilai awal** untuk playtest dan belum dikunci. Angka yang sudah ada di GDD tidak diulang di sini, misalnya HP karakter, nyawa, medkit (50 HP, 3 detik), kebal setelah terkena serangan, batas tumpukan storage, peluang peti dan drop, rumus C.4, pengali HP musuh, pemicu kemampuan tersembunyi, dan metrik lompat. Jika yang berubah hanya angka, ubah di dokumen ini. Jika yang berubah adalah aturan, ubah GDD lebih dulu.
 
 **Satuan:** jarak dalam tile (1 tile = 32 px pada resolusi dasar = 1 unit di Unity), waktu dalam detik, dan kecepatan dalam tile per detik. Damage hasil pengali (modifier karakter atau rarity) dibulatkan ke bilangan bulat terdekat.
 
@@ -14,9 +14,8 @@
 
 | Data | Nilai awal | Catatan |
 | --- | --- | --- |
-| Kecepatan gerak | 5,5 tile/detik | Sama untuk Rex, Nova, dan Kai |
+| Kecepatan gerak | 5,5 tile/detik | Sama untuk Rex dan Kai |
 | Kecepatan gerak saat memakai medkit | 2,75 tile/detik | 50% dari kecepatan normal |
-| Lama dash Nova | 0,25 detik | Sama dengan waktu kebal dash. Dengan jarak 3 tile (GDD 9.1), kecepatan dash 12 tile/detik |
 | Jarak terdorong saat terkena serangan | 1 tile | |
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |
 | Lama dorongan saat terkena serangan | 0,15 detik | Disetujui tim 26 November 2026. Selama itu input gerak dikunci; jarak dorongan tetap 1 tile |
@@ -34,41 +33,46 @@
 | Damage | 12 | Rex 16 (+30%, dibulatkan dari 15,6) |
 | Jangkauan | 1,5 tile di depan karakter | |
 
-Machete (Rex), dagger (Nova), dan tongkat besi (Kai) memakai angka yang sama. Perbedaannya hanya tampilan dan modifier Rex.
+Pukulan popor dan tinju (Rex) serta ayunan popor (Kai) memakai angka yang sama (revisi GDD 9 Desember 2026). Perbedaannya hanya tampilan dan modifier Rex.
 
 ## 3. Senjata Tembak (GDD 4.1)
 
+Revisi GDD 9 Desember 2026: senjata tetap per karakter, semua tembakan lurus horizontal. Pistol dan ketiga Unique Weapon dihapus.
+
 | Senjata | Damage per tembakan | Jeda tembak | Magazine | Reload | Jangkauan | Kecepatan peluru | Cara tembak |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pistol (Common) | 12 | 0,3 detik | 12 | 2 detik | 10 tile | 20 tile/detik | Satu tembakan per klik |
-| Rifle (Common) | 8 | 0,12 detik | 30 | 3 detik | 16 tile | 28 tile/detik | Otomatis selama klik ditahan |
-| Shotgun (Common) | 6 butir × 5 (total 30) | 0,7 detik | 6 | 3,5 detik | 6 tile | 22 tile/detik | Sebaran 30°, satu tembakan per klik |
-| Wasteland Shotgun (Unique, jarak dekat) | 8 butir × 6 (total 48) | 0,8 detik | 4 | 4 detik | 7 tile | 22 tile/detik | Sebaran 25°, satu tembakan per klik |
-| Thunder Launcher (Unique, area) | Ledakan 40 dalam radius 2 tile | 1 detik | 3 | 4 detik | 12 tile | 14 tile/detik | Satu tembakan per klik. Peluru meledak saat mengenai musuh, dinding, atau tanah |
-| CORE Rifle (Unique, jarak jauh) | 25 ke setiap musuh dalam satu garis | 0,5 detik | 6 | 3,5 detik | 20 tile | Langsung kena (raycast) | Satu tembakan per klik. Menembus musuh biasa, berhenti di boss atau shield |
+| Shotgun Rex (Common) | 6 butir × 5 (total 30) | 0,7 detik | 6 | 3,5 detik | 6 tile | 22 tile/detik | Sebaran 30° di sekitar garis mendatar, satu tembakan per klik |
+| Rifle Kai (Common) | 8 (Kai 10 dengan +25%) | 0,12 detik | 30 | 3 detik | 16 tile (Kai 18,4) | 28 tile/detik | Otomatis selama klik ditahan |
 
-**Efek dorong Wasteland Shotgun:** musuh biasa yang terkena terdorong 3 tile dan berhenti menyerang selama 0,6 detik. Dorongan dihitung sekali per tembakan untuk setiap musuh, berapa pun butir yang kena.
+Modifier Kai (damage +25%, jangkauan +15%) mengikuti GDD.
 
-**Efek Thunder Launcher:** setelah meledak, petir menyambar ke paling banyak 2 musuh lain dalam jarak 3 tile dari titik ledakan, masing-masing 15 damage. Turret yang terkena mati selama 3 detik.
+**Tingkat senjata** (dikalikan ke angka Common, naik 1 tingkat per kit upgrade):
 
-Modifier Kai (damage +25%, jangkauan +15%) mengikuti GDD. Contoh: pistol Kai memberi damage 15 dengan jangkauan 11,5 tile.
-
-**Rarity** (dikalikan ke angka Common):
-
-| Rarity | Damage | Magazine | Jeda tembak | Jangkauan |
+| Tingkat | Damage | Magazine | Jeda tembak | Jangkauan |
 | --- | --- | --- | --- | --- |
 | Common | ×1 | ×1 | ×1 | ×1 |
 | Uncommon | ×1,15 | ×1,25 | ×1 | ×1 |
 | Rare | ×1,3 | ×1,5 | ×0,85 | ×1,1 |
 
-Magazine hasil pengali dibulatkan ke atas. Unique Weapon tidak memakai pengali rarity.
+Magazine hasil pengali dibulatkan ke atas.
+
+**Amunisi khusus** (GDD 4.1, disetujui 9 Desember 2026). Damage mengikuti senjata dan tingkatnya. Di rifle, efek dibatasi waktu agar tidak terlalu kuat karena rifle menembak setiap 0,12 detik:
+
+| Amunisi | Shotgun Rex | Rifle Kai |
+| --- | --- | --- |
+| Kejut | Terdorong 3 tile dan berhenti menyerang 0,6 detik, sekali per tembakan untuk setiap musuh, berapa pun butir yang kena | Terdorong 1 tile dan berhenti menyerang 0,6 detik, paling sering sekali per 0,6 detik untuk musuh yang sama |
+| Listrik | Petir ke paling banyak 2 musuh lain dalam 3 tile dari musuh yang terkena, 15 damage, sekali per tembakan | Sama, tetapi paling sering sekali per 0,6 detik |
+| CORE | Setiap butir menembus semua musuh biasa sampai batas jangkauan (6 tile) | Peluru menembus semua musuh biasa sampai batas jangkauan |
+
+Turret yang terkena Amunisi Listrik mati 3 detik. Boss menghentikan peluru Amunisi CORE, tidak terdorong, dan tidak terhenti.
 
 ## 4. Amunisi dan Granat (GDD 4.1, 4.3)
 
 | Data | Nilai awal | Catatan |
 | --- | --- | --- |
-| Isi 1 pickup amunisi | 1 magazine senjata yang sesuai: pistol 12, rifle 30, shotgun 6 | Berlaku untuk peti biasa, drop Soldier, dan peti persediaan |
-| Amunisi Unique Weapon dari peti Secret Mission | 3 magazine: Wasteland Shotgun 12, Thunder Launcher 9, CORE Rifle 18 | Ditambah magazine penuh di senjatanya (GDD 4.3), jadi total 16, 12, dan 24 tembakan |
+| Bekal awal di Ruined City | Magazine penuh + 1 magazine cadangan di storage: Rex 6 + 6, Kai 30 + 30 | GDD 4.1 |
+| Isi 1 pickup amunisi | 1 magazine senjata karakter (tingkat saat ini): shotgun 6, rifle 30 | Berlaku untuk peti biasa, drop Soldier, dan peti persediaan |
+| Amunisi khusus dari peti Secret Mission | Rex 18 peluru (3 magazine shotgun), Kai 60 peluru (2 magazine rifle) | Disetujui 9 Desember 2026. Magazine slot 2 langsung terisi penuh, sisanya masuk storage. Total damage maksimal Common: Rex 540, Kai 600 |
 | Damage granat | 50 | Sama di seluruh radius ledakan |
 | Radius ledakan granat | 2 tile | |
 | Waktu meledak | Saat mengenai musuh, atau 1 detik setelah dilempar | |
@@ -78,18 +82,17 @@ Magazine hasil pengali dibulatkan ke atas. Unique Weapon tidak memakai pengali r
 | Jeda dari tombol Q sampai granat lepas | 0,12 detik **(usulan)** | Ayunan lengan animasi lempar |
 | Lama terbang granat ke posisi kursor | 0,4 detik (dekat) sampai 0,9 detik (8 tile) **(usulan)** | Sebelum sumbu 1 detik habis |
 | Gravitasi granat | 30 tile/detik² **(usulan)** | Granat memantul pelan di tanah |
-| Granat dari peti rifle S3 | 3 **(usulan)** | Sampai storage dan peti biasa dibuat |
 
 ## 5. Isi Peti dan Drop Soldier (GDD 4.3)
 
-Peluang utama (4%, 30%, dan 25%) ada di GDD 4.3. Tabel ini merinci hasil undiannya.
+Peluang utama (4%, 30%, dan 25%) ada di GDD 4.3. Tabel ini merinci hasil undiannya (revisi 9 Desember 2026: senjata diganti kit upgrade).
 
 | Sumber | Urutan undian |
 | --- | --- |
-| Peti biasa | Peluang senjata (GDD) → 75% Uncommon, 25% Rare, dengan jenis acak (pistol, rifle, atau shotgun). Jika bukan senjata → 1 item: amunisi 60%, medkit 20%, granat 20% |
-| Soldier | Peluang senjata (GDD) diundi lebih dulu → rifle Common di Ruined City dan Abandoned Factory, rifle Uncommon di Contaminated Zone dan The CORE Facility. Jika tidak → peluang item (GDD): amunisi 60%, granat 20%, medkit 20%. Paling banyak 1 drop |
-| Peti persediaan setelah boss | 1 medkit dan 2 amunisi (GDD), masing-masing sesuai senjata tembak yang dibawa. Peluang senjata Rare (GDD) dengan jenis acak |
-| Peti persediaan setelah Core Sentinel | 1 medkit dan 2 amunisi |
+| Peti biasa | Peluang kit upgrade (GDD) diundi lebih dulu. Jika senjata sudah Rare, diganti amunisi. Jika bukan kit upgrade → 1 item: amunisi 60%, medkit 20%, granat 20% |
+| Soldier | Peluang item (GDD): amunisi 60%, granat 20%, medkit 20%. Paling banyak 1 drop. Tidak ada senjata maupun kit upgrade |
+| Peti persediaan di dekat pintu keluar | 1 medkit dan 2 amunisi (GDD) sesuai senjata karakter, ditambah peluang kit upgrade (GDD) jika senjata belum Rare |
+| Peti persediaan sebelum arena boss final | 1 medkit dan 2 amunisi |
 
 ## 6. Musuh (GDD 5.1)
 
@@ -97,26 +100,40 @@ HP musuh mengikuti rumus C.4 dan pengali di GDD 5.1. Damage serangan sama dengan
 
 | Musuh | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
 | --- | --- | --- | --- | --- | --- |
-| Mutant | 3 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
-| Mutant mengamuk | 4,5 tile/detik | — | Sama seperti Mutant | 0,3 detik | 0,8 detik |
-| Soldier di Ruined City | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus 6 tile/detik | 0,4 detik | 2 detik |
-| Soldier mulai Abandoned Factory | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus 9 tile/detik | 0,4 detik | 1,2 detik |
-| Robot | 1,5 tile/detik | Pemain terlihat dalam 10 tile | Laser lurus 10 tile/detik, jangkauan 8 tile | 0,5 detik | 2 detik |
-| Monster | 2,5 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
-| Serangan khusus Monster | — | — | Gelombang 3 tile ke kiri dan kanan, damage 1,5 × damage sentuhan | 0,8 detik | — |
+Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturunkan dari angka musuh lama (disetujui 9 Desember 2026).
+
+| Musuh | Pengali HP (GDD 5.1) | HP L1 / L2 / L3 / Final | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | 3 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
+| Zombie Woman | ×1 | – / 40 / 50 / 60 | 4 tile/detik | Pemain terlihat dalam 8 tile | Sama seperti Zombie Man | 0,4 detik | 1,2 detik |
+| Wild Zombie | ×2 | – / – / 100 / 120 | Merangkak 2,5 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
+| Wild Zombie mengamuk | — | — | 3,75 tile/detik | — | Sama seperti Wild Zombie | 0,3 detik | 0,8 detik |
+| Soldier dasar | ×1 | 30 / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus horizontal 6 tile/detik | 0,4 detik | 2 detik |
+| Soldier cepat | ×1 | – / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus horizontal 9 tile/detik | 0,4 detik | 1,2 detik |
+
+**Soldier granat** (mulai Contaminated Zone, 2 di L3 dan 3 di Final; pengali HP ×1; disetujui 9 Desember 2026):
+
+| Data | Nilai awal | Asal angka |
+| --- | --- | --- |
+| Damage ledakan | 1,5 × damage sentuhan area (L3 26, Final 30) | Serangan khusus Monster lama |
+| Radius ledakan | 2 tile | Granat pemain |
+| Jarak lempar | Paling jauh 8 tile (mulai bereaksi dalam 8 tile) | Granat pemain |
+| Lama terbang dan gravitasi | 0,4–0,9 detik, 30 tile/detik² | Granat pemain |
+| Tanda (tarik pin) | 0,6 detik | Lebih lama dari tanda tembak Soldier |
+| Jeda antar lemparan | 3 detik | Usulan baru |
+| Tanda jatuh di tanah | Tampil selama granat terbang | GDD 5.1 |
 
 | Data kemampuan tersembunyi | Nilai awal |
 | --- | --- |
 | Lama Soldier memegang radio sebelum bantuan datang | 1,5 detik |
 | Soldier bantuan di layar pada saat yang sama | Paling banyak 3 |
-| Masa tunggu sebelum Robot bisa memasang shield lagi | 3 detik |
 
 **Soldier di prototipe (usulan, revisi 28 November 2026, GDD 5.1):**
 
 | Data | Nilai awal |
 | --- | --- |
 | Jangkauan peluru Soldier | 14 tile |
-| Sudut bidik terbesar dari arah hadap (atas/bawah) | 35° |
+| Sudut bidik terbesar dari arah hadap (atas/bawah) | 0° (revisi 9 Desember 2026: tembakan hanya horizontal, sebelumnya 35°) |
 | Jarak patroli dari posisi awal | 2 tile ke kiri dan kanan |
 | Berhenti di ujung patroli | 1 detik |
 | Tetap siaga setelah pemain hilang dari pandangan | 1,5 detik |
@@ -176,7 +193,7 @@ Hasil hitungan dari angka di atas untuk memeriksa rasa permainan saat playtest. 
 - **The Mutated Brute (HP 480 sejak revisi 29 November 2026, awal 320):** butuh sekitar 40 tembakan pistol, 16 tembakan shotgun yang semua butirnya kena, atau 11 tembakan Wasteland Shotgun.
 - **Thunder Launcher di Abandoned Factory:** satu ledakan langsung mengalahkan Soldier (HP 40), sedangkan Mutant (HP 60) dan Robot (HP 60) butuh 2 tembakan, tetapi shield-nya langsung batal.
 - **CORE Rifle di Contaminated Zone:** Soldier (HP 50) kalah dengan 2 tembakan, Mutant (HP 75) dengan 3 tembakan, dan Monster (HP 125) dengan 5 tembakan. Setiap tembakan mengenai semua musuh biasa dalam satu garis.
-- **Pemain di Ruined City:** Nova (HP 100) kalah setelah 10 serangan Soldier atau 5 kali terkena Charge Attack. Kai (HP 90) kalah setelah 9 serangan Soldier, dan Rex (HP 150, damage diterima −15%) setelah 17.
+- **Pemain di Ruined City:** Kai (HP 90) kalah setelah 9 serangan Soldier, dan Rex (HP 150, damage diterima −15%) setelah 17.
 
 ## 10. Acuan dari Game Lain
 
