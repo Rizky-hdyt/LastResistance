@@ -18,3 +18,5 @@ MonoBehaviour:
   batReach: 1.6
   activationRange: 12
   hurtTime: 0.25
+  rescueBonusItem: {fileID: 11400000, guid: 72db9682790de054f99ac2b494076ad6, type: 2}
+  rescueBonusAmount: 1

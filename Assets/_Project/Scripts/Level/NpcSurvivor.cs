@@ -42,6 +42,8 @@ namespace LastResistance.Level
 
         Phase phase, savedPhase;
         bool rewardTaken, savedRewardTaken, announcedFree;
+        int bonusLeft, savedBonusLeft;   // bonus NPC selamat yang belum muat di storage
+        string bonusMessage; float bonusMessageAt;
         float nextSwing, hurtUntil, swingUntil;
         int currentAnim, faceDir = 1;
         Transform player;
@@ -61,7 +63,7 @@ namespace LastResistance.Level
                 return true;
             }
         }
-        public override bool CanInteract => !rewardTaken && (phase == Phase.Dead || GuardsDown);
+        public override bool CanInteract => !rewardTaken ? (phase == Phase.Dead || GuardsDown) : (phase != Phase.Dead && bonusLeft > 0);
 
         void Start()
         {
@@ -75,6 +77,7 @@ namespace LastResistance.Level
         void Update()
         {
             if (player == null) return;
+            if (bonusMessage != null && Time.time >= bonusMessageAt) { HintBanner.Show(bonusMessage); bonusMessage = null; }
             if (phase == Phase.Waiting && !rewardTaken && Mathf.Abs(player.position.x - transform.position.x) <= data.activationRange
                 && Mathf.Abs(player.position.y - transform.position.y) < 6f)
                 StartFight();
@@ -164,23 +167,48 @@ namespace LastResistance.Level
             if (!CanInteract) return;
             var storage = who.GetComponent<PlayerStorage>();
             if (storage == null) return;
-            storage.TryAdd(reward, 1, out _);
-            rewardTaken = true;
             GameAudio.Play(SfxId.WeaponPickup);
-            HintBanner.Show(phase == Phase.Dead ? reward.itemName + " diambil" : thanksText); // banner muat ±40 huruf
-            if (dropIcon != null) dropIcon.enabled = false;
+            if (!rewardTaken)
+            {
+                storage.TryAdd(reward, 1, out _);
+                rewardTaken = true;
+                if (dropIcon != null) dropIcon.enabled = false;
+                if (phase == Phase.Dead) { HintBanner.Show(reward.itemName + " diambil"); SetPromptVisible(false); return; }
+                HintBanner.Show(thanksText); // banner muat ±40 huruf
+                bonusLeft = data.rescueBonusItem != null ? data.rescueBonusAmount : 0;
+                if (bonusLeft > 0) GiveBonus(storage, 2f);
+            }
+            else GiveBonus(storage, 0f); // bonus yang tadi tidak muat
             SetPromptVisible(false);
+        }
+
+        // Bonus NPC selamat (GDD 5.4): seperti peti, sisa yang tidak muat tetap dipegang NPC dan bisa diambil lagi (E).
+        void GiveBonus(PlayerStorage storage, float delay)
+        {
+            var r = storage.TryAdd(data.rescueBonusItem, bonusLeft, out int added);
+            bonusLeft -= added;
+            string msg = added > 0 ? $"+{added} {data.rescueBonusItem.itemName} dari penyintas" : "";
+            if (bonusLeft > 0)
+            {
+                string problem = r == PlayerStorage.AddResult.StackFull ? $"{data.rescueBonusItem.itemName} penuh" : "Storage penuh";
+                msg = (msg.Length > 0 ? msg + ". " : "") + problem + ", ambil lagi nanti (E)";
+            }
+            if (delay <= 0f) HintBanner.Show(msg);
+            else { bonusMessage = msg; bonusMessageAt = Time.time + delay; }
         }
 
         public void SaveState()
         {
             savedPhase = phase == Phase.Fighting ? Phase.Waiting : phase;
             savedRewardTaken = rewardTaken;
+            savedBonusLeft = bonusLeft;
         }
 
         public void RestoreState()
         {
             rewardTaken = savedRewardTaken;
+            bonusLeft = savedBonusLeft;
+            bonusMessage = null;
             phase = rewardTaken ? savedPhase : Phase.Waiting;
             if (!rewardTaken) HP = data.maxHP;
             announcedFree = rewardTaken;

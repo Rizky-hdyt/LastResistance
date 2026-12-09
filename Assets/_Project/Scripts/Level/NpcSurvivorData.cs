@@ -21,5 +21,11 @@ namespace LastResistance.Level
         [Min(0f)] public float activationRange = 12f;
         [Tooltip("Lama animasi terkena, detik")]
         [Min(0f)] public float hurtTime = 0.25f;
+
+        [Header("Bonus jika NPC selamat (GDD 5.4, revisi 9 Desember 2026)")]
+        [Tooltip("Item bonus untuk NPC yang diselamatkan hidup-hidup. Tidak diberikan jika NPC gugur")]
+        public LastResistance.Inventory.ItemData rescueBonusItem;
+        [Tooltip("Jumlah item bonus. Tabel Data 12")]
+        [Min(0)] public int rescueBonusAmount = 1;
     }
 }

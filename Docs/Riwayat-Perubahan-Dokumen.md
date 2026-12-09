@@ -202,3 +202,5 @@ Keputusan terbuka #7 (Mutant ×1,5), #10 (drop senjata Soldier), dan #11 (senjat
   - Hidden Armory: 44 → 102 tile, 3 tingkat dengan 2 lift, 4 Soldier, 2 turret.
   - CORE Laboratory: 53 → 152 tile, naik lalu turun, 5 Wild Zombie.
   - Semua jalur diuji dengan `ProbeReach` (geometri) dan `ProbeJump`/`ProbeLift` (lompatan dan lift sungguhan). Pintu masuk dan keluar juga diuji.
+
+**Bonus medkit NPC selamat (9 Desember 2026, permintaan tim):** NPC yang diselamatkan hidup-hidup memberi 1 medkit selain key item (GDD 5.4, Tabel Data 12, `Npc_Survivor.asset`). Jika tumpukan medkit atau storage penuh, medkit tetap dipegang NPC dan bisa diambil lagi dengan E. NPC yang gugur hanya menjatuhkan key item.

@@ -234,5 +234,6 @@ NPC ikut bertarung melawan zombie penjaga dan bisa gugur. Semua angka **usulan**
 | Jeda ayunan bat | 1,2 detik | — |
 | Jangkauan bat | 1,6 tile dari tepi badan | — |
 | Pertarungan dimulai | Pemain dalam 12 tile (horizontal) dari NPC | Sebelum itu zombie penjaga diam mengepung |
+| Bonus NPC selamat | 1 medkit | Hanya jika NPC diselamatkan hidup-hidup (permintaan tim 9 Desember 2026). Tidak ada bonus jika NPC gugur |
 
 Hasil uji (NPC melawan sendirian, pemain tidak menolong): Ruined City ±22 detik (4 Zombie Man), Abandoned Factory ±12 detik, Contaminated Zone ±11 detik. Setelah gugur, key item jatuh dan tetap bisa diambil.
