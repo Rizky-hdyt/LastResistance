@@ -45,6 +45,8 @@ namespace LastResistance.Enemies
         float deadAt;
         int currentAnim;
         float knockUntil, knockVelocity, stunUntil;
+        NpcSurvivor npcTarget;  // zombie penjaga NPC (GDD 5.4): ikut mengincar NPC selama pertarungan
+        bool attackingNpc;      // sasaran terjangan yang sedang berjalan
 
         public State CurrentState { get; private set; } = State.Idle;
         public int MaxHP { get; private set; }
@@ -90,9 +92,15 @@ namespace LastResistance.Enemies
                     break;
 
                 case State.Chase:
+                    // Penjaga NPC mengincar sasaran terdekat: NPC (selama pertarungan) atau pemain.
+                    bool toNpc = npcTarget != null && npcTarget.IsTargetable
+                        && Mathf.Abs(npcTarget.Center.x - pos.x) < Mathf.Abs(dx);
+                    float reachY = 1.5f;
+                    if (toNpc) { target = npcTarget.Center; dx = target.x - pos.x; reachY = 2.1f; } // NPC di atas mobil/blok: dicakar dari bawah
                     Facing = dx >= 0f ? 1 : -1;
-                    if (Mathf.Abs(dx) <= data.lungeDistance && Mathf.Abs(target.y - (pos.y + 1f)) < 1.5f)
+                    if (Mathf.Abs(dx) <= data.lungeDistance && Mathf.Abs(target.y - (pos.y + 1f)) < reachY)
                     {
+                        attackingNpc = toNpc;
                         Enter(State.Telegraph, TelegraphTime);
                         GameAudio.Play(SfxId.MutantAttack); // tanda suara sebelum menyerang (GDD 5.1)
                     }
@@ -160,11 +168,12 @@ namespace LastResistance.Enemies
             if (wall.collider == null) return;
 
             // Ukur tinggi rintangan dari atas: sinar ke bawah tepat di depan badan, mulai dari batas tinggi panjat.
-            Vector2 top = new Vector2(wall.point.x + Facing * 0.05f, feet.y + data.maxClimbHeight + 0.05f);
-            var down = Physics2D.Raycast(top, Vector2.down, data.maxClimbHeight + 0.1f, sightBlockers);
+            Vector2 top = new Vector2(wall.point.x + Facing * 0.05f, feet.y + data.maxClimbHeight + 0.15f);
+            var down = Physics2D.Raycast(top, Vector2.down, data.maxClimbHeight + 0.2f, sightBlockers);
             if (down.collider == null || down.distance <= 0f) return; // mulai di dalam rintangan → terlalu tinggi (dinding)
             float height = down.point.y - feet.y;
-            if (height <= 0.05f || height > data.maxClimbHeight) return;
+            // Toleransi 0,1: kaki sedikit tenggelam (contact offset fisika), jadi rintangan tepat setinggi batas terukur ±2,01.
+            if (height <= 0.05f || height > data.maxClimbHeight + 0.1f) return;
 
             float g = body.gravityScale * Mathf.Abs(Physics2D.gravity.y);
             float a = g * Time.fixedDeltaTime * 0.5f;
@@ -179,9 +188,31 @@ namespace LastResistance.Enemies
             float halfWidth = bodyCollider.bounds.extents.x;
             Vector2 center = (Vector2)transform.position + new Vector2(Facing * (halfWidth + data.clawRange * 0.5f), 1f);
             var hit = Physics2D.OverlapBox(center, new Vector2(data.clawRange, 2f), 0f, 1 << playerCollider.gameObject.layer);
-            if (hit == null) return;
-            hitThisLunge = true;
-            player.TakeDamage(TouchDamage, transform.position);
+            if (hit != null)
+            {
+                hitThisLunge = true;
+                player.TakeDamage(TouchDamage, transform.position);
+                return;
+            }
+            // Cakaran ke NPC penyintas (GDD 5.4): kaki NPC paling tinggi ±2 tile di atas kaki zombie.
+            if (attackingNpc && npcTarget != null && npcTarget.IsTargetable)
+            {
+                Vector2 n = npcTarget.transform.position;
+                float dy = n.y - transform.position.y;
+                if (Mathf.Abs(n.x - center.x) <= data.clawRange * 0.5f + 0.5f && dy > -0.5f && dy < 2.2f)
+                {
+                    hitThisLunge = true;
+                    npcTarget.TakeZombieHit(TouchDamage);
+                }
+            }
+        }
+
+        /// <summary>Penjaga NPC mulai (atau berhenti, null) mengincar NPC penyintas (GDD 5.4).</summary>
+        public void EngageNpc(NpcSurvivor npc)
+        {
+            npcTarget = npc;
+            attackingNpc = false;
+            if (npc != null && CurrentState == State.Idle) StartChase();
         }
 
         void OnTriggerStay2D(Collider2D other)
@@ -298,6 +329,8 @@ namespace LastResistance.Enemies
             Facing = -1;
             CurrentState = State.Idle;
             currentAnim = 0;
+            npcTarget = null;
+            attackingNpc = false;
         }
 
         void OnDrawGizmosSelected()

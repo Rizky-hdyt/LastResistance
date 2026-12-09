@@ -9,37 +9,50 @@ using UnityEngine;
 namespace LastResistance.Level
 {
     /// <summary>
-    /// NPC penyintas (GDD 5.4, revisi 9 Desember 2026): terjebak di atas mobil atau di balik barikade dan dikepung zombie.
-    /// NPC tidak bisa mati dan tidak bisa terkena serangan. Setelah semua zombie penjaga kalah, pemain berbicara dengannya
-    /// (E) dan menerima key item untuk puzzle area. Jika pemain mati sebelum itu, zombie penjaga muncul kembali bersama
-    /// musuh lain (GDD A.8), jadi penyelamatan diulang. Key item yang sudah diterima mengikuti checkpoint.
-    /// Sprite craftpix Raider_3: diam gelisah saat terjebak, sesekali mengayunkan bat untuk membela diri (usulan).
+    /// NPC penyintas (GDD 5.4, revisi 9 Desember 2026). Terjebak dan dikepung zombie penjaga. Saat pemain mendekat
+    /// (activationRange), zombie penjaga menyerang NPC dan NPC membalas dengan bat (Raider_3).
+    /// - NPC selamat (semua penjaga kalah selagi NPC hidup): bicara dengannya (E) untuk menerima key item.
+    /// - NPC gugur: key item jatuh di tempatnya (ikon di atas jasad) dan bisa diambil (E), jadi pemain tidak pernah buntu.
+    /// Hanya cakaran zombie yang melukai NPC; serangan pemain dan Soldier tidak. Jika pemain mati sebelum key item
+    /// diambil, NPC kembali hidup dengan HP penuh dan zombie penjaga muncul kembali (GDD A.8).
     /// </summary>
     public class NpcSurvivor : Interactable, ICheckpointState
     {
-        [Tooltip("Zombie yang mengepung NPC. Semua harus kalah sebelum NPC bisa diajak bicara")]
+        enum Phase { Waiting, Fighting, Dead }
+
+        [SerializeField] NpcSurvivorData data;
+        [Tooltip("Zombie yang mengepung NPC")]
         [SerializeField] Zombie[] guards;
-        [Tooltip("Key item hadiah penyelamatan")]
+        [Tooltip("Key item hadiah penyelamatan, atau barang yang jatuh jika NPC gugur")]
         [SerializeField] ItemData reward;
         [SerializeField] Transform visual;
         [SerializeField] Animator animator;
-        [Tooltip("Ucapan saat diselamatkan (GDD 8.3 NPC, usulan)")]
+        [Tooltip("Ikon key item yang jatuh saat NPC gugur")]
+        [SerializeField] SpriteRenderer dropIcon;
         [SerializeField] string thanksText = "Terima kasih! Ini kunci gerbang kota";
-        [Tooltip("Pesan sekali saat zombie penjaga terakhir kalah (usulan)")]
         [SerializeField] string freedText = "Penyintas aman. Bicara dengannya (E)";
-        [Tooltip("Jeda rata-rata antar ayunan bat saat terjebak, detik (usulan tampilan)")]
-        [SerializeField] float defendInterval = 2.5f;
+        [SerializeField] string attackedText = "Penyintas diserang! Bantu dia";
+        [SerializeField] string fallenText = "Penyintas gugur. Ambil barangnya (E)";
 
         static readonly int AnimIdle = Animator.StringToHash("Idle");
         static readonly int AnimAlert = Animator.StringToHash("Alert");
         static readonly int AnimDefend = Animator.StringToHash("Defend");
+        static readonly int AnimHurt = Animator.StringToHash("Hurt");
+        static readonly int AnimDead = Animator.StringToHash("Dead");
 
-        bool rescued, savedRescued, announcedFree;
-        float nextDefend;
-        int currentAnim;
+        Phase phase, savedPhase;
+        bool rewardTaken, savedRewardTaken, announcedFree;
+        float nextSwing, hurtUntil, swingUntil;
+        int currentAnim, faceDir = 1;
         Transform player;
+        SpriteRenderer body;
 
-        public bool IsRescued => rescued;
+        public int HP { get; private set; }
+        public int MaxHP => data.maxHP;
+        public bool IsDead => phase == Phase.Dead;
+        /// <summary>Zombie penjaga boleh mengincar NPC: pertarungan berjalan dan NPC masih hidup.</summary>
+        public bool IsTargetable => phase == Phase.Fighting && !rewardTaken;
+        public Vector2 Center => (Vector2)transform.position + Vector2.up;
         public bool GuardsDown
         {
             get
@@ -48,46 +61,96 @@ namespace LastResistance.Level
                 return true;
             }
         }
-        public override bool CanInteract => !rescued && GuardsDown;
+        public override bool CanInteract => !rewardTaken && (phase == Phase.Dead || GuardsDown);
 
         void Start()
         {
             var p = FindAnyObjectByType<LastResistance.Player.PlayerMovement>();
             if (p != null) player = p.transform;
-            nextDefend = Time.time + defendInterval;
+            body = visual != null ? visual.GetComponent<SpriteRenderer>() : null;
+            HP = data.maxHP;
+            if (dropIcon != null) { dropIcon.sprite = reward != null ? (reward.worldSprite != null ? reward.worldSprite : reward.icon) : null; dropIcon.enabled = false; }
         }
 
         void Update()
         {
+            if (player == null) return;
+            if (phase == Phase.Waiting && !rewardTaken && Mathf.Abs(player.position.x - transform.position.x) <= data.activationRange
+                && Mathf.Abs(player.position.y - transform.position.y) < 6f)
+                StartFight();
+
+            if (phase == Phase.Dead) { if (dropIcon != null) dropIcon.enabled = !rewardTaken; return; }
+
             bool down = GuardsDown;
-            if (!rescued && down && !announcedFree)
+            if (phase == Phase.Fighting && down && !rewardTaken && !announcedFree)
             {
                 announcedFree = true;
                 HintBanner.Show(freedText);
             }
 
-            // Menghadap pemain (sprite menghadap kanan).
-            if (player != null && visual != null)
+            Zombie target = phase == Phase.Fighting && !down ? NearestGuard() : null;
+            if (target != null) faceDir = target.transform.position.x >= transform.position.x ? 1 : -1;
+            else faceDir = player.position.x >= transform.position.x ? 1 : -1;
+            if (visual != null) { var s = visual.localScale; s.x = Mathf.Abs(s.x) * faceDir; visual.localScale = s; }
+
+            if (target != null && Time.time >= nextSwing && InReach(target))
             {
-                var s = visual.localScale;
-                s.x = Mathf.Abs(s.x) * (player.position.x >= transform.position.x ? 1f : -1f);
-                visual.localScale = s;
+                nextSwing = Time.time + data.batInterval;
+                swingUntil = Time.time + 0.4f;
+                Play(AnimDefend);
+                target.TakeHit(data.batDamage, transform.position, LastResistance.Combat.HitKind.Melee);
             }
 
-            int anim = AnimIdle;
-            if (!rescued && !down)
-            {
-                anim = AnimAlert;
-                if (Time.time >= nextDefend)
-                {
-                    nextDefend = Time.time + defendInterval * Random.Range(0.7f, 1.3f);
-                    Play(AnimDefend);
-                    return;
-                }
-                var st = animator.GetCurrentAnimatorStateInfo(0);
-                if (currentAnim == AnimDefend && st.normalizedTime < 1f) return; // selesaikan ayunan dulu
-            }
+            if (Time.time < hurtUntil || Time.time < swingUntil) return;
+            int anim = phase == Phase.Fighting && !down ? AnimAlert : phase == Phase.Waiting ? AnimAlert : AnimIdle;
             if (anim != currentAnim) Play(anim);
+        }
+
+        void StartFight()
+        {
+            phase = Phase.Fighting;
+            HP = data.maxHP;
+            nextSwing = Time.time + data.batInterval * 0.5f;
+            foreach (var z in guards) if (z != null && !z.IsDead) z.EngageNpc(this);
+            if (!GuardsDown) HintBanner.Show(attackedText);
+        }
+
+        Zombie NearestGuard()
+        {
+            Zombie best = null; float bd = float.MaxValue;
+            foreach (var z in guards)
+            {
+                if (z == null || z.IsDead) continue;
+                float d = Mathf.Abs(z.transform.position.x - transform.position.x);
+                if (d < bd) { bd = d; best = z; }
+            }
+            return best;
+        }
+
+        bool InReach(Zombie z)
+        {
+            float dx = Mathf.Abs(z.transform.position.x - transform.position.x);
+            float dy = z.transform.position.y - transform.position.y;
+            return dx <= 0.5f + data.batReach && dy > -2.5f && dy < 1.5f;
+        }
+
+        /// <summary>Cakaran zombie penjaga. Hanya zombie yang bisa melukai NPC.</summary>
+        public void TakeZombieHit(int damage)
+        {
+            if (!IsTargetable) return;
+            HP = Mathf.Max(0, HP - damage);
+            GameAudio.Play(SfxId.PlayerHit);
+            if (HP == 0) { Die(); return; }
+            hurtUntil = Time.time + data.hurtTime;
+            Play(AnimHurt);
+        }
+
+        void Die()
+        {
+            phase = Phase.Dead;
+            Play(AnimDead);
+            if (dropIcon != null) dropIcon.enabled = true;
+            HintBanner.Show(fallenText);
         }
 
         void Play(int anim)
@@ -102,19 +165,30 @@ namespace LastResistance.Level
             var storage = who.GetComponent<PlayerStorage>();
             if (storage == null) return;
             storage.TryAdd(reward, 1, out _);
-            rescued = true;
+            rewardTaken = true;
             GameAudio.Play(SfxId.WeaponPickup);
-            HintBanner.Show(thanksText); // bingkai banner muat ±40 huruf
+            HintBanner.Show(phase == Phase.Dead ? reward.itemName + " diambil" : thanksText); // banner muat ±40 huruf
+            if (dropIcon != null) dropIcon.enabled = false;
             SetPromptVisible(false);
         }
 
-        public void SaveState() => savedRescued = rescued;
+        public void SaveState()
+        {
+            savedPhase = phase == Phase.Fighting ? Phase.Waiting : phase;
+            savedRewardTaken = rewardTaken;
+        }
 
         public void RestoreState()
         {
-            rescued = savedRescued;
-            announcedFree = rescued;
+            rewardTaken = savedRewardTaken;
+            phase = rewardTaken ? savedPhase : Phase.Waiting;
+            if (!rewardTaken) HP = data.maxHP;
+            announcedFree = rewardTaken;
+            hurtUntil = swingUntil = 0f;
+            foreach (var z in guards) if (z != null) z.EngageNpc(null);
+            if (dropIcon != null) dropIcon.enabled = false;
             currentAnim = 0;
+            if (phase == Phase.Dead) Play(AnimDead);
         }
     }
 }

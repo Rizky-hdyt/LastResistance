@@ -51,7 +51,7 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 
 #### 1.2a Tata Letak Prototipe (tile) **(usulan)**
 
-Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas lompatan mengikuti GDD 9.1: naik maksimal 3 tile, celah maksimal 4 tile (aman 3 tile).
+Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas lompatan mengikuti GDD 9.1: jalur memakai batas aman, naik paling banyak 2 tile dan celah paling lebar 3 tile. Puncak lompatan tepat 3 tile, jadi permukaan setinggi 3 tile tidak bisa dipijak (perbaikan 9 Desember 2026).
 
 | Segmen | x | Isi |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas l
 | S1 | 30–48 | Lubang 2 tile (x 34–35), 2 duri (x 40–41), **tuas (x 44) dan barikade (x 46,5)** (revisi 9 Desember 2026, sebelumnya peti pistol x 44,5) |
 | CP1 | 48 | |
 | S2 | 49–100 | Puing rendah (x 57), Zombie Man 1 (x 64), puing rendah (x 69), **lubang pancingan 2 tile (x 74–75)**, **trotoar runtuh 1 tile (x 80–86)**, puing rendah (x 89), Zombie Man 2 dan 3 (x 92, 94) |
-| S3 | 101–136 | Gedung rusak (x 105–130) dengan jendela dan lampu berkedip, pintu masuk di x 105 dan pintu keluar di x 128, lantai platform satu arah di y 2,5 / 5 / 7,5 (Rex tidak mentok), **2 duri di lantai bawah gedung (x 112–113)**, bisa dilompati atau dihindari lewat platform, **duri jatuh di pintu keluar (x 128)**. Soldier berjaga sendiri di lantai y 5 (x 113,5) dan lantai y 7,5 (x 120). Peti rifle dihapus (revisi 9 Desember 2026) |
+| S3 | 101–136 | Gedung rusak (x 105–130) dengan jendela dan lampu berkedip, pintu masuk di x 105 dan pintu keluar di x 128, lantai platform satu arah di y 2 / 4 / 6 (semula 2,5 / 5 / 7,5, diturunkan 9 Desember 2026), **2 duri di lantai bawah gedung (x 112–113)**, bisa dilompati atau dihindari lewat platform, **duri jatuh di pintu keluar (x 128)**. Soldier berjaga sendiri di lantai y 5 (x 113,5) dan lantai y 7,5 (x 120). Peti rifle dihapus (revisi 9 Desember 2026) |
 | CP2 | 137 | |
 | S4 | 138–162 | Lampu padam (x 140) dan lampu menyala (x 146), pintu Secret Mission (x 151), Zombie Man 4 (x 156), Soldier berjaga sendiri (x 159). Tanpa rintangan: jeda sebelum ujian |
 | CP3 | 162 | |
@@ -80,20 +80,24 @@ Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas l
 ### 1.3 Secret Mission – Shelter B-12
 
 * **Pintu masuk:** gorong-gorong di S4 yang mengarah ke bekas bunker penyintas Shelter B-12 (GDD A.7).
-* **Alur:**
-  1. Turun lewat tangga dan platform ke lorong bawah.
-  2. Lorong bercabang. Cabang atas berisi duri dan duri jatuh, cabang bawah berisi lubang.
-  3. Kedua cabang bertemu di ruang tengah yang dijaga 3 Zombie Man yang rapat.
-  4. Naik ke ruang peti di ujung, yang tidak berisi musuh (GDD 9.4).
-* **Hadiah:** peti Secret Mission berisi **Amunisi Kejut** (revisi 9 Desember 2026: Rex 18 peluru, Kai 60 peluru, GDD 4.1 dan Tabel Data 4).
-* **Memanfaatkan lubang:** efek dorong Amunisi Kejut (GDD 4.1) membuat lubang di Ruined City bisa dipakai untuk menjatuhkan zombie.
-* **Keluar:** kembali ke pintu masuk di S4, lalu melewati CP3.
-* **Tata letak prototipe (usulan, Tahap 4b, 9 Desember 2026):** dibangun di scene Ruined City yang sama, di x 398–451 (kanan tembok level x 309), bukan scene `Secret1_ShelterB12` terpisah, agar kondisi level dan timer tetap utuh (PRD 4.1 perlu disesuaikan jika tim setuju). Lantai y 0, langit-langit y 11, warna tile lebih gelap.
-  * Langkan masuk x 400–406 (permukaan y 6): pintu gorong-gorong untuk kembali dan checkpoint pintu masuk (mati di dalam = mengulang dari sini, GDD A.8).
-  * Jalur atas: platform satu arah y 3 (x 410–427), duri di x 414,5 dan 421,5, duri jatuh di x 417 dan 424. Jalur bawah: lantai y 0 dengan lubang 2 tile di x 413–414 dan 419–420.
-  * Ruang tengah x 427–438: 3 Zombie Man (x 430, 433, 436).
-  * Platform y 3 (x 438–442) ke ruang peti x 442–449 (permukaan y 6): peti Amunisi Kejut (x 446,5) dan pintu keluar (x 448,6), tanpa musuh.
-  * Pintu masuk di area utama: gorong-gorong di S4 x 151. Setelah keluar, titik respawn pindah ke depan pintu itu tanpa menyimpan kondisi, jadi Amunisi Kejut baru aman setelah CP3.
+* **Alur (diperpanjang dan dipersulit 9 Desember 2026, permintaan tim, usulan):**
+  1. Lorong bawah dengan 3 lubang, duri, dan duri jatuh, dijaga 2 Zombie Man.
+  2. Cerobong naik dengan girder zigzag ke lantai atas (y 10). Di kiri atas ada ruang buntu berisi peti biasa yang dijaga 1 Zombie Man.
+  3. **Jalan bercabang:** jalur atas (y 10) berisi duri, duri jatuh, 2 Zombie Man, dan 2 lubang tembus ke jalur bawah. Jalur bawah (y 0) berisi 2 lubang maut, duri, duri jatuh, dan 3 Zombie Man.
+  4. Kedua jalur bertemu di ruang pertemuan yang dijaga 3 Zombie Man.
+  5. Panjat girder zigzag ke ruang peti (y 12), yang tidak berisi musuh (GDD 9.4).
+* **Hadiah:** peti Secret Mission berisi **Amunisi Kejut** (Rex 18 peluru, Kai 60 peluru, GDD 4.1 dan Tabel Data 4).
+* **Memanfaatkan lubang:** efek dorong Amunisi Kejut (GDD 4.1) membuat lubang bisa dipakai untuk menjatuhkan zombie.
+* **Keluar:** pintu di ruang peti membawa pemain kembali ke depan gorong-gorong S4, lalu melewati CP3.
+* **Tata letak (usulan, dibangun `AgentScripts/BuildSecretMissions.cs`):** di scene Ruined City yang sama, x 398–547 (150 tile), atap y 18, bukan scene `Secret1_ShelterB12` terpisah (PRD 11 butir 9).
+  * Langkan masuk x 400–406 (y 6) dengan checkpoint (mati di dalam = mengulang dari sini, GDD A.8).
+  * Lorong bawah x 407–443 (y 0, langit-langit y 8): lubang x 412–413, 419–421, 428–429; duri x 416 dan 425; duri jatuh x 434; Zombie Man x 436 dan 440.
+  * Cerobong x 444–451: girder y 2, 4, 6, 8, 10 berselang kiri–kanan. Ruang buntu atas x 407–443 (y 10): peti biasa x 415, Zombie Man x 428.
+  * Jalur atas x 452–500 (y 10, lubang tembus x 466–467 dan 484–485): duri x 460 dan 476, duri jatuh x 471 dan 492, Zombie Man x 473 dan 494.
+  * Jalur bawah x 452–500 (y 0): lubang x 458–460 dan 478–480, duri x 470 dan 490, duri jatuh x 474, Zombie Man x 464, 487, 496.
+  * Ruang pertemuan x 501–525 (y 0): Zombie Man x 508, 514, 520; girder y 2–10 di x 518–525.
+  * Ruang peti x 526–545 (y 12): peti Amunisi Kejut x 539, pintu keluar x 543,6.
+  * Total 11 Zombie Man, 5 lubang maut, 6 duri, 5 duri jatuh. Semua naik paling banyak 2 tile dan celah paling lebar 3 tile (GDD 9.1).
 
 ### 1.4 Boss – dihapus (revisi 9 Desember 2026)
 
@@ -123,7 +127,7 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 | F0 Masuk pabrik | 0–20 | Lorong gelap dari pintu Ruined City, datar dan aman | – | – | Jeda setelah Area Result |
 | F1 Conveyor | 20–60 | 2 platform bergerak di atas lubang 6 tile, mesin sebagai pijakan | 1 Zombie Woman, 1 Zombie Man | 1 peti biasa di jalur utama | Mengenalkan Zombie Woman yang lebih cepat dari Zombie Man |
 | CP1 | 60 | | | | |
-| F2 Lorong listrik | 61–110 | Genangan berlistrik (aktif terus) dan kabel putus berselang. Tuas di x 72 mematikan genangan pertama | 2 Soldier cepat berjaga sendiri di platform berbeda (catwalk y 3 dan y 5,5) | 2 peti biasa: 1 di tanah, 1 di jalur atas | Mengenalkan listrik dan tuas yang mematikan rintangan (GDD 5.3) |
+| F2 Lorong listrik | 61–110 | Genangan berlistrik (aktif terus) dan kabel putus berselang. Tuas di x 72 mematikan genangan pertama | 2 Soldier cepat berjaga sendiri di platform berbeda (catwalk y 2 dan y 4) | 2 peti biasa: 1 di tanah, 1 di jalur atas | Mengenalkan listrik dan tuas yang mematikan rintangan (GDD 5.3) |
 | CP2 | 110 | | | | |
 | F3 Koridor turret | 111–150 | 1 turret dinding menembak horizontal, peti kayu sebagai tempat berlindung. Petunjuk Secret Mission: lampu merah berkedip dan kabel ke pintu servis (x 145) | 2 Zombie Woman, 1 Soldier dasar | 1 peti biasa | Mengenalkan turret dan cara berlindung dari tembakan horizontal |
 | CP3 | 150 | Checkpoint wajib setelah pintu Secret Mission | | | Amunisi Listrik aman setelah titik ini |
@@ -140,9 +144,15 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 ### 2.3 Secret Mission – Hidden Armory
 
 * **Pintu masuk:** pintu servis di F3 (x 145), dengan petunjuk lampu merah dan kabel (GDD 9.4).
-* **Alur:** jalur vertikal ke atas lewat platform bergerak, dihalangi aliran listrik berselang dan 1 turret, dijaga 2 Soldier cepat (GDD A.7, Robot sudah dihapus).
-* **Hadiah:** peti Secret Mission berisi **Amunisi Listrik** (Rex 18, Kai 60 peluru, Tabel Data 4).
-* **Keluar:** kembali ke pintu servis di F3, lalu melewati CP3.
+* **Alur (diperpanjang dan dipersulit 9 Desember 2026, permintaan tim, usulan):** tiga tingkat yang dinaiki dengan lift, dihalangi aliran listrik dan 2 turret, dijaga 4 Soldier (GDD A.7).
+  1. Tingkat 0 (y 0, langit-langit y 8): 2 kabel berselang, 1 genangan aktif terus, lubang 3 tile, Soldier dasar dan Soldier cepat. Turret di ujung lorong menembak sepanjang lantai.
+  2. Lift 1 (x 338–341) naik dari y 0 ke y 10.
+  3. Tingkat 1 (y 10, langit-langit y 17): lantai berlistrik x 347–357 dilewati lewat 3 girder y 12. Turret kedua menembak setinggi girder, jadi lompatan harus diatur waktunya. Soldier dasar dan Soldier cepat di ujung.
+  4. Lift 2 (x 370–373) naik dari y 10 ke y 18.
+  5. Tingkat 2 (y 18): ruang peti tanpa musuh.
+* **Hadiah:** peti Secret Mission berisi **Amunisi Listrik** (Rex 18, Kai 60 peluru, Tabel Data 4), di x 390. Pintu keluar x 394,6.
+* **Keluar:** kembali ke depan pintu servis di F3, lalu melewati CP3.
+* **Tata letak:** x 298–399 (102 tile), atap y 24.
 
 **Art:** belum ada aset pabrik. Prototipe memakai tile pixel buatan sendiri (baja berkarat, panel, pipa) sesuai warna GDD 7.3 sampai aset final tersedia **(usulan)**.
 
@@ -168,7 +178,7 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 | C0 Tepi hutan | 0–20 | Datar dan aman | – | – | Jeda setelah Area Result |
 | C1 Hutan mutasi | 20–65 | 2 kabut gas diam, lubang 2 tile | 2 Wild Zombie, 1 Zombie Woman | 1 peti biasa | Mengenalkan gas dan Wild Zombie |
 | CP1 | 65 | | | | |
-| C2 Rawa gas | 66–115 | 3 semburan gas berselang di tanah, catwalk y 3 di atasnya | 1 Soldier granat di langkan tinggi, 1 Zombie Man, 1 Zombie Woman | 1 peti biasa di catwalk | Mengenalkan Soldier granat: berlindung di ketinggian tidak cukup |
+| C2 Rawa gas | 66–115 | 3 semburan gas berselang di tanah, catwalk y 2 di atasnya, lalu anak tangga y 2 ke langkan Soldier granat (y 4) yang harus dipanjat | 1 Soldier granat di langkan tinggi, 1 Zombie Man, 1 Zombie Woman | 1 peti biasa di catwalk | Mengenalkan Soldier granat: berlindung di ketinggian tidak cukup |
 | CP2 | 115 | | | | |
 | C3 Gerbang lab | 116–160 | Duri dan listrik berselang (rintangan sebelumnya). Petunjuk Secret Mission: lampu hijau dan kabel ke pintu lab (x 155) | 2 Soldier cepat, 1 Wild Zombie | 1 peti biasa | Mengulang rintangan lama dengan musuh baru |
 | CP3 | 160 | Checkpoint wajib setelah pintu Secret Mission | | | Amunisi CORE aman setelah titik ini |
@@ -182,10 +192,16 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 
 ### 3.3 Secret Mission – CORE Laboratory
 
-* **Pintu masuk:** pintu lab di C3 (x 155) dengan petunjuk lampu hijau dan kabel (GDD 9.4).
-* **Alur:** lorong rendah dan gelap yang dipenuhi kabut gas dan semburan, dengan catwalk untuk melompati gas, dijaga 2 Wild Zombie (GDD A.7, Monster sudah dihapus). Ruang peti di ujung tanpa musuh.
-* **Hadiah:** peti Secret Mission berisi **Amunisi CORE** (Rex 18, Kai 60 peluru).
-* **Keluar:** kembali ke pintu lab di C3, lalu melewati CP3.
+* **Pintu masuk:** pintu lab di C3 (x 155).
+* **Alur (diperpanjang dan dipersulit 9 Desember 2026, permintaan tim, usulan):** lorong gelap yang dipenuhi gas, naik ke lantai atas lalu turun lagi, dijaga 5 Wild Zombie (GDD A.7).
+  1. Lorong bawah rendah (y 0, langit-langit y 6): kabut gas dengan catwalk y 2, Wild Zombie, deretan 3 semburan gas berselang, Wild Zombie, kabut kedua dengan catwalk, lalu lubang 3 tile.
+  2. Panjat girder y 2–4–6 ke lantai atas.
+  3. Lantai atas (y 8, langit-langit y 14): duri, Wild Zombie, kabut dengan catwalk y 10, Wild Zombie, lubang 3 tile, duri.
+  4. Turun ke ruang akhir (y 0): Wild Zombie dan 2 semburan berselang.
+  5. Ruang peti tanpa musuh.
+* **Hadiah:** peti Secret Mission berisi **Amunisi CORE** (Rex 18, Kai 60 peluru, Tabel Data 4), di x 452. Pintu keluar x 455,6.
+* **Keluar:** kembali ke depan pintu lab di C3.
+* **Tata letak:** x 308–459 (152 tile), atap y 16. Total 5 Wild Zombie, 6 kabut gas, 5 semburan, 2 duri, 2 lubang maut.
 
 **Art:** prototipe memakai tile dan latar pixel buatan sendiri dengan warna GDD 7.3 (hijau toksik, ungu mutasi) **(usulan)**.
 
@@ -214,7 +230,7 @@ Ringkasan isi area ada di GDD 9.3. Core Sentinel dihapus (revisi GDD 9 Desember 
 | K4 Kunci reaktor | 181–235 | Tiga pintu berurutan: panel fuse, pintu keycard, lalu ruang 2 katup yang membuka pintu ketiga. Pintu bantuan Soldier | 1 Wild Zombie, 1 Zombie Woman, 1 Soldier cepat + 1 Soldier dasar (satu kelompok) | 1 peti biasa | Gabungan ketiga puzzle (GDD 5.3) |
 | CP4 | 235 | | | | |
 | K5 Lorong terakhir | 236–280 | Duri jatuh, listrik berselang. Peti persediaan sebelum arena (GDD 4.3) | 1 Wild Zombie, 1 Zombie Woman, 1 Zombie Man, 1 Soldier granat | 1 peti biasa, peti persediaan | Ujian terakhir sebelum boss |
-| Arena boss final | 281–322 | 40 tile, datar, tanpa lubang, 2 mesin penghalang setinggi 3 tile untuk berlindung dari Charge (GDD 9.5). Checkpoint tepat sebelum arena | The Commander (menyusul) | – | Pertarungan boss final |
+| Arena boss final | 281–322 | 40 tile, datar, tanpa lubang, 2 mesin penghalang setinggi 2 tile yang bisa dinaiki, untuk berlindung dari Charge (GDD 9.5). Checkpoint tepat sebelum arena | The Commander (menyusul) | – | Pertarungan boss final |
 
 **Jumlah musuh jalur utama:** 3 + 3 + 4 + 4 + 4 = 18 (GDD C.4): 4 Wild Zombie, 4 Zombie Woman, 3 Zombie Man, 3 Soldier cepat, 2 Soldier dasar, 2 Soldier granat. **Peti biasa:** 5.
 

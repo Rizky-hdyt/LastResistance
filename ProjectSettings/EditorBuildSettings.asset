@@ -30,6 +30,15 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/Level3_ContaminatedZone.unity
     guid: 23b46c6b510be9749b4570b4bb5a895c
   - enabled: 1
+    path: Assets/_Project/Scenes/Final_CoreFacility.unity
+    guid: 32d8e20e7bc04a441a87a2f27d621969
+  - enabled: 1
+    path: Assets/_Project/Scenes/Cutscene_Ending.unity
+    guid: ee58e21ed00708047b6a52961eb3ef08
+  - enabled: 1
+    path: Assets/_Project/Scenes/Ending.unity
+    guid: 46923fb5b7620c847b251a248d7a0302
+  - enabled: 1
     path: Assets/_Project/Scenes/Ranking.unity
     guid: ba307c4e582b4bd4682208c5ec5eb1e8
   - enabled: 0

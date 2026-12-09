@@ -67,5 +67,5 @@ Assets/_Project/
 
 ## Scene (PRD 4.1)
 
-MainMenu, UsernameInput, CharacterSelect, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ranking.
+MainMenu, UsernameInput, CharacterSelect, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ending, Ranking.
 Area Result, Game Over, Pause, Inventory, dan Settings adalah panel UI di dalam scene level.

@@ -50,7 +50,7 @@ public static class BuildTahap5
             ("Rise", "Dead", new[] { 2, 1, 0 }, 5f, false),              // 0,6 s = PlayerData.respawnRiseDuration
             ("Medkit", "Jump", new[] { 0, 1, 1, 1, 1, 0 }, 10f, false),  // jongkok 0,6 s
             ("Grenade", "Attack", new[] { 1, 2, 3 }, 10f, false),        // ayunan lengan (tidak ada animasi lempar granat)
-            ("Shot", "Shot_1", new[] { 2, 3 }, 16f, true),               // berulang selama rifle ditembak
+            ("Shot", "Shot_2", new[] { 2, 3 }, 16f, true),               // berulang selama rifle ditembak (Shot_2: rifle di bahu)
             ("Reload", "Recharge", R(12), 8f, true),
         };
         foreach (var (state, sheet, f, fps, loop) in clips)
@@ -118,7 +118,7 @@ public static class BuildTahap5
         // ---------- 1–2. Kai, rifle, melee, data kartu ----------
         var kaiCtrl = KaiController();
         var rifles = new[] { "Common", "Uncommon", "Rare" }.Select(r => AssetDatabase.LoadAssetAtPath<RangedWeaponData>($"{Root}/Data/Weapon_Rifle_{r}.asset")).ToArray();
-        var muzzle = Muzzle(Frm("Raider_2", "Shot_1", 0));
+        var muzzle = Muzzle(Frm("Raider_2", "Shot_2", 0));
         foreach (var w in rifles) { w.aimSprites = new Sprite[5]; w.aimMuzzles = new Vector2[5]; w.aimMuzzles[2] = muzzle; EditorUtility.SetDirty(w); }
         log.AppendLine($"Ujung laras rifle Kai: ({muzzle.x:0.###}, {muzzle.y:0.###}) tile dari kaki");
 

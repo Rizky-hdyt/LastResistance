@@ -230,11 +230,12 @@ public static class BuildTahap7c1
         var idle0 = Frm(wzDir + "/Idle.png", "WildZombie_Idle_0");
         vis.GetComponent<SpriteRenderer>().sprite = idle0;
         vis.GetComponent<Animator>().runtimeAnimatorController = wzCtrl;
-        // Area kena minimal 1,4 tile agar tembakan horizontal setinggi laras (±1,3 tile) tetap mengenai zombie yang merangkak (usulan).
-        float hgt = Mathf.Clamp(Mathf.Max(BodyHeight(idle0), 1.4f), 1f, 2f);
+        // Area kena badan minimal 1,8 tile agar tembakan horizontal Kai (Shot_2, laras 1,58) dan Rex (laras 1,30) tetap mengenai
+        // zombie yang merangkak (usulan 9 Desember 2026). Area serang sentuh tetap 1,4 tile.
+        float hgt = Mathf.Clamp(Mathf.Max(BodyHeight(idle0), 1.8f), 1f, 2f);
         var boxes = root.GetComponents<BoxCollider2D>();
         var body = boxes.First(b => !b.isTrigger); body.size = new Vector2(0.9f, hgt - 0.05f); body.offset = new Vector2(0f, hgt / 2f);
-        var trig = boxes.First(b => b.isTrigger); trig.size = new Vector2(0.8f, hgt - 0.15f); trig.offset = new Vector2(0f, hgt / 2f - 0.05f);
+        var trig = boxes.First(b => b.isTrigger); trig.size = new Vector2(0.8f, 1.4f - 0.15f); trig.offset = new Vector2(0f, 1.4f / 2f - 0.05f);
         Set(root.GetComponent<Zombie>(), ("data", AssetDatabase.LoadAssetAtPath<ZombieData>(Root + "/Data/Enemy_WildZombie.asset")));
         PrefabUtility.SaveAsPrefabAsset(root, wzPrefab);
         PrefabUtility.UnloadPrefabContents(root);

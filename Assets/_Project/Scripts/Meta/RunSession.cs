@@ -30,6 +30,7 @@ namespace LastResistance.Meta
         public static void StartNewRun()
         {
             FullRun = false;
+            Splits.Clear();
             PendingLoadout = null;
             TotalTime = 0f;
             currentArea = null;
@@ -61,9 +62,13 @@ namespace LastResistance.Meta
         public static int GameOverCount(string area) => currentArea == area ? gameOvers : 0;
 
         /// <summary>Area selesai: split time ditambahkan ke total sementara, hitungan Game Over dimulai lagi di area berikutnya.</summary>
-        public static void FinishArea(float splitTime)
+        /// <summary>Split time setiap area yang sudah selesai pada sesi ini, berurutan (layar Ending, GDD 6.11).</summary>
+        public static readonly List<(string area, float time)> Splits = new List<(string, float)>();
+
+        public static void FinishArea(string area, float splitTime)
         {
             TotalTime += splitTime;
+            Splits.Add((area, splitTime));
             currentArea = null;
             gameOvers = 0;
             chestRolls.Clear(); // area berikutnya mengundi petinya sendiri

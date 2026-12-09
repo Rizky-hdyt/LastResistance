@@ -69,6 +69,7 @@ Level3_ContaminatedZone
 Secret3_CoreLaboratory
 Final_CoreFacility
 Cutscene_Ending
+Ending               (layar Ending, GDD 6.11, usulan scene sendiri, 9 Desember 2026)
 Ranking
 ```
 
@@ -168,15 +169,20 @@ Game dianggap selesai jika pemain dapat:
 
 ## 11. Keputusan Terbuka
 
-Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup merujuk ke sini.
+Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup merujuk ke sini. Nomor lama dipertahankan agar rujukan tidak berubah; butir yang sudah tidak berlaku atau sudah diputuskan tetap dicatat.
 
-1. Pembagian serangan per fase dan letak titik lemah Iron Beast dan The Mutant Guardian, ditentukan saat Level 2 dan Level 3 dirinci (Level Design Document).
-2. Angka serangan boss selain The Mutated Brute, termasuk Core Sentinel (Tabel Data).
-3. Kode warna final setiap area, ditentukan saat membuat tileset Ruined City (GDD 7.3).
-4. Letak pasti peti shotgun di Abandoned Factory, ditentukan saat Level 2 dirinci (Level Design Document).
+1. ~~Pembagian serangan per fase dan titik lemah Iron Beast dan The Mutant Guardian.~~ **Tidak berlaku** (revisi 9 Desember 2026: boss per area dihapus).
+2. ~~Angka serangan boss selain The Mutated Brute, termasuk Core Sentinel.~~ **Tidak berlaku**, diganti butir 8.
+3. Kode warna final setiap area. Level 2, Level 3, dan Final Area saat ini memakai tile dan latar placeholder buatan sendiri dengan warna GDD 7.3, sampai tim memilih aset.
+4. ~~Letak peti shotgun di Abandoned Factory.~~ **Tidak berlaku** (revisi 9 Desember 2026: senjata tetap per karakter, peti senjata dihapus).
 5. Nomor patch lengkap Unity 6.6 (6000.6.x) yang dipasang tim (GDD Technical Specs).
-6. **(usulan, 30 November 2026)** Layar pilih arena (Level Select) yang menampilkan arena terbuka dan terkunci beserta ciri khas tiap level (Tugas-Selanjutnya.md T1).
-7. **(usulan, 30 November 2026)** Simpan progres arena agar bisa dilanjutkan di lain waktu. Bertentangan dengan GDD A.1, A.8, dan Design Guidelines 1, jadi GDD harus direvisi dulu (Tugas-Selanjutnya.md T2 dan bagian 3).
+6. ~~Layar Pilih Arena (T1).~~ **Diputuskan 9 Desember 2026**, sudah dibuat (GDD 6.13, scene LevelSelect).
+7. ~~Simpan progres arena (T2).~~ **Diputuskan 9 Desember 2026**, GDD A.8 direvisi dan sudah dibuat.
+8. **Sprite, nama, dan serangan boss final** (GDD 5.2). Arena di Final_CoreFacility sudah siap, dan alur menang (timer, Ranking, cutscene ending, layar Ending) sudah dibuat. Yang menunggu hanya boss-nya.
+9. **(usulan, 9 Desember 2026)** Secret Mission dibangun di dalam scene level-nya, bukan scene terpisah (4.1, LDD 1.3, 2.3, 3.3).
+10. **(usulan, 9 Desember 2026)** Rancangan Abandoned Factory, Contaminated Zone, dan Final Area di LDD 2–4, termasuk jenis puzzle dan letak musuh.
+11. **(usulan, 9 Desember 2026)** Layar Ending sebagai scene sendiri (`Ending`) setelah `Cutscene_Ending`. Panel cutscene ending memakai ulang gambar cutscene pembuka sampai ada gambar The Commander.
+12. BGM untuk Abandoned Factory, Contaminated Zone, The CORE Facility, dan boss final. Sementara ini semua level memakai musik Ruined City (Art & Audio Guide).
 
 ## 12. Perubahan dari PRD Lama
 

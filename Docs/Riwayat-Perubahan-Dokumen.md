@@ -174,3 +174,31 @@ Keputusan terbuka #7 (Mutant ×1,5), #10 (drop senjata Soldier), dan #11 (senjat
 **Tahap 7d (9 Desember 2026):** rancangan Final Area di LDD 4 (**usulan**: K0–K5, 18 musuh, 5 peti biasa, tanpa NPC dan Secret Mission; fuse dan keycard ditemukan di level; tiga pintu reaktor berurutan: panel fuse, pintu keycard, 2 katup; peti persediaan; arena boss 40 tile dengan 2 penghalang). Scene `Final_CoreFacility` dibangun dengan tile dan latar placeholder (logam gelap, biru-cyan). Core Sentinel dihapus dari LDD. Boss final belum dibuat karena sprite-nya belum dipilih, jadi permainan belum bisa ditamatkan.
 
 **Perbaikan (9 Desember 2026):** gambar pintu gerbang (`Gate_Barricade`, `Gate_RollingDoor`) ikut terhapus bersama folder art Brute di Tahap 3, sehingga barikade S1 dan semua gerbang keluar tidak terlihat (tetap menahan pemain). Kedua gambar dipulihkan dari git dengan GUID yang sama dan dipindah ke `Art/Objects/Gates`.
+
+**Alur menang dan ending (9 Desember 2026):** `GameVictory.Win` (dipanggil boss final saat kalah) menghentikan timer, mencatat split The CORE Facility, menyimpan split dan waktu total (jika permainan utuh) ke Ranking, lalu memuat `Cutscene_Ending`. Waktu disimpan sebelum cutscene, bukan sesudah layar ending seperti urutan di GDD A.8, agar tetap tercatat walaupun pemain menutup game di tengah cutscene. Cutscene ending 5 panel mengikuti teks GDD Story Synopsis dan sementara memakai ulang gambar cutscene pembuka. Layar Ending (GDD 6.11) dibuat sebagai scene sendiri `Ending` (**usulan**, PRD 4.1 dan 11 butir 11).
+
+**PRD 11 diperbarui (9 Desember 2026):** butir 1, 2, dan 4 tidak berlaku, butir 6 dan 7 sudah diputuskan, dan butir baru 8–12 ditambahkan (boss final, Secret Mission di dalam scene level, rancangan LDD 2–4, scene Ending, BGM). Nomor lama dipertahankan.
+
+**Art & Audio Guide direvisi (9 Desember 2026):** disesuaikan dengan revisi GDD (sprite craftpix Raider, Zombie, Soldier; satu boss final; amunisi khusus). Bagian boss lama, perbaikan teks kartu konsep, dan Nova dihapus. Ditambah status tile placeholder, syarat sprite boss final, dan catatan lisensi craftpix serta paket audio yang perlu dicek tim.
+
+**Perbaikan lompatan (9 Desember 2026):** puncak lompat pemain tepat 3 tile (GDD 9.1), jadi permukaan setinggi 3 tile tidak bisa dipijak. Beberapa jalur level juga melanggar batas aman GDD 9.1 (naik paling banyak 2 tile). Akibatnya Shelter B-12, Hidden Armory, catwalk fuse Final K2, dan seluruh Contaminated Zone setelah x 100 tidak bisa diselesaikan. Perbaikannya (`AgentScripts/FixJumpHeights.cs`):
+- Platform diturunkan ke kelipatan 2 tile beserta musuh, peti, fuse, dan duri di atasnya: Ruined City S3 dan S5, Factory F2 dan F4, Contaminated C2 dan C4, CORE Laboratory, Final K2 dan K3.
+- Anak tangga satu arah ditambah: Shelter B-12 y 4, Hidden Armory y 4 dan y 12, serta langkan Soldier granat Contaminated C2.
+- Penghalang arena boss final diturunkan dari 3 ke 2 tile agar bisa dinaiki (GDD 9.5).
+- Diuji dengan analisis jangkauan (`ProbeReach`) dan lompatan penuh di Play mode (`ProbeJump`). LDD disesuaikan.
+
+**Pose tembak Kai (9 Desember 2026, permintaan tim):** klip `Kai_Shot` memakai sheet Raider_2/Shot_2 (rifle di bahu). Ujung laras rifle sekarang 1,58 tile dari kaki (sebelumnya lebih rendah), jadi area kena badan Wild Zombie dinaikkan dari 1,4 ke 1,8 tile agar tembakan horizontal Kai tetap mengenai zombie yang merangkak (**usulan**). Area serang sentuh Wild Zombie tetap.
+
+**NPC ikut bertarung, Zombie Man lebih lambat, Secret Mission lebih panjang (9 Desember 2026, permintaan tim):**
+- **GDD 5.4 direvisi:**
+  - Saat pemain mendekat (12 tile), zombie penjaga menyerang NPC dan NPC membalas dengan bat.
+  - NPC bisa gugur, tapi hanya oleh cakaran zombie. Jika NPC gugur, key item jatuh di tempatnya dan tetap bisa diambil.
+  - Jika pemain mati sebelum key item diambil, NPC dan zombie penjaga kembali ke awal.
+  - Angka NPC (**usulan**) ada di Tabel Data 12 baru: HP 200, bat 5 damage per 1,2 detik, jangkauan 1,6 tile.
+- **Zombie Man:** kecepatan 3 → 2 tile/detik (**usulan**, Tabel Data 6). Animasi jalannya ikut diperlambat ×0,67.
+- **Zombie memanjat:** perbandingan tinggi panjat diberi toleransi 0,1 tile. Sebelumnya rintangan tepat setinggi 2 tile terukur ±2,01 karena *contact offset* fisika, sehingga zombie tidak bisa naik ke blok tempat NPC berdiri.
+- **Secret Mission dibangun ulang** (`AgentScripts/BuildSecretMissions.cs`, LDD 1.3, 2.3, 3.3, **usulan**), mengikuti GDD A.7 (vertikal, bercabang, rintangan lebih rapat) dan target 9.6:
+  - Shelter B-12: 54 → 150 tile, jalur bercabang atas/bawah, 11 Zombie Man.
+  - Hidden Armory: 44 → 102 tile, 3 tingkat dengan 2 lift, 4 Soldier, 2 turret.
+  - CORE Laboratory: 53 → 152 tile, naik lalu turun, 5 Wild Zombie.
+  - Semua jalur diuji dengan `ProbeReach` (geometri) dan `ProbeJump`/`ProbeLift` (lompatan dan lift sungguhan). Pintu masuk dan keluar juga diuji.

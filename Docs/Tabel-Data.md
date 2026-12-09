@@ -104,7 +104,7 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 
 | Musuh | Pengali HP (GDD 5.1) | HP L1 / L2 / L3 / Final | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | 3 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
+| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | 2 tile/detik (semula 3, diturunkan 9 Desember 2026 atas permintaan tim, **usulan**) | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
 | Zombie Woman | ×1 | – / 40 / 50 / 60 | 4 tile/detik | Pemain terlihat dalam 8 tile | Sama seperti Zombie Man | 0,4 detik | 1,2 detik |
 | Wild Zombie | ×2 | – / – / 100 / 120 | Merangkak 2,5 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
 | Wild Zombie mengamuk | — | — | 3,75 tile/detik | — | Sama seperti Wild Zombie | 0,3 detik | 0,8 detik |
@@ -221,3 +221,18 @@ Angka lain, seperti peluang 4%, 3 magazine, dan 3 item di peti persediaan, dipil
 | Lama zoom out | 2,2 detik | Dari 0,4× pandangan normal ke pandangan normal |
 | HUD muncul | 0,5 detik | Setelah kendali aktif |
 | Kabut singkat setelah Ulangi Area | 0,7 detik | Tanpa zoom out |
+
+## 12. NPC Penyintas (GDD 5.4, revisi 9 Desember 2026, usulan)
+
+NPC ikut bertarung melawan zombie penjaga dan bisa gugur. Semua angka **usulan** untuk playtest, disimpan di `Data/Npc_Survivor.asset`.
+
+| Data | Nilai | Catatan |
+| --- | --- | --- |
+| HP NPC | 200 | Sama di semua level |
+| Damage cakaran zombie ke NPC | Sama dengan damage sentuhan area (GDD C.4) | 11 / 14 / 17 di Ruined City / Abandoned Factory / Contaminated Zone |
+| Damage bat NPC | 5 per ayunan | Kecil, agar NPC tidak bisa menang sendirian |
+| Jeda ayunan bat | 1,2 detik | — |
+| Jangkauan bat | 1,6 tile dari tepi badan | — |
+| Pertarungan dimulai | Pemain dalam 12 tile (horizontal) dari NPC | Sebelum itu zombie penjaga diam mengepung |
+
+Hasil uji (NPC melawan sendirian, pemain tidak menolong): Ruined City ±22 detik (4 Zombie Man), Abandoned Factory ±12 detik, Contaminated Zone ±11 detik. Setelah gugur, key item jatuh dan tetap bisa diambil.

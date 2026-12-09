@@ -1313,7 +1313,7 @@ SpriteRenderer:
   m_Size: {x: 2.75, y: 3.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1001 &121068060
@@ -4143,17 +4143,17 @@ CompositeCollider2D:
       - X: 3129999872
         Y: 0
       - X: 3129999872
-        Y: 30000000
+        Y: 20000000
       - X: 3110000128
-        Y: 30000000
+        Y: 20000000
       - X: 3110000128
         Y: 0
       - X: 2929999872
         Y: 0
       - X: 2929999872
-        Y: 30000000
+        Y: 20000000
       - X: 2910000128
-        Y: 30000000
+        Y: 20000000
       - X: 2910000128
         Y: 0
       - X: 2720000000
@@ -4215,12 +4215,12 @@ CompositeCollider2D:
       - {x: 323.00003, y: 11.99997}
       - {x: 323, y: 0}
       - {x: 313, y: 0.0000294}
-      - {x: 312.99997, y: 3}
-      - {x: 311.00003, y: 2.999971}
+      - {x: 312.99997, y: 2}
+      - {x: 311.00003, y: 1.9999708}
       - {x: 311, y: 0}
       - {x: 293, y: 0.0000294}
-      - {x: 292.99997, y: 3}
-      - {x: 291.00003, y: 2.999971}
+      - {x: 292.99997, y: 2}
+      - {x: 291.00003, y: 1.9999708}
       - {x: 291, y: 0}
       - {x: 272, y: 0.0000294}
       - {x: 271.99997, y: 2}
@@ -23976,46 +23976,6 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
-  - first: {x: 291, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 2147483649
-  - first: {x: 292, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 2147483649
-  - first: {x: 311, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 2147483649
-  - first: {x: 312, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 2147483649
   - first: {x: 323, y: 2, z: 0}
     second:
       serializedVersion: 2
@@ -27995,7 +27955,7 @@ Tilemap:
     m_RefCount: 1622
     m_Data: {fileID: 11400000, guid: 2ca556fe9af46b0439cec065c4b48bad, type: 2}
   - serializedVersion: 2
-    m_RefCount: 317
+    m_RefCount: 313
     m_Data: {fileID: 11400000, guid: 314e7e18a29bdbd4089fcb175e3419f0, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
@@ -28005,11 +27965,11 @@ Tilemap:
     m_RefCount: 1622
     m_Data: {fileID: 21300000, guid: 869f787f63a4cc8448ab0a0e08d178e1, type: 3}
   - serializedVersion: 2
-    m_RefCount: 317
+    m_RefCount: 313
     m_Data: {fileID: 21300000, guid: 7bf1db6b5e8dcc0429f44a864d6cbffd, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 2365
+    m_RefCount: 2361
     m_Data:
       e00: 1
       e01: 0
@@ -28029,7 +27989,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 2365
+    m_RefCount: 2361
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -28499,7 +28459,7 @@ SpriteRenderer:
   m_Size: {x: 2.75, y: 3.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &463764248
@@ -32918,7 +32878,7 @@ GameObject:
   - component: {fileID: 779193818}
   - component: {fileID: 779193817}
   m_Layer: 6
-  m_Name: Platform_82_96_y3
+  m_Name: Platform_82_96_y2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32933,7 +32893,7 @@ Transform:
   m_GameObject: {fileID: 779193815}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 82, y: 3, z: 0}
+  m_LocalPosition: {x: 82, y: 2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -33514,7 +33474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8182349927512843673, guid: 953a8835481672f4894968214c59e43b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.3
+      value: 2.3
       objectReference: {fileID: 0}
     - target: {fileID: 8182349927512843673, guid: 953a8835481672f4894968214c59e43b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -36265,7 +36225,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 0.75, y: 0.75}
+    oldSize: {x: 0.5, y: 0.75}
     newSize: {x: 0.5, y: 0.75}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -39744,7 +39704,7 @@ SpriteRenderer:
   m_Size: {x: 2.75, y: 3.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1343979298
@@ -41041,7 +41001,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4107073406655928693, guid: 68b0faa0ac4bcbd44b94d5459fa90cba, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.02
+      value: 2.02
       objectReference: {fileID: 0}
     - target: {fileID: 4107073406655928693, guid: 68b0faa0ac4bcbd44b94d5459fa90cba, type: 3}
       propertyPath: m_LocalPosition.z
@@ -43557,7 +43517,7 @@ GameObject:
   - component: {fileID: 1722660321}
   - component: {fileID: 1722660320}
   m_Layer: 6
-  m_Name: Platform_151_155_y2.5
+  m_Name: Platform_151_155_y2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -43572,7 +43532,7 @@ Transform:
   m_GameObject: {fileID: 1722660318}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 151, y: 2.5, z: 0}
+  m_LocalPosition: {x: 151, y: 2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

@@ -65,7 +65,7 @@ namespace LastResistance.Level
             var area = AreaContext.Current != null ? AreaContext.Current.Data : null;
             string areaName = area != null ? area.areaName : "";
             int gameOvers = RunSession.GameOverCount(areaName);
-            RunSession.FinishArea(split);
+            RunSession.FinishArea(areaName, split);
             SaveProgress(player, area, split);
             player.SetMovementLocked(true);
             GameplayInput.SetEnabled(false);

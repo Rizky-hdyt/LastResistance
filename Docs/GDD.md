@@ -638,10 +638,12 @@ Revisi 9 Desember 2026: puzzle menggantikan boss area sebagai syarat membuka pin
 #### 5.4 NPC Penyintas (revisi 9 Desember 2026)
 
 - Setiap main level punya 1 NPC penyintas yang terjebak, misalnya di atap mobil atau di balik barikade, dan dikepung zombie. Sprite-nya craftpix Raider_3 (penyintas berpemukul bat). Warna bajunya berbeda di setiap level, karena setiap NPC adalah penyintas yang berbeda.
-- **NPC tidak bisa mati** dan tidak bisa terkena serangan pemain maupun musuh. Dengan begitu, pemain tidak pernah buntu karena key item yang dibutuhkan hilang.
-- **Cara menyelamatkan:** kalahkan semua zombie di zona penyelamatan, lalu berbicara dengan NPC (E). NPC memberi key item untuk puzzle area itu, misalnya kunci gerbang, fuse, atau keycard (5.3).
-- Jika pemain mati sebelum penyelamatan selesai, zona penyelamatan kembali ke awal saat respawn, dan zombie yang mengepung NPC muncul kembali. Checkpoint diletakkan tepat sebelum dan tepat sesudah zona penyelamatan.
-- NPC tidak ikut berjalan maupun bertarung bersama pemain. Animasi bat Raider_3 hanya dipakai sebagai gerak diam atau saat ia membela diri di posisinya **(usulan)**.
+- **NPC ikut bertarung (revisi 9 Desember 2026, permintaan tim):** saat pemain mendekat (Tabel Data 12), zombie penjaga mulai menyerang NPC dan NPC membalas dengan bat di posisinya. Bat NPC lemah, jadi NPC tidak bisa menang sendirian. Zombie penjaga mengincar sasaran terdekat, NPC atau pemain.
+- **NPC bisa mati**, tetapi hanya oleh cakaran zombie. Serangan pemain dan Soldier tidak mengenai NPC. HP NPC ada di Tabel Data 12.
+- **NPC diselamatkan:** kalahkan semua zombie penjaga selagi NPC masih hidup, lalu berbicara dengan NPC (E). NPC memberi key item untuk puzzle area itu, misalnya kunci gerbang, fuse, atau keycard (5.3).
+- **NPC gugur:** key item jatuh di tempat NPC (ikon di atas jasadnya) dan bisa diambil dengan E, jadi pemain tidak pernah buntu.
+- Jika pemain mati sebelum key item diambil, zona penyelamatan kembali ke awal saat respawn: NPC hidup lagi dengan HP penuh, dan zombie penjaga muncul kembali. Checkpoint diletakkan tepat sebelum dan tepat sesudah zona penyelamatan.
+- NPC tidak ikut berjalan bersama pemain. Ia bertahan di posisinya (di atas mobil, mesin, atau meja lab), dan zombie memanjat untuk mencakarnya.
 
 ### 6. User Interface (UI)
 
