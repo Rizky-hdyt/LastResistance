@@ -4,7 +4,7 @@ namespace LastResistance.Meta
 {
     /// <summary>
     /// Timer area (GDD A.8 Time Record): mulai saat pemain bisa mengendalikan karakter di awal area,
-    /// berhenti saat boss area dikalahkan. Berhenti selama pause, settings, cutscene, dan Game Over
+    /// berhenti saat pemain melewati pintu keluar area (revisi 9 Des 2026; Final Area: boss final kalah). Berhenti selama pause, settings, cutscene, dan Game Over
     /// (semuanya menghentikan Time.timeScale). Tetap berjalan saat pemain mati dan respawn.
     /// Saat Game Over → Ulangi Area, scene dimuat ulang sehingga timer kembali ke nol.
     /// </summary>
@@ -36,7 +36,7 @@ namespace LastResistance.Meta
             if (IsRunning) Elapsed += Time.deltaTime; // 0 saat timeScale 0
         }
 
-        /// <summary>Hentikan timer (boss area dikalahkan). Split time disimpan ke Ranking oleh sistem Meta.</summary>
+        /// <summary>Hentikan timer (pintu keluar area dilewati). Split time disimpan ke Ranking oleh sistem Meta.</summary>
         public void Stop() => IsRunning = false;
 
         /// <summary>Format mm:ss.cc, misalnya 03:07.45.</summary>

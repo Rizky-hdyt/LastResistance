@@ -161,7 +161,7 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 | Damage ke titik lemah saat boss terdiam | ×1,5 |
 | Lama animasi pindah fase (boss kebal) | 1 detik |
 
-**The Mutated Brute** (HP 480; rumus C.4 memberi 320, dinaikkan ×1,5 agar boss lebih tebal, MVP):
+**The Mutated Brute** (dihapus revisi 9 Desember 2026, angka disimpan sebagai acuan untuk boss final; HP 480; rumus C.4 memberi 320, dinaikkan ×1,5 agar boss lebih tebal):
 
 | Serangan | Damage | Data lain |
 | --- | --- | --- |
@@ -190,7 +190,7 @@ Hasil hitungan dari angka di atas untuk memeriksa rasa permainan saat playtest. 
 - **Soldier di Ruined City (HP 30):** kalah dengan 3 pukulan melee (Rex 2), 3 tembakan pistol (Kai 2), 4 tembakan rifle, atau 1 tembakan shotgun jika semua butir kena.
 - **Mutant di Ruined City (HP 45, pengali ×1,5, usulan):** kalah dengan 4 pukulan melee (Rex 3) atau 4 tembakan pistol.
 - **Mutant mengamuk:** dengan melee atau pistol, Mutant di Ruined City mengamuk setelah pukulan ketiga (sisa HP 9, batas 20% = 9), jadi pemain sempat melihat tandanya sebelum Mutant kalah. Rex (melee 16) mengalahkannya dengan pukulan ketiga sebelum sempat mengamuk.
-- **The Mutated Brute (HP 480 sejak revisi 29 November 2026, awal 320):** butuh sekitar 40 tembakan pistol, 16 tembakan shotgun yang semua butirnya kena, atau 11 tembakan Wasteland Shotgun.
+- **The Mutated Brute (dihapus revisi 9 Desember 2026; HP 480 sejak revisi 29 November 2026, awal 320):** butuh sekitar 40 tembakan pistol, 16 tembakan shotgun yang semua butirnya kena, atau 11 tembakan Wasteland Shotgun.
 - **Thunder Launcher di Abandoned Factory:** satu ledakan langsung mengalahkan Soldier (HP 40), sedangkan Mutant (HP 60) dan Robot (HP 60) butuh 2 tembakan, tetapi shield-nya langsung batal.
 - **CORE Rifle di Contaminated Zone:** Soldier (HP 50) kalah dengan 2 tembakan, Mutant (HP 75) dengan 3 tembakan, dan Monster (HP 125) dengan 5 tembakan. Setiap tembakan mengenai semua musuh biasa dalam satu garis.
 - **Pemain di Ruined City:** Kai (HP 90) kalah setelah 9 serangan Soldier, dan Rex (HP 150, damage diterima −15%) setelah 17.

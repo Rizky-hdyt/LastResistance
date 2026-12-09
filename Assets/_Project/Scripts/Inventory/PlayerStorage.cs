@@ -124,6 +124,14 @@ namespace LastResistance.Inventory
             return take;
         }
 
+        /// <summary>Pakai key item (otomatis saat interaksi dengan pintu atau panel, GDD 4.3). False jika tidak dibawa.</summary>
+        public bool RemoveKey(ItemData key)
+        {
+            if (key == null || !keyItems.Remove(key)) return false;
+            Changed?.Invoke();
+            return true;
+        }
+
         /// <summary>Buang seluruh tumpukan di slot ini (G atau drag keluar inventory). Item jatuh sebagai pickup (GDD A.4).</summary>
         public bool Drop(int index)
         {

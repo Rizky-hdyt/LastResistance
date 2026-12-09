@@ -7,14 +7,14 @@ using UnityEngine;
 namespace LastResistance.Level
 {
     /// <summary>
-    /// Pintu keluar arena boss (GDD 2 Transisi antar-level, 6.9, 9.5): saat pemain melewatinya, split time dicatat dan
-    /// layar Area Result tampil. Timer area sudah berhenti saat boss kalah (BossArena). Pintu baru terbuka setelah boss
-    /// kalah dan peti persediaan dibuka (<see cref="Unlock"/>, dipanggil BossArena).
+    /// Pintu keluar area (GDD 2 Transisi antar-level, 6.9, revisi 9 Desember 2026): saat pemain melewatinya, timer area
+    /// berhenti, split time dicatat, dan layar Area Result tampil. Pintu baru terbuka setelah puzzle area selesai
+    /// (<see cref="Unlock"/>, dipanggil <see cref="KeyGate"/>). Simpan progres menyusul di Tahap 6.
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
     public class AreaExit : MonoBehaviour
     {
-        [Tooltip("Pintu sudah terbuka. Dibuka BossArena setelah boss kalah + peti persediaan dibuka (GDD 9.5)")]
+        [Tooltip("Pintu sudah terbuka. Dibuka KeyGate setelah puzzle area selesai (GDD 5.3)")]
         [SerializeField] bool unlocked;
         [SerializeField] AreaTimer timer;
         [SerializeField] AreaResultPanel resultPanel;
@@ -25,6 +25,9 @@ namespace LastResistance.Level
         void Awake() => AreaFinished = false;
 
         public void Unlock() => unlocked = true;
+
+        /// <summary>Kunci lagi saat pemain respawn ke checkpoint sebelum gerbang dibuka (GDD A.8).</summary>
+        public void Lock() => unlocked = false;
 
         void OnTriggerEnter2D(Collider2D other)
         {

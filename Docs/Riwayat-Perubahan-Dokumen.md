@@ -156,3 +156,5 @@ Keputusan terbuka baru dari revisi ini:
 Keputusan terbuka #7 (Mutant ×1,5), #10 (drop senjata Soldier), dan #11 (senjata di Ruined City) di bagian 8 tidak berlaku lagi karena revisi ini.
 
 **Pembaruan 9 Desember 2026 (sore):** keputusan terbuka baru #1 (amunisi khusus Kai 60 peluru, Rex 18), #2 (Zombie Woman ×1, Wild Zombie ×2, Soldier granat), dan #4 (efek amunisi khusus di rifle dibatasi 0,6 detik) disetujui dan dicatat di Tabel Data 3, 4, dan 6. Tabel Data juga diperbarui untuk Tahap 1 pembuatan game: senjata tetap, kit upgrade, Soldier tanpa drop senjata, sudut bidik Soldier 0°. Yang masih terbuka: #3 sprite dan serangan boss final.
+
+**Tahap 3 (9 Desember 2026):** Level Design Document Ruined City disesuaikan dengan revisi GDD: tuas + barikade di S1 (menggantikan peti pistol), S5b menjadi zona penyelamatan NPC (4 Zombie Man penjaga, NPC di atap mobil x 253), S6 menjadi peti persediaan + gerbang keluar berkunci, bagian boss The Mutated Brute dihapus, peti rifle dan shotgun dihapus, hadiah Shelter B-12 menjadi Amunisi Kejut. Semua penempatan baru berstatus **usulan**.
