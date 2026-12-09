@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d9003ba8193b3048b341edc20426484, type: 3}
+  m_Name: SpecialAmmo_Listrik
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.SpecialAmmoData
+  ammoType: 4
+  displayName: Amunisi Listrik
+  item: {fileID: 11400000, guid: 563f63e2ba539dd48b771c5e630cde35, type: 2}
+  tint: {r: 0.5, g: 0.85, b: 1, a: 1}
+  knockback: 0
+  knockbackAutomatic: 0
+  stunTime: 0.6
+  pushDuration: 0.15
+  chainTargets: 2
+  chainRange: 3
+  chainDamage: 15
+  chainCooldownAutomatic: 0.6
+  shockTime: 3

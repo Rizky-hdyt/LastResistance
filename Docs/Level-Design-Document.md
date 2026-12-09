@@ -101,12 +101,48 @@ The Mutated Brute dihapus dari Ruined City. Area ini sekarang ditutup dengan puz
 
 ---
 
-## 2. Level 2 – Abandoned Factory (dirinci setelah MVP)
+## 2. Level 2 – Abandoned Factory (rancangan usulan, Tahap 7, 9 Desember 2026)
 
-* **Peti shotgun:** di jalur utama (GDD 9.3). Letak pastinya ditentukan saat level ini dirinci.
-* **Puzzle (usulan dari PRD lama):** Generator → Kabel → Panel → Pintu. Pemain mencari fuse, memasangnya di panel, lalu listrik membuka pintu. Jenis puzzle mengikuti GDD 5.3.
-* **Secret Mission:** Hidden Armory, jalur vertikal dengan platform bergerak, listrik, turret, dan Robot (konsep di GDD A.7).
-* **Boss Iron Beast:** pembagian serangan per fase dan letak titik lemah belum dirinci.
+Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan** dan diuji saat playtest.
+
+**Fokus belajar:** Zombie Woman yang cepat, Soldier cepat, aliran listrik (aktif terus dan berselang), turret, lebih banyak platform bergerak, dan puzzle panel listrik (NPC → fuse → panel → pintu keluar).
+
+### 2.1 Peta Segmen
+
+```
+[F0 Masuk pabrik] → [F1 Conveyor + Zombie Woman] → CP1 → [F2 Lorong listrik + tuas] → CP2 → [F3 Koridor turret + pintu Hidden Armory]
+→ CP3 → [F4 Ujian gabungan] → CP4 → [F5 Penyelamatan NPC] → CP5 → [F6 Generator, panel fuse, peti persediaan, pintu keluar]
+                     ↓ (opsional)
+            [Secret Mission: Hidden Armory] → kembali ke pintu → CP3
+```
+
+### 2.2 Rincian Segmen
+
+| Segmen | x | Isi | Musuh | Peti | Tujuan desain |
+| --- | --- | --- | --- | --- | --- |
+| F0 Masuk pabrik | 0–20 | Lorong gelap dari pintu Ruined City, datar dan aman | – | – | Jeda setelah Area Result |
+| F1 Conveyor | 20–60 | 2 platform bergerak di atas lubang 6 tile, mesin sebagai pijakan | 1 Zombie Woman, 1 Zombie Man | 1 peti biasa di jalur utama | Mengenalkan Zombie Woman yang lebih cepat dari Zombie Man |
+| CP1 | 60 | | | | |
+| F2 Lorong listrik | 61–110 | Genangan berlistrik (aktif terus) dan kabel putus berselang. Tuas di x 72 mematikan genangan pertama | 2 Soldier cepat berjaga sendiri di platform berbeda | 1 peti biasa di jalur atas | Mengenalkan listrik dan tuas yang mematikan rintangan (GDD 5.3) |
+| CP2 | 110 | | | | |
+| F3 Koridor turret | 111–150 | 1 turret dinding menembak horizontal, peti kayu sebagai tempat berlindung. Petunjuk Secret Mission: lampu merah berkedip dan kabel ke pintu servis (x 145) | 2 Zombie Woman, 1 Soldier dasar | 1 peti biasa | Mengenalkan turret dan cara berlindung dari tembakan horizontal |
+| CP3 | 150 | Checkpoint wajib setelah pintu Secret Mission | | | Amunisi Listrik aman setelah titik ini |
+| F4 Ujian gabungan | 151–210 | Platform bergerak di atas lubang lebar, listrik berselang, pintu bantuan Soldier | 1 Soldier cepat dan 1 Soldier dasar dalam satu kelompok | 1 peti biasa tersembunyi | Menguji semua yang sudah dipelajari |
+| CP4 | 210 | Checkpoint sebelum zona NPC | | | |
+| F5 Penyelamatan NPC | 211–245 | NPC penyintas terjebak di atas mesin press, dikepung zombie | 2 Zombie Woman, 1 Zombie Man (penjaga) | – | NPC memberi **fuse** (GDD 5.3) |
+| CP5 | 246 | Checkpoint sesudah zona NPC | | | Fuse aman setelah titik ini |
+| F6 Panel fuse | 247–275 | Generator → kabel → panel (pasang fuse dengan E) → pintu keluar pabrik terbuka. Peti persediaan sebelum pintu | – | Peti persediaan | Akhir area: melewati pintu keluar menghentikan timer dan menampilkan Area Result |
+
+**Jumlah musuh jalur utama:** 2 + 2 + 3 + 2 + 3 = 12 (GDD 9.3): 5 Zombie Woman, 2 Zombie Man, 3 Soldier cepat, 2 Soldier dasar. **Peti biasa:** 5 (GDD 9.3).
+
+### 2.3 Secret Mission – Hidden Armory
+
+* **Pintu masuk:** pintu servis di F3 (x 145), dengan petunjuk lampu merah dan kabel (GDD 9.4).
+* **Alur:** jalur vertikal ke atas lewat platform bergerak, dihalangi aliran listrik berselang dan 1 turret, dijaga 2 Soldier cepat (GDD A.7, Robot sudah dihapus).
+* **Hadiah:** peti Secret Mission berisi **Amunisi Listrik** (Rex 18, Kai 60 peluru, Tabel Data 4).
+* **Keluar:** kembali ke pintu servis di F3, lalu melewati CP3.
+
+**Art:** belum ada aset pabrik. Prototipe memakai tile pixel buatan sendiri (baja berkarat, panel, pipa) sesuai warna GDD 7.3 sampai aset final tersedia **(usulan)**.
 
 ## 3. Level 3 – Contaminated Zone (dirinci setelah MVP)
 

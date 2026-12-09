@@ -28,5 +28,17 @@ namespace LastResistance.Weapons
         [Min(0f)] public float stunTime = 0.6f;
         [Tooltip("Lama gerak terdorong, detik. Usulan: 0,15 (dorongan 3 tile terlihat sebagai hentakan cepat)")]
         [Min(0.01f)] public float pushDuration = 0.15f;
+
+        [Header("Listrik (Tabel Data 3)")]
+        [Tooltip("Jumlah musuh lain yang tersambar petir: 2 (0 = bukan Amunisi Listrik)")]
+        [Min(0)] public int chainTargets = 0;
+        [Tooltip("Jarak sambaran dari musuh yang terkena, tile: 3")]
+        [Min(0f)] public float chainRange = 3f;
+        [Tooltip("Damage setiap sambaran: 15")]
+        [Min(0)] public int chainDamage = 15;
+        [Tooltip("Senjata otomatis (rifle): sambaran paling sering sekali per jeda ini, detik: 0,6")]
+        [Min(0f)] public float chainCooldownAutomatic = 0.6f;
+        [Tooltip("Turret yang terkena mati selama ini, detik: 3 (0 = tidak mematikan turret)")]
+        [Min(0f)] public float shockTime = 0f;
     }
 }

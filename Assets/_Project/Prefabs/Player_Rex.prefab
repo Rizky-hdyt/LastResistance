@@ -663,6 +663,7 @@ MonoBehaviour:
   character: {fileID: 11400000, guid: 783ea795c6f57cc4e9cd6a35e48f1ed0, type: 2}
   specials:
   - {fileID: 11400000, guid: 8399491ac41504d41b315563252310b2, type: 2}
+  - {fileID: 11400000, guid: 7735a12d233034948b0914b818054111, type: 2}
 --- !u!114 &7855631853888234118
 MonoBehaviour:
   m_ObjectHideFlags: 0

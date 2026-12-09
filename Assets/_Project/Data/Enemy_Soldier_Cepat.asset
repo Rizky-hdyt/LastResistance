@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4f62bf2e23beae4b8a2675274484a5c, type: 3}
+  m_Name: Enemy_Soldier_Cepat
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.SoldierData
+  hpMultiplier: 1
+  patrolSpeed: 2
+  sightRange: 12
+  bulletSpeed: 9
+  telegraphTime: 0.4
+  fireInterval: 1.2
+  callDelay: 3
+  radioTime: 1.5
+  reinforcementCount: 6
+  maxReinforcementsOnScreen: 3
+  bulletRange: 14
+  maxAimAngle: 0
+  patrolDistance: 2
+  patrolPause: 1
+  loseSightDelay: 1.5
+  reinforcementInterval: 1.2
+  emergeFadeTime: 0.6
+  doorMinAhead: 3
+  doorMaxDistance: 16
+  hitFlashTime: 0.1
+  hurtTime: 0.2
+  shootPoseTime: 0.15
+  corpseTime: 2
+  corpseFadeTime: 0.6
+  dropItemChance: 0.3
+  dropLoot: {fileID: 11400000, guid: f8eeb4631869ae246a15e601394139ba, type: 2}

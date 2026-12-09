@@ -16,6 +16,10 @@ namespace LastResistance.Level
     {
         [SerializeField] ItemData key;
         [SerializeField] ArenaGate gate;
+        [Tooltip("Bagian yang menyala saat terbuka, misalnya generator, kabel, dan panel fuse (GDD 5.3). Boleh kosong")]
+        [SerializeField] SpriteRenderer[] poweredParts;
+        [SerializeField] Color unpoweredColor = new Color(0.4f, 0.4f, 0.45f);
+        [SerializeField] Color poweredColor = new Color(1f, 0.85f, 0.4f);
         [SerializeField] AreaExit exit;
         [Tooltip("Pesan saat pemain belum membawa kunci")]
         [SerializeField] string lockedMessage = "Gerbang terkunci. Butuh kunci gerbang";
@@ -44,8 +48,17 @@ namespace LastResistance.Level
         void Open(bool instant)
         {
             opened = true;
+            Power(true);
             gate.Set(false, instant);
             exit.Unlock();
+        }
+
+        void Start() { if (!opened) Power(false); }
+
+        void Power(bool on)
+        {
+            if (poweredParts == null) return;
+            foreach (var p in poweredParts) if (p != null) p.color = on ? poweredColor : unpoweredColor;
         }
 
         public void SaveState() => savedOpened = opened;
@@ -54,6 +67,7 @@ namespace LastResistance.Level
         {
             if (savedOpened) { Open(true); return; }
             opened = false;
+            Power(false);
             if (!gate.IsClosed) gate.Set(true, true);
             exit.Lock();
         }

@@ -13,6 +13,8 @@ namespace LastResistance.Level
     {
         [Tooltip("Pintu atau barikade yang dibuka tuas ini")]
         [SerializeField] ArenaGate gate;
+        [Tooltip("Aliran listrik yang dimatikan tuas ini (GDD 5.3)")]
+        [SerializeField] ElectricHazard[] hazards;
         [SerializeField] SpriteRenderer sprite;
         [Tooltip("Gambar tuas sebelum dan sesudah ditarik")]
         [SerializeField] Sprite offSprite;
@@ -38,6 +40,7 @@ namespace LastResistance.Level
         {
             if (sprite != null) sprite.sprite = pulled ? onSprite : offSprite;
             if (gate != null && gate.IsClosed == pulled) gate.Set(!pulled, instant);
+            if (hazards != null) foreach (var h in hazards) if (h != null) h.SetDisabled(pulled);
         }
 
         public void SaveState() => savedPulled = pulled;
