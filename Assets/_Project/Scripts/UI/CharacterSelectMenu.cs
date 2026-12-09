@@ -10,7 +10,7 @@ namespace LastResistance.UI
     /// <summary>
     /// Layar Pilih Karakter (GDD 6.4, revisi 9 Desember 2026): dua kartu, Rex dan Kai, masing-masing menampilkan sprite,
     /// senjata, HP, serta skill dan kelebihannya. Klik kartu untuk memilih, lalu Mulai: sesi baru dimulai dan cutscene
-    /// pembuka diputar sebelum Ruined City. Input Username dan Pilih Arena menyusul (Tahap 6).
+    /// pembuka diputar sebelum Ruined City, atau ke Pilih Arena jika sudah punya progres.
     /// </summary>
     public class CharacterSelectMenu : MonoBehaviour
     {
@@ -26,6 +26,10 @@ namespace LastResistance.UI
         [SerializeField] Button backButton;
         [SerializeField] string nextScene = "Cutscene_Opening";
         [SerializeField] string menuScene = "MainMenu";
+        [Tooltip("Layar Pilih Arena, jika username + karakter sudah punya progres (GDD 6.13)")]
+        [SerializeField] string arenaScene = "LevelSelect";
+        [Tooltip("Tombol Kembali menuju layar Input Username")]
+        [SerializeField] string usernameScene = "UsernameInput";
 
         int selected;
 
@@ -39,7 +43,7 @@ namespace LastResistance.UI
                 Fill(i);
             }
             startButton.onClick.AddListener(StartGame);
-            backButton.onClick.AddListener(() => SceneManager.LoadScene(menuScene));
+            backButton.onClick.AddListener(() => SceneManager.LoadScene(usernameScene));
             int prev = System.Array.IndexOf(characters, CharacterSelection.Selected);
             Choose(prev >= 0 ? prev : 0);
         }
@@ -72,10 +76,18 @@ namespace LastResistance.UI
             }
         }
 
+        // GDD 3.1: jika username + karakter ini sudah punya progres, ke Pilih Arena. Jika belum, permainan baru dari
+        // cutscene pembuka dan Ruined City (permainan utuh).
         void StartGame()
         {
             CharacterSelection.Selected = characters[selected];
             RunSession.StartNewRun();
+            if (SaveSystem.HasProgress(PlayerSession.Username, characters[selected].characterName))
+            {
+                SceneManager.LoadScene(arenaScene);
+                return;
+            }
+            RunSession.FullRun = true;
             SceneManager.LoadScene(nextScene);
         }
     }

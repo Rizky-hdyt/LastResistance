@@ -42,7 +42,7 @@ namespace LastResistance.UI
         {
             areaTitle.text = area != null ? $"AREA {area.areaNumber} SELESAI" : "AREA SELESAI";
             splitText.text = $"{(area != null ? area.areaName : "")}   {AreaTimer.Format(split)}";
-            totalText.text = AreaTimer.Format(total);
+            totalText.text = RunSession.FullRun ? AreaTimer.Format(total) : "-"; // hanya permainan utuh dari Ruined City (GDD 6.9)
             secretText.text = secretFound ? "Ditemukan" : "Tidak ditemukan";
             gameOverText.text = gameOvers.ToString();
             nextScene = area != null ? area.nextScene : "";
@@ -67,6 +67,7 @@ namespace LastResistance.UI
             GameAudio.Play(SfxId.UiClick);
             Time.timeScale = 1f;
             GameplayInput.SetEnabled(true);
+            if (!nextAvailable) RunSession.PendingLoadout = null; // kembali ke Main Menu: sesi berakhir (GDD A.8)
             SceneManager.LoadScene(nextAvailable ? nextScene : mainMenuScene);
         }
     }

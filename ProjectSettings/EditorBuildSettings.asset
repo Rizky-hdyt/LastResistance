@@ -7,16 +7,25 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/_Project/Scenes/MainMenu.unity
-    guid: 8051256d9f373124084d26225964cac8
+    guid: 535546219a971d3489c3ec8c71e17020
+  - enabled: 1
+    path: Assets/_Project/Scenes/UsernameInput.unity
+    guid: 3e8411a03b146dd49a0cb063307b40eb
   - enabled: 1
     path: Assets/_Project/Scenes/CharacterSelect.unity
     guid: 514eab25208e4054c9a7a2881366ced2
   - enabled: 1
+    path: Assets/_Project/Scenes/LevelSelect.unity
+    guid: 12fe83cd841952f4e8caba4a820ae9d2
+  - enabled: 1
     path: Assets/_Project/Scenes/Cutscene_Opening.unity
-    guid: 694019b41ed2f1840852b0583107b858
+    guid: 3e84b57a2282e1541bab37a4f5e2e7ea
   - enabled: 1
     path: Assets/_Project/Scenes/Level1_RuinedCity.unity
     guid: 610881fb2eff72845a770dfd7f4a6210
+  - enabled: 1
+    path: Assets/_Project/Scenes/Ranking.unity
+    guid: ba307c4e582b4bd4682208c5ec5eb1e8
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02

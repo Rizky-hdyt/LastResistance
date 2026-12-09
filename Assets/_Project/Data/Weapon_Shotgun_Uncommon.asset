@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1347e69dab327a744b9db6d83de4d1c1, type: 3}
   m_Name: Weapon_Shotgun_Uncommon
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Weapons.RangedWeaponData
-  weaponName: Shotgun Uncommon
+  weaponName: Shotgun
   rarity: 1
   ammoType: 2
   icon: {fileID: 21300000, guid: 2f868bd8eb3173c45b7ba24c3f822057, type: 3}

@@ -6,7 +6,7 @@ namespace LastResistance.Meta
 {
     /// <summary>
     /// Data satu sesi permainan (GDD 6.9 Area Result): total waktu sementara dari area yang sudah selesai dan jumlah
-    /// Game Over di area yang sedang dimainkan. Hanya di memori: tidak disimpan saat game ditutup (tidak ada Continue).
+    /// Game Over di area yang sedang dimainkan. Hanya di memori; progres arena dan Time Record disimpan oleh SaveSystem.
     /// Bertahan saat scene dimuat ulang (Ulangi Area) karena statis.
     /// </summary>
     public static class RunSession
@@ -17,9 +17,20 @@ namespace LastResistance.Meta
         /// <summary>Jumlah split time semua area yang sudah selesai pada sesi ini, detik.</summary>
         public static float TotalTime { get; private set; }
 
-        /// <summary>Dipanggil saat Start Game di Main Menu: sesi baru dari nol.</summary>
+        /// <summary>
+        /// Permainan utuh: dimulai dari Ruined City dan belum kembali ke Main Menu. Hanya permainan utuh yang total waktunya
+        /// sah untuk Ranking dan ditampilkan di Area Result (GDD A.8, 6.9).
+        /// </summary>
+        public static bool FullRun { get; set; }
+
+        /// <summary>Bekal yang dipasang saat arena berikutnya dimuat (Pilih Arena atau Lanjut di Area Result, GDD 2).</summary>
+        public static Loadout PendingLoadout { get; set; }
+
+        /// <summary>Dipanggil saat permainan dimulai (New Game, pilih karakter, atau pilih arena): sesi baru dari nol.</summary>
         public static void StartNewRun()
         {
+            FullRun = false;
+            PendingLoadout = null;
             TotalTime = 0f;
             currentArea = null;
             gameOvers = 0;

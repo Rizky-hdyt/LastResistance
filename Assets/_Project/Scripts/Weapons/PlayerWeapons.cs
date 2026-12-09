@@ -122,6 +122,25 @@ namespace LastResistance.Weapons
             return loaded + added;
         }
 
+        /// <summary>
+        /// Bekal tersimpan saat arena dipilih lewat Pilih Arena (GDD 2): tingkat senjata, isi magazine slot 1, dan amunisi
+        /// khusus slot 2 (dicari dari daftar specials menurut nama aset).
+        /// </summary>
+        public void ApplyLoadout(int level, int magazine, string specialName, int specialMagazine)
+        {
+            if (character == null || CountLevels() == 0) return;
+            WeaponLevel = Mathf.Clamp(level, 0, MaxWeaponLevel);
+            var w = character.weaponLevels[WeaponLevel];
+            ranged[0] = new RangedWeaponSlot(w, Mathf.Clamp(magazine, 0, w.magazineSize));
+            ranged[1] = null;
+            if (!string.IsNullOrEmpty(specialName) && specials != null)
+                foreach (var s in specials)
+                    if (s != null && s.name == specialName) { ranged[1] = new RangedWeaponSlot(w, Mathf.Clamp(specialMagazine, 0, w.magazineSize), s); break; }
+            ActiveSlot = WeaponSlot.Ranged1;
+            ActiveSlotChanged?.Invoke();
+            Changed?.Invoke();
+        }
+
         /// <summary>Tombol 3 saat slot 2 aktif: ganti ke jenis amunisi khusus lain yang ada di storage (usulan, GDD 6.1).</summary>
         public void CycleSpecial()
         {

@@ -467,6 +467,7 @@ GameObject:
   - component: {fileID: 7003797918374973251}
   - component: {fileID: 6651664377109864356}
   - component: {fileID: 3075729664173208276}
+  - component: {fileID: 4191275134878173853}
   m_Layer: 7
   m_Name: Player_Rex
   m_TagString: Untagged
@@ -860,6 +861,20 @@ MonoBehaviour:
   weapons: {fileID: 7007225916805842376}
   melee: {fileID: 7855631853888234118}
   playerAnimator: {fileID: 6244811350272767087}
+--- !u!114 &4191275134878173853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4729603287892984258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab6dd19e404ac7b4abcd670a13f7e53d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Meta.PlayerLoadoutApplier
+  weapons: {fileID: 7007225916805842376}
+  storage: {fileID: 6651664377109864356}
 --- !u!1 &4797674844307025694
 GameObject:
   m_ObjectHideFlags: 0

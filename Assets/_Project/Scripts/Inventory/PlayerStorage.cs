@@ -124,6 +124,14 @@ namespace LastResistance.Inventory
             return take;
         }
 
+        /// <summary>Isi storage diganti dengan bekal tersimpan (Pilih Arena, GDD 2). Key item tidak dibawa antar-area.</summary>
+        public void ImportSlots(System.Collections.Generic.IList<(ItemData item, int count)> stacks)
+        {
+            for (int i = 0; i < Slots.Length; i++) Slots[i] = i < stacks.Count ? new ItemStack(stacks[i].item, Mathf.Min(stacks[i].count, stacks[i].item.maxStack)) : null;
+            keyItems.Clear();
+            Changed?.Invoke();
+        }
+
         /// <summary>Pakai key item (otomatis saat interaksi dengan pintu atau panel, GDD 4.3). False jika tidak dibawa.</summary>
         public bool RemoveKey(ItemData key)
         {

@@ -28,7 +28,7 @@ Cara membaca rujukan: huruf + angka (A.8, C.4) = bagian elemen formal dan dinami
 ## Aturan kerja
 
 1. **Ikuti urutan Development Priority** (PRD 6) dan MVP (PRD 5). MVP memakai satu karakter dulu: Rex.
-2. **Jangan menambah fitur di luar scope**: tanpa open world, multiplayer, crafting kompleks, skill tree, toko/mata uang, save/continue (yang disimpan hanya Time Record dan Ranking lokal). Ide baru ditandai sebagai **usulan** dan ditanyakan dulu.
+2. **Jangan menambah fitur di luar scope**: tanpa open world, multiplayer, crafting kompleks, skill tree, toko/mata uang, simpan di tengah area. Yang disimpan hanya Time Record, Ranking lokal, dan progres arena per username + karakter di pintu keluar area (GDD A.8 dan 2, revisi 9 Desember 2026). Ide baru ditandai sebagai **usulan** dan ditanyakan dulu.
 3. **Angka gameplay tidak di-hardcode.** Simpan di ScriptableObject di `Assets/_Project/Data/`, dengan nilai awal dari Docs/Tabel-Data.md. Semua angka di sana masih nilai awal untuk playtest.
 4. **Jangan mengarang angka atau aturan.** Jika sesuatu belum ada di dokumen atau tercatat di PRD 11, tanyakan dulu.
 5. **Satu MonoBehaviour per file `.cs`**, nama file sama dengan nama class (agar build player tidak rusak).
@@ -67,5 +67,5 @@ Assets/_Project/
 
 ## Scene (PRD 4.1)
 
-MainMenu, UsernameInput, CharacterSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ranking.
+MainMenu, UsernameInput, CharacterSelect, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ranking.
 Area Result, Game Over, Pause, Inventory, dan Settings adalah panel UI di dalam scene level.

@@ -8,8 +8,8 @@ namespace LastResistance.UI
 {
     /// <summary>
     /// Main Menu (GDD 6.2, 3.1): Start Game, Ranking, Settings, Exit. Dipilih dengan mouse (atau keyboard).
-    /// Sementara Start Game langsung ke Ruined City; Input Username, Pilih Karakter, dan cutscene ditambahkan di fase Meta.
-    /// Ranking belum tersedia (butuh Time Record).
+    /// Start Game → Input Username → Pilih Karakter → (Pilih Arena) → cutscene → Ruined City (GDD 3.1).
+    /// Ranking menampilkan Top 10 lokal (GDD 6.12).
     /// </summary>
     public class MainMenu : MonoBehaviour
     {
@@ -20,13 +20,14 @@ namespace LastResistance.UI
         [SerializeField] Button exitButton;
         [SerializeField] SettingsMenu settings;
         [Tooltip("Scene setelah Start Game: cutscene pembuka, lalu Ruined City (GDD Game Flow). Input Username dan Pilih Karakter menyusul")]
-        [SerializeField] string firstAreaScene = "Cutscene_Opening";
+        [SerializeField] string firstAreaScene = "UsernameInput";
+        [SerializeField] string rankingScene = "Ranking";
 
         void Awake()
         {
             Time.timeScale = 1f;
             GameplayInput.SetEnabled(true);
-            rankingButton.interactable = false;
+            rankingButton.onClick.AddListener(() => SceneManager.LoadScene(rankingScene)); // GDD 6.12
             startButton.onClick.AddListener(() => { LastResistance.Meta.RunSession.StartNewRun(); SceneManager.LoadScene(firstAreaScene); });
             settingsButton.onClick.AddListener(() => { buttons.SetActive(false); settings.Open(); });
             exitButton.onClick.AddListener(Quit);

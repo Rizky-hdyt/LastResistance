@@ -59,6 +59,7 @@ Aturan setiap fitur ditulis di GDD. Tabel ini hanya menunjukkan letak aturannya 
 MainMenu
 UsernameInput
 CharacterSelect
+LevelSelect          (Pilih Arena, GDD 6.13, revisi 9 Desember 2026)
 Cutscene_Opening
 Level1_RuinedCity
 Secret1_ShelterB12
@@ -71,7 +72,7 @@ Cutscene_Ending
 Ranking
 ```
 
-Area Result, Game Over, Pause, Inventory, dan Settings dibuat sebagai panel UI di dalam scene level. Nama scene Secret Mission mengikuti nama di GDD A.7.
+Area Result, Game Over, Pause, Inventory, dan Settings dibuat sebagai panel UI di dalam scene level. Nama scene Secret Mission mengikuti nama di GDD A.7. **Usulan (Tahap 4b, 9 Desember 2026):** Shelter B-12 dibangun di dalam scene Level1_RuinedCity (LDD 1.3) agar kondisi level dan timer tetap utuh; jika disetujui, tiga scene Secret Mission di atas tidak dipakai dan Secret Mission ikut scene level-nya.
 
 ### 4.2 Main Systems
 
@@ -146,7 +147,7 @@ Angka yang terasa terlalu mudah atau terlalu sulit diubah di Tabel Data. Jika ya
 
 ## 9. Batas Scope
 
-Batas scope mengikuti GDD: Design Document 1 (Scope tetap kecil), C.2 (tanpa toko dan mata uang), dan A.8 (tanpa save atau continue). Inventory juga dijaga sederhana, sebatas storage 6 slot dan 2 slot senjata tembak (A.4). Ide di luar batas ini hanya boleh diajukan sebagai usulan.
+Batas scope mengikuti GDD: Design Document 1 (Scope tetap kecil), C.2 (tanpa toko dan mata uang), dan A.8 (revisi 9 Desember 2026: hanya Time Record, Ranking, dan progres arena per username + karakter yang disimpan; tidak ada simpan di tengah area). Inventory juga dijaga sederhana, sebatas storage 6 slot dan 2 slot senjata tembak (A.4). Ide di luar batas ini hanya boleh diajukan sebagai usulan.
 
 ## 10. Definition of Done
 

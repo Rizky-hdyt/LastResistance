@@ -10,7 +10,7 @@ namespace LastResistance.UI
 {
     /// <summary>
     /// Menu Pause (GDD 6.7): Esc membuka/menutup, layar diredupkan, timer berhenti. Tombol Lanjutkan, Settings,
-    /// Main Menu (dengan konfirmasi "Progres permainan akan hilang. Lanjut?", usulan). Tidak ada Restart.
+    /// Main Menu (dengan konfirmasi "Kemajuan di area ini akan hilang. Arena yang terbuka tetap tersimpan. Lanjut?", GDD 6.7 usulan). Tidak ada Restart.
     /// </summary>
     public class PauseMenu : MonoBehaviour
     {
@@ -85,7 +85,7 @@ namespace LastResistance.UI
         {
             Time.timeScale = 1f;
             GameplayInput.SetEnabled(true);
-            SceneManager.LoadScene(mainMenuScene); // tidak ada progres yang disimpan selain Time Record (GDD A.8)
+            SceneManager.LoadScene(mainMenuScene); // kemajuan area ini hilang; progres arena tersimpan di pintu keluar area (GDD A.8)
         }
 
         static void Select(Button b)

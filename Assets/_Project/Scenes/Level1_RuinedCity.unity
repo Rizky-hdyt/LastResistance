@@ -55188,6 +55188,7 @@ MonoBehaviour:
   unlocked: 0
   timer: {fileID: 1580551382}
   resultPanel: {fileID: 501875369}
+  firstArena: Ruined City
 --- !u!61 &1437805899
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -63451,7 +63452,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: Progres permainan akan hilang. Lanjut?
+  m_Text: 'Kemajuan di area ini akan hilang.
+
+    Arena yang terbuka tetap tersimpan. Lanjut?'
 --- !u!222 &1718908850
 CanvasRenderer:
   m_ObjectHideFlags: 0

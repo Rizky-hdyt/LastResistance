@@ -1,6 +1,8 @@
 using LastResistance.Core;
 using LastResistance.Meta;
+using LastResistance.Inventory;
 using LastResistance.Player;
+using LastResistance.Weapons;
 using LastResistance.UI;
 using UnityEngine;
 
@@ -26,6 +28,29 @@ namespace LastResistance.Level
 
         public void Unlock() => unlocked = true;
 
+        [Tooltip("Arena pertama (selalu terbuka di Pilih Arena)")]
+        [SerializeField] string firstArena = "Ruined City";
+
+        /// <summary>
+        /// GDD A.8 dan 2 (revisi 9 Desember 2026): split time masuk Time Record, arena berikutnya terbuka, dan bekal saat ini
+        /// disimpan untuk arena berikutnya (per username + karakter). Bekal juga dibawa langsung jika pemain menekan Lanjut.
+        /// Tidak menyimpan apa pun jika belum ada username (scene level dibuka langsung di Editor).
+        /// </summary>
+        void SaveProgress(PlayerMovement player, AreaData area, float split)
+        {
+            var weapons = player.GetComponent<PlayerWeapons>();
+            var storage = player.GetComponent<PlayerStorage>();
+            var applier = player.GetComponent<PlayerCharacterApplier>();
+            if (area == null || weapons == null || storage == null) return;
+            var loadout = LoadoutSnapshot.Capture(weapons, storage);
+            RunSession.PendingLoadout = loadout;
+            string user = PlayerSession.Username;
+            string character = applier != null && applier.Current != null ? applier.Current.characterName : "";
+            if (string.IsNullOrEmpty(user)) return;
+            SaveSystem.AddTime(user, character, area.areaName, split);
+            SaveSystem.SaveAreaCleared(user, character, firstArena, area.areaName, area.nextAreaName, loadout);
+        }
+
         /// <summary>Kunci lagi saat pemain respawn ke checkpoint sebelum gerbang dibuka (GDD A.8).</summary>
         public void Lock() => unlocked = false;
 
@@ -41,6 +66,7 @@ namespace LastResistance.Level
             string areaName = area != null ? area.areaName : "";
             int gameOvers = RunSession.GameOverCount(areaName);
             RunSession.FinishArea(split);
+            SaveProgress(player, area, split);
             player.SetMovementLocked(true);
             GameplayInput.SetEnabled(false);
             GameAudio.Play(SfxId.Checkpoint);
