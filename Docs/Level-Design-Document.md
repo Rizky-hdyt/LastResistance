@@ -123,7 +123,7 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 | F0 Masuk pabrik | 0–20 | Lorong gelap dari pintu Ruined City, datar dan aman | – | – | Jeda setelah Area Result |
 | F1 Conveyor | 20–60 | 2 platform bergerak di atas lubang 6 tile, mesin sebagai pijakan | 1 Zombie Woman, 1 Zombie Man | 1 peti biasa di jalur utama | Mengenalkan Zombie Woman yang lebih cepat dari Zombie Man |
 | CP1 | 60 | | | | |
-| F2 Lorong listrik | 61–110 | Genangan berlistrik (aktif terus) dan kabel putus berselang. Tuas di x 72 mematikan genangan pertama | 2 Soldier cepat berjaga sendiri di platform berbeda | 1 peti biasa di jalur atas | Mengenalkan listrik dan tuas yang mematikan rintangan (GDD 5.3) |
+| F2 Lorong listrik | 61–110 | Genangan berlistrik (aktif terus) dan kabel putus berselang. Tuas di x 72 mematikan genangan pertama | 2 Soldier cepat berjaga sendiri di platform berbeda (catwalk y 3 dan y 5,5) | 2 peti biasa: 1 di tanah, 1 di jalur atas | Mengenalkan listrik dan tuas yang mematikan rintangan (GDD 5.3) |
 | CP2 | 110 | | | | |
 | F3 Koridor turret | 111–150 | 1 turret dinding menembak horizontal, peti kayu sebagai tempat berlindung. Petunjuk Secret Mission: lampu merah berkedip dan kabel ke pintu servis (x 145) | 2 Zombie Woman, 1 Soldier dasar | 1 peti biasa | Mengenalkan turret dan cara berlindung dari tembakan horizontal |
 | CP3 | 150 | Checkpoint wajib setelah pintu Secret Mission | | | Amunisi Listrik aman setelah titik ini |
@@ -133,7 +133,9 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 | CP5 | 246 | Checkpoint sesudah zona NPC | | | Fuse aman setelah titik ini |
 | F6 Panel fuse | 247–275 | Generator → kabel → panel (pasang fuse dengan E) → pintu keluar pabrik terbuka. Peti persediaan sebelum pintu | – | Peti persediaan | Akhir area: melewati pintu keluar menghentikan timer dan menampilkan Area Result |
 
-**Jumlah musuh jalur utama:** 2 + 2 + 3 + 2 + 3 = 12 (GDD 9.3): 5 Zombie Woman, 2 Zombie Man, 3 Soldier cepat, 2 Soldier dasar. **Peti biasa:** 5 (GDD 9.3).
+**Jumlah musuh jalur utama:** 2 + 2 + 3 + 2 + 3 = 12 (GDD 9.3): 5 Zombie Woman, 2 Zombie Man, 3 Soldier cepat, 2 Soldier dasar. **Peti biasa:** 5 (GDD 9.3): F1, F2 (2), F3, F4.
+
+**Prototipe (Tahap 7b):** scene `Level2_Factory`, lantai y 0, atap y 12, tembok x −1 dan 279. Lubang F1 x 34–39 (1 platform bergerak), lubang F4 x 158–167 (2 platform bergerak). Turret F3 di x 141 di atas dudukan 1 tile, penghalang setinggi 2 tile di x 125 dan 133. NPC di atas mesin press x 226–228 (tinggi 2). Generator x 252, panel fuse x 266, gerbang keluar x 274,6. Hidden Armory di x 298–341 (atap y 16): platform y 3 dan y 6, platform naik x 320–323 (y 6 → 10), catwalk y 10, ruang peti x 333–339 (y 13) dengan turret di dinding bawahnya.
 
 ### 2.3 Secret Mission – Hidden Armory
 
