@@ -64,7 +64,7 @@ Magazine hasil pengali dibulatkan ke atas.
 | Listrik | Petir ke paling banyak 2 musuh lain dalam 3 tile dari musuh yang terkena, 15 damage, sekali per tembakan | Sama, tetapi paling sering sekali per 0,6 detik |
 | CORE | Setiap butir menembus semua musuh biasa sampai batas jangkauan (6 tile) | Peluru menembus semua musuh biasa sampai batas jangkauan |
 
-Turret yang terkena Amunisi Listrik mati 3 detik. Boss menghentikan peluru Amunisi CORE, tidak terdorong, dan tidak terhenti.
+Turret yang terkena Amunisi Listrik mati 3 detik. Boss menghentikan peluru Amunisi CORE, tidak terdorong, dan tidak terhenti. Lama gerak terdorong Amunisi Kejut: 0,15 detik **(usulan)**.
 
 ## 4. Amunisi dan Granat (GDD 4.1, 4.3)
 

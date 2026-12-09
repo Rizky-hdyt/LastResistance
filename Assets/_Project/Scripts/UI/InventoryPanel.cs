@@ -108,7 +108,7 @@ namespace LastResistance.UI
             for (int i = 0; i < rangedSlots.Length; i++)
             {
                 var r = weapons.GetRanged(i);
-                rangedSlots[i].Show(r?.data.icon, r != null ? r.ammoInMagazine.ToString() : "", selected == rangedSlots[i]);
+                rangedSlots[i].Show(r == null ? null : r.special != null && r.special.item != null ? r.special.item.icon : r.data.icon, r != null ? r.ammoInMagazine.ToString() : "", selected == rangedSlots[i]);
             }
             for (int i = 0; i < storageSlots.Length; i++)
             {
@@ -129,6 +129,7 @@ namespace LastResistance.UI
                 case InventorySlotView.SlotKind.Ranged:
                     var r = weapons.GetRanged(v.Index);
                     if (r == null) return v.Index == 1 ? "Slot amunisi khusus kosong (dari Secret Mission)" : "Slot senjata kosong";
+                    if (r.special != null) return $"{r.special.displayName} (tombol 3), magazine {r.ammoInMagazine}/{r.data.magazineSize}, cadangan {weapons.GetReserve(r.ammo)}";
                     return $"{r.data.weaponName} {r.data.rarity} (tombol {v.Index + 2}), magazine {r.ammoInMagazine}/{r.data.magazineSize}. Senjata tetap, tidak bisa dibuang";
                 case InventorySlotView.SlotKind.Storage:
                     var s = storage.GetSlot(v.Index);

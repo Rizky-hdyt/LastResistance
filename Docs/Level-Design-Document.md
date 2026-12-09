@@ -88,6 +88,12 @@ Posisi dalam tile dari tembok kiri (x = −1). Permukaan tanah di y = 0. Batas l
 * **Hadiah:** peti Secret Mission berisi **Amunisi Kejut** (revisi 9 Desember 2026: Rex 18 peluru, Kai 60 peluru, GDD 4.1 dan Tabel Data 4).
 * **Memanfaatkan lubang:** efek dorong Amunisi Kejut (GDD 4.1) membuat lubang di Ruined City bisa dipakai untuk menjatuhkan zombie.
 * **Keluar:** kembali ke pintu masuk di S4, lalu melewati CP3.
+* **Tata letak prototipe (usulan, Tahap 4b, 9 Desember 2026):** dibangun di scene Ruined City yang sama, di x 398–451 (kanan tembok level x 309), bukan scene `Secret1_ShelterB12` terpisah, agar kondisi level dan timer tetap utuh (PRD 4.1 perlu disesuaikan jika tim setuju). Lantai y 0, langit-langit y 11, warna tile lebih gelap.
+  * Langkan masuk x 400–406 (permukaan y 6): pintu gorong-gorong untuk kembali dan checkpoint pintu masuk (mati di dalam = mengulang dari sini, GDD A.8).
+  * Jalur atas: platform satu arah y 3 (x 410–427), duri di x 414,5 dan 421,5, duri jatuh di x 417 dan 424. Jalur bawah: lantai y 0 dengan lubang 2 tile di x 413–414 dan 419–420.
+  * Ruang tengah x 427–438: 3 Zombie Man (x 430, 433, 436).
+  * Platform y 3 (x 438–442) ke ruang peti x 442–449 (permukaan y 6): peti Amunisi Kejut (x 446,5) dan pintu keluar (x 448,6), tanpa musuh.
+  * Pintu masuk di area utama: gorong-gorong di S4 x 151. Setelah keluar, titik respawn pindah ke depan pintu itu tanpa menyimpan kondisi, jadi Amunisi Kejut baru aman setelah CP3.
 
 ### 1.4 Boss – dihapus (revisi 9 Desember 2026)
 

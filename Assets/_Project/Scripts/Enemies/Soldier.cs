@@ -18,7 +18,7 @@ namespace LastResistance.Enemies
     /// pemain respawn (GDD A.8); Soldier bantuan dihapus.
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D))]
-    public class Soldier : MonoBehaviour, IDamageable, ICheckpointState
+    public class Soldier : MonoBehaviour, IDamageable, IKnockback, ICheckpointState
     {
         public enum State { Patrol, Engage, Radio, Emerge, Dead }
 
@@ -66,6 +66,7 @@ namespace LastResistance.Enemies
         Vector3 spawnPosition;
         float patrolMin, patrolMax;
         float pauseUntil, lastSeen, aimUntil, nextShotTime, radioUntil, hurtUntil, shootPoseUntil, flashUntil, muzzleUntil;
+        float knockUntil, knockVelocity, stunUntil;
         float emergeStart, emergeUntil, deadAt;
         bool aiming;
         int currentAnim;
@@ -114,6 +115,9 @@ namespace LastResistance.Enemies
         {
             if (IsDead || player == null) return;
             float now = Time.time;
+            // Amunisi Kejut (GDD 4.1): terdorong, lalu diam tanpa menyerang sampai stunUntil.
+            if (now < knockUntil) { body.linearVelocity = new Vector2(knockVelocity, body.linearVelocity.y); return; }
+            if (now < stunUntil) { body.linearVelocity = new Vector2(0f, body.linearVelocity.y); return; }
             float dx = player.transform.position.x - transform.position.x;
             float vx = 0f;
 
@@ -273,6 +277,19 @@ namespace LastResistance.Enemies
         /// <summary>Jatuh ke lubang: langsung kalah (GDD 5.1).</summary>
         public void FallIntoPit() => Die(false);
 
+        /// <summary>Amunisi Kejut (GDD 4.1): terdorong, bidikan yang sedang berjalan batal, lalu diam tanpa menembak.
+        /// Diabaikan selama masih berhenti dari dorongan sebelumnya. Radio tidak batal (hanya batal jika Soldier kalah).</summary>
+        public void Knockback(float directionX, float distance, float stunTime, float pushDuration)
+        {
+            if (IsDead || CurrentState == State.Emerge || Time.time < stunUntil) return;
+            knockVelocity = directionX * distance / pushDuration;
+            knockUntil = Time.time + pushDuration;
+            stunUntil = Time.time + Mathf.Max(stunTime, pushDuration);
+            aiming = false;
+            nextShotTime = Mathf.Max(nextShotTime, stunUntil);
+            if (CurrentState == State.Patrol) StartEngage();
+        }
+
         void Die(bool playAnimation)
         {
             if (CurrentState == State.Radio && radioVoice != null) radioVoice.Stop(); // panggilan terputus: bantuan batal
@@ -354,6 +371,7 @@ namespace LastResistance.Enemies
         {
             if (IsReinforcement) { Destroy(gameObject); return; } // SoldierSquad juga menghapusnya
             if (radioVoice != null) radioVoice.Stop();
+            knockUntil = stunUntil = 0f;
             transform.position = spawnPosition;
             body.position = spawnPosition;
             body.simulated = true;

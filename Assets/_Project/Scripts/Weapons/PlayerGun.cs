@@ -140,7 +140,7 @@ namespace LastResistance.Weapons
             if (wantsFire && Time.time >= nextFireTime)
             {
                 if (slot.ammoInMagazine > 0) Shoot(slot, keyboardFire);
-                else if (weapons.GetReserve(slot.data.ammoType) > 0) TryStartReload(slot);
+                else if (weapons.GetReserve(slot.ammo) > 0) TryStartReload(slot);
                 else { GameAudio.Play(SfxId.GunEmpty); nextFireTime = Time.time + slot.data.fireInterval; }
             }
         }
@@ -204,18 +204,20 @@ namespace LastResistance.Weapons
                 float a = (baseAngle + Mathf.Lerp(-d.spreadAngle * 0.5f, d.spreadAngle * 0.5f, t)) * Mathf.Deg2Rad;
                 var p = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity);
                 p.Launch(new Vector2(Mathf.Cos(a), Mathf.Sin(a)), d.projectileSpeed, range, damage, hitMask);
+                if (slot.special != null) p.SetSpecial(slot.special, d.automatic);
             }
             flashUntil = Time.time + muzzleFlashTime;
             GameAudio.PlayClip(d.fireSound);
             weapons.NotifyChanged();
 
             if (slot.ammoInMagazine == 0) TryStartReload(slot); // reload otomatis saat magazine habis
+            if (slot.special != null) weapons.CheckSpecialEmpty(); // slot 2 kosong lagi saat amunisi khusus habis (GDD A.4)
         }
 
         void TryStartReload(RangedWeaponSlot slot)
         {
             if (IsReloading || slot.ammoInMagazine >= slot.data.magazineSize) return;
-            if (weapons.GetReserve(slot.data.ammoType) <= 0) return;
+            if (weapons.GetReserve(slot.ammo) <= 0) return;
             IsReloading = true;
             reloadEndTime = Time.time + slot.data.reloadTime;
             GameAudio.PlayClip(slot.data.reloadSound);
@@ -226,7 +228,7 @@ namespace LastResistance.Weapons
         {
             IsReloading = false;
             int need = slot.data.magazineSize - slot.ammoInMagazine;
-            slot.ammoInMagazine += weapons.TakeAmmo(slot.data.ammoType, need);
+            slot.ammoInMagazine += weapons.TakeAmmo(slot.ammo, need);
         }
 
         public void CancelReload()

@@ -18,7 +18,8 @@ namespace LastResistance.Weapons
     /// <summary>
     /// Loadout pemain (GDD A.4, 4.1, 6.6, revisi 9 Desember 2026): 1 melee permanen + 1 senjata tembak tetap per karakter
     /// (Rex shotgun, Kai rifle) yang dibawa sejak awal dan tidak bisa ditukar atau dibuang. Tombol 1 = melee, 2 = slot 1
-    /// (amunisi biasa), 3 = slot 2 (amunisi khusus dari Secret Mission; belum dibuat, slot 2 masih kosong).
+    /// (amunisi biasa), 3 = slot 2 (amunisi khusus dari Secret Mission; kosong sampai amunisi khusus didapat, menekan 3
+    /// lagi berganti jenis amunisi khusus jika punya lebih dari satu, usulan). Slot 2 kosong lagi saat amunisinya habis.
     /// Tingkat senjata Common → Uncommon → Rare naik lewat kit upgrade (<see cref="TryUpgrade"/>).
     /// Cadangan amunisi disimpan di storage 6 slot (<see cref="PlayerStorage"/>).
     /// </summary>
@@ -28,6 +29,8 @@ namespace LastResistance.Weapons
         [SerializeField] PlayerStorage storage;
         [Tooltip("Senjata tetap per tingkat dan bekal awal (GDD 4.1)")]
         [SerializeField] CharacterData character;
+        [Tooltip("Semua jenis amunisi khusus (Kejut, Listrik, CORE), untuk berganti jenis di slot 2")]
+        [SerializeField] SpecialAmmoData[] specials;
 
         readonly RangedWeaponSlot[] ranged = new RangedWeaponSlot[2];
         InputAction selectMelee, selectRanged1, selectRanged2;
@@ -84,7 +87,66 @@ namespace LastResistance.Weapons
         {
             if (selectMelee.WasPressedThisFrame()) Select(WeaponSlot.Melee);
             if (selectRanged1.WasPressedThisFrame()) Select(WeaponSlot.Ranged1);
-            if (selectRanged2 != null && selectRanged2.WasPressedThisFrame()) Select(WeaponSlot.Ranged2);
+            if (selectRanged2 != null && selectRanged2.WasPressedThisFrame())
+            {
+                if (ActiveSlot == WeaponSlot.Ranged2) CycleSpecial();
+                else Select(WeaponSlot.Ranged2);
+            }
+        }
+
+        public CharacterData Character => character;
+
+        /// <summary>
+        /// Amunisi khusus dari peti Secret Mission (GDD 4.1, Tabel Data 4): jika slot 2 kosong, magazine slot 2 langsung
+        /// terisi penuh dan sisanya masuk storage; jika slot 2 sudah berisi amunisi khusus, semuanya masuk storage.
+        /// Kembalikan jumlah peluru yang benar-benar diterima (storage bisa penuh).
+        /// </summary>
+        public int AddSpecialAmmo(SpecialAmmoData special, int rounds)
+        {
+            if (ranged[0] == null || special == null || rounds <= 0) return 0;
+            int loaded = 0;
+            if (ranged[1] == null)
+            {
+                loaded = Mathf.Min(rounds, ranged[0].data.magazineSize);
+                ranged[1] = new RangedWeaponSlot(ranged[0].data, loaded, special);
+            }
+            AddAmmo(special.ammoType, rounds - loaded, out int added);
+            Changed?.Invoke();
+            return loaded + added;
+        }
+
+        /// <summary>Tombol 3 saat slot 2 aktif: ganti ke jenis amunisi khusus lain yang ada di storage (usulan, GDD 6.1).</summary>
+        public void CycleSpecial()
+        {
+            var cur = ranged[1];
+            if (cur == null || specials == null || specials.Length < 2) return;
+            int start = System.Array.IndexOf(specials, cur.special);
+            for (int k = 1; k < specials.Length; k++)
+            {
+                var next = specials[(start + k + specials.Length) % specials.Length];
+                if (next == null || GetReserve(next.ammoType) <= 0) continue;
+                if (cur.ammoInMagazine > 0) AddAmmo(cur.ammo, cur.ammoInMagazine, out _); // isi magazine kembali ke storage
+                ranged[1] = new RangedWeaponSlot(ranged[0].data, 0, next);
+                ActiveSlotChanged?.Invoke();
+                Changed?.Invoke();
+                return;
+            }
+        }
+
+        /// <summary>
+        /// Slot 2 kosong kembali saat amunisi khususnya habis (GDD A.4); jika ada jenis amunisi khusus lain di storage, slot 2
+        /// beralih ke jenis itu. Pemain kembali memegang slot 1. Dipanggil PlayerGun setelah menembak.
+        /// </summary>
+        public void CheckSpecialEmpty()
+        {
+            var cur = ranged[1];
+            if (cur == null || cur.ammoInMagazine > 0 || GetReserve(cur.ammo) > 0) return;
+            ranged[1] = null;
+            if (specials != null)
+                foreach (var s in specials)
+                    if (s != null && GetReserve(s.ammoType) > 0) { ranged[1] = new RangedWeaponSlot(ranged[0].data, 0, s); break; }
+            if (ActiveSlot == WeaponSlot.Ranged2 && ranged[1] == null) { ActiveSlot = WeaponSlot.Ranged1; ActiveSlotChanged?.Invoke(); }
+            Changed?.Invoke();
         }
 
         /// <summary>Nomor tombol slot tempat senjata ini dibawa (2 atau 3), atau 0 jika tidak dibawa.</summary>
@@ -114,6 +176,7 @@ namespace LastResistance.Weapons
             if (!CanUpgrade || ranged[0] == null) return false;
             WeaponLevel++;
             ranged[0].data = character.weaponLevels[WeaponLevel];
+            if (ranged[1] != null) ranged[1].data = ranged[0].data; // tingkat senjata juga berlaku untuk amunisi khusus (GDD 4.1)
             Changed?.Invoke();
             return true;
         }

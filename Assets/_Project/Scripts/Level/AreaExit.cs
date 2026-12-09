@@ -44,7 +44,7 @@ namespace LastResistance.Level
             player.SetMovementLocked(true);
             GameplayInput.SetEnabled(false);
             GameAudio.Play(SfxId.Checkpoint);
-            resultPanel.Show(area, split, RunSession.TotalTime, false, gameOvers);
+            resultPanel.Show(area, split, RunSession.TotalTime, SecretMission.FoundThisArea, gameOvers);
         }
     }
 }

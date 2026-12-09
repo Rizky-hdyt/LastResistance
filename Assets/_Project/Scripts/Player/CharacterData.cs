@@ -23,6 +23,10 @@ namespace LastResistance.Player
         [Tooltip("Amunisi cadangan di storage saat awal permainan, dalam magazine. GDD 4.1: sekitar 1 magazine")]
         [Min(0)] public int startingReserveMagazines = 1;
 
+        [Tooltip("Jumlah peluru amunisi khusus dari peti Secret Mission. Tabel Data 4: Rex 18 (3 magazine shotgun), " +
+                 "Kai 60 (2 magazine rifle)")]
+        [Min(1)] public int specialAmmoRounds = 18;
+
         [Header("Modifier (GDD 4.2)")]
         [Tooltip("Pengali damage melee. Rex 1,3 (+30%)")]
         [Min(0f)] public float meleeDamageMultiplier = 1f;

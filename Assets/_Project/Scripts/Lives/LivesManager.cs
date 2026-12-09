@@ -67,6 +67,13 @@ namespace LastResistance.Lives
             SaveAllStates();
         }
 
+        /// <summary>
+        /// Pindahkan titik respawn tanpa menyimpan kondisi (keluar dari Secret Mission): kondisi saat respawn tetap kondisi
+        /// checkpoint terakhir, jadi amunisi khusus yang baru didapat hilang jika pemain mati sebelum checkpoint berikutnya
+        /// (GDD A.8).
+        /// </summary>
+        public void SetRespawnPoint(Checkpoint point) => CurrentCheckpoint = point;
+
         static void SaveAllStates()
         {
             foreach (var mb in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include))

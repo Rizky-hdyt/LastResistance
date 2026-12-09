@@ -35,6 +35,8 @@ namespace LastResistance.UI
         [Header("Senjata")]
         [SerializeField] Image weaponIcon;
         [SerializeField] Text ammoText;
+        [Tooltip("Nama senjata + tingkat, atau nama amunisi khusus saat slot 2 aktif (GDD 6.5)")]
+        [SerializeField] Text weaponLabel;
         [Tooltip("Ikon peluru di samping amunisi; disembunyikan saat memegang senjata melee")]
         [SerializeField] Image ammoIcon;
 
@@ -69,12 +71,20 @@ namespace LastResistance.UI
                 weaponIcon.sprite = weapons.Melee.icon;
                 ammoText.text = "";
                 if (ammoIcon != null) ammoIcon.enabled = false;
+                if (weaponLabel != null) { weaponLabel.text = weapons.Melee.weaponName.ToUpperInvariant(); weaponLabel.color = Color.white; }
             }
             else
             {
-                weaponIcon.sprite = r.data.icon;
-                ammoText.text = $"{r.ammoInMagazine} / {weapons.GetReserve(r.data.ammoType)}";
+                bool special = r.special != null;
+                weaponIcon.sprite = special && r.special.item != null && r.special.item.icon != null ? r.special.item.icon : r.data.icon;
+                ammoText.text = $"{r.ammoInMagazine} / {weapons.GetReserve(r.ammo)}";
                 if (ammoIcon != null) ammoIcon.enabled = true;
+                if (weaponLabel != null)
+                {
+                    // Slot 1: nama senjata + tingkat ("SHOTGUN UNCOMMON"). Slot 2: nama amunisi khusus berwarna (GDD 6.5).
+                    weaponLabel.text = (special ? r.special.displayName : $"{r.data.weaponName} {r.data.rarity}").ToUpperInvariant();
+                    weaponLabel.color = special ? r.special.tint : Color.white;
+                }
             }
 
             // Timer area

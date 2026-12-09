@@ -24,19 +24,22 @@ namespace LastResistance.Level
     /// </summary>
     public class ItemChest : Interactable, ICheckpointState
     {
-        public enum Mode { Regular, Supply }
+        public enum Mode { Regular, Supply, Secret }
         enum Kind { Ammo = 0, Medkit = 1, Grenade = 2, Upgrade = 3 }
 
         class Loot
         {
             public ItemData item;
             public bool upgrade; // kit upgrade: senjata tetap naik 1 tingkat
+            public SpecialAmmoData special; // amunisi khusus peti Secret Mission (amount = jumlah peluru)
             public int amount;
             public Loot Clone() => (Loot)MemberwiseClone();
         }
 
         [SerializeField] Mode mode = Mode.Regular;
         [SerializeField] ChestLootData data;
+        [Tooltip("Peti Secret Mission: amunisi khusus hadiahnya (GDD 4.3). Jumlah peluru dari CharacterData (Tabel Data 4)")]
+        [SerializeField] SpecialAmmoData specialAmmo;
         [SerializeField] SpriteRenderer sprite;
         [SerializeField] Sprite closedSprite;
         [SerializeField] Sprite openSprite;
@@ -99,6 +102,12 @@ namespace LastResistance.Level
         List<Loot> Resolve(PlayerWeapons weapons, PlayerStorage storage)
         {
             var list = new List<Loot>();
+            if (mode == Mode.Secret)
+            {
+                // Peti Secret Mission: isi tetap, amunisi khusus sejumlah peluru karakter (GDD 4.3, Tabel Data 4).
+                if (specialAmmo != null) list.Add(new Loot { special = specialAmmo, amount = weapons.Character.specialAmmoRounds });
+                return list;
+            }
             if (mode == Mode.Supply)
             {
                 if (data.supplyMedkits > 0) list.Add(Item(ItemKind.Medkit, data.supplyMedkits, storage));
@@ -159,6 +168,15 @@ namespace LastResistance.Level
                     contents.RemoveAt(i--);
                     continue;
                 }
+                if (l.special != null)
+                {
+                    int took = weapons.AddSpecialAmmo(l.special, l.amount);
+                    if (took > 0) { got.Add($"+{took} {l.special.displayName} (tombol 3)"); GameAudio.Play(SfxId.WeaponPickup); }
+                    l.amount -= took;
+                    if (l.amount <= 0) { contents.RemoveAt(i--); continue; }
+                    problem ??= "Storage penuh, sisa amunisi tetap di peti";
+                    continue;
+                }
                 if (l.item == null) { contents.RemoveAt(i--); continue; }
                 var r = storage.TryAdd(l.item, l.amount, out int added);
                 if (added > 0) got.Add($"+{added} {l.item.itemName}");
@@ -198,7 +216,7 @@ namespace LastResistance.Level
         public string Describe()
         {
             var parts = new List<string>();
-            foreach (var l in contents) parts.Add(l.upgrade ? "Kit upgrade" : $"{l.item?.itemName} x{l.amount}");
+            foreach (var l in contents) parts.Add(l.upgrade ? "Kit upgrade" : l.special != null ? $"{l.special.displayName} x{l.amount}" : $"{l.item?.itemName} x{l.amount}");
             return string.Join(", ", parts);
         }
 

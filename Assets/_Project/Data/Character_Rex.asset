@@ -19,6 +19,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ae3bccfbf681add488585e84b2f19825, type: 2}
   - {fileID: 11400000, guid: 88ff29dcaf4968040a2af2b4c282a167, type: 2}
   startingReserveMagazines: 1
+  specialAmmoRounds: 18
   meleeDamageMultiplier: 1.3
   damageTakenMultiplier: 0.85
   rangedDamageMultiplier: 1

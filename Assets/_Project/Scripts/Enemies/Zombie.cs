@@ -16,7 +16,7 @@ namespace LastResistance.Enemies
     /// Muncul kembali di posisi awal saat pemain respawn (GDD A.8).
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D))]
-    public class Zombie : MonoBehaviour, IDamageable, ICheckpointState
+    public class Zombie : MonoBehaviour, IDamageable, IKnockback, ICheckpointState
     {
         public enum State { Idle, Chase, Telegraph, Lunge, Recover, Dead }
 
@@ -44,6 +44,7 @@ namespace LastResistance.Enemies
         float flashUntil;
         float deadAt;
         int currentAnim;
+        float knockUntil, knockVelocity, stunUntil;
 
         public State CurrentState { get; private set; } = State.Idle;
         public int MaxHP { get; private set; }
@@ -76,6 +77,7 @@ namespace LastResistance.Enemies
         {
             if (IsDead || player == null) return;
             float now = Time.time;
+            if (now < knockUntil) { body.linearVelocity = new Vector2(knockVelocity, body.linearVelocity.y); return; } // Amunisi Kejut
             Vector2 pos = transform.position;
             Vector2 target = player.transform.position;
             float dx = target.x - pos.x;
@@ -205,6 +207,18 @@ namespace LastResistance.Enemies
             return true;
         }
 
+        /// <summary>Amunisi Kejut (GDD 4.1): terdorong lalu berhenti menyerang sesaat (state Recover). Diabaikan selama masih
+        /// berhenti dari dorongan sebelumnya, jadi semua butir satu tembakan shotgun hanya mendorong sekali.</summary>
+        public void Knockback(float directionX, float distance, float stunTime, float pushDuration)
+        {
+            if (IsDead || Time.time < stunUntil) return;
+            knockVelocity = directionX * distance / pushDuration;
+            knockUntil = Time.time + pushDuration;
+            stunUntil = Time.time + Mathf.Max(stunTime, pushDuration);
+            hitThisLunge = true; // cakaran yang sedang berjalan batal
+            Enter(State.Recover, stunUntil - Time.time);
+        }
+
         /// <summary>Jatuh ke lubang: langsung kalah (GDD 5.1).</summary>
         public void FallIntoPit() => Die(false);
 
@@ -271,6 +285,7 @@ namespace LastResistance.Enemies
 
         public void RestoreState()
         {
+            knockUntil = stunUntil = 0f;
             transform.position = spawnPosition;
             body.position = spawnPosition;
             body.simulated = true;
