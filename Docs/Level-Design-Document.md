@@ -189,17 +189,38 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 
 **Art:** prototipe memakai tile dan latar pixel buatan sendiri dengan warna GDD 7.3 (hijau toksik, ungu mutasi) **(usulan)**.
 
-## 4. Final Area – The CORE Facility (dirinci setelah MVP)
+## 4. Final Area – The CORE Facility (rancangan usulan, Tahap 7d, 9 Desember 2026)
 
-* **Core Sentinel** (mini boss, GDD 5.2) di tengah area, menjaga pintu ruang reaktor. Setelah Core Sentinel kalah, peti persediaan muncul, lalu pemain masuk arena The Commander.
-  * **Arena:** lantai berpanel listrik, 2 dudukan turret di dinding, dan platform aman di atas panel. Tidak perlu penghalang karena Core Sentinel tidak punya Charge.
-  * **Fase 1 (HP 100% sampai 50%):** Shield Advance dan Arc Floor.
-  * **Fase 2 (HP di bawah 50%):** ditambah Turret Call, dan panel listrik bergantian lebih cepat.
-  * **Titik lemah (usulan):** inti energi di punggung, aktif saat Core Sentinel terdiam setelah shield-nya dibatalkan.
-* **The Commander**, pembagian fase **(usulan)**:
-  * **Fase 1:** Rocket Salvo dan Charge. Arena perlu penghalang (GDD 9.5).
-  * **Fase 2:** ditambah Beam Attack dan Drone Summon.
-  * **Fase 3, Core Overload:** semua serangan lebih cepat, sementara arena retak dan runtuh, sehingga pemain harus menghindari bahaya lingkungan sambil menyerang.
+Ringkasan isi area ada di GDD 9.3. Core Sentinel dihapus (revisi GDD 9 Desember 2026). Tidak ada Secret Mission dan tidak ada NPC: fuse dan keycard ditemukan tergeletak di level (GDD 4.3: key item "ditemukan di level"). Semua penempatan berstatus **usulan**.
+
+### 4.1 Peta Segmen
+
+```
+[K0 Gerbang fasilitas] → [K1 Duri dan lubang] → CP1 → [K2 Listrik, turret, fuse] → CP2 → [K3 Gas, keycard]
+→ CP3 → [K4 Kunci reaktor: panel fuse → pintu keycard → 2 katup] → CP4 → [K5 Lorong terakhir, peti persediaan] → [Arena boss final]
+```
+
+### 4.2 Rincian Segmen
+
+| Segmen | x | Isi | Musuh | Peti | Tujuan desain |
+| --- | --- | --- | --- | --- | --- |
+| K0 Gerbang fasilitas | 0–20 | Datar dan aman, cahaya biru-cyan CORE | – | – | Jeda setelah Area Result |
+| K1 Duri dan lubang | 20–70 | Duri, lubang dengan platform bergerak | 2 Zombie Man, 1 Zombie Woman | 1 peti biasa | Mengulang rintangan Ruined City |
+| CP1 | 70 | | | | |
+| K2 Listrik dan turret | 71–125 | Genangan listrik dimatikan tuas, turret, catwalk. **Fuse** tergeletak di ujung catwalk | 2 Soldier cepat, 1 Soldier dasar | 1 peti biasa | Mengulang rintangan Abandoned Factory dan mendapatkan fuse |
+| CP2 | 125 | | | | |
+| K3 Gas | 126–180 | Kabut dan semburan gas, langkan tinggi. **Keycard** tergeletak di langkan tersembunyi | 2 Wild Zombie, 1 Zombie Woman, 1 Soldier granat | 1 peti biasa | Mengulang rintangan Contaminated Zone dan mendapatkan keycard |
+| CP3 | 180 | | | | |
+| K4 Kunci reaktor | 181–235 | Tiga pintu berurutan: panel fuse, pintu keycard, lalu ruang 2 katup yang membuka pintu ketiga. Pintu bantuan Soldier | 1 Wild Zombie, 1 Zombie Woman, 1 Soldier cepat + 1 Soldier dasar (satu kelompok) | 1 peti biasa | Gabungan ketiga puzzle (GDD 5.3) |
+| CP4 | 235 | | | | |
+| K5 Lorong terakhir | 236–280 | Duri jatuh, listrik berselang. Peti persediaan sebelum arena (GDD 4.3) | 1 Wild Zombie, 1 Zombie Woman, 1 Zombie Man, 1 Soldier granat | 1 peti biasa, peti persediaan | Ujian terakhir sebelum boss |
+| Arena boss final | 281–322 | 40 tile, datar, tanpa lubang, 2 mesin penghalang setinggi 3 tile untuk berlindung dari Charge (GDD 9.5). Checkpoint tepat sebelum arena | The Commander (menyusul) | – | Pertarungan boss final |
+
+**Jumlah musuh jalur utama:** 3 + 3 + 4 + 4 + 4 = 18 (GDD C.4): 4 Wild Zombie, 4 Zombie Woman, 3 Zombie Man, 3 Soldier cepat, 2 Soldier dasar, 2 Soldier granat. **Peti biasa:** 5.
+
+### 4.3 Boss Final – The Commander (nama sementara)
+
+Sprite, ukuran, dan daftar serangannya menunggu sprite boss final dipilih **(keputusan terbuka, GDD 5.2)**. Usulan pola serangan dari GDD 5.2 (tembakan horizontal, Charge, lontaran melengkung dengan tanda di tanah, panggil bantuan, Core Overload di fase 3) dirinci setelah sprite ada. Prototipe Tahap 7d menyiapkan arena saja; tanpa boss, permainan belum bisa ditamatkan.
 
 ---
 
