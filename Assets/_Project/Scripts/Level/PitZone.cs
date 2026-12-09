@@ -11,8 +11,8 @@ namespace LastResistance.Level
     {
         void OnTriggerEnter2D(Collider2D other)
         {
-            var mutant = other.GetComponentInParent<Mutant>();
-            if (mutant != null) { mutant.FallIntoPit(); return; }
+            var zombie = other.GetComponentInParent<Zombie>();
+            if (zombie != null) { zombie.FallIntoPit(); return; }
             var soldier = other.GetComponentInParent<Soldier>();
             if (soldier != null) { soldier.FallIntoPit(); return; }
 

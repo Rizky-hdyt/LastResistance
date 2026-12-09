@@ -8,17 +8,19 @@ using UnityEngine;
 namespace LastResistance.Enemies
 {
     /// <summary>
-    /// Mutant (GDD 5.1, Tabel Data 6): diam sampai pemain terlihat, mendekat, memberi tanda, menerjang 2 tile dan mencakar,
-    /// lalu jeda. Mengamuk saat HP ≤ 20%: lebih cepat, tanda dan jeda lebih singkat, tubuh menyala dan bergetar.
+    /// Zombie (GDD 5.1, Tabel Data 6, revisi 9 Desember 2026: menggantikan Mutant). Satu perilaku untuk Zombie Man, Zombie
+    /// Woman, dan Wild Zombie; bedanya di <see cref="ZombieData"/>. Diam sampai pemain terlihat, mendekat, memberi tanda,
+    /// menerjang dan mencakar, lalu jeda. Hanya jenis dengan <c>canRage</c> (Wild Zombie) yang mengamuk saat HP ≤ 20%:
+    /// lebih cepat, tanda dan jeda lebih singkat, tubuh menyala dan bergetar.
     /// Menyentuh tubuhnya memberi damage sentuhan area. Jatuh ke lubang langsung kalah. Tidak menjatuhkan item.
     /// Muncul kembali di posisi awal saat pemain respawn (GDD A.8).
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D))]
-    public class Mutant : MonoBehaviour, IDamageable, ICheckpointState
+    public class Zombie : MonoBehaviour, IDamageable, ICheckpointState
     {
         public enum State { Idle, Chase, Telegraph, Lunge, Recover, Dead }
 
-        [SerializeField] MutantData data;
+        [SerializeField] ZombieData data;
         [SerializeField] Collider2D bodyCollider;
         [SerializeField] Collider2D contactTrigger;
         [SerializeField] Transform visual;
@@ -65,7 +67,7 @@ namespace LastResistance.Enemies
         {
             player = FindAnyObjectByType<PlayerHealth>();
             playerCollider = player.GetComponent<Collider2D>();
-            Physics2D.IgnoreCollision(bodyCollider, playerCollider); // pemain tidak mendorong/berdiri di atas Mutant
+            Physics2D.IgnoreCollision(bodyCollider, playerCollider); // pemain tidak mendorong/berdiri di atas zombie
             MaxHP = GameRound.ToInt(AreaContext.Current.Data.enemyBaseHP * data.hpMultiplier);
             HP = MaxHP;
         }
@@ -144,7 +146,7 @@ namespace LastResistance.Enemies
 
         /// <summary>
         /// Jika kaki terhalang rintangan rendah (≤ maxClimbHeight), lompat setinggi rintangan + ruang tambahan.
-        /// Gravitasi Mutant sama dengan pemain; kecepatan lompat dikoreksi untuk langkah fisika (seperti PlayerData).
+        /// Gravitasi zombie sama dengan pemain; kecepatan lompat dikoreksi untuk langkah fisika (seperti PlayerData).
         /// </summary>
         void TryClimb()
         {
@@ -195,7 +197,7 @@ namespace LastResistance.Enemies
             if (HP == 0) { Die(true); return true; }
             GameAudio.Play(SfxId.MutantHit);
             if (CurrentState == State.Idle) StartChase(); // diserang dari jauh → bereaksi
-            if (!IsRaging && HP <= MaxHP * data.rageHpFraction)
+            if (data.canRage && !IsRaging && HP <= MaxHP * data.rageHpFraction)
             {
                 IsRaging = true;
                 GameAudio.Play(SfxId.MutantRage); // tanda suara mengamuk (GDD 5.1)

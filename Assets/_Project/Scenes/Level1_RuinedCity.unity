@@ -204,7 +204,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_4
+      value: ZombieMan_4
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1102,7 +1102,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_3
+      value: ZombieMan_3
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5761,7 +5761,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_2
+      value: ZombieMan_2
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28577,7 +28577,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_1
+      value: ZombieMan_1
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -36631,7 +36631,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_7
+      value: ZombieMan_7
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -37870,7 +37870,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_6
+      value: ZombieMan_6
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -49685,7 +49685,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_5
+      value: ZombieMan_5
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -53259,7 +53259,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 38939589116507905, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_Name
-      value: Mutant_8
+      value: ZombieMan_8
       objectReference: {fileID: 0}
     - target: {fileID: 8804087280237722489, guid: a2323ae24cb018644bdca8437f8d45cb, type: 3}
       propertyPath: m_LocalPosition.x

@@ -3,13 +3,14 @@ using UnityEngine;
 namespace LastResistance.Enemies
 {
     /// <summary>
-    /// Angka Mutant (Tabel Data 6, GDD 5.1). HP = HP dasar area (GDD C.4) × pengali. Semua nilai awal untuk playtest.
+    /// Angka satu jenis zombie: Zombie Man, Zombie Woman, atau Wild Zombie (Tabel Data 6, GDD 5.1, revisi 9 Desember 2026).
+    /// HP = HP dasar area (GDD C.4) × pengali. Semua nilai awal untuk playtest.
     /// </summary>
-    [CreateAssetMenu(menuName = "Last Resistance/Mutant Data", fileName = "Enemy_Mutant")]
-    public class MutantData : ScriptableObject
+    [CreateAssetMenu(menuName = "Last Resistance/Zombie Data", fileName = "Enemy_Zombie")]
+    public class ZombieData : ScriptableObject
     {
         [Header("HP (GDD 5.1)")]
-        [Tooltip("Pengali HP terhadap HP dasar area. Mutant ×1")]
+        [Tooltip("Pengali HP terhadap HP dasar area. GDD 5.1: Zombie Man ×1,5, Zombie Woman ×1, Wild Zombie ×2")]
         [Min(0.1f)] public float hpMultiplier = 1f;
 
         [Header("Perilaku (Tabel Data 6)")]
@@ -27,6 +28,8 @@ namespace LastResistance.Enemies
         [Min(0f)] public float attackCooldown = 1.2f;
 
         [Header("Mengamuk (GDD 5.1, Tabel Data 6)")]
+        [Tooltip("Hanya Wild Zombie yang mengamuk (GDD 5.1). Zombie Man dan Zombie Woman: false")]
+        public bool canRage;
         [Tooltip("Mengamuk saat HP tinggal sebanyak ini dari HP maksimal: 20%")]
         [Range(0f, 1f)] public float rageHpFraction = 0.2f;
         [Tooltip("Kecepatan gerak saat mengamuk: 4,5")]
@@ -47,7 +50,7 @@ namespace LastResistance.Enemies
         [Min(0.01f)] public float lungeDuration = 0.25f;
         [Tooltip("Lama kilasan warna saat terkena serangan, detik. Usulan: 0,1")]
         [Min(0f)] public float hitFlashTime = 0.1f;
-        [Tooltip("Mayat Mutant memudar lalu hilang dari map setelah ini, detik (revisi 29 Nov 2026, permintaan tim): 2")]
+        [Tooltip("Mayat zombie memudar lalu hilang dari map setelah ini, detik (revisi 29 Nov 2026, permintaan tim): 2")]
         [Min(0f)] public float corpseTime = 2f;
         [Tooltip("Lama memudar di akhir corpseTime, detik. Usulan: 0,6")]
         [Min(0.01f)] public float corpseFadeTime = 0.6f;
