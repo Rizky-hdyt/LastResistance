@@ -12,7 +12,7 @@ namespace LastResistance.Level
     /// checkpoint saat respawn (GDD A.8).
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
-    public class ElectricHazard : MonoBehaviour, ICheckpointState
+    public class ElectricHazard : MonoBehaviour, ICheckpointState, IPuzzleSwitchable
     {
         [SerializeField] HazardData data;
         [Tooltip("Berselang (aktif/mati bergantian). False = aktif terus")]

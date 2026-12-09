@@ -34,5 +34,17 @@ namespace LastResistance.Level
         [Min(0f)] public float turretWarnTime = 0.5f;
         [Tooltip("Kecepatan peluru, tile/detik: 10")]
         [Min(0.1f)] public float turretBulletSpeed = 10f;
+
+        [Header("Gas beracun (Tabel Data 8)")]
+        [Tooltip("Damage setiap tick selama di dalam gas, HP: 4 (tanpa dorongan dan tanpa kebal 1 detik, GDD 5.3)")]
+        [Min(0)] public int gasTickDamage = 4;
+        [Tooltip("Jeda antar tick, detik: 0,5")]
+        [Min(0.05f)] public float gasTickInterval = 0.5f;
+        [Tooltip("Semburan berselang: lama aktif, detik: 2")]
+        [Min(0.1f)] public float gasOnTime = 2f;
+        [Tooltip("Semburan berselang: lama mati, detik: 3")]
+        [Min(0.1f)] public float gasOffTime = 3f;
+        [Tooltip("Tanda (desis) sebelum menyembur, detik: 0,5")]
+        [Min(0f)] public float gasWarnTime = 0.5f;
     }
 }

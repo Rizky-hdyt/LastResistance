@@ -39,6 +39,25 @@ namespace LastResistance.Health
 
         void Start() => HealthChanged?.Invoke(CurrentHP, MaxHP);
 
+        /// <summary>
+        /// Damage terus-menerus dari gas beracun (GDD 5.3): tanpa dorongan, tanpa kebal 1 detik, dan tanpa animasi terkena.
+        /// Modifier karakter (Rex −15%) tetap berlaku.
+        /// </summary>
+        public bool TakeTickDamage(int rawDamage)
+        {
+            if (dead || rawDamage <= 0) return false;
+            int damage = LastResistance.Core.GameRound.ToInt(rawDamage * character.damageTakenMultiplier);
+            CurrentHP = Mathf.Max(0, CurrentHP - damage);
+            HealthChanged?.Invoke(CurrentHP, MaxHP);
+            if (CurrentHP == 0)
+            {
+                dead = true;
+                LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.PlayerDeath);
+                Died?.Invoke();
+            }
+            return true;
+        }
+
         /// <summary>Terima damage dari sumber di <paramref name="sourcePosition"/>. Diabaikan selama kebal.</summary>
         public bool TakeDamage(int rawDamage, Vector2 sourcePosition)
         {

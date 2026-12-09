@@ -50,7 +50,7 @@ namespace LastResistance.Level
             opened = true;
             Power(true);
             gate.Set(false, instant);
-            exit.Unlock();
+            if (exit != null) exit.Unlock(); // gerbang ruang dalam (misalnya ruang katup) tidak punya pintu keluar area
         }
 
         void Start() { if (!opened) Power(false); }
@@ -69,7 +69,7 @@ namespace LastResistance.Level
             opened = false;
             Power(false);
             if (!gate.IsClosed) gate.Set(true, true);
-            exit.Lock();
+            if (exit != null) exit.Lock();
         }
     }
 }

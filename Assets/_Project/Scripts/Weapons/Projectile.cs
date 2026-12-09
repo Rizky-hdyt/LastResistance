@@ -39,22 +39,56 @@ namespace LastResistance.Weapons
         void Update()
         {
             float step = Mathf.Min(speed * Time.deltaTime, remaining);
-            var hit = Physics2D.Raycast(transform.position, direction, step, mask);
-            if (hit.collider != null)
+            if (special != null && special.pierce)
             {
-                var target = hit.collider.GetComponentInParent<IDamageable>();
-                if (target != null)
+                if (PierceStep(step)) return;
+            }
+            else
+            {
+                var hit = Physics2D.Raycast(transform.position, direction, step, mask);
+                if (hit.collider != null)
                 {
-                    target.TakeHit(damage, transform.position, HitKind.Ranged);
-                    ApplySpecial(hit.collider);
+                    var target = hit.collider.GetComponentInParent<IDamageable>();
+                    if (target != null)
+                    {
+                        target.TakeHit(damage, transform.position, HitKind.Ranged);
+                        ApplySpecial(hit.collider);
+                    }
+                    else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.BulletHit); // kena tanah/dinding
+                    Destroy(gameObject);
+                    return;
                 }
-                else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.BulletHit); // kena tanah/dinding
-                Destroy(gameObject);
-                return;
             }
             transform.position += (Vector3)(direction * step);
             remaining -= step;
             if (remaining <= 0f) Destroy(gameObject);
+        }
+
+        // Amunisi CORE (GDD 4.1, Tabel Data 3): peluru menembus semua musuh biasa sampai batas jangkauan; berhenti di tanah,
+        // dinding, turret, atau boss. Setiap musuh hanya terkena sekali oleh satu peluru. True = peluru sudah berhenti.
+        readonly System.Collections.Generic.HashSet<Component> pierced = new System.Collections.Generic.HashSet<Component>();
+
+        bool PierceStep(float step)
+        {
+            var hits = Physics2D.RaycastAll(transform.position, direction, step, mask);
+            System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
+            foreach (var h in hits)
+            {
+                var regular = h.collider.GetComponentInParent<IKnockback>() as Component; // musuh biasa
+                if (regular != null)
+                {
+                    if (!pierced.Add(regular)) continue;
+                    if (regular is IDamageable d) d.TakeHit(damage, transform.position, HitKind.Ranged);
+                    ApplySpecial(h.collider);
+                    continue;
+                }
+                var target = h.collider.GetComponentInParent<IDamageable>();
+                if (target != null) { target.TakeHit(damage, transform.position, HitKind.Ranged); ApplySpecial(h.collider); }
+                else LastResistance.Core.GameAudio.Play(LastResistance.Core.SfxId.BulletHit);
+                Destroy(gameObject);
+                return true;
+            }
+            return false;
         }
 
         // Sambaran Amunisi Listrik terakhir dari senjata otomatis (rifle): dibatasi sekali per chainCooldownAutomatic.

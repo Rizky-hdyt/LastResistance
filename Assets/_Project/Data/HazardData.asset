@@ -23,3 +23,8 @@ MonoBehaviour:
   turretPause: 2
   turretWarnTime: 0.5
   turretBulletSpeed: 10
+  gasTickDamage: 4
+  gasTickInterval: 0.5
+  gasOnTime: 2
+  gasOffTime: 3
+  gasWarnTime: 0.5

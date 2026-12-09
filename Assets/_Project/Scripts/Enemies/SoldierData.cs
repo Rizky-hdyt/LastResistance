@@ -65,6 +65,20 @@ namespace LastResistance.Enemies
         [Tooltip("Lama memudar di akhir corpseTime, detik. Usulan: 0,6")]
         [Min(0.01f)] public float corpseFadeTime = 0.6f;
 
+        [Header("Soldier granat (GDD 5.1, Tabel Data 6). Tanda = telegraphTime (0,6), jeda = fireInterval (3)")]
+        [Tooltip("Melempar granat melengkung, tidak menembak")]
+        public bool throwsGrenades;
+        [Tooltip("Damage ledakan = pengali × damage sentuhan area: 1,5")]
+        [Min(0f)] public float grenadeDamageMultiplier = 1.5f;
+        [Tooltip("Radius ledakan, tile: 2")]
+        [Min(0f)] public float grenadeRadius = 2f;
+        [Tooltip("Jarak lempar terjauh, tile: 8")]
+        [Min(0.5f)] public float grenadeMaxRange = 8f;
+        [Tooltip("Lama terbang dekat dan jauh, detik: 0,4 dan 0,9")]
+        public Vector2 grenadeFlightTime = new Vector2(0.4f, 0.9f);
+        [Tooltip("Gravitasi granat, tile/detik²: 30")]
+        [Min(1f)] public float grenadeGravity = 30f;
+
         [Header("Drop item (GDD 4.3, Tabel Data 5). Soldier bantuan tidak menjatuhkan item")]
         [Tooltip("Peluang menjatuhkan 1 item, 30%. Soldier tidak menjatuhkan senjata maupun kit upgrade (revisi GDD 9 Des 2026)")]
         [Range(0f, 1f)] public float dropItemChance = 0.3f;

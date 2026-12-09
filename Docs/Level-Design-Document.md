@@ -146,10 +146,48 @@ Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan*
 
 **Art:** belum ada aset pabrik. Prototipe memakai tile pixel buatan sendiri (baja berkarat, panel, pipa) sesuai warna GDD 7.3 sampai aset final tersedia **(usulan)**.
 
-## 3. Level 3 – Contaminated Zone (dirinci setelah MVP)
+## 3. Level 3 – Contaminated Zone (rancangan usulan, Tahap 7c, 9 Desember 2026)
 
-* **Secret Mission:** CORE Laboratory, lorong gelap yang dipenuhi gas beracun dan dijaga Monster (konsep di GDD A.7).
-* **Boss The Mutant Guardian:** pembagian serangan per fase dan letak titik lemah belum dirinci.
+Ringkasan isi area ada di GDD 9.3. Semua penempatan di bawah berstatus **usulan**.
+
+**Fokus belajar:** Wild Zombie yang menerjang dan mengamuk, Soldier granat (lemparan melengkung mengenai pemain di ketinggian lain), gas beracun (kabut diam dan semburan berselang), dan puzzle katup gas.
+
+### 3.1 Peta Segmen
+
+```
+[C0 Tepi hutan] → [C1 Hutan mutasi] → CP1 → [C2 Rawa gas] → CP2 → [C3 Gerbang lab + pintu CORE Laboratory]
+→ CP3 → [C4 Ujian gabungan] → CP4 → [C5 Penyelamatan NPC] → CP5 → [C6 Ruang katup (keycard), lorong keluar]
+                     ↓ (opsional)
+            [Secret Mission: CORE Laboratory] → kembali ke pintu → CP3
+```
+
+### 3.2 Rincian Segmen
+
+| Segmen | x | Isi | Musuh | Peti | Tujuan desain |
+| --- | --- | --- | --- | --- | --- |
+| C0 Tepi hutan | 0–20 | Datar dan aman | – | – | Jeda setelah Area Result |
+| C1 Hutan mutasi | 20–65 | 2 kabut gas diam, lubang 2 tile | 2 Wild Zombie, 1 Zombie Woman | 1 peti biasa | Mengenalkan gas dan Wild Zombie |
+| CP1 | 65 | | | | |
+| C2 Rawa gas | 66–115 | 3 semburan gas berselang di tanah, catwalk y 3 di atasnya | 1 Soldier granat di langkan tinggi, 1 Zombie Man, 1 Zombie Woman | 1 peti biasa di catwalk | Mengenalkan Soldier granat: berlindung di ketinggian tidak cukup |
+| CP2 | 115 | | | | |
+| C3 Gerbang lab | 116–160 | Duri dan listrik berselang (rintangan sebelumnya). Petunjuk Secret Mission: lampu hijau dan kabel ke pintu lab (x 155) | 2 Soldier cepat, 1 Wild Zombie | 1 peti biasa | Mengulang rintangan lama dengan musuh baru |
+| CP3 | 160 | Checkpoint wajib setelah pintu Secret Mission | | | Amunisi CORE aman setelah titik ini |
+| C4 Ujian gabungan | 161–215 | Lubang lebar dengan platform bergerak, kabut gas, pintu bantuan Soldier | 1 Soldier granat + 1 Soldier cepat (satu kelompok), 1 Zombie Woman | 1 peti biasa tersembunyi | Menguji semua yang sudah dipelajari |
+| CP4 | 215 | | | | |
+| C5 Penyelamatan NPC | 216–250 | NPC terjebak di atas meja lab yang tinggi | 1 Wild Zombie, 1 Zombie Woman, 1 Zombie Man (penjaga) | 1 peti biasa | NPC memberi **keycard** ruang katup |
+| CP5 | 251 | | | | Keycard aman setelah titik ini |
+| C6 Ruang katup | 252–290 | Pintu ruang katup dibuka keycard. 2 katup mematikan 2 semburan gas di lorong keluar; gerbang keluar terbuka setelah kedua katup diputar. Peti persediaan sebelum gerbang | – | Peti persediaan | Puzzle katup gas (GDD 5.3) |
+
+**Jumlah musuh jalur utama:** 3 + 3 + 3 + 3 + 3 = 15 (GDD 9.3): 4 Wild Zombie, 4 Zombie Woman, 2 Zombie Man, 3 Soldier cepat, 2 Soldier granat (Tabel Data 6). **Peti biasa:** 5.
+
+### 3.3 Secret Mission – CORE Laboratory
+
+* **Pintu masuk:** pintu lab di C3 (x 155) dengan petunjuk lampu hijau dan kabel (GDD 9.4).
+* **Alur:** lorong rendah dan gelap yang dipenuhi kabut gas dan semburan, dengan catwalk untuk melompati gas, dijaga 2 Wild Zombie (GDD A.7, Monster sudah dihapus). Ruang peti di ujung tanpa musuh.
+* **Hadiah:** peti Secret Mission berisi **Amunisi CORE** (Rex 18, Kai 60 peluru).
+* **Keluar:** kembali ke pintu lab di C3, lalu melewati CP3.
+
+**Art:** prototipe memakai tile dan latar pixel buatan sendiri dengan warna GDD 7.3 (hijau toksik, ungu mutasi) **(usulan)**.
 
 ## 4. Final Area – The CORE Facility (dirinci setelah MVP)
 

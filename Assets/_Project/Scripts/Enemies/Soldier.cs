@@ -40,6 +40,8 @@ namespace LastResistance.Enemies
         [Tooltip("Lapisan menyala: visor, lampu armor, dan garis tepi merah (boleh kosong)")]
         [SerializeField] SpriteGlow glow;
         [SerializeField] EnemyBullet bulletPrefab;
+        [Tooltip("Granat Soldier granat (data.throwsGrenades)")]
+        [SerializeField] EnemyGrenade grenadePrefab;
         [Tooltip("Sumber suara panggilan radio: terputus saat Soldier kalah sebelum radio selesai")]
         [SerializeField] AudioSource radioVoice;
         [Tooltip("Layer yang menghalangi pandangan dan peluru (tanah, platform, puing)")]
@@ -189,6 +191,7 @@ namespace LastResistance.Enemies
             aiming = false;
             nextShotTime = Time.time + data.fireInterval;
             shootPoseUntil = Time.time + data.shootPoseTime;
+            if (data.throwsGrenades) { ThrowGrenade(); return; }
             muzzleUntil = Time.time + MuzzleFlashTime;
 
             // Peluru lurus ke arah pemain saat menembak, dibatasi sudut bidik dari arah hadap (usulan).
@@ -272,6 +275,22 @@ namespace LastResistance.Enemies
                 StartEngage();
             }
             return true;
+        }
+
+        // Soldier granat (GDD 5.1, Tabel Data 6): granat melengkung ke posisi pemain saat ini, paling jauh grenadeMaxRange.
+        // Lama terbang dari 0,4 s (dekat) sampai 0,9 s (jarak terjauh). Titik jatuh = tanah di bawah posisi sasaran.
+        void ThrowGrenade()
+        {
+            if (grenadePrefab == null || player == null) return;
+            Vector2 from = muzzle.position;
+            float dx = Mathf.Clamp(player.transform.position.x - from.x, -data.grenadeMaxRange, data.grenadeMaxRange);
+            var down = Physics2D.Raycast(new Vector2(from.x + dx, player.transform.position.y + 0.5f), Vector2.down, 20f, sightBlockers);
+            Vector2 target = down.collider != null ? down.point : new Vector2(from.x + dx, player.transform.position.y - 1f);
+            float k = Mathf.Clamp01(Mathf.Abs(dx) / data.grenadeMaxRange);
+            float flight = Mathf.Lerp(data.grenadeFlightTime.x, data.grenadeFlightTime.y, k);
+            int dmg = GameRound.ToInt(TouchDamage * data.grenadeDamageMultiplier);
+            Instantiate(grenadePrefab, from, Quaternion.identity).Launch(target, flight, data.grenadeGravity, data.grenadeRadius, dmg, sightBlockers);
+            GameAudio.Play(SfxId.GrenadeThrow);
         }
 
         /// <summary>Jatuh ke lubang: langsung kalah (GDD 5.1).</summary>

@@ -29,6 +29,10 @@ namespace LastResistance.Weapons
         [Tooltip("Lama gerak terdorong, detik. Usulan: 0,15 (dorongan 3 tile terlihat sebagai hentakan cepat)")]
         [Min(0.01f)] public float pushDuration = 0.15f;
 
+        [Header("CORE (Tabel Data 3)")]
+        [Tooltip("Peluru menembus semua musuh biasa sampai batas jangkauan; berhenti di boss, turret, dan dinding")]
+        public bool pierce;
+
         [Header("Listrik (Tabel Data 3)")]
         [Tooltip("Jumlah musuh lain yang tersambar petir: 2 (0 = bukan Amunisi Listrik)")]
         [Min(0)] public int chainTargets = 0;
