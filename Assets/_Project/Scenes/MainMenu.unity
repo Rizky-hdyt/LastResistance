@@ -673,7 +673,7 @@ MonoBehaviour:
   settingsButton: {fileID: 364292397}
   exitButton: {fileID: 1472576357}
   settings: {fileID: 1189241762}
-  firstAreaScene: Cutscene_Opening
+  firstAreaScene: CharacterSelect
 --- !u!114 &415720728
 MonoBehaviour:
   m_ObjectHideFlags: 0

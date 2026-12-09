@@ -466,6 +466,7 @@ GameObject:
   - component: {fileID: 7388950416412412276}
   - component: {fileID: 7003797918374973251}
   - component: {fileID: 6651664377109864356}
+  - component: {fileID: 3075729664173208276}
   m_Layer: 7
   m_Name: Player_Rex
   m_TagString: Untagged
@@ -840,6 +841,25 @@ MonoBehaviour:
   data: {fileID: 11400000, guid: 95b218533adea5745bb6a58980fa2bd4, type: 2}
   catalog: {fileID: 11400000, guid: c60c891026a0b3848aa596c6de6c0ed3, type: 2}
   pickupPrefab: {fileID: 6617862899549204209, guid: 953a8835481672f4894968214c59e43b, type: 3}
+--- !u!114 &3075729664173208276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4729603287892984258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66561dce01f2ff245be80616008cb6f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Player.PlayerCharacterApplier
+  defaultCharacter: {fileID: 11400000, guid: 783ea795c6f57cc4e9cd6a35e48f1ed0, type: 2}
+  animator: {fileID: 8480717165125250433}
+  health: {fileID: 733884941204823516}
+  gun: {fileID: 5565458600811402934}
+  weapons: {fileID: 7007225916805842376}
+  melee: {fileID: 7855631853888234118}
+  playerAnimator: {fileID: 6244811350272767087}
 --- !u!1 &4797674844307025694
 GameObject:
   m_ObjectHideFlags: 0

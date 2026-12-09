@@ -96,6 +96,13 @@ namespace LastResistance.Weapons
 
         public CharacterData Character => character;
 
+        /// <summary>Karakter pilihan: senjata tetap, bekal awal, dan melee (PlayerCharacterApplier, sebelum Awake).</summary>
+        public void SetCharacter(CharacterData c)
+        {
+            character = c;
+            if (c.melee != null) melee = c.melee;
+        }
+
         /// <summary>
         /// Amunisi khusus dari peti Secret Mission (GDD 4.1, Tabel Data 4): jika slot 2 kosong, magazine slot 2 langsung
         /// terisi penuh dan sisanya masuk storage; jika slot 2 sudah berisi amunisi khusus, semuanya masuk storage.

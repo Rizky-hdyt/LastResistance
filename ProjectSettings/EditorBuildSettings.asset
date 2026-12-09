@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/MainMenu.unity
     guid: 8051256d9f373124084d26225964cac8
   - enabled: 1
+    path: Assets/_Project/Scenes/CharacterSelect.unity
+    guid: 514eab25208e4054c9a7a2881366ced2
+  - enabled: 1
     path: Assets/_Project/Scenes/Cutscene_Opening.unity
     guid: 694019b41ed2f1840852b0583107b858
   - enabled: 1

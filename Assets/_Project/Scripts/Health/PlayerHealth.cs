@@ -15,6 +15,9 @@ namespace LastResistance.Health
         [SerializeField] PlayerMovement movement;
 
         public int MaxHP => character.maxHP;
+
+        /// <summary>Karakter pilihan (PlayerCharacterApplier, sebelum Awake komponen ini).</summary>
+        public void SetCharacter(LastResistance.Player.CharacterData c) { character = c; CurrentHP = MaxHP; }
         public int CurrentHP { get; private set; }
         public bool IsInvulnerable => Time.time < invulnerableUntil;
         public bool IsDead => dead;

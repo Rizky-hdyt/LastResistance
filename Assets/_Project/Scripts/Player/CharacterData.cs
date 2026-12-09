@@ -39,5 +39,20 @@ namespace LastResistance.Player
 
         [Tooltip("Pengali jangkauan senjata tembak. Kai 1,15 (+15%)")]
         [Min(0f)] public float rangedRangeMultiplier = 1f;
+
+        [Header("Tampilan dan kartu Pilih Karakter (GDD 6.4)")]
+        [Tooltip("Animasi karakter (sprite craftpix Raider): Rex Raider_1, Kai Raider_2")]
+        public RuntimeAnimatorController animator;
+        [Tooltip("Lama animasi terkena serangan dan lempar granat, detik (panjang klip Hit dan Grenade karakter ini)")]
+        [Min(0.01f)] public float hitAnimDuration = 0.2f;
+        [Min(0.01f)] public float grenadeAnimDuration = 0.3f;
+        [Tooltip("Data melee: Rex pukulan popor dan tinju, Kai ayunan popor (angka sama, Tabel Data 2)")]
+        public LastResistance.Combat.MeleeData melee;
+        [Tooltip("Gambar karakter di kartu Pilih Karakter")]
+        public Sprite portrait;
+        [Tooltip("Peran singkat, misalnya Assault atau Specialist")]
+        public string role = "Assault";
+        [Tooltip("Skill dan kelebihan di kartu (GDD 6.4)")]
+        [TextArea] public string skills = "";
     }
 }

@@ -25,6 +25,13 @@ namespace LastResistance.Combat
         readonly HashSet<IDamageable> struck = new HashSet<IDamageable>();
 
         public int Damage => GameRound.ToInt(melee.damage * character.meleeDamageMultiplier);
+
+        /// <summary>Karakter pilihan: modifier melee dan data melee (PlayerCharacterApplier).</summary>
+        public void SetCharacter(LastResistance.Player.CharacterData c)
+        {
+            character = c;
+            if (c.melee != null) melee = c.melee;
+        }
         public bool IsReady => Time.time >= nextAttackTime;
 
         /// <summary>Kotak serangan terakhir (pusat, ukuran) untuk debug/uji.</summary>

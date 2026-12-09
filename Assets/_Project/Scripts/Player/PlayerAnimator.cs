@@ -70,6 +70,9 @@ namespace LastResistance.Player
         /// <summary>Memegang senjata tembak (slot ranged aktif).</summary>
         public void SetArmed(bool value) => armed = value;
 
+        /// <summary>Lama klip terkena serangan dan lempar granat karakter pilihan (PlayerCharacterApplier).</summary>
+        public void SetDurations(float hit, float grenade) { hitDuration = hit; grenadeDuration = grenade; }
+
         void PlayAction(int state, float duration)
         {
             if (action == Death && state != Rise) return; // pose mati ditahan sampai respawn
@@ -88,6 +91,9 @@ namespace LastResistance.Player
         public void PlayShot(float duration)
         {
             if (!fullBodyGun || Busy || (IsActionPlaying && action != Shot) || !StandingStill) return;
+            // Senjata otomatis (rifle Kai): tembakan berikutnya datang sebelum pose selesai, jadi pose diperpanjang dan klip
+            // (berulang) tidak diulang dari awal.
+            if (action == Shot && Time.time < actionUntil) { actionUntil = Time.time + duration; return; }
             PlayAction(Shot, duration);
         }
 

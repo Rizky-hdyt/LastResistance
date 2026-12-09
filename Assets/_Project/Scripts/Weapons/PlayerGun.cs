@@ -59,6 +59,9 @@ namespace LastResistance.Weapons
         float flashUntil;
 
         public bool IsReloading { get; private set; }
+
+        /// <summary>Karakter pilihan: modifier damage dan jangkauan (PlayerCharacterApplier).</summary>
+        public void SetCharacter(CharacterData c) => character = c;
         /// <summary>0..1 kemajuan reload (untuk bar reload).</summary>
         public float ReloadProgress => !IsReloading ? 0f : 1f - Mathf.Clamp01((reloadEndTime - Time.time) / CurrentReloadTime);
         public Vector2 AimDirection { get; private set; } = Vector2.right;
