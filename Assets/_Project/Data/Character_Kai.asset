@@ -29,6 +29,7 @@ MonoBehaviour:
   grenadeAnimDuration: 0.3
   melee: {fileID: 11400000, guid: 79d5fbe59733f0d429e19b1fd458a29b, type: 2}
   portrait: {fileID: -3654969397607003849, guid: c9c1d618618e3634e939faf978cfb1e4, type: 3}
+  hudPortrait: {fileID: 21300000, guid: 402bad24fa10a3046872e5a5531b549d, type: 3}
   role: Specialist
   skills: 'Damage tembak +25%
 

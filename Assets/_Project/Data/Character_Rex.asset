@@ -29,6 +29,7 @@ MonoBehaviour:
   grenadeAnimDuration: 0.3
   melee: {fileID: 11400000, guid: 2132e750325ed0841afc4e9fb1587722, type: 2}
   portrait: {fileID: 1132445399847814302, guid: 5dff3828843fb014180d53f0197cf5fe, type: 3}
+  hudPortrait: {fileID: 21300000, guid: 3cedf0524be9c164ab50b618649bcfb1, type: 3}
   role: Assault
   skills: 'Melee +30%
 

@@ -44,5 +44,14 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/_Project/Scenes/Uji/Uji_Kota.unity
+    guid: e824c194417fcdb4296116287b2cf8bc
+  - enabled: 1
+    path: Assets/_Project/Scenes/Uji/Uji_Pabrik.unity
+    guid: 5ad7849fbbcce0047ad201fb1d65c315
+  - enabled: 1
+    path: Assets/_Project/Scenes/Uji/Uji_Lab.unity
+    guid: 2f1405cce4a6b344dab1acb121a29afd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: a94557ccd5383424ab5df28963c20340, type: 3}

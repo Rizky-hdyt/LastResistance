@@ -1,0 +1,662 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using LastResistance.Combat;
+using LastResistance.Core;
+using LastResistance.Health;
+using LastResistance.Level;
+using LastResistance.Lives;
+using UnityEngine;
+using Random = UnityEngine.Random;
+
+namespace LastResistance.Bosses
+{
+    /// <summary>
+    /// Boss Level 2 Sang Jagal / Spesimen-01 (uji coba boss area, 12 Desember 2026). Pola serangan dari paket map pabrik,
+    /// angka dari acuan Brute (Tabel Data 7), tanda serangan dan jeda dari angka umum boss (GDD 5.2).
+    /// <list type="bullet">
+    /// <item>Cakar beruntun: 3 tebasan jarak dekat (fase 3: dua rangkaian).</item>
+    /// <item>Terjang: lari sampai menabrak dinding → pusing (celah menyerang, damage titik lemah ×1,5).</item>
+    /// <item>Lompat hantam: mendarat di posisi pemain → damage di sekitar + dua gelombang racun yang bisa dilompati.</item>
+    /// <item>Ludah racun (mulai fase 2): bola melengkung ke sekitar pemain, meninggalkan genangan.</item>
+    /// <item>Cambuk rantai (mulai fase 2): sabetan atas–depan–bawah, jangkauan lebih jauh dari cakar.</item>
+    /// <item>Fase 3 (mengamuk): lebih cepat, damage ×1,2, memanggil zombie, hujan asam dari langit-langit.</item>
+    /// </list>
+    /// Boss hanya berjalan di lantai ruang boss: platform satu arah diabaikan.
+    /// </summary>
+    [RequireComponent(typeof(Rigidbody2D))]
+    public class SangJagalBoss : MonoBehaviour, IArenaBoss, IDamageable, ICheckpointState
+    {
+        [Serializable]
+        public class FrameAnim
+        {
+            public string name;
+            public Sprite[] frames;
+            [Min(1f)] public float fps = 8f;
+            public bool loop;
+        }
+
+        [SerializeField] BossData common;
+        [SerializeField] SangJagalData data;
+        [SerializeField] Collider2D bodyCollider;
+        [SerializeField] Collider2D contactTrigger;
+        [SerializeField] Transform visual;
+        [SerializeField] SpriteRenderer sprite;
+        [Tooltip("Aura hijau saat mengamuk (opsional)")]
+        [SerializeField] SpriteRenderer aura;
+        [SerializeField] Sprite[] auraFrames;
+        [SerializeField] BossShockwave shockwavePrefab;
+        [SerializeField] BossSpore spitPrefab;
+        [Tooltip("Tetes hujan asam (BossSpore yang jatuh lurus)")]
+        [SerializeField] BossSpore acidDropPrefab;
+        [SerializeField] BossVfx slashVfx;
+        [SerializeField] BossVfx dustVfx;
+        [SerializeField] BossVfx splashVfx;
+        [Tooltip("Penanda merah di lantai sebelum tetes asam jatuh")]
+        [SerializeField] BossVfx markerVfx;
+        [SerializeField] BossVfx roarVfx;
+        [Tooltip("Zombie yang dipanggil saat masuk fase 3 (opsional)")]
+        [SerializeField] GameObject zombiePrefab;
+        [Tooltip("Layer tanah dan dinding: menghentikan terjangan, menjadi sasaran bola racun")]
+        [SerializeField] LayerMask solidMask;
+        [Tooltip("Batas lantai ruang boss (x kiri dan kanan) dan langit-langit (y), dunia")]
+        [SerializeField] float arenaLeft, arenaRight, ceilingY;
+        [Tooltip("Titik keluarnya bola racun relatif terhadap kaki saat menghadap kanan, unit. Paket: (1,2; 1,5)")]
+        [SerializeField] Vector2 mouthOffset = new Vector2(1.2f, 1.5f);
+        [SerializeField] Color rageTint = new Color(0.75f, 1f, 0.6f);
+        [SerializeField] Color stunTint = new Color(0.75f, 0.85f, 1f);
+        [SerializeField] FrameAnim[] animations;
+
+        public event Action Defeated;
+
+        public string BossName => data.bossName;
+        public int MaxHP => data.maxHP;
+        public int HP { get; private set; }
+        public int Phase { get; private set; } = 1;
+        public bool InBattle { get; private set; }
+        public bool IsDefeated { get; private set; }
+        public bool IsInvulnerable { get; private set; }
+        public bool IsStunned { get; private set; }
+        public bool IsCharging { get; private set; }
+        public int Facing { get; private set; } = -1;
+        public string CurrentAction { get; private set; } = "Dormant";
+
+        Rigidbody2D body;
+        PlayerHealth player;
+        Collider2D playerCollider;
+        Vector3 spawnPosition;
+        float floorY, desiredVx, flashUntil, defeatedAt, nextAcidAt;
+        Coroutine loop;
+        readonly Dictionary<string, FrameAnim> lookup = new Dictionary<string, FrameAnim>();
+        readonly List<GameObject> summoned = new List<GameObject>();
+        int dedupeFrame = -1; HitKind dedupeKind; int dedupeApplied;
+
+        FrameAnim anim;
+        int frame, holdFrame = -1;
+        float frameStart;
+        bool animDone;
+
+        bool Raging => Phase >= 3;
+        float Speed => Raging ? data.rageSpeedMultiplier : 1f;
+        int Dmg(int baseDamage) => GameRound.ToInt(baseDamage * (Raging ? data.rageDamageMultiplier : 1f));
+        int TouchDamage => Dmg(AreaContext.Current != null ? AreaContext.Current.Data.touchDamage : 11);
+        float HalfWidth => bodyCollider.bounds.extents.x;
+        Vector2 Feet => transform.position;
+
+        void Awake()
+        {
+            body = GetComponent<Rigidbody2D>();
+            spawnPosition = transform.position;
+            floorY = spawnPosition.y;
+            foreach (var a in animations) lookup[a.name] = a;
+            HP = data.maxHP;
+            if (aura != null) aura.enabled = false;
+        }
+
+        void Start()
+        {
+            player = FindAnyObjectByType<PlayerHealth>();
+            playerCollider = player.GetComponent<Collider2D>();
+            Physics2D.IgnoreCollision(bodyCollider, playerCollider); // pemain tidak berdiri di atas atau mendorong boss
+            // Boss tetap di lantai: balkon, catwalk, dan platform gantung (satu arah) tidak dipijak.
+            foreach (var eff in FindObjectsByType<PlatformEffector2D>())
+                foreach (var col in eff.GetComponents<Collider2D>())
+                    if (col.usedByEffector) Physics2D.IgnoreCollision(bodyCollider, col);
+            Dormant();
+        }
+
+        void Dormant()
+        {
+            CurrentAction = "Dormant";
+            Facing = -1;
+            PlayAnim("diam");
+        }
+
+        // ---------- Alur pertarungan ----------
+
+        /// <summary>Dipanggil BossArena saat pemain masuk ruang boss.</summary>
+        public void BeginBattle()
+        {
+            if (InBattle || IsDefeated) return;
+            InBattle = true;
+            nextAcidAt = 0f;
+            loop = StartCoroutine(Battle(true));
+        }
+
+        IEnumerator Battle(bool roar)
+        {
+            if (roar) yield return Roar(common.phaseChangeTime);
+            while (!IsDefeated)
+            {
+                // Jeda antar serangan (GDD 5.2): mendekati pemain dengan berjalan, atau diam jika sudah dekat.
+                CurrentAction = "Idle";
+                float until = Time.time + common.Cooldown(Phase);
+                while (Time.time < until)
+                {
+                    FacePlayer();
+                    float dist = Mathf.Abs(player.transform.position.x - transform.position.x);
+                    bool walk = dist > HalfWidth + data.clawRange * 0.8f && !EdgeAhead();
+                    desiredVx = walk ? Facing * data.walkSpeed * Speed : 0f;
+                    PlayLoop(walk ? "jalan" : "diam");
+                    yield return null;
+                }
+                desiredVx = 0f;
+                yield return ChooseAttack();
+            }
+        }
+
+        IEnumerator ChooseAttack()
+        {
+            FacePlayer();
+            float dx = player.transform.position.x - transform.position.x;
+            float dy = player.transform.position.y - transform.position.y;
+            float dist = Mathf.Abs(dx);
+            bool late = Phase >= 2;
+            float r = Random.value;
+
+            if (Raging && Time.time >= nextAcidAt && r < 0.35f) return AcidRain();
+            if (dy > 1.5f) // pemain di balkon atau platform: gelombang tanah tidak sampai
+            {
+                if (!late) return r < 0.5f ? JumpSlam() : Charge();
+                return dist <= HalfWidth + data.chainRange && r < 0.4f ? Chain() : Spit();
+            }
+            if (dist <= HalfWidth + data.clawRange)
+            {
+                if (late && r < 0.25f) return Chain();
+                return r < 0.85f ? Claw() : JumpSlam();
+            }
+            if (dist >= data.farDistance)
+            {
+                if (late && r < 0.3f) return Spit();
+                return r < 0.65f ? Charge() : JumpSlam();
+            }
+            if (late && r < 0.25f) return Spit();
+            if (late && r < 0.45f && dist <= HalfWidth + data.chainRange) return Chain();
+            return r < 0.75f ? JumpSlam() : Charge();
+        }
+
+        void FacePlayer()
+        {
+            float dx = player.transform.position.x - transform.position.x;
+            if (Mathf.Abs(dx) > 0.1f) Facing = dx > 0f ? 1 : -1;
+        }
+
+        // ---------- Cakar beruntun ----------
+
+        IEnumerator Claw()
+        {
+            int combos = Raging ? data.ragedClawCombos : 1;
+            for (int c = 0; c < combos; c++)
+            {
+                FacePlayer();
+                CurrentAction = "ClawTell";
+                PlayAnim("cakar", 0); // cakar terangkat = tanda serangan
+                GameAudio.Play(SfxId.BruteGrowl);
+                yield return Wait(c == 0 ? common.Telegraph(Phase) : common.Telegraph(Phase) * 0.5f);
+                CurrentAction = "Claw";
+                ReleaseHold();
+                // Tiga tebasan pada frame 2, 5, 6 (pola paket).
+                foreach (int f in new[] { 2, 5, 6 })
+                {
+                    while (frame < f && !animDone) yield return null;
+                    Spawn(slashVfx, Feet + new Vector2(Facing * 1.6f, 1.3f), Facing);
+                    MeleeHit(data.clawRange, -0.5f, 2.8f, data.slashDamage);
+                }
+                yield return WaitAnim();
+            }
+        }
+
+        bool MeleeHit(float range, float minDy, float maxDy, int damage)
+        {
+            float dx = (player.transform.position.x - transform.position.x) * Facing;
+            float dy = player.transform.position.y - transform.position.y;
+            if (dx < -0.3f || dx > HalfWidth + range || dy < minDy || dy > maxDy) return false;
+            if (!player.TakeDamage(Dmg(damage), transform.position)) return false;
+            GameAudio.Play(SfxId.BruteGrab);
+            Spawn(splashVfx, playerCollider.bounds.center, Facing);
+            return true;
+        }
+
+        // ---------- Terjang ----------
+
+        IEnumerator Charge()
+        {
+            CurrentAction = "ChargeTell";
+            PlayAnim("terjang_siap", 1); // badan merunduk = ancang-ancang
+            GameAudio.Play(SfxId.BruteStomp);
+            Spawn(dustVfx, Feet + new Vector2(-Facing * 0.6f, 0.1f), Facing);
+            yield return Wait(common.Telegraph(Phase));
+            CurrentAction = "Charge";
+            PlayAnim("terjang_lari");
+            GameAudio.Play(SfxId.BruteGrowl);
+            IsCharging = true;
+            float started = Time.time, dustAt = 0f;
+            while (!BlockedAhead() && Time.time - started < 6f)
+            {
+                desiredVx = Facing * data.chargeSpeed * Speed;
+                if (Time.time >= dustAt) { Spawn(dustVfx, Feet + new Vector2(-Facing * 0.8f, 0.1f), Facing); dustAt = Time.time + 0.1f; }
+                yield return null;
+            }
+            IsCharging = false;
+            desiredVx = 0f;
+            body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+
+            CurrentAction = "Crash";
+            PlayAnim("tabrak");
+            GameAudio.Play(SfxId.BruteCrash);
+            CameraFollow.Shake(0.18f, 0.35f);
+            Spawn(dustVfx, Feet + new Vector2(Facing * (HalfWidth + 0.3f), 0.5f), Facing);
+            yield return Wait(0.35f);
+            // Pusing setelah menabrak dinding: celah terbaik menyerang (GDD 5.2, Tabel Data 7: 2 detik).
+            CurrentAction = "Stunned";
+            IsStunned = true;
+            PlayAnim("pusing");
+            yield return Wait(common.stunTime);
+            IsStunned = false;
+        }
+
+        bool BlockedAhead()
+        {
+            float x = transform.position.x + Facing * HalfWidth;
+            if (Facing > 0 ? x >= arenaRight - 0.05f : x <= arenaLeft + 0.05f) return true;
+            float dist = HalfWidth + 0.15f;
+            foreach (float y in new[] { 0.5f, 1.6f })
+                if (Solid(Physics2D.Raycast(Feet + new Vector2(0f, y), new Vector2(Facing, 0f), dist, solidMask))) return true;
+            return false;
+        }
+
+        bool EdgeAhead()
+        {
+            float x = transform.position.x + Facing * (HalfWidth + 0.2f);
+            return Facing > 0 ? x >= arenaRight : x <= arenaLeft;
+        }
+
+        static bool Solid(RaycastHit2D hit) => hit.collider != null && !hit.collider.isTrigger && !hit.collider.usedByEffector;
+
+        // ---------- Lompat hantam ----------
+
+        IEnumerator JumpSlam()
+        {
+            FacePlayer();
+            CurrentAction = "JumpTell";
+            PlayAnim("lompat_siap");
+            GameAudio.Play(SfxId.BruteGrowl);
+            yield return Wait(common.Telegraph(Phase));
+
+            CurrentAction = "Jump";
+            float x0 = transform.position.x;
+            float x1 = Mathf.Clamp(player.transform.position.x, arenaLeft + HalfWidth, arenaRight - HalfWidth);
+            float duration = data.jumpTime / Speed;
+            PlayAnim("lompat_naik");
+            Spawn(dustVfx, Feet + new Vector2(0f, 0.1f), Facing);
+            body.bodyType = RigidbodyType2D.Kinematic;
+            body.linearVelocity = Vector2.zero;
+            bool falling = false;
+            for (float t = 0f; t < duration; t += Time.fixedDeltaTime)
+            {
+                float u = Mathf.Clamp01(t / duration);
+                if (u > 0.5f && !falling) { falling = true; PlayAnim("lompat_turun"); }
+                body.MovePosition(new Vector2(Mathf.Lerp(x0, x1, u), floorY + 4f * data.jumpHeight * u * (1f - u)));
+                yield return new WaitForFixedUpdate();
+            }
+            body.MovePosition(new Vector2(x1, floorY));
+            yield return new WaitForFixedUpdate();
+            body.bodyType = RigidbodyType2D.Dynamic;
+
+            CurrentAction = "Slam";
+            PlayAnim("hantam");
+            SlamImpact();
+            yield return WaitAnim();
+            yield return Wait(0.3f / Speed);
+        }
+
+        void SlamImpact()
+        {
+            Vector2 point = Feet;
+            GameAudio.Play(SfxId.BruteSlam);
+            CameraFollow.Shake(0.22f, 0.4f);
+            Spawn(dustVfx, point + new Vector2(0.9f, 0.1f), 1);
+            Spawn(dustVfx, point + new Vector2(-0.9f, 0.1f), -1);
+            var closest = playerCollider.ClosestPoint(point);
+            if (Vector2.Distance(closest, point) <= data.slamRadius) player.TakeDamage(Dmg(data.slamDamage), point);
+            for (int d = -1; d <= 1; d += 2)
+            {
+                var w = Instantiate(shockwavePrefab, new Vector3(point.x + d * (HalfWidth + 0.2f), floorY, 0f), Quaternion.identity);
+                w.Launch(d, data.waveSpeed, Dmg(data.waveDamage), data.waveHeight);
+            }
+        }
+
+        // ---------- Ludah racun ----------
+
+        IEnumerator Spit()
+        {
+            CurrentAction = "SpitTell";
+            PlayAnim("ludah", 1); // kepala menunduk mengumpulkan racun
+            GameAudio.Play(SfxId.BruteGrowl);
+            yield return Wait(common.Telegraph(Phase));
+            CurrentAction = "Spit";
+            ReleaseHold();
+            while (frame < 2 && !animDone) yield return null;
+            FacePlayer();
+            int n = data.spitCount[Mathf.Clamp(Phase - 1, 0, data.spitCount.Length - 1)];
+            Vector2 mouth = Feet + new Vector2(mouthOffset.x * Facing, mouthOffset.y);
+            Vector2 target = (Vector2)player.transform.position + new Vector2(0f, 0.3f);
+            float mid = (n - 1) * 0.5f;
+            for (int i = 0; i < n; i++)
+            {
+                var s = Instantiate(spitPrefab, mouth, Quaternion.identity);
+                s.Launch(target + new Vector2((i - mid) * 1.3f, 0f), data.spitFlightTime + 0.12f * Mathf.Abs(i - mid),
+                    data.spitGravity, Dmg(data.spitDamage), solidMask);
+            }
+            yield return WaitAnim();
+        }
+
+        // ---------- Cambuk rantai ----------
+
+        IEnumerator Chain()
+        {
+            FacePlayer();
+            CurrentAction = "ChainTell";
+            PlayAnim("rantai", 0); // rantai diayun di belakang = tanda serangan
+            GameAudio.Play(SfxId.BruteGrowl);
+            yield return Wait(common.Telegraph(Phase));
+            CurrentAction = "Chain";
+            ReleaseHold();
+            // Sabetan atas (frame 2), depan (3), bawah (4); paling banyak sekali kena.
+            var zones = new[] { (2, 1.2f, 3.4f), (3, 0.3f, 2.2f), (4, -0.5f, 1.2f) };
+            foreach (var (f, lo, hi) in zones)
+            {
+                while (frame < f && !animDone) yield return null;
+                if (MeleeHit(data.chainRange, lo, hi, data.chainDamage)) break;
+            }
+            yield return WaitAnim();
+        }
+
+        // ---------- Hujan asam (fase 3) ----------
+
+        IEnumerator AcidRain()
+        {
+            nextAcidAt = Time.time + data.acidCooldown;
+            yield return Roar(0.7f);
+            CurrentAction = "AcidRain";
+            PlayAnim("diam");
+            for (int i = 0; i < data.acidDrops && !IsDefeated; i++)
+            {
+                float x = i % 2 == 0 ? player.transform.position.x + Random.Range(-0.5f, 0.5f) : Random.Range(arenaLeft, arenaRight);
+                StartCoroutine(AcidDrop(Mathf.Clamp(x, arenaLeft + 0.5f, arenaRight - 0.5f)));
+                yield return Wait(data.acidInterval);
+            }
+            yield return Wait(0.5f);
+        }
+
+        IEnumerator AcidDrop(float x)
+        {
+            var marker = SpawnVfx(markerVfx, new Vector2(x, floorY + 0.05f), 1);
+            yield return Wait(data.acidWarnTime);
+            if (marker != null) Destroy(marker.gameObject);
+            const float fallSpeed = 16f; // paket: 16 unit/detik
+            var drop = Instantiate(acidDropPrefab, new Vector3(x, ceilingY, 0f), Quaternion.identity);
+            drop.Launch(new Vector2(x, floorY), (ceilingY - floorY) / fallSpeed, 0f, Dmg(data.acidDamage), solidMask);
+        }
+
+        // ---------- Aum, pindah fase, panggil zombie ----------
+
+        IEnumerator Roar(float seconds)
+        {
+            FacePlayer();
+            CurrentAction = "Roar";
+            desiredVx = 0f;
+            PlayAnim("aum");
+            GameAudio.Play(SfxId.BruteRoar);
+            CameraFollow.Shake(0.12f, 0.6f);
+            Spawn(roarVfx, Feet + new Vector2(Facing * 0.5f, 1.85f), Facing);
+            yield return Wait(seconds);
+        }
+
+        IEnumerator PhaseChange(int next)
+        {
+            IsInvulnerable = true;
+            yield return Roar(common.phaseChangeTime);
+            Phase = next;
+            if (Raging)
+            {
+                if (aura != null) aura.enabled = true;
+                SummonZombies();
+            }
+            IsInvulnerable = false;
+            loop = StartCoroutine(Battle(false));
+        }
+
+        void SummonZombies()
+        {
+            if (zombiePrefab == null) return;
+            for (int i = 0; i < data.summonCount; i++)
+            {
+                float x = i % 2 == 0 ? arenaLeft + 1.5f : arenaRight - 1.5f;
+                var z = Instantiate(zombiePrefab, new Vector3(x, floorY + 0.05f, 0f), Quaternion.identity);
+                summoned.Add(z);
+                Spawn(dustVfx, new Vector2(x, floorY + 0.1f), 1);
+            }
+        }
+
+        void Interrupt()
+        {
+            if (loop != null) StopCoroutine(loop);
+            StopAllCoroutines();
+            loop = null;
+            IsCharging = false;
+            IsStunned = false;
+            desiredVx = 0f;
+            holdFrame = -1;
+            if (body.bodyType != RigidbodyType2D.Dynamic)
+            {
+                body.bodyType = RigidbodyType2D.Dynamic;
+                body.linearVelocity = Vector2.zero;
+            }
+        }
+
+        // ---------- Damage ----------
+
+        public bool TakeHit(int damage, Vector2 sourcePosition, HitKind kind)
+        {
+            if (!InBattle || IsDefeated || IsInvulnerable || damage <= 0) return false;
+            int dmg = IsStunned ? GameRound.ToInt(damage * common.weakPointMultiplier) : damage;
+            if (kind != HitKind.Ranged)
+            {
+                if (dedupeFrame == Time.frameCount && dedupeKind == kind)
+                {
+                    if (dmg <= dedupeApplied) return true;
+                    int extra = dmg - dedupeApplied;
+                    dedupeApplied = dmg;
+                    dmg = extra;
+                }
+                else { dedupeFrame = Time.frameCount; dedupeKind = kind; dedupeApplied = dmg; }
+            }
+            HP = Mathf.Max(0, HP - dmg);
+            flashUntil = Time.time + data.hitFlashTime;
+            if (HP == 0) { Die(); return true; }
+            GameAudio.Play(SfxId.BruteHit);
+
+            int next = Phase;
+            if (Phase == 1 && HP <= MaxHP * common.phaseHpFraction[0]) next = 2;
+            if (Phase <= 2 && HP <= MaxHP * common.phaseHpFraction[1]) next = 3;
+            if (next != Phase)
+            {
+                Interrupt();
+                loop = StartCoroutine(PhaseChange(next));
+            }
+            return true;
+        }
+
+        void Die()
+        {
+            Interrupt();
+            IsDefeated = true;
+            defeatedAt = -1f;
+            InBattle = false;
+            CurrentAction = "Defeated";
+            body.linearVelocity = Vector2.zero;
+            contactTrigger.enabled = false;
+            if (aura != null) aura.enabled = false;
+            PlayAnim("mati");
+            GameAudio.Play(SfxId.BruteDeath);
+            CameraFollow.Shake(0.2f, 0.8f);
+            Defeated?.Invoke();
+        }
+
+        void OnTriggerStay2D(Collider2D other)
+        {
+            if (!InBattle || IsDefeated) return;
+            var h = other.GetComponentInParent<PlayerHealth>();
+            if (h == null) return;
+            h.TakeDamage(IsCharging ? Dmg(data.chargeDamage) : TouchDamage, transform.position);
+        }
+
+        // ---------- Frame ----------
+
+        void FixedUpdate()
+        {
+            if (body.bodyType != RigidbodyType2D.Dynamic) return;
+            body.linearVelocity = new Vector2(IsDefeated ? 0f : desiredVx, body.linearVelocity.y);
+        }
+
+        void Update()
+        {
+            StepAnim();
+            if (IsDefeated)
+            {
+                // Animasi mati (8 frame) selesai → tubuh memudar lalu hilang dari ruang boss.
+                if (!animDone) return;
+                if (defeatedAt < 0f) defeatedAt = Time.time;
+                float k = Mathf.Clamp01((Time.time - defeatedAt) / data.corpseTime);
+                sprite.color = new Color(1f, 1f, 1f, 1f - k);
+                if (k >= 1f && visual.gameObject.activeSelf)
+                {
+                    visual.gameObject.SetActive(false);
+                    bodyCollider.enabled = false;
+                    body.simulated = false;
+                }
+                return;
+            }
+
+            Vector3 s = visual.localScale;
+            s.x = Mathf.Abs(s.x) * Facing;
+            visual.localScale = s;
+
+            if (aura != null && aura.enabled && auraFrames != null && auraFrames.Length > 0)
+                aura.sprite = auraFrames[Mathf.FloorToInt(Time.time * 8f) % auraFrames.Length];
+
+            // Mengamuk: berdenyut kehijauan. Pusing: kebiruan. Kebal: berkedip. Terkena: kilasan merah.
+            Color c = Color.white;
+            if (Raging) c = Color.Lerp(Color.white, rageTint, 0.5f + 0.5f * Mathf.Sin(Time.time * 6f));
+            if (IsStunned) c = stunTint;
+            if (IsInvulnerable) c = Color.Lerp(c, new Color(1f, 1f, 1f, 0.6f), 0.5f + 0.5f * Mathf.Sin(Time.time * 25f));
+            if (Time.time < flashUntil) c = new Color(1f, 0.45f, 0.45f);
+            sprite.color = c;
+        }
+
+        void PlayLoop(string name)
+        {
+            if (anim != null && anim.name == name) return;
+            PlayAnim(name);
+        }
+
+        void PlayAnim(string name, int hold = -1)
+        {
+            if (!lookup.TryGetValue(name, out var a) || a.frames.Length == 0) return;
+            anim = a;
+            frame = 0;
+            holdFrame = hold;
+            frameStart = Time.time;
+            animDone = false;
+            sprite.sprite = a.frames[0];
+        }
+
+        // Tanda selesai: lepas frame yang ditahan dan lanjut ke frame berikutnya.
+        void ReleaseHold()
+        {
+            holdFrame = -1;
+            frameStart = Time.time;
+            if (anim != null && frame + 1 < anim.frames.Length) { frame++; sprite.sprite = anim.frames[frame]; }
+        }
+
+        void StepAnim()
+        {
+            if (anim == null || anim.frames.Length == 0) return;
+            if (holdFrame >= 0 && frame >= holdFrame) { frame = holdFrame; sprite.sprite = anim.frames[frame]; return; }
+            float dur = 1f / (anim.fps * Speed);
+            if (Time.time - frameStart >= dur)
+            {
+                frameStart += dur;
+                if (frame + 1 < anim.frames.Length) frame++;
+                else if (anim.loop) frame = 0;
+                else animDone = true;
+                sprite.sprite = anim.frames[frame];
+            }
+        }
+
+        IEnumerator WaitAnim() { while (!animDone) yield return null; }
+        IEnumerator Wait(float seconds) { float end = Time.time + seconds; while (Time.time < end) yield return null; }
+
+        static void Spawn(BossVfx prefab, Vector2 at, int facing) => SpawnVfx(prefab, at, facing);
+
+        static BossVfx SpawnVfx(BossVfx prefab, Vector2 at, int facing)
+        {
+            if (prefab == null) return null;
+            var v = Instantiate(prefab, at, Quaternion.identity);
+            var sc = v.transform.localScale; sc.x = Mathf.Abs(sc.x) * facing; v.transform.localScale = sc;
+            return v;
+        }
+
+        // ---------- Respawn ----------
+
+        public void SaveState() { }
+
+        public void RestoreState()
+        {
+            if (IsDefeated) return; // boss yang sudah kalah tetap kalah
+            Interrupt();
+            foreach (var z in summoned) if (z != null) Destroy(z);
+            summoned.Clear();
+            InBattle = false;
+            IsInvulnerable = false;
+            HP = data.maxHP;
+            Phase = 1;
+            if (aura != null) aura.enabled = false;
+            transform.position = spawnPosition;
+            body.position = spawnPosition;
+            body.linearVelocity = Vector2.zero;
+            contactTrigger.enabled = true;
+            Dormant();
+        }
+
+        void OnDrawGizmosSelected()
+        {
+            if (data == null) return;
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(transform.position, data.slamRadius);
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawLine(new Vector3(arenaLeft, transform.position.y), new Vector3(arenaRight, transform.position.y));
+        }
+    }
+}

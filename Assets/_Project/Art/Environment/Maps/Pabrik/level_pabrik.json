@@ -1,0 +1,454 @@
+{
+  "keterangan": "Level Pabrik Tua Terbengkalai (koridor + arena boss). Koordinat objek = piksel gambar segmen (0,0 kiri atas, y ke bawah). offset segmen & spawn = piksel dunia (0,0 kiri bawah, y ke atas). Revisi Rex 64 px (Des 2026): catwalk A naik 9 px, papan perancah G1 dihapus, balkon arena naik 13/22 px, pintu arena 80 px, area tangga 24 px.",
+  "ppu": 32,
+  "spawn_x": 120,
+  "spawn_y": 46,
+  "kamera_koridor_kiri": 0,
+  "kamera_koridor_kanan": 2010,
+  "kamera_koridor_bawah": 0,
+  "kamera_tinggi_layar": 360,
+  "arena_x": 1920,
+  "arena_y": 0,
+  "arena_lebar": 960,
+  "arena_tinggi": 540,
+  "segmen": [
+    {
+      "nama": "Koridor",
+      "offset_x": 0,
+      "offset_y": 0,
+      "lebar": 1920,
+      "tinggi": 360,
+      "layer": [
+        {
+          "file": "Sprites/Koridor/layer_0_langit.png",
+          "urutan": -60,
+          "faktor": 0.05,
+          "ulang": true
+        },
+        {
+          "file": "Sprites/Koridor/layer_1_dinding.png",
+          "urutan": -50,
+          "faktor": 0.25,
+          "ulang": true
+        },
+        {
+          "file": "Sprites/Koridor/layer_2_mesin.png",
+          "urutan": -40,
+          "faktor": 0.5,
+          "ulang": true
+        },
+        {
+          "file": "Sprites/Koridor/layer_3_cahaya.png",
+          "urutan": -30,
+          "faktor": 0.25,
+          "ulang": true
+        },
+        {
+          "file": "Sprites/Koridor/layer_4_platform.png",
+          "urutan": 0,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/Koridor/layer_5_depan.png",
+          "urutan": 20,
+          "faktor": 1.15,
+          "ulang": false
+        }
+      ],
+      "objek": [
+        {
+          "type": "platform",
+          "name": "lantai_kiri",
+          "x": 0,
+          "y": 318,
+          "w": 428,
+          "h": 42,
+          "one_way": false
+        },
+        {
+          "type": "hazard",
+          "name": "kolam_limbah_beracun",
+          "x": 432,
+          "y": 325,
+          "w": 108,
+          "h": 35
+        },
+        {
+          "type": "platform",
+          "name": "lantai_kanan",
+          "x": 544,
+          "y": 318,
+          "w": 1376,
+          "h": 42,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "peti_kayu_1",
+          "x": 168,
+          "y": 292,
+          "w": 26,
+          "h": 26,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "peti_kayu_2",
+          "x": 196,
+          "y": 288,
+          "w": 30,
+          "h": 30,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "peti_kayu_3",
+          "x": 196,
+          "y": 258,
+          "w": 30,
+          "h": 30,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "catwalk_A",
+          "x": 236,
+          "y": 237,
+          "w": 188,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_A",
+          "x": 388,
+          "y": 227,
+          "w": 24,
+          "h": 91
+        },
+        {
+          "type": "platform",
+          "name": "platform_gantung_B",
+          "x": 452,
+          "y": 212,
+          "w": 60,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "catwalk_C",
+          "x": 546,
+          "y": 166,
+          "w": 224,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_C",
+          "x": 743,
+          "y": 156,
+          "w": 24,
+          "h": 162
+        },
+        {
+          "type": "platform",
+          "name": "peti_besi",
+          "x": 780,
+          "y": 294,
+          "w": 24,
+          "h": 24,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "kontainer_D",
+          "x": 810,
+          "y": 246,
+          "w": 160,
+          "h": 72,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "konveyor_E",
+          "x": 990,
+          "y": 222,
+          "w": 124,
+          "h": 13,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "perancah_G2",
+          "x": 1148,
+          "y": 206,
+          "w": 104,
+          "h": 6,
+          "one_way": true
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_G2",
+          "x": 1221,
+          "y": 196,
+          "w": 24,
+          "h": 122
+        },
+        {
+          "type": "platform",
+          "name": "pipa_F",
+          "x": 1262,
+          "y": 168,
+          "w": 122,
+          "h": 16,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "lantai_beton_H",
+          "x": 1420,
+          "y": 190,
+          "w": 160,
+          "h": 14,
+          "one_way": true
+        },
+        {
+          "type": "stairs",
+          "name": "tangga_besi_S",
+          "x": 1550,
+          "y": 238,
+          "w": 80,
+          "h": 80,
+          "x1": 1550,
+          "y1": 318,
+          "x2": 1630,
+          "y2": 238
+        },
+        {
+          "type": "platform",
+          "name": "catwalk_I",
+          "x": 1630,
+          "y": 238,
+          "w": 160,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "mesin_J",
+          "x": 1806,
+          "y": 266,
+          "w": 80,
+          "h": 52,
+          "one_way": false
+        }
+      ]
+    },
+    {
+      "nama": "ArenaBoss",
+      "offset_x": 1920,
+      "offset_y": 0,
+      "lebar": 960,
+      "tinggi": 540,
+      "layer": [
+        {
+          "file": "Sprites/ArenaBoss/arena_0_dinding.png",
+          "urutan": -25,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/ArenaBoss/arena_1_mesin.png",
+          "urutan": -22,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/ArenaBoss/arena_2_cahaya.png",
+          "urutan": -20,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/ArenaBoss/arena_3_platform.png",
+          "urutan": 0,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/ArenaBoss/arena_4_depan.png",
+          "urutan": 20,
+          "faktor": 1.0,
+          "ulang": false
+        }
+      ],
+      "objek": [
+        {
+          "type": "platform",
+          "name": "lantai_arena",
+          "x": 0,
+          "y": 498,
+          "w": 960,
+          "h": 42,
+          "one_way": false
+        },
+        {
+          "type": "dinding",
+          "name": "dinding_kiri",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 418
+        },
+        {
+          "type": "dinding",
+          "name": "dinding_kanan",
+          "x": 896,
+          "y": 0,
+          "w": 64,
+          "h": 418
+        },
+        {
+          "type": "dinding",
+          "name": "atap",
+          "x": 64,
+          "y": 0,
+          "w": 832,
+          "h": 44
+        },
+        {
+          "type": "platform",
+          "name": "balkon_L1",
+          "x": 64,
+          "y": 417,
+          "w": 112,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "balkon_L2",
+          "x": 64,
+          "y": 336,
+          "w": 80,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "balkon_R1",
+          "x": 784,
+          "y": 417,
+          "w": 112,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "balkon_R2",
+          "x": 816,
+          "y": 336,
+          "w": 80,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "gantung_M1",
+          "x": 264,
+          "y": 386,
+          "w": 80,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "gantung_M2",
+          "x": 616,
+          "y": 386,
+          "w": 80,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "gantung_tengah_C",
+          "x": 424,
+          "y": 322,
+          "w": 112,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_L1",
+          "x": 153,
+          "y": 407,
+          "w": 24,
+          "h": 91
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_L2",
+          "x": 67,
+          "y": 326,
+          "w": 24,
+          "h": 91
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_R1",
+          "x": 783,
+          "y": 407,
+          "w": 24,
+          "h": 91
+        },
+        {
+          "type": "ladder",
+          "name": "tangga_R2",
+          "x": 869,
+          "y": 326,
+          "w": 24,
+          "h": 91
+        },
+        {
+          "type": "pintu",
+          "name": "pintu_masuk",
+          "x": 6,
+          "y": 418,
+          "w": 52,
+          "h": 80,
+          "file": "Sprites/ArenaBoss/pintu_masuk.png"
+        },
+        {
+          "type": "pintu",
+          "name": "pintu_keluar",
+          "x": 902,
+          "y": 418,
+          "w": 52,
+          "h": 80,
+          "file": "Sprites/ArenaBoss/pintu_keluar.png"
+        },
+        {
+          "type": "trigger",
+          "name": "arena_boss",
+          "x": 72,
+          "y": 44,
+          "w": 816,
+          "h": 454
+        },
+        {
+          "type": "trigger",
+          "name": "keluar_level",
+          "x": 954,
+          "y": 418,
+          "w": 6,
+          "h": 80
+        }
+      ]
+    }
+  ]
+}

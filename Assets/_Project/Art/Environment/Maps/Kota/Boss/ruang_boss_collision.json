@@ -1,0 +1,131 @@
+{
+  "catatan": "Ruang boss 1 layar (kamera dikunci). Koordinat piksel game (gambar 960x540 = asli 480x270 x2).",
+  "level_size": {
+    "w": 960,
+    "h": 540
+  },
+  "view_size": {
+    "w": 960,
+    "h": 540,
+    "catatan": "kamera dikunci membingkai seluruh ruang (zoom out seperti arena Pabrik)"
+  },
+  "ground_y": 480,
+  "spawn": {
+    "x": 52,
+    "y": 480
+  },
+  "boss_spawn": {
+    "x": 860,
+    "y": 480
+  },
+  "arena": {
+    "x": 0,
+    "y": 0,
+    "w": 960,
+    "h": 540
+  },
+  "solids": [
+    {
+      "name": "lantai mall",
+      "x": 0,
+      "y": 480,
+      "w": 960,
+      "h": 60
+    },
+    {
+      "name": "kolam air mancur",
+      "x": 384,
+      "y": 448,
+      "w": 192,
+      "h": 32
+    },
+    {
+      "name": "alas patung",
+      "x": 448,
+      "y": 396,
+      "w": 64,
+      "h": 52
+    },
+    {
+      "name": "dinding kiri",
+      "x": -32,
+      "y": 0,
+      "w": 32,
+      "h": 540
+    },
+    {
+      "name": "dinding kanan",
+      "x": 960,
+      "y": 0,
+      "w": 32,
+      "h": 540
+    }
+  ],
+  "one_way_platforms": [
+    {
+      "name": "balkon kiri",
+      "x": 0,
+      "y": 240,
+      "w": 208,
+      "h": 8
+    },
+    {
+      "name": "balkon kanan",
+      "x": 752,
+      "y": 240,
+      "w": 208,
+      "h": 8
+    },
+    {
+      "name": "atap kios pulsa",
+      "x": 76,
+      "y": 396,
+      "w": 120,
+      "h": 8
+    },
+    {
+      "name": "atap kios es teh",
+      "x": 764,
+      "y": 396,
+      "w": 120,
+      "h": 8
+    },
+    {
+      "name": "papan gantung diskon",
+      "x": 248,
+      "y": 320,
+      "w": 112,
+      "h": 8
+    },
+    {
+      "name": "papan gantung 70",
+      "x": 600,
+      "y": 320,
+      "w": 112,
+      "h": 8
+    },
+    {
+      "name": "rangka lampu tengah",
+      "x": 408,
+      "y": 292,
+      "w": 144,
+      "h": 8
+    }
+  ],
+  "ladders": [],
+  "hazards": [],
+  "layers": [
+    {
+      "file": "layer/0_latar_960x540.png",
+      "draw": "paling belakang"
+    },
+    {
+      "file": "layer/1_main_960x540.png",
+      "draw": "di belakang pemain & boss (lantai, platform, objek)"
+    },
+    {
+      "file": "layer/2_depan_960x540.png",
+      "draw": "di depan pemain & boss"
+    }
+  ]
+}

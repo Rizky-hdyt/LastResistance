@@ -69,3 +69,8 @@ Assets/_Project/
 
 MainMenu, UsernameInput, CharacterSelect, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ending, Ranking.
 Area Result, Game Over, Pause, Inventory, dan Settings adalah panel UI di dalam scene level.
+
+## Usulan yang belum disetujui tim
+
+- Memanjat tangga (W/S). Jangan dibuat sebelum GDD 4.1 dan 6.1 memuatnya dan saya minta.
+- Warna aksen Secret Mission (GDD 7.3) masih keputusan terbuka. Pakai warna placeholder.

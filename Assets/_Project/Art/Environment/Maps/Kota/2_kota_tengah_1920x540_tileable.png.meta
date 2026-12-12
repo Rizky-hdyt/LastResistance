@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: ae7c21d2714493c40b737e5f9b629db7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6793826353756978657
+    second: 2_kota_tengah_1920x540_tileable_0
+  - first:
+      213: -550924636220063611
+    second: 2_kota_tengah_1920x540_tileable_1
+  - first:
+      213: 7408643265881588693
+    second: 2_kota_tengah_1920x540_tileable_2
+  - first:
+      213: -5746609384202979823
+    second: 2_kota_tengah_1920x540_tileable_3
+  - first:
+      213: -661780643002845789
+    second: 2_kota_tengah_1920x540_tileable_4
+  - first:
+      213: -4987195341441474528
+    second: 2_kota_tengah_1920x540_tileable_5
+  - first:
+      213: 7424660928375432970
+    second: 2_kota_tengah_1920x540_tileable_6
+  - first:
+      213: 1852675719857131046
+    second: 2_kota_tengah_1920x540_tileable_7
+  - first:
+      213: -7043696986299985498
+    second: 2_kota_tengah_1920x540_tileable_8
+  - first:
+      213: 4160313591507291358
+    second: 2_kota_tengah_1920x540_tileable_9
+  - first:
+      213: -5503911160586987828
+    second: 2_kota_tengah_1920x540_tileable_10
+  - first:
+      213: 8157484512890888436
+    second: 2_kota_tengah_1920x540_tileable_11
+  - first:
+      213: -7222330279251243729
+    second: 2_kota_tengah_1920x540_tileable_12
+  - first:
+      213: -2829746206995237569
+    second: 2_kota_tengah_1920x540_tileable_13
+  - first:
+      213: 2925781663124541468
+    second: 2_kota_tengah_1920x540_tileable_14
+  - first:
+      213: -2053682236727093209
+    second: 2_kota_tengah_1920x540_tileable_15
+  - first:
+      213: 2073683383125161173
+    second: 2_kota_tengah_1920x540_tileable_16
+  - first:
+      213: 4263488021020767279
+    second: 2_kota_tengah_1920x540_tileable_17
+  - first:
+      213: -9197431709602340893
+    second: 2_kota_tengah_1920x540_tileable_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 1
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 231
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12c0ae2dea77b1a0800000000000000
+      internalID: -6793826353756978657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 74
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580871856f8ba58f0800000000000000
+      internalID: -550924636220063611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 58
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d346723cc9c0d660800000000000000
+      internalID: 7408643265881588693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_3
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 90
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116b7af3631ff30b0800000000000000
+      internalID: -5746609384202979823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_4
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 0
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5f59ee202e0d6f0800000000000000
+      internalID: -661780643002845789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_5
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020e5ef924ce9cab0800000000000000
+      internalID: -4987195341441474528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_6
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 0
+        width: 82
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a072a8dd6c1b90760800000000000000
+      internalID: 7424660928375432970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_7
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 0
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e431650c606b910800000000000000
+      internalID: 1852675719857131046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_8
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 0
+        width: 50
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1991af8e2cf3e90800000000000000
+      internalID: -7043696986299985498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_9
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 0
+        width: 58
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc85005b276cb930800000000000000
+      internalID: 4160313591507291358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_10
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 0
+        width: 116
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc697edd5fd2e93b0800000000000000
+      internalID: -5503911160586987828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_11
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 0
+        width: 54
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0ac9bb1f4353170800000000000000
+      internalID: 8157484512890888436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_12
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 0
+        width: 90
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d8ea660e025cb90800000000000000
+      internalID: -7222330279251243729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_13
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 0
+        width: 82
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f353a8f31d8bab8d0800000000000000
+      internalID: -2829746206995237569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_14
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 0
+        width: 58
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d3e0dbe67a9820800000000000000
+      internalID: 2925781663124541468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_15
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 0
+        width: 132
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7281a56f2eadf73e0800000000000000
+      internalID: -2053682236727093209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_16
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 0
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d43ec3dc0437cc10800000000000000
+      internalID: 2073683383125161173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_17
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 0
+        width: 74
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24731524c3fa2b30800000000000000
+      internalID: 4263488021020767279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2_kota_tengah_1920x540_tileable_18
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 0
+        width: 50
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef1d3717982c5080800000000000000
+      internalID: -9197431709602340893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      2_kota_tengah_1920x540_tileable_0: -6793826353756978657
+      2_kota_tengah_1920x540_tileable_1: -550924636220063611
+      2_kota_tengah_1920x540_tileable_10: -5503911160586987828
+      2_kota_tengah_1920x540_tileable_11: 8157484512890888436
+      2_kota_tengah_1920x540_tileable_12: -7222330279251243729
+      2_kota_tengah_1920x540_tileable_13: -2829746206995237569
+      2_kota_tengah_1920x540_tileable_14: 2925781663124541468
+      2_kota_tengah_1920x540_tileable_15: -2053682236727093209
+      2_kota_tengah_1920x540_tileable_16: 2073683383125161173
+      2_kota_tengah_1920x540_tileable_17: 4263488021020767279
+      2_kota_tengah_1920x540_tileable_18: -9197431709602340893
+      2_kota_tengah_1920x540_tileable_2: 7408643265881588693
+      2_kota_tengah_1920x540_tileable_3: -5746609384202979823
+      2_kota_tengah_1920x540_tileable_4: -661780643002845789
+      2_kota_tengah_1920x540_tileable_5: -4987195341441474528
+      2_kota_tengah_1920x540_tileable_6: 7424660928375432970
+      2_kota_tengah_1920x540_tileable_7: 1852675719857131046
+      2_kota_tengah_1920x540_tileable_8: -7043696986299985498
+      2_kota_tengah_1920x540_tileable_9: 4160313591507291358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

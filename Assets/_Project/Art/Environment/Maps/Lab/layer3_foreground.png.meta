@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 15171504579f7084bb0c97c206cbc917
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3779415124752336301
+    second: layer3_foreground_0
+  - first:
+      213: -4312585024980171502
+    second: layer3_foreground_1
+  - first:
+      213: -2453749362419839677
+    second: layer3_foreground_2
+  - first:
+      213: 2278285753482894383
+    second: layer3_foreground_3
+  - first:
+      213: -6309389855577497814
+    second: layer3_foreground_4
+  - first:
+      213: 374947988326719345
+    second: layer3_foreground_5
+  - first:
+      213: 1698341885039542568
+    second: layer3_foreground_6
+  - first:
+      213: -8959367818310772224
+    second: layer3_foreground_7
+  - first:
+      213: -9090563519596991782
+    second: layer3_foreground_8
+  - first:
+      213: 635104762263390180
+    second: layer3_foreground_9
+  - first:
+      213: -7056639648869124282
+    second: layer3_foreground_10
+  - first:
+      213: 9096518509817480446
+    second: layer3_foreground_11
+  - first:
+      213: 2457833666850143749
+    second: layer3_foreground_12
+  - first:
+      213: 3663260856828293915
+    second: layer3_foreground_13
+  - first:
+      213: 5414116706171957843
+    second: layer3_foreground_14
+  - first:
+      213: -968410694381530605
+    second: layer3_foreground_15
+  - first:
+      213: -8015862270812748953
+    second: layer3_foreground_16
+  - first:
+      213: -752564254297370758
+    second: layer3_foreground_17
+  - first:
+      213: 5209133267801239236
+    second: layer3_foreground_18
+  - first:
+      213: -3103893065446339922
+    second: layer3_foreground_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 1
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: layer3_foreground_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 439
+        width: 1081
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da50a91280e237430800000000000000
+      internalID: 3779415124752336301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_1
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 463
+        width: 12
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2154362d4ce9624c0800000000000000
+      internalID: -4312585024980171502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_2
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 429
+        width: 174
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dcf1594f782fdd0800000000000000
+      internalID: -2453749362419839677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_3
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 491
+        width: 14
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c5e2962d81e9f10800000000000000
+      internalID: 2278285753482894383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_4
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 485
+        width: 8
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f99dcda5b8078a0800000000000000
+      internalID: -6309389855577497814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_5
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 459
+        width: 320
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f16757535143500800000000000000
+      internalID: 374947988326719345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_6
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 475
+        width: 14
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82103fc32f8b19710800000000000000
+      internalID: 1698341885039542568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_7
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 495
+        width: 8
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a1581207ee9a380800000000000000
+      internalID: -8959367818310772224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_8
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 475
+        width: 12
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaeb4e84a4d7d180800000000000000
+      internalID: -9090563519596991782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_9
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 461
+        width: 94
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e74ed59a6850d800800000000000000
+      internalID: 635104762263390180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_10
+      rect:
+        serializedVersion: 2
+        x: 2201
+        y: 427
+        width: 679
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647f73580a7c11e90800000000000000
+      internalID: -7056639648869124282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_11
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 150
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4cf66a3635d3e70800000000000000
+      internalID: 9096518509817480446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_12
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 0
+        width: 112
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e3995a2bafb1220800000000000000
+      internalID: 2457833666850143749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_13
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 0
+        width: 168
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13f7da275486d230800000000000000
+      internalID: 3663260856828293915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_14
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 7
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35233e3857ec22b40800000000000000
+      internalID: 5414116706171957843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_15
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 0
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31213b4ba938f82f0800000000000000
+      internalID: -968410694381530605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_16
+      rect:
+        serializedVersion: 2
+        x: 2547
+        y: 7
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76300cb0cbfe1c090800000000000000
+      internalID: -8015862270812748953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_17
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 0
+        width: 80
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc2f74cca5e85f0800000000000000
+      internalID: -752564254297370758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_18
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 7
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce66fe9b1f8a4840800000000000000
+      internalID: 5209133267801239236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layer3_foreground_19
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 0
+        width: 16
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaac54db3b1cce4d0800000000000000
+      internalID: -3103893065446339922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      layer3_foreground_0: 3779415124752336301
+      layer3_foreground_1: -4312585024980171502
+      layer3_foreground_10: -7056639648869124282
+      layer3_foreground_11: 9096518509817480446
+      layer3_foreground_12: 2457833666850143749
+      layer3_foreground_13: 3663260856828293915
+      layer3_foreground_14: 5414116706171957843
+      layer3_foreground_15: -968410694381530605
+      layer3_foreground_16: -8015862270812748953
+      layer3_foreground_17: -752564254297370758
+      layer3_foreground_18: 5209133267801239236
+      layer3_foreground_19: -3103893065446339922
+      layer3_foreground_2: -2453749362419839677
+      layer3_foreground_3: 2278285753482894383
+      layer3_foreground_4: -6309389855577497814
+      layer3_foreground_5: 374947988326719345
+      layer3_foreground_6: 1698341885039542568
+      layer3_foreground_7: -8959367818310772224
+      layer3_foreground_8: -9090563519596991782
+      layer3_foreground_9: 635104762263390180
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

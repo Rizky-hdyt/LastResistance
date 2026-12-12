@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a6256176679c8e4088624ddc5228bd9, type: 3}
+  m_Name: Boss_SangJagal
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.SangJagalData
+  bossName: Sang Jagal
+  maxHP: 480
+  walkSpeed: 2
+  slashDamage: 11
+  clawRange: 2
+  ragedClawCombos: 2
+  chargeDamage: 26
+  chargeSpeed: 9
+  slamDamage: 23
+  slamRadius: 3
+  waveHeight: 1
+  waveSpeed: 7
+  waveDamage: 15
+  jumpTime: 0.8
+  jumpHeight: 4.2
+  chainDamage: 32
+  chainRange: 3
+  spitDamage: 15
+  spitCount: 000000000300000005000000i
+  spitFlightTime: 0.85
+  spitGravity: 20
+  acidDamage: 15
+  acidDrops: 8
+  acidInterval: 0.3
+  acidWarnTime: 0.75
+  acidCooldown: 10
+  summonCount: 2
+  rageSpeedMultiplier: 1.3
+  rageDamageMultiplier: 1.2
+  farDistance: 7
+  hitFlashTime: 0.08
+  corpseTime: 2

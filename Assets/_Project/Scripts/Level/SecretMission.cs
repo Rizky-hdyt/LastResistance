@@ -2,6 +2,7 @@ using LastResistance.Core;
 using LastResistance.Lives;
 using LastResistance.Player;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 namespace LastResistance.Level
 {
@@ -28,11 +29,17 @@ namespace LastResistance.Level
         [Tooltip("Batas kamera di dalam Secret Mission, tile")]
         [SerializeField] Vector2 cameraMin;
         [SerializeField] Vector2 cameraMax;
+        [Tooltip("Cahaya global scene (opsional). Di dalam Secret Mission memakai warna dan intensitas di bawah, di luar kembali ke nilai awal (map revisi 13 Desember 2026: gambar map sudah berisi cahaya sendiri)")]
+        [SerializeField] Light2D globalLight;
+        [SerializeField] Color insideLightColor = new Color(0.62f, 0.7f, 1f);
+        [Min(0f)] [SerializeField] float insideLightIntensity = 0.42f;
 
         /// <summary>Secret Mission area ini sudah ditemukan (dimasuki), untuk Area Result (GDD 6.9).</summary>
         public static bool FoundThisArea { get; private set; }
 
         Vector2 levelMin, levelMax;
+        Color outsideLightColor;
+        float outsideLightIntensity;
         PlayerMovement player;
 
         public string MissionName => missionName;
@@ -43,6 +50,7 @@ namespace LastResistance.Level
             FoundThisArea = false;
             levelMin = cameraFollow.BoundsMin;
             levelMax = cameraFollow.BoundsMax;
+            if (globalLight != null) { outsideLightColor = globalLight.color; outsideLightIntensity = globalLight.intensity; }
         }
 
         void Start()
@@ -63,6 +71,12 @@ namespace LastResistance.Level
         {
             if (PlayerInside) cameraFollow.SetBounds(cameraMin, cameraMax);
             else cameraFollow.SetBounds(levelMin, levelMax);
+            if (globalLight != null)
+            {
+                bool inside = PlayerInside;
+                globalLight.color = inside ? insideLightColor : outsideLightColor;
+                globalLight.intensity = inside ? insideLightIntensity : outsideLightIntensity;
+            }
         }
 
         public void Enter(PlayerMovement who)

@@ -1,0 +1,229 @@
+{
+  "info": "Koordinat piksel game (gambar 2880x540 = gambar asli 1440x270 diperbesar 2x). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Revisi Rex 64 px: scaffold_bawah & scaffold_tengah digeser 4 px supaya ruang 72 px.",
+  "ukuran": [
+    2880,
+    540
+  ],
+  "lantai": [
+    {
+      "x": 0,
+      "y": 480,
+      "w": 784
+    },
+    {
+      "x": 896,
+      "y": 480,
+      "w": 544
+    },
+    {
+      "x": 1632,
+      "y": 480,
+      "w": 544
+    },
+    {
+      "x": 2272,
+      "y": 480,
+      "w": 608
+    }
+  ],
+  "lubang": [
+    {
+      "x": 784,
+      "w": 112,
+      "y_permukaan": 510,
+      "tipe": "hazard_lumpur_beracun"
+    },
+    {
+      "x": 1440,
+      "w": 192,
+      "y_permukaan": 510,
+      "tipe": "hazard_lumpur_beracun"
+    },
+    {
+      "x": 2176,
+      "w": 96,
+      "y_permukaan": 510,
+      "tipe": "hazard_lumpur_beracun"
+    }
+  ],
+  "platform": [
+    {
+      "nama": "meja_lab",
+      "tipe": "one_way",
+      "x": 120,
+      "y": 440,
+      "w": 120
+    },
+    {
+      "nama": "peti_kayu_bawah",
+      "tipe": "solid",
+      "x": 272,
+      "y": 432,
+      "w": 96
+    },
+    {
+      "nama": "peti_kayu_atas",
+      "tipe": "solid",
+      "x": 296,
+      "y": 384,
+      "w": 48
+    },
+    {
+      "nama": "catwalk_1",
+      "tipe": "one_way",
+      "x": 384,
+      "y": 304,
+      "w": 336
+    },
+    {
+      "nama": "platform_gantung_1",
+      "tipe": "one_way",
+      "x": 784,
+      "y": 288,
+      "w": 80
+    },
+    {
+      "nama": "lempeng_beton",
+      "tipe": "solid",
+      "x": 928,
+      "y": 256,
+      "w": 144
+    },
+    {
+      "nama": "tabung_kaca_pecah",
+      "tipe": "solid",
+      "x": 1076,
+      "y": 354,
+      "w": 48
+    },
+    {
+      "nama": "scaffold_bawah",
+      "tipe": "one_way",
+      "x": 1148,
+      "y": 396,
+      "w": 168
+    },
+    {
+      "nama": "scaffold_tengah",
+      "tipe": "one_way",
+      "x": 1148,
+      "y": 292,
+      "w": 164
+    },
+    {
+      "nama": "scaffold_atas",
+      "tipe": "one_way",
+      "x": 1148,
+      "y": 208,
+      "w": 168
+    },
+    {
+      "nama": "catwalk_2",
+      "tipe": "one_way",
+      "x": 1312,
+      "y": 208,
+      "w": 384
+    },
+    {
+      "nama": "platform_gantung_2",
+      "tipe": "one_way",
+      "x": 1504,
+      "y": 424,
+      "w": 64
+    },
+    {
+      "nama": "pipa_besar",
+      "tipe": "solid",
+      "x": 1768,
+      "y": 352,
+      "w": 304
+    },
+    {
+      "nama": "karung_pasir",
+      "tipe": "solid",
+      "x": 1848,
+      "y": 456,
+      "w": 72
+    },
+    {
+      "nama": "tong_bawah",
+      "tipe": "solid",
+      "x": 2096,
+      "y": 440,
+      "w": 60
+    },
+    {
+      "nama": "tong_atas",
+      "tipe": "solid",
+      "x": 2112,
+      "y": 400,
+      "w": 28
+    },
+    {
+      "nama": "mezzanine",
+      "tipe": "one_way",
+      "x": 2512,
+      "y": 272,
+      "w": 368
+    },
+    {
+      "nama": "saluran_ventilasi",
+      "tipe": "solid",
+      "x": 2576,
+      "y": 160,
+      "w": 160
+    }
+  ],
+  "tangga_panjat": [
+    {
+      "nama": "tangga_1",
+      "x": 656,
+      "w": 28,
+      "y_atas": 304,
+      "y_bawah": 480
+    },
+    {
+      "nama": "tangga_scaffold",
+      "x": 1236,
+      "w": 28,
+      "y_atas": 208,
+      "y_bawah": 480
+    },
+    {
+      "nama": "tangga_mezzanine",
+      "x": 2704,
+      "w": 28,
+      "y_atas": 160,
+      "y_bawah": 272
+    }
+  ],
+  "tangga_miring": [
+    {
+      "nama": "tangga_besi",
+      "x0": 2304,
+      "y0": 480,
+      "x1": 2512,
+      "y1": 272
+    }
+  ],
+  "pintu_keluar": {
+    "x": 2784,
+    "y": 160,
+    "w": 80,
+    "h": 112,
+    "sprite_x": 2752,
+    "sprite_y": 144,
+    "label": "LAB",
+    "menuju": "ruang_boss"
+  },
+  "spawn_pemain_saran": {
+    "x": 80,
+    "y": 480
+  },
+  "saran_parallax": {
+    "layer0_dinding_belakang": 0.2,
+    "layer1_peralatan_lab": 0.5,
+    "layer2_platform_gameplay": 1.0,
+    "layer3_foreground": 1.25
+  }
+}

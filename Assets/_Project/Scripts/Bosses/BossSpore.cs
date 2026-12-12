@@ -1,0 +1,78 @@
+using LastResistance.Core;
+using LastResistance.Health;
+using UnityEngine;
+
+namespace LastResistance.Bosses
+{
+    /// <summary>
+    /// Bola spora semburan boss Mutant Zombie (usulan, uji coba): terbang melengkung ke posisi pemain saat disembur.
+    /// Mengenai pemain → damage; menyentuh tanah atau dinding → pecah dan meninggalkan genangan (hanya tampilan).
+    /// </summary>
+    public class BossSpore : MonoBehaviour
+    {
+        [SerializeField] SpriteRenderer sprite;
+        [SerializeField] Sprite[] flyFrames;
+        [Min(1f)] [SerializeField] float fps = 12f;
+        [Tooltip("Jarak ke badan pemain yang dihitung kena, tile")]
+        [Min(0f)] [SerializeField] float hitRadius = 0.5f;
+        [SerializeField] BossVfx impactPrefab;
+        [Tooltip("Genangan yang tertinggal di tanah (hanya tampilan, opsional)")]
+        [SerializeField] BossVfx puddlePrefab;
+
+        Vector2 velocity;
+        float gravity;
+        int damage;
+        LayerMask groundMask;
+        Collider2D target;
+        bool done;
+        float t0;
+
+        public void Launch(Vector2 targetPos, float flightTime, float gravityTiles, int dmg, LayerMask ground)
+        {
+            gravity = gravityTiles; damage = dmg; groundMask = ground;
+            Vector2 from = transform.position;
+            float t = Mathf.Max(0.1f, flightTime);
+            velocity = new Vector2((targetPos.x - from.x) / t, (targetPos.y - from.y + 0.5f * gravity * t * t) / t);
+            var p = FindAnyObjectByType<PlayerHealth>();
+            if (p != null) target = p.GetComponent<Collider2D>();
+            t0 = Time.time;
+        }
+
+        void Update()
+        {
+            if (done) return;
+            if (flyFrames != null && flyFrames.Length > 0) sprite.sprite = flyFrames[Mathf.FloorToInt((Time.time - t0) * fps) % flyFrames.Length];
+            float dt = Time.deltaTime;
+            Vector2 p = transform.position;
+            Vector2 step = velocity * dt;
+            velocity.y -= gravity * dt;
+            // Ekor bola mengikuti arah terbang (sprite menghadap kanan).
+            transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg);
+
+            if (target != null && Vector2.Distance(target.ClosestPoint(p), p) <= hitRadius)
+            {
+                var h = target.GetComponentInParent<PlayerHealth>();
+                if (h != null) h.TakeDamage(damage, p);
+                Burst(p, false);
+                return;
+            }
+            var hit = Physics2D.Raycast(p, step.normalized, step.magnitude + 0.05f, groundMask);
+            if (hit.collider != null && !hit.collider.isTrigger && (velocity.y < 0f || hit.normal.y < 0.5f))
+            {
+                Burst(hit.point, hit.normal.y > 0.5f);
+                return;
+            }
+            transform.position = p + step;
+            if (transform.position.y < -30f) Destroy(gameObject);
+        }
+
+        void Burst(Vector2 at, bool onGround)
+        {
+            done = true;
+            GameAudio.Play(SfxId.GrenadeExplode);
+            if (impactPrefab != null) Instantiate(impactPrefab, at, Quaternion.identity);
+            if (onGround && puddlePrefab != null) Instantiate(puddlePrefab, at, Quaternion.identity);
+            Destroy(gameObject);
+        }
+    }
+}

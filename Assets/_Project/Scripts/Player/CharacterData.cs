@@ -50,6 +50,8 @@ namespace LastResistance.Player
         public LastResistance.Combat.MeleeData melee;
         [Tooltip("Gambar karakter di kartu Pilih Karakter")]
         public Sprite portrait;
+        [Tooltip("Potret kepala 24 × 24 di panel kiri atas HUD (dipotong dari gambar karakter, HUD kit 12 Desember 2026)")]
+        public Sprite hudPortrait;
         [Tooltip("Peran singkat, misalnya Assault atau Specialist")]
         public string role = "Assault";
         [Tooltip("Skill dan kelebihan di kartu (GDD 6.4)")]

@@ -1,0 +1,97 @@
+{
+  "info": "Ruang boss 1 layar. Koordinat piksel game (960x540 = asli 480x270 x2). Semua platform one_way. Revisi Rex 64 px: lift hidrolik naik 6 px supaya ruang di bawahnya 72 px.",
+  "ukuran": [
+    960,
+    540
+  ],
+  "kamera": "terkunci (1 layar penuh)",
+  "lantai": [
+    {
+      "x": 0,
+      "y": 480,
+      "w": 960
+    }
+  ],
+  "dinding": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 14,
+      "h": 480
+    },
+    {
+      "x": 946,
+      "y": 0,
+      "w": 14,
+      "h": 480
+    }
+  ],
+  "platform": [
+    {
+      "nama": "lift_hidrolik_kiri",
+      "tipe": "one_way",
+      "x": 128,
+      "y": 394,
+      "w": 120
+    },
+    {
+      "nama": "lift_hidrolik_kanan",
+      "tipe": "one_way",
+      "x": 712,
+      "y": 394,
+      "w": 120
+    },
+    {
+      "nama": "platform_gantung_kiri",
+      "tipe": "one_way",
+      "x": 264,
+      "y": 320,
+      "w": 112
+    },
+    {
+      "nama": "platform_gantung_kanan",
+      "tipe": "one_way",
+      "x": 584,
+      "y": 320,
+      "w": 112
+    },
+    {
+      "nama": "gantry_tengah",
+      "tipe": "one_way",
+      "x": 408,
+      "y": 248,
+      "w": 144
+    }
+  ],
+  "pintu_masuk": {
+    "x": 24,
+    "y": 368,
+    "w": 80,
+    "h": 112,
+    "sprite_x": -8,
+    "sprite_y": 352,
+    "catatan": "dari level lab; tutup & kunci setelah pemain masuk"
+  },
+  "pintu_keluar": {
+    "x": 856,
+    "y": 368,
+    "w": 80,
+    "h": 112,
+    "sprite_x": 824,
+    "sprite_y": 352,
+    "catatan": "terkunci sampai boss kalah"
+  },
+  "spawn_pemain_saran": {
+    "x": 64,
+    "y": 480
+  },
+  "spawn_boss_saran": {
+    "x": 480,
+    "y": 480
+  },
+  "area_boss_saran": {
+    "x": 280,
+    "w": 400,
+    "keterangan": "lantai tengah dikosongkan untuk gerakan boss"
+  }
+}

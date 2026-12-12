@@ -1,0 +1,328 @@
+fileFormatVersion: 2
+guid: e910e7bf1417c43419f1dc89e48a79ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8930370388767521063
+    second: projectile_impact_0
+  - first:
+      213: -6520239086294219979
+    second: projectile_impact_1
+  - first:
+      213: -5169918065398990210
+    second: projectile_impact_2
+  - first:
+      213: 314613399559292107
+    second: projectile_impact_3
+  - first:
+      213: 752180446134189637
+    second: projectile_impact_4
+  - first:
+      213: 4859055825948308409
+    second: projectile_impact_5
+  - first:
+      213: -787264700400018754
+    second: projectile_impact_6
+  - first:
+      213: -1744986513778636919
+    second: projectile_impact_7
+  - first:
+      213: -6564126600450752844
+    second: projectile_impact_8
+  - first:
+      213: 1918511995618796940
+    second: projectile_impact_9
+  - first:
+      213: 5418466978319479893
+    second: projectile_impact_10
+  - first:
+      213: 1998991013993336390
+    second: projectile_impact_11
+  - first:
+      213: 6341837337252668999
+    second: projectile_impact_12
+  - first:
+      213: -6945336395601206620
+    second: projectile_impact_13
+  - first:
+      213: 3294793040355872037
+    second: projectile_impact_14
+  - first:
+      213: 6726060386509396570
+    second: projectile_impact_15
+  - first:
+      213: 1130946116478112854
+    second: projectile_impact_16
+  - first:
+      213: -2379384749871267080
+    second: projectile_impact_17
+  - first:
+      213: -6403496809073045638
+    second: projectile_impact_18
+  - first:
+      213: -8255709981203978417
+    second: projectile_impact_19
+  - first:
+      213: -5772786288964496460
+    second: projectile_impact_20
+  - first:
+      213: -5965724333561216122
+    second: projectile_impact_21
+  - first:
+      213: -4673850676204616567
+    second: projectile_impact_22
+  - first:
+      213: 5777723289479686621
+    second: projectile_impact_23
+  - first:
+      213: 2175905965703685649
+    second: projectile_impact_24
+  - first:
+      213: -258954762658860154
+    second: projectile_impact_25
+  - first:
+      213: -3475083676959984639
+    second: projectile_impact_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: projectile_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 66
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d648d05273f01480800000000000000
+      internalID: -8930370388767521063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile_impact_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 66
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533c0d2c8157385a0800000000000000
+      internalID: -6520239086294219979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile_impact_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 66
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ab40239e2c048b0800000000000000
+      internalID: -5169918065398990210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile_impact_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 66
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc44f42583bbd5400800000000000000
+      internalID: 314613399559292107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      projectile_impact_0: -8930370388767521063
+      projectile_impact_1: -6520239086294219979
+      projectile_impact_10: 5418466978319479893
+      projectile_impact_11: 1998991013993336390
+      projectile_impact_12: 6341837337252668999
+      projectile_impact_13: -6945336395601206620
+      projectile_impact_14: 3294793040355872037
+      projectile_impact_15: 6726060386509396570
+      projectile_impact_16: 1130946116478112854
+      projectile_impact_17: -2379384749871267080
+      projectile_impact_18: -6403496809073045638
+      projectile_impact_19: -8255709981203978417
+      projectile_impact_2: -5169918065398990210
+      projectile_impact_20: -5772786288964496460
+      projectile_impact_21: -5965724333561216122
+      projectile_impact_22: -4673850676204616567
+      projectile_impact_23: 5777723289479686621
+      projectile_impact_24: 2175905965703685649
+      projectile_impact_25: -258954762658860154
+      projectile_impact_26: -3475083676959984639
+      projectile_impact_3: 314613399559292107
+      projectile_impact_4: 752180446134189637
+      projectile_impact_5: 4859055825948308409
+      projectile_impact_6: -787264700400018754
+      projectile_impact_7: -1744986513778636919
+      projectile_impact_8: -6564126600450752844
+      projectile_impact_9: 1918511995618796940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
