@@ -1,0 +1,328 @@
+fileFormatVersion: 2
+guid: 6ed5d29588972c94da7932878b59e78c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2572007075007095400
+    second: tetesan_racun_4frame_20x308_0
+  - first:
+      213: 6095743934838214746
+    second: tetesan_racun_4frame_20x308_1
+  - first:
+      213: -135888185614949747
+    second: tetesan_racun_4frame_20x308_2
+  - first:
+      213: -59565021048986761
+    second: tetesan_racun_4frame_20x308_3
+  - first:
+      213: -424805852600993578
+    second: tetesan_racun_4frame_20x308_4
+  - first:
+      213: 3701150984683072424
+    second: tetesan_racun_4frame_20x308_5
+  - first:
+      213: 7398774711487059811
+    second: tetesan_racun_4frame_20x308_6
+  - first:
+      213: -9019169628941290780
+    second: tetesan_racun_4frame_20x308_7
+  - first:
+      213: -4699896133533443650
+    second: tetesan_racun_4frame_20x308_8
+  - first:
+      213: 4971470178357499609
+    second: tetesan_racun_4frame_20x308_9
+  - first:
+      213: 7663720125539424708
+    second: tetesan_racun_4frame_20x308_10
+  - first:
+      213: 215693289148356125
+    second: tetesan_racun_4frame_20x308_11
+  - first:
+      213: -310812571851360549
+    second: tetesan_racun_4frame_20x308_12
+  - first:
+      213: -2085320249466660163
+    second: tetesan_racun_4frame_20x308_13
+  - first:
+      213: -3756741768055082790
+    second: tetesan_racun_4frame_20x308_14
+  - first:
+      213: -187163245313041038
+    second: tetesan_racun_4frame_20x308_15
+  - first:
+      213: 1996192562326491962
+    second: tetesan_racun_4frame_20x308_16
+  - first:
+      213: 7889864428867538542
+    second: tetesan_racun_4frame_20x308_17
+  - first:
+      213: -5780959009406417922
+    second: tetesan_racun_4frame_20x308_18
+  - first:
+      213: 4219026238016177240
+    second: tetesan_racun_4frame_20x308_19
+  - first:
+      213: 209817544156861921
+    second: tetesan_racun_4frame_20x308_20
+  - first:
+      213: -2942893227128272259
+    second: tetesan_racun_4frame_20x308_21
+  - first:
+      213: -2484939317333935991
+    second: tetesan_racun_4frame_20x308_22
+  - first:
+      213: -6004197503866189729
+    second: tetesan_racun_4frame_20x308_23
+  - first:
+      213: 8083110523797295983
+    second: tetesan_racun_4frame_20x308_24
+  - first:
+      213: 8124156678329193335
+    second: tetesan_racun_4frame_20x308_25
+  - first:
+      213: -8972825426012797464
+    second: tetesan_racun_4frame_20x308_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tetesan_racun_4frame_20x308_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 20
+        height: 308
+      alignment: 9
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d196e31356e4cd0800000000000000
+      internalID: -2572007075007095400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tetesan_racun_4frame_20x308_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 20
+        height: 308
+      alignment: 9
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5016c5efce689450800000000000000
+      internalID: 6095743934838214746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tetesan_racun_4frame_20x308_2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 20
+        height: 308
+      alignment: 9
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82af374a6a3d1ef0800000000000000
+      internalID: -135888185614949747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tetesan_racun_4frame_20x308_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 20
+        height: 308
+      alignment: 9
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773265fcde16c2ff0800000000000000
+      internalID: -59565021048986761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tetesan_racun_4frame_20x308_0: -2572007075007095400
+      tetesan_racun_4frame_20x308_1: 6095743934838214746
+      tetesan_racun_4frame_20x308_10: 7663720125539424708
+      tetesan_racun_4frame_20x308_11: 215693289148356125
+      tetesan_racun_4frame_20x308_12: -310812571851360549
+      tetesan_racun_4frame_20x308_13: -2085320249466660163
+      tetesan_racun_4frame_20x308_14: -3756741768055082790
+      tetesan_racun_4frame_20x308_15: -187163245313041038
+      tetesan_racun_4frame_20x308_16: 1996192562326491962
+      tetesan_racun_4frame_20x308_17: 7889864428867538542
+      tetesan_racun_4frame_20x308_18: -5780959009406417922
+      tetesan_racun_4frame_20x308_19: 4219026238016177240
+      tetesan_racun_4frame_20x308_2: -135888185614949747
+      tetesan_racun_4frame_20x308_20: 209817544156861921
+      tetesan_racun_4frame_20x308_21: -2942893227128272259
+      tetesan_racun_4frame_20x308_22: -2484939317333935991
+      tetesan_racun_4frame_20x308_23: -6004197503866189729
+      tetesan_racun_4frame_20x308_24: 8083110523797295983
+      tetesan_racun_4frame_20x308_25: 8124156678329193335
+      tetesan_racun_4frame_20x308_26: -8972825426012797464
+      tetesan_racun_4frame_20x308_3: -59565021048986761
+      tetesan_racun_4frame_20x308_4: -424805852600993578
+      tetesan_racun_4frame_20x308_5: 3701150984683072424
+      tetesan_racun_4frame_20x308_6: 7398774711487059811
+      tetesan_racun_4frame_20x308_7: -9019169628941290780
+      tetesan_racun_4frame_20x308_8: -4699896133533443650
+      tetesan_racun_4frame_20x308_9: 4971470178357499609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

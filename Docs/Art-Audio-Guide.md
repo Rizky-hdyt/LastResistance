@@ -25,10 +25,11 @@
 
 | Karakter | Sprite | Senjata tetap (GDD 4.1) | Melee |
 | ----- | ----- | ----- | ----- |
-| Rex | Raider_1 | Shotgun | Pukulan popor/tinju dari animasi serangan Raider_1 |
-| Kai | Raider_2 | Rifle | Ayunan popor dari animasi serangan Raider_2 |
+| Rex | **Sprite ronde 2** (buatan tim, 13 Desember 2026), `Art/Characters/Rex/Ronde2`, frame 96 × 96, tinggi 64 px, kaki di baris bawah | **Rifle** (revisi 13 Desember 2026, sesuai senjata di sprite; sebelumnya shotgun) | Pukul popor (6 frame) |
 
-Raider_3 (pemukul bat) dipakai sebagai **NPC penyintas** (GDD 5.4), dengan warna berbeda di tiap area.
+**Revisi 13 Desember 2026:** karakter hanya Rex. Kai, sheet Raider_1 dan Raider_2, serta animasi Rex craftpix lama dihapus dari proyek. Rex punya pose tembak 5 arah (atas, serong atas, depan, serong bawah, bawah di udara) dari sheet tembak 4 arah dan lari tembak 4 arah ronde 2; kilatan di sheet lari dibuang karena kilatan dipasang PlayerGun saat menembak.
+
+~~Raider_3 (pemukul bat) dipakai sebagai **NPC penyintas** (GDD 5.4), dengan warna berbeda di tiap area.~~ **Revisi 13 Desember 2026 malam:** NPC dihapus dulu dari level dan sheet Raider_3 dihapus dari proyek. Sprite NPC baru dibuat tim menyusul.
 
 ### 2.1 Animasi Pemain
 
@@ -45,18 +46,20 @@ Raider_3 (pemukul bat) dipakai sebagai **NPC penyintas** (GDD 5.4), dengan warna
 | Terkena serangan | Hurt | Disertai kedip selama 1 detik kebal |
 | Mati | Dead | — |
 
+**Rex sejak 13 Desember 2026 (sprite ronde 2, `AgentScripts/BuildSpriteRonde2.cs`):** diam 4, lari 8, lompat 4 (frame 1–2 naik, 3 turun, 0 jongkok dipakai untuk medkit), pukul popor 6, tembak 4 (kilatan di frame 1), isi peluru 6, kena serangan + mati 8 (frame 0–1 kena serangan, bangun = mati dibalik), panjat 4, dan **lari membidik** 8 (dibuat dari lari tembak depan dengan kilatan dibuang, karena kilatan berasal dari PlayerGun saat menembak). Lempar granat sementara memakai frame pukul popor 1–3. Tembak serong atas, ke atas, serong bawah, dan tembak 4 arah tidak dipakai (GDD A.4: tembakan horizontal). Catatan pembuat sheet: langkah lari frame 5–8 mengulang kaki yang sama dengan frame 1–4.
+
 ## 3. Musuh
 
 Perilaku dan tanda kemampuan tersembunyi ada di GDD 5.1, angkanya di Tabel Data.
 
 | Musuh | Sprite | Animasi yang dipakai |
 | ----- | ----- | ----- |
-| Zombie Man | Zombie Man | Walk, ancang-ancang + Attack (terjangan cakar), Hurt, Dead |
-| Zombie Woman | Zombie Woman | Sama dengan Zombie Man, lebih cepat |
-| Wild Zombie | Wild Zombie | Merangkak, menerjang, mengamuk. Sprite hanya ±1 tile, jadi area kena badannya dibuat 1,8 tile agar tembakan horizontal Rex (laras 1,3) dan Kai (laras 1,58) tetap kena **(usulan)** |
-| Soldier | Soldier_1 | Idle, patroli, bidik, tembak, terkena, mati. Pose radio dari frame tangan di telinga pada sheet Recharge |
-| Soldier cepat | Soldier_2 | Sama dengan Soldier |
-| Soldier granat | Soldier_3 | Sama dengan Soldier, ditambah lempar granat dengan tanda di tanah |
+| Zombie Man | **Sprite ronde 2** (13 Desember 2026), `Art/Enemies/Zombies/Ronde2`, 96 × 96, tinggi 60 px | Diam 4, jalan 8, serang 6 (frame 0–1 ancang-ancang, 2–4 terjangan), kena serangan + mati 8 |
+| Zombie Woman | Tidak dipakai dulu (revisi 13 Desember 2026 malam; sheet craftpix dihapus) | — |
+| Wild Zombie | Tidak dipakai dulu (revisi 13 Desember 2026 malam; sheet craftpix dihapus) | — |
+| Soldier | **Sprite ronde 2** (13 Desember 2026), `Art/Enemies/Soldiers/Ronde2`, 96 × 96, tinggi 64 px | Diam 4, jalan 8, tembak 4 (frame 0 bidik, 1–3 tembak), kena serangan + mati 8. Belum ada pose radio, sementara memakai pose diam |
+| Soldier cepat | Tidak dipakai dulu (revisi 13 Desember 2026 malam; sheet Soldier_2 dihapus) | — |
+| Soldier granat | Tidak dipakai dulu (revisi 13 Desember 2026 malam; sheet Soldier_3 dihapus) | — |
 
 ## 4. Boss Final
 
@@ -104,8 +107,8 @@ Gaya UI ada di GDD 7.5, dan tata letak setiap layar ada di GDD 6. Ikon berukuran
 
 | Kelompok | Sudah ada | Belum ada |
 | ----- | ----- | ----- |
-| Karakter | Rex (Raider_1) dan Kai (Raider_2) lengkap, NPC (Raider_3) | Frame lempar granat dan pakai medkit |
-| Musuh | Zombie Man, Zombie Woman, Wild Zombie, Soldier_1–3 | — |
+| Karakter | Rex (sprite ronde 2) | Frame lempar granat dan pakai medkit; **sprite NPC penyintas** (13 Desember 2026) |
+| Musuh | Zombie Man dan Soldier (sprite ronde 2). Sprite craftpix musuh dihapus 13 Desember 2026 | Sprite jenis musuh lain jika tim memakainya lagi |
 | Boss | — | **Sprite boss final** |
 | Lingkungan | Ruined City lengkap. Factory, Contaminated, dan CORE Facility berupa placeholder | Tileset dan latar final untuk tiga area itu |
 | Cutscene | 4 panel pembuka; 5 panel ending dari gambar pembuka | Gambar khusus ending (boss berlutut, jembatan runtuh) |

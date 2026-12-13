@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_ZombieWoman
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.MutantData
   hpMultiplier: 1
-  moveSpeed: 4
+  moveSpeed: 4.5
   sightRange: 8
   lungeDistance: 2
   clawRange: 1.5

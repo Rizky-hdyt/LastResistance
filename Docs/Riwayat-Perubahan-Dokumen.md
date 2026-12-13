@@ -204,3 +204,60 @@ Keputusan terbuka #7 (Mutant ×1,5), #10 (drop senjata Soldier), dan #11 (senjat
   - Semua jalur diuji dengan `ProbeReach` (geometri) dan `ProbeJump`/`ProbeLift` (lompatan dan lift sungguhan). Pintu masuk dan keluar juga diuji.
 
 **Bonus medkit NPC selamat (9 Desember 2026, permintaan tim):** NPC yang diselamatkan hidup-hidup memberi 1 medkit selain key item (GDD 5.4, Tabel Data 12, `Npc_Survivor.asset`). Jika tumpukan medkit atau storage penuh, medkit tetap dipegang NPC dan bisa diambil lagi dengan E. NPC yang gugur hanya menjatuhkan key item.
+
+## 10. Revisi 13 Desember 2026: sprite ronde 2, tangga panjat, dan ruang rahasia
+
+Tim memasukkan dua paket: `sprite_ronde2.zip` (Rex, Zombie, Soldier buatan tim) dan `map_revisi_rex64_ruang_rahasia.zip` (ruang rahasia untuk ketiga map revisi). Fitur tangga panjat sudah disetujui 12 Desember 2026, dan sprite panjat Rex ada di paket ini.
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 4.1 Weapons, Art & Audio Guide 2–3 | Rex = craftpix Raider_1, Zombie Man dan Soldier dasar = craftpix | Rex, Zombie Man, dan Soldier dasar memakai **sprite ronde 2** (96 × 96, PPU 32). Zombie Woman, Wild Zombie, Soldier cepat, Soldier granat, Kai, dan NPC tetap craftpix sampai sheet barunya ada | Dikerjakan |
+| GDD 4.1 Actions, 6.1, Player's Controls; Tabel Data 1 | Tangga di map dilewati (hanya bisa dilompati) | **Memanjat tangga W/S**: tanpa gravitasi, lewat platform satu arah, Spasi melompat dari tangga, tidak bisa menyerang saat memanjat, terlepas jika terkena serangan (usulan). Kecepatan 3 tile/detik dan jangkauan 0,3 tile **(usulan)**. Dua baris ubah tombol baru di Settings (Panjat naik/turun) | Disetujui 12 Desember, angka usulan |
+| GDD A.7, 2 Transisi, 4.1 Amunisi khusus, 9.3, 9.4; LDD 1.3, 2.3, 3.3; Tabel Data 8 | Shelter B-12, Hidden Armory, CORE Laboratory: jalur tile panjang (102–152 tile) | **Ruang Pemancar Radio Kota, Ruang Pompa B1, Lab Rahasia Proyek-07**: satu ruang 960 × 540 px. Pintu terkunci sampai key item ditemukan (kunci palka, sekring, kartu ID). Misi kecil di dalam (genset + siaran SOS, 3 katup, serum + data) membuka peti amunisi khusus. Hadiah tetap sesuai GDD (Kejut, Listrik, CORE). Bahaya memakai angka listrik/gas Tabel Data 8 | **Usulan**, menunggu persetujuan tim |
+| CLAUDE.md | Tangga panjat di daftar usulan yang belum disetujui | Dihapus dari daftar (sudah disetujui dan dimuat GDD) | Selesai |
+
+Catatan dan keputusan baru:
+
+1. **Kunci palka Kota dipindah** dari menara jaga (x 3386 px, letak di paket) ke atas jembatan layang (x 2896 px), karena menara jaga berada di balik CP4 dan checkpoint adalah batas satu arah. Pemain yang mengambil kunci di menara tidak bisa kembali ke palka. **(usulan)**
+2. **Hadiah tambahan dari paket gambar tidak dipakai:** kiriman pasokan sebelum boss mall, hujan asam Sang Jagal mati, serum kebal racun, dan data kelemahan boss. Semua itu aturan baru; jika tim mau, GDD perlu diubah dulu.
+3. **Lab:** tidak ada checkpoint tepat setelah loker 07. Batas satu arahnya akan memotong jalan kembali ke tangga besi, karena zona NPC di bawah mezzanine buntu. Amunisi CORE aman setelah CP5 di mezzanine.
+4. **Ruang rahasia lebih pendek** dari Secret Mission lama (satu layar setengah, bukan 100–150 tile), jadi target tambahan 2–3 menit (GDD 9.6) mungkin tidak tercapai. Perlu dilihat saat playtest.
+5. Lapisan cahaya ruang pompa diturunkan alpha-nya ke 0,45, karena proyek memakai color space Linear dan cahaya semi-transparan tampil kira-kira 2× lebih terang dari gambar paket.
+6. **Belum masuk GDD:** percobaan boss area (Mutant Zombie di Level 1, Sang Jagal di Level 2, 12 Desember 2026) dan penempatan baru map revisi (LDD 1.2a dan sejenisnya masih memakai tata letak lama).
+
+## 11. Revisi 13 Desember 2026 (sore): satu karakter, menu langsung, tembak 5 arah, checkpoint bebas, musuh lebih sulit
+
+Permintaan tim setelah uji coba. Semua langsung dikerjakan di kode dan data.
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, 3.1, 6.3, 6.4, 6.13; PRD 4.1, 5; CLAUDE.md | Start Game → Input Username → Pilih Karakter (Rex/Kai) → (Pilih Arena) | **Satu karakter (Rex)**. Start Game langsung ke **menu map** (Pilih Arena) dengan judul "n DARI 4 MAP TERBUKA". Layar Input Username dan Pilih Karakter dihapus. Progres dan Time Record memakai satu profil lokal "PEMAIN" **(usulan)**. Ruined City dimulai dari cutscene pembuka | Disetujui (permintaan tim) |
+| GDD A.4, 4.1, 6.1, Player's Controls | Tembakan hanya horizontal | **Tembak 5 arah** ke kursor: atas, serong atas, depan, serong bawah, bawah (bawah hanya di udara). J + W/S untuk keyboard saja. Pose tembak dari sheet tembak 4 arah dan lari tembak 4 arah Rex ronde 2 | Disetujui (permintaan tim) |
+| GDD 2 (arah gerak), 9.2, 9.4 | Checkpoint = batas satu arah | Checkpoint tetap menyimpan dan menjadi titik respawn, tetapi **pemain boleh kembali** ke arah checkpoint sebelumnya. Kunci palka Kota kembali ke menara jaga (letak paket) | Disetujui (permintaan tim) |
+| LDD (catatan awal), Level1–3 | Rintangan tata letak lama ikut terbawa ke map revisi | Dihapus kecuali **duri**: reruntuhan jatuh, listrik, turret, kabut/semburan gas, tuas listrik F2. Puzzle dan bahaya ruang rahasia tetap | Disetujui (permintaan tim) |
+| Tabel Data 6 | Zombie Man 2, Zombie Woman 4, Wild Zombie 2,5 (mengamuk 3,75) tile/detik. Soldier 1 peluru, jeda 2 / 1,2 detik | Zombie Man **3**, Zombie Woman **4,5**, Wild Zombie **3,25** (mengamuk **4,5**). Soldier dasar dan cepat menembak **rentetan 3 peluru** berjarak 0,08 detik **(usulan)**, jeda **1,6 / 1** detik. Soldier granat tidak berubah | Disetujui, angka usulan |
+| Art & Audio Guide 2 | Rex Raider_1, Kai Raider_2 | Kai, Raider_1, Raider_2, dan animasi Rex craftpix dihapus dari proyek. Raider_3 tetap untuk NPC | Selesai |
+
+Catatan:
+
+1. Rentetan 3 peluru membuat damage Soldier per tembakan menjadi 3× damage sentuhan area jika semuanya kena. Jika terlalu sulit saat playtest, turunkan jumlah peluru atau damage per peluru di Tabel Data 6.
+2. Musuh lain (Zombie Woman, Wild Zombie, Soldier cepat, Soldier granat) dan NPC masih memakai sprite craftpix karena belum ada sheet barunya.
+3. Senjata rifle (`Weapon_Rifle_*`) tidak dihapus karena masih dirujuk `ChestLoot`.
+
+## 12. Revisi 13 Desember 2026 (malam): rifle Rex, dua musuh, NPC dan puzzle lama dihapus
+
+Permintaan tim setelah uji coba revisi sore. Semua langsung dikerjakan di kode, data, dan scene (`AgentScripts/BuildDuaMusuhRifle.cs`).
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, A.4, 4.1, 4.2; Tabel Data 3, 4; Art & Audio Guide 2 | Rex memakai shotgun (5 butir menyebar), amunisi khusus 18 | Rex memakai **rifle** sesuai senjata di sprite: otomatis, 1 peluru lurus per tembakan, angka rifle Tabel Data 3 (8 damage, jeda 0,12 detik, magazine 30). Bekal awal 30 + 30. Amunisi khusus **60** peluru (2 magazine rifle) | Disetujui (permintaan tim) |
+| GDD A.1, 5.1, 9.3; Tabel Data 6; LDD; Art & Audio Guide 3 | Zombie Man, Zombie Woman, Wild Zombie, Soldier dasar, cepat, granat (4 jenis masih craftpix) | **Hanya Zombie Man dan Soldier dasar** dengan sprite baru. Keempat jenis lain diganti di posisi yang sama di Level 1–3 dan Final. Prefab, animasi, dan sheet craftpix-nya dihapus; aset angka (Enemy_*) disimpan | Disetujui (permintaan tim) |
+| GDD A.1, 5.4; Tabel Data 12; LDD; Art & Audio Guide 2 | NPC penyintas (Raider_3) di tiap main level memberi key item | **NPC dihapus dulu** dari Level 1–3, sheet Raider_3 dihapus. Script dan angka NPC disimpan untuk sprite NPC baru dari tim | Disetujui (permintaan tim) |
+| GDD A.1, 5.3, 9.3; LDD | Puzzle map lama di Level 1–3: tuas + barikade S1, gerbang berkunci mall, panel fuse + gerbang F6, pintu keycard + katup + gerbang C6 | **Dihapus** (art tidak cocok dengan map baru). Pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area kalah, pintu keluar Contaminated Zone langsung terbuka **(usulan)**. Final belum diubah | Disetujui (permintaan tim), cara membuka pintu keluar usulan |
+| Menu map (ArenaCatalog) | "Musuh baru" per level dan baris puzzle | "Musuh: Zombie, Soldier", baris puzzle dihapus | Selesai |
+
+Catatan:
+
+1. Ditemukan bug lama dari pemasangan map revisi: collider tilemap map lama masih tersimpan walau tile-nya sudah kosong, sehingga ada lantai tak terlihat di y 0. Pemain yang jatuh ke lubang map baru (misalnya lumpur beracun Contaminated Zone) tertahan lantai itu dan tidak kehilangan nyawa. Collider-nya sudah dibuat ulang (kosong), dan semua checkpoint, titik kembali, dan arena boss tetap berpijak.
+2. Karena Soldier cepat diganti Soldier dasar, Soldier di Abandoned Factory dan Contaminated Zone sekarang menembak dengan jeda 1,6 detik (sebelumnya 1 detik).
+3. Zip craftpix di folder `Assets/` tidak dihapus (file sumber milik tim, tidak dilacak git).

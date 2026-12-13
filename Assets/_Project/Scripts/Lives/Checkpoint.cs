@@ -4,8 +4,9 @@ using UnityEngine;
 namespace LastResistance.Lives
 {
     /// <summary>
-    /// Checkpoint (GDD A.8, 4.3, 9.2): aktif otomatis saat dilewati, menjadi titik respawn,
-    /// dan menjadi batas satu arah sehingga pemain tidak bisa kembali melewatinya.
+    /// Checkpoint (GDD A.8, 4.3, 9.2): aktif otomatis saat dilewati dan menjadi titik respawn (kondisi disimpan).
+    /// Revisi 13 Desember 2026 (permintaan tim): checkpoint bukan lagi batas satu arah, jadi pemain boleh kembali ke arah
+    /// checkpoint sebelumnya. Dinding lama (oneWayBarrier) selalu dimatikan.
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
     public class Checkpoint : MonoBehaviour
@@ -13,7 +14,7 @@ namespace LastResistance.Lives
         [SerializeField] SpriteRenderer beacon;
         [SerializeField] Sprite offSprite;
         [SerializeField] Sprite onSprite;
-        [Tooltip("Dinding tak terlihat di sisi kiri checkpoint, aktif setelah checkpoint dilewati")]
+        [Tooltip("Dinding satu arah lama. Sejak 13 Desember 2026 selalu mati (pemain boleh kembali)")]
         [SerializeField] Collider2D oneWayBarrier;
 
         public bool IsActive { get; private set; }
@@ -35,7 +36,7 @@ namespace LastResistance.Lives
         {
             IsActive = active;
             if (beacon != null) beacon.sprite = active ? onSprite : offSprite;
-            if (oneWayBarrier != null) oneWayBarrier.enabled = active;
+            if (oneWayBarrier != null) oneWayBarrier.enabled = false;
         }
     }
 }

@@ -1,0 +1,372 @@
+fileFormatVersion: 2
+guid: 66963abad6468114a9845010cf780d87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2211828839687993554
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_0
+  - first:
+      213: 8968259828124406378
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_1
+  - first:
+      213: -3763104820861657827
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_2
+  - first:
+      213: -4739329568898817010
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_3
+  - first:
+      213: 6431828489347401230
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_4
+  - first:
+      213: -3104338051229132538
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_5
+  - first:
+      213: 4948202302832904485
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_6
+  - first:
+      213: 6930193299301665365
+    second: rex_lari_bidik_serong_bawah_96x96_8frame_7
+  - first:
+      213: 877358600132580550
+    second: rex_lari_bidik_serong_bawah_0
+  - first:
+      213: -3966773227013821542
+    second: rex_lari_bidik_serong_bawah_1
+  - first:
+      213: -6329856831567857108
+    second: rex_lari_bidik_serong_bawah_2
+  - first:
+      213: 785671590510736893
+    second: rex_lari_bidik_serong_bawah_3
+  - first:
+      213: -2479358081628084565
+    second: rex_lari_bidik_serong_bawah_4
+  - first:
+      213: 8805395692495727696
+    second: rex_lari_bidik_serong_bawah_5
+  - first:
+      213: 6968608802565858794
+    second: rex_lari_bidik_serong_bawah_6
+  - first:
+      213: 2923151331937573938
+    second: rex_lari_bidik_serong_bawah_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c459859ff00d2c00800000000000000
+      internalID: 877358600132580550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9baf4354c033f8c0800000000000000
+      internalID: -3966773227013821542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a715bafb4d728a0800000000000000
+      internalID: -6329856831567857108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5328e162447ea00800000000000000
+      internalID: 785671590510736893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6609106fc879dd0800000000000000
+      internalID: -2479358081628084565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c66f5babc033a70800000000000000
+      internalID: 8805395692495727696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5299fd8c875b060800000000000000
+      internalID: 6968608802565858794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_lari_bidik_serong_bawah_7
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c59dc16ae119820800000000000000
+      internalID: 2923151331937573938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rex_lari_bidik_serong_bawah_0: 877358600132580550
+      rex_lari_bidik_serong_bawah_1: -3966773227013821542
+      rex_lari_bidik_serong_bawah_2: -6329856831567857108
+      rex_lari_bidik_serong_bawah_3: 785671590510736893
+      rex_lari_bidik_serong_bawah_4: -2479358081628084565
+      rex_lari_bidik_serong_bawah_5: 8805395692495727696
+      rex_lari_bidik_serong_bawah_6: 6968608802565858794
+      rex_lari_bidik_serong_bawah_7: 2923151331937573938
+      rex_lari_bidik_serong_bawah_96x96_8frame_0: 2211828839687993554
+      rex_lari_bidik_serong_bawah_96x96_8frame_1: 8968259828124406378
+      rex_lari_bidik_serong_bawah_96x96_8frame_2: -3763104820861657827
+      rex_lari_bidik_serong_bawah_96x96_8frame_3: -4739329568898817010
+      rex_lari_bidik_serong_bawah_96x96_8frame_4: 6431828489347401230
+      rex_lari_bidik_serong_bawah_96x96_8frame_5: -3104338051229132538
+      rex_lari_bidik_serong_bawah_96x96_8frame_6: 4948202302832904485
+      rex_lari_bidik_serong_bawah_96x96_8frame_7: 6930193299301665365
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

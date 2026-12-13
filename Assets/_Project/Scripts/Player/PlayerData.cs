@@ -17,6 +17,13 @@ namespace LastResistance.Player
         [Tooltip("Kecepatan gerak saat memakai medkit, tile/detik. Tabel Data 1: 2,75 (50%)")]
         [Min(0f)] public float medkitMoveSpeed = 2.75f;
 
+        [Header("Memanjat tangga (GDD 4.1, revisi 13 Desember 2026)")]
+        [Tooltip("Kecepatan naik/turun tangga, tile/detik. USULAN, Tabel Data 1: 3")]
+        [Min(0.1f)] public float climbSpeed = 3f;
+
+        [Tooltip("Jarak tengah badan dari tepi tangga yang masih bisa dipanjat, tile. USULAN, Tabel Data 1: 0,3")]
+        [Min(0f)] public float ladderReach = 0.3f;
+
         [Header("Lompat (GDD 4.1 dan 9.1)")]
         [Tooltip("Coyote time, detik. GDD 4.1: sekitar 0,1")]
         [Min(0f)] public float coyoteTime = 0.1f;

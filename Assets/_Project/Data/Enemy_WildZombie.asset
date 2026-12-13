@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_WildZombie
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.MutantData
   hpMultiplier: 2
-  moveSpeed: 2.5
+  moveSpeed: 3.25
   sightRange: 8
   lungeDistance: 4
   clawRange: 1.5
@@ -21,7 +21,7 @@ MonoBehaviour:
   attackCooldown: 1.5
   canRage: 1
   rageHpFraction: 0.2
-  rageMoveSpeed: 3.75
+  rageMoveSpeed: 4.5
   rageTelegraphTime: 0.3
   rageAttackCooldown: 0.8
   maxClimbHeight: 2

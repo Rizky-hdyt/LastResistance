@@ -57,6 +57,11 @@ namespace LastResistance.Level
 
         public bool IsOpened => opened;
         public Mode ChestMode => mode;
+        /// <summary>Peti Secret Mission terkunci sampai misi ruang rahasia selesai (SecretObjectiveGroup, usulan revisi
+        /// 13 Desember 2026).</summary>
+        public bool Locked { get; set; }
+        [Tooltip("Pesan saat peti masih terkunci")]
+        [SerializeField] string lockedMessage = "Peti terkunci. Selesaikan misi rahasia dulu";
         public override bool CanInteract => !opened || contents.Count > 0;
 
         void Start()
@@ -141,6 +146,12 @@ namespace LastResistance.Level
         public override void Interact(GameObject player)
         {
             if (!CanInteract) return;
+            if (Locked && !opened)
+            {
+                GameAudio.Play(SfxId.GunEmpty);
+                HintBanner.Show(lockedMessage);
+                return;
+            }
             var weapons = player.GetComponent<PlayerWeapons>();
             var storage = player.GetComponent<PlayerStorage>();
             if (weapons == null || storage == null) return;

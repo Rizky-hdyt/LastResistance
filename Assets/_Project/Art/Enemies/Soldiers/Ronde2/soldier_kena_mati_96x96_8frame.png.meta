@@ -1,0 +1,380 @@
+fileFormatVersion: 2
+guid: a7c049357edd7244f9c0d5ddaec32e11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8820490984350415116
+    second: soldier_kena_mati_96x96_8frame_0
+  - first:
+      213: 2472171476134471125
+    second: soldier_kena_mati_96x96_8frame_1
+  - first:
+      213: -6935194015791415658
+    second: soldier_kena_mati_96x96_8frame_2
+  - first:
+      213: -1183383211328374247
+    second: soldier_kena_mati_96x96_8frame_3
+  - first:
+      213: -8739565349357026278
+    second: soldier_kena_mati_96x96_8frame_4
+  - first:
+      213: 2772504626038829310
+    second: soldier_kena_mati_96x96_8frame_5
+  - first:
+      213: -7726304670944913094
+    second: soldier_kena_mati_96x96_8frame_6
+  - first:
+      213: 2014961082993521604
+    second: soldier_kena_mati_96x96_8frame_7
+  - first:
+      213: -7228705929968144043
+    second: soldier_kena_mati_96x96_8frame_8
+  - first:
+      213: 536380698363590954
+    second: soldier_kena_mati_96x96_8frame_9
+  - first:
+      213: 1589334410016229358
+    second: soldier_kena_mati_0
+  - first:
+      213: 1565820146860316291
+    second: soldier_kena_mati_1
+  - first:
+      213: 3131963253503488449
+    second: soldier_kena_mati_2
+  - first:
+      213: 3338410753811524912
+    second: soldier_kena_mati_3
+  - first:
+      213: 8031019659820349399
+    second: soldier_kena_mati_4
+  - first:
+      213: 730287194777524266
+    second: soldier_kena_mati_5
+  - first:
+      213: -6038317450288386760
+    second: soldier_kena_mati_6
+  - first:
+      213: 3648411488702262402
+    second: soldier_kena_mati_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: soldier_kena_mati_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7825aa9337e0610800000000000000
+      internalID: 1589334410016229358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38652c3a029eab510800000000000000
+      internalID: 1565820146860316291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1f6a63cf7f67b20800000000000000
+      internalID: 3131963253503488449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03da74794ea645e20800000000000000
+      internalID: 3338410753811524912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d735c794d9e37f60800000000000000
+      internalID: 8031019659820349399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a281bbc9550822a00800000000000000
+      internalID: 730287194777524266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83da4867546933ca0800000000000000
+      internalID: -6038317450288386760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_kena_mati_7
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c6d8a3be2c1a230800000000000000
+      internalID: 3648411488702262402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      soldier_kena_mati_0: 1589334410016229358
+      soldier_kena_mati_1: 1565820146860316291
+      soldier_kena_mati_2: 3131963253503488449
+      soldier_kena_mati_3: 3338410753811524912
+      soldier_kena_mati_4: 8031019659820349399
+      soldier_kena_mati_5: 730287194777524266
+      soldier_kena_mati_6: -6038317450288386760
+      soldier_kena_mati_7: 3648411488702262402
+      soldier_kena_mati_96x96_8frame_0: -8820490984350415116
+      soldier_kena_mati_96x96_8frame_1: 2472171476134471125
+      soldier_kena_mati_96x96_8frame_2: -6935194015791415658
+      soldier_kena_mati_96x96_8frame_3: -1183383211328374247
+      soldier_kena_mati_96x96_8frame_4: -8739565349357026278
+      soldier_kena_mati_96x96_8frame_5: 2772504626038829310
+      soldier_kena_mati_96x96_8frame_6: -7726304670944913094
+      soldier_kena_mati_96x96_8frame_7: 2014961082993521604
+      soldier_kena_mati_96x96_8frame_8: -7228705929968144043
+      soldier_kena_mati_96x96_8frame_9: 536380698363590954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

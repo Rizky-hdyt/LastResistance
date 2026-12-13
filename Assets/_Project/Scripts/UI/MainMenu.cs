@@ -8,8 +8,8 @@ namespace LastResistance.UI
 {
     /// <summary>
     /// Main Menu (GDD 6.2, 3.1): Start Game, Ranking, Settings, Exit. Dipilih dengan mouse (atau keyboard).
-    /// Start Game → Input Username → Pilih Karakter → (Pilih Arena) → cutscene → Ruined City (GDD 3.1).
-    /// Ranking menampilkan Top 10 lokal (GDD 6.12).
+    /// Revisi 13 Desember 2026: hanya satu karakter (Rex) dan tanpa Input Username, jadi Start Game langsung membuka
+    /// Pilih Arena (menu map: semua arena, mana yang sudah terbuka). Ranking menampilkan Top 10 lokal (GDD 6.12).
     /// </summary>
     public class MainMenu : MonoBehaviour
     {
@@ -19,8 +19,8 @@ namespace LastResistance.UI
         [SerializeField] Button settingsButton;
         [SerializeField] Button exitButton;
         [SerializeField] SettingsMenu settings;
-        [Tooltip("Scene setelah Start Game: cutscene pembuka, lalu Ruined City (GDD Game Flow). Input Username dan Pilih Karakter menyusul")]
-        [SerializeField] string firstAreaScene = "UsernameInput";
+        [Tooltip("Scene setelah Start Game: Pilih Arena (menu map)")]
+        [SerializeField] string firstAreaScene = "LevelSelect";
         [SerializeField] string rankingScene = "Ranking";
 
         void Awake()
@@ -28,7 +28,13 @@ namespace LastResistance.UI
             Time.timeScale = 1f;
             GameplayInput.SetEnabled(true);
             rankingButton.onClick.AddListener(() => SceneManager.LoadScene(rankingScene)); // GDD 6.12
-            startButton.onClick.AddListener(() => { LastResistance.Meta.RunSession.StartNewRun(); SceneManager.LoadScene(firstAreaScene); });
+            startButton.onClick.AddListener(() =>
+            {
+                LastResistance.Meta.PlayerSession.Username = LastResistance.Meta.PlayerSession.DefaultUsername;
+                LastResistance.Meta.CharacterSelection.Selected = null; // karakter bawaan prefab pemain: Rex
+                LastResistance.Meta.RunSession.StartNewRun();
+                SceneManager.LoadScene(firstAreaScene);
+            });
             settingsButton.onClick.AddListener(() => { buttons.SetActive(false); settings.Open(); });
             exitButton.onClick.AddListener(Quit);
             settings.Closed += () => { buttons.SetActive(true); Select(settingsButton); };

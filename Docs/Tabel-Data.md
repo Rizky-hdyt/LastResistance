@@ -16,6 +16,8 @@
 | --- | --- | --- |
 | Kecepatan gerak | 5,5 tile/detik | Sama untuk Rex dan Kai |
 | Kecepatan gerak saat memakai medkit | 2,75 tile/detik | 50% dari kecepatan normal |
+| Kecepatan memanjat tangga | 3 tile/detik **(usulan, 13 Desember 2026)** | Naik dan turun sama (GDD 4.1 Memanjat tangga). Sekitar 55% kecepatan gerak |
+| Jangkauan meraih tangga | 0,3 tile **(usulan)** | Jarak tengah badan dari tepi tangga yang masih bisa dipanjat dengan W/S |
 | Jarak terdorong saat terkena serangan | 1 tile | |
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |
 | Lama dorongan saat terkena serangan | 0,15 detik | Disetujui tim 26 November 2026. Selama itu input gerak dikunci; jarak dorongan tetap 1 tile |
@@ -41,10 +43,10 @@ Revisi GDD 9 Desember 2026: senjata tetap per karakter, semua tembakan lurus hor
 
 | Senjata | Damage per tembakan | Jeda tembak | Magazine | Reload | Jangkauan | Kecepatan peluru | Cara tembak |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Shotgun Rex (Common) | 6 butir × 5 (total 30) | 0,7 detik | 6 | 3,5 detik | 6 tile | 22 tile/detik | Sebaran 30° di sekitar garis mendatar, satu tembakan per klik |
-| Rifle Kai (Common) | 8 (Kai 10 dengan +25%) | 0,12 detik | 30 | 3 detik | 16 tile (Kai 18,4) | 28 tile/detik | Otomatis selama klik ditahan |
+| Shotgun (Common, tidak dipakai sejak 13 Desember 2026) | 6 butir × 5 (total 30) | 0,7 detik | 6 | 3,5 detik | 6 tile | 22 tile/detik | Sebaran 30° di sekitar garis mendatar, satu tembakan per klik |
+| **Rifle Rex (Common)** (revisi 13 Desember 2026) | 8 | 0,12 detik | 30 | 3 detik | 16 tile | 28 tile/detik | Otomatis selama klik ditahan |
 
-Modifier Kai (damage +25%, jangkauan +15%) mengikuti GDD.
+Revisi 13 Desember 2026: Rex memakai rifle (angka rifle di atas, tanpa modifier Kai karena Kai dihapus). Tembakan mengikuti 5 arah bidik (GDD A.4).
 
 **Tingkat senjata** (dikalikan ke angka Common, naik 1 tingkat per kit upgrade):
 
@@ -58,7 +60,7 @@ Magazine hasil pengali dibulatkan ke atas.
 
 **Amunisi khusus** (GDD 4.1, disetujui 9 Desember 2026). Damage mengikuti senjata dan tingkatnya. Di rifle, efek dibatasi waktu agar tidak terlalu kuat karena rifle menembak setiap 0,12 detik:
 
-| Amunisi | Shotgun Rex | Rifle Kai |
+| Amunisi | Shotgun (tidak dipakai) | Rifle Rex (13 Desember 2026) |
 | --- | --- | --- |
 | Kejut | Terdorong 3 tile dan berhenti menyerang 0,6 detik, sekali per tembakan untuk setiap musuh, berapa pun butir yang kena | Terdorong 1 tile dan berhenti menyerang 0,6 detik, paling sering sekali per 0,6 detik untuk musuh yang sama |
 | Listrik | Petir ke paling banyak 2 musuh lain dalam 3 tile dari musuh yang terkena, 15 damage, sekali per tembakan | Sama, tetapi paling sering sekali per 0,6 detik |
@@ -70,9 +72,9 @@ Turret yang terkena Amunisi Listrik mati 3 detik. Boss menghentikan peluru Amuni
 
 | Data | Nilai awal | Catatan |
 | --- | --- | --- |
-| Bekal awal di Ruined City | Magazine penuh + 1 magazine cadangan di storage: Rex 6 + 6, Kai 30 + 30 | GDD 4.1 |
+| Bekal awal di Ruined City | Magazine penuh + 1 magazine cadangan di storage: Rex 30 + 30 (rifle, revisi 13 Desember 2026; sebelumnya shotgun 6 + 6) | GDD 4.1 |
 | Isi 1 pickup amunisi | 1 magazine senjata karakter (tingkat saat ini): shotgun 6, rifle 30 | Berlaku untuk peti biasa, drop Soldier, dan peti persediaan |
-| Amunisi khusus dari peti Secret Mission | Rex 18 peluru (3 magazine shotgun), Kai 60 peluru (2 magazine rifle) | Disetujui 9 Desember 2026. Magazine slot 2 langsung terisi penuh, sisanya masuk storage. Total damage maksimal Common: Rex 540, Kai 600 |
+| Amunisi khusus dari peti Secret Mission | Rex **60 peluru (2 magazine rifle)** (revisi 13 Desember 2026; sebelumnya 18 peluru shotgun) | Angka rifle disetujui 9 Desember 2026. Magazine slot 2 langsung terisi penuh, sisanya masuk storage. Total damage maksimal Common: 480 |
 | Damage granat | 50 | Sama di seluruh radius ledakan |
 | Radius ledakan granat | 2 tile | |
 | Waktu meledak | Saat mengenai musuh, atau 1 detik setelah dilempar | |
@@ -98,18 +100,20 @@ Peluang utama (4%, 30%, dan 25%) ada di GDD 4.3. Tabel ini merinci hasil undiann
 
 HP musuh mengikuti rumus C.4 dan pengali di GDD 5.1. Damage serangan sama dengan damage sentuhan area (C.4), kecuali disebut lain.
 
+**Revisi 13 Desember 2026 malam:** hanya Zombie Man dan Soldier dasar yang dipakai. Angka Zombie Woman, Wild Zombie, Soldier cepat, dan Soldier granat tetap disimpan (aset data tidak dihapus) agar mudah dipakai lagi.
+
 | Musuh | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
 | --- | --- | --- | --- | --- | --- |
 Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturunkan dari angka musuh lama (disetujui 9 Desember 2026).
 
 | Musuh | Pengali HP (GDD 5.1) | HP L1 / L2 / L3 / Final | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | 2 tile/detik (semula 3, diturunkan 9 Desember 2026 atas permintaan tim, **usulan**) | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
-| Zombie Woman | ×1 | – / 40 / 50 / 60 | 4 tile/detik | Pemain terlihat dalam 8 tile | Sama seperti Zombie Man | 0,4 detik | 1,2 detik |
-| Wild Zombie | ×2 | – / – / 100 / 120 | Merangkak 2,5 tile/detik | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
-| Wild Zombie mengamuk | — | — | 3,75 tile/detik | — | Sama seperti Wild Zombie | 0,3 detik | 0,8 detik |
-| Soldier dasar | ×1 | 30 / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus horizontal 6 tile/detik | 0,4 detik | 2 detik |
-| Soldier cepat | ×1 | – / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Peluru lurus horizontal 9 tile/detik | 0,4 detik | 1,2 detik |
+| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | **3 tile/detik** (revisi 13 Desember 2026, permintaan tim: lebih cepat agar lebih sulit; sebelumnya 2) | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
+| Zombie Woman | ×1 | – / 40 / 50 / 60 | **4,5 tile/detik** (revisi 13 Desember 2026; sebelumnya 4) | Pemain terlihat dalam 8 tile | Sama seperti Zombie Man | 0,4 detik | 1,2 detik |
+| Wild Zombie | ×2 | – / – / 100 / 120 | Merangkak **3,25 tile/detik** (revisi 13 Desember 2026; sebelumnya 2,5) | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
+| Wild Zombie mengamuk | — | — | **4,5 tile/detik** (revisi 13 Desember 2026; sebelumnya 3,75) | — | Sama seperti Wild Zombie | 0,3 detik | 0,8 detik |
+| Soldier dasar | ×1 | 30 / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Rentetan **3 peluru** berjarak 0,08 detik (revisi 13 Desember 2026, **usulan**), 6 tile/detik, damage per peluru = damage sentuhan area | 0,4 detik | **1,6 detik** (sebelumnya 2) |
+| Soldier cepat | ×1 | – / 40 / 50 / 60 | 2 tile/detik saat patroli | Pemain terlihat dalam 12 tile | Rentetan **3 peluru** berjarak 0,08 detik, 9 tile/detik | 0,4 detik | **1 detik** (sebelumnya 1,2) |
 
 **Soldier granat** (mulai Contaminated Zone, 2 di L3 dan 3 di Final; pengali HP ×1; disetujui 9 Desember 2026):
 
@@ -180,6 +184,7 @@ Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander
 | Duri jatuh | 1,5 × damage sentuhan area | Area pemicu mulai 2,5 tile sebelum reruntuhan sampai 1 tile sesudahnya (awal: selebar 2 tile). Lama tanda **acak 0,2–1,2 detik** dan kecepatan jatuh **acak 16–22 tile/detik** setiap kali terpicu (awal tetap 0,8 detik dan 12 tile/detik). Pemain yang terus berlari terkena sekitar 1 dari 3 kali (uji 24 kali: 8 kena) |
 | Aliran listrik | Damage sentuhan area | Yang berselang: aktif 2 detik, mati 2 detik, tanda 0,5 detik |
 | Gas beracun | 4 HP setiap 0,5 detik | Semburan berselang: aktif 2 detik, mati 3 detik, tanda 0,5 detik |
+| Bahaya ruang rahasia (revisi 13 Desember 2026, usulan) | Mengikuti baris listrik atau gas di atas | Kabel memercik, genangan bersetrum, dan pagar listrik = aliran listrik. Semburan uap dan tetesan racun = gas beracun. Waktu nyala/mati dari baris di atas, bukan dari paket gambar (paket menyarankan periode 2,2–3 detik). Kolam limbah/cairan beracun = lubang |
 | Turret | Damage sentuhan area per peluru | HP = HP dasar musuh area (C.4). Jangkauan 10 tile. 3 peluru per rentetan dengan jeda 0,2 detik antar peluru, lalu jeda 2 detik. Tanda lampu merah 0,5 detik. Peluru 10 tile/detik |
 | Platform bergerak | — | 2 tile/detik, berhenti 1 detik di setiap ujung |
 
@@ -225,6 +230,8 @@ Angka lain, seperti peluang 4%, 3 magazine, dan 3 item di peti persediaan, dipil
 ## 12. NPC Penyintas (GDD 5.4, revisi 9 Desember 2026, usulan)
 
 NPC ikut bertarung melawan zombie penjaga dan bisa gugur. Semua angka **usulan** untuk playtest, disimpan di `Data/Npc_Survivor.asset`.
+
+**Revisi 13 Desember 2026 malam:** NPC dihapus dulu dari Level 1–3 sampai sprite NPC baru dari tim siap. Angka di bawah disimpan untuk NPC baru.
 
 | Data | Nilai | Catatan |
 | --- | --- | --- |

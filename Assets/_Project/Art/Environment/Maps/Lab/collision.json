@@ -1,5 +1,5 @@
 {
-  "info": "Koordinat piksel game (gambar 2880x540 = gambar asli 1440x270 diperbesar 2x). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Revisi Rex 64 px: scaffold_bawah & scaffold_tengah digeser 4 px supaya ruang 72 px.",
+  "info": "Koordinat piksel game (gambar 2880x540 = gambar asli 1440x270 diperbesar 2x). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Revisi Rex 64 px: scaffold_bawah & scaffold_tengah digeser 4 px supaya ruang 72 px. REVISI RUANG RAHASIA (Des 2026): loker rahasia \"07\" di bawah mezzanine (lihat \"pintu_rahasia\"), butuh item \"kartu_id\" dari papan scaffold atas (lihat \"item_kunci\").",
   "ukuran": [
     2880,
     540
@@ -225,5 +225,87 @@
     "layer1_peralatan_lab": 0.5,
     "layer2_platform_gameplay": 1.0,
     "layer3_foreground": 1.25
+  },
+  "pintu_rahasia": {
+    "nama": "loker_07",
+    "keterangan": "Loker tengah di bawah mezzanine (sebelum pintu LAB). Lampu pembaca kartu merah berkedip & cahaya hijau dari ventilasi loker = tanda. Bawa kartu_id lalu tekan ATAS/E di depan loker: pintu loker terayun, panel belakang turun jadi lorong. Tekan ATAS lagi untuk masuk.",
+    "butuh_item": "kartu_id",
+    "sprite": "5_pintu_rahasia/loker_rahasia_8frame_64x116.png",
+    "frame_w": 64,
+    "frame_h": 116,
+    "sprite_x": 2562,
+    "sprite_y": 364,
+    "frame": {
+      "terkunci": [
+        0,
+        1
+      ],
+      "membuka": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "terbuka": [
+        6,
+        7
+      ]
+    },
+    "fps": 8,
+    "gambar_tertutup_sudah_di_layer": "layers/layer2_platform_gameplay.png (frame 0)",
+    "pembaca_kartu": {
+      "sprite": "5_pintu_rahasia/pembaca_kartu_4frame_18x24.png",
+      "x": 2520,
+      "y": 394,
+      "w": 18,
+      "h": 24,
+      "frame": {
+        "terkunci": [
+          0,
+          1
+        ],
+        "diterima": [
+          2,
+          3
+        ]
+      },
+      "fps": 4
+    },
+    "area_interaksi": {
+      "x": 2508,
+      "y": 360,
+      "w": 150,
+      "h": 120
+    },
+    "area_masuk": {
+      "x": 2580,
+      "y": 370,
+      "w": 40,
+      "h": 110
+    },
+    "tombol_buka": "atas atau E (saat membawa kartu_id)",
+    "tombol_masuk": "atas",
+    "menuju": "ruang_rahasia",
+    "spawn_di_ruang": {
+      "x": 132,
+      "y": 480
+    },
+    "spawn_kembali": {
+      "x": 2600,
+      "y": 480
+    },
+    "ikon_tanda": "5_pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
+  },
+  "item_kunci": {
+    "nama": "kartu_id",
+    "keterangan": "di papan scaffold paling atas, dekat kain yang tergantung",
+    "x": 1280,
+    "y": 192,
+    "w": 16,
+    "h": 16,
+    "sprite": "5_pintu_rahasia/item_kartu_id_6frame_16x16.png",
+    "frame": 6,
+    "fps": 8,
+    "ikon_hud": "5_pintu_rahasia/ikon_hud_kartu_id_16x16.png"
   }
 }

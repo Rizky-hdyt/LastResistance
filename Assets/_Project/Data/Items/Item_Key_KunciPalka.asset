@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b913b021b66c824ba94f0a74851ba18, type: 3}
+  m_Name: Item_Key_KunciPalka
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Inventory.ItemData
+  itemName: Kunci palka
+  kind: 3
+  ammoType: 0
+  icon: {fileID: 21300000, guid: 2b6315aefc206034fb972d6db0baf61d, type: 3}
+  worldSprite: {fileID: 3802824772706968418, guid: 3dd4b78c964a6d747a17258e405966e6, type: 3}
+  maxStack: 1

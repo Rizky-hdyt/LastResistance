@@ -15,49 +15,43 @@ MonoBehaviour:
   arenas:
   - name: Ruined City
     scene: Level1_RuinedCity
-    features: 'Musuh baru:
+    features: 'Musuh:
 
-      Zombie Man, Soldier
+      Zombie, Soldier
 
       Rintangan:
 
-      duri, lubang, duri jatuh
+      duri, lubang
 
-      Puzzle: selamatkan NPC
-
-      Secret: Shelter B-12
+      Secret: Ruang Pemancar
 
       (Amunisi Kejut)'
   - name: Abandoned Factory
     scene: Level2_Factory
-    features: 'Musuh baru:
+    features: 'Musuh:
 
-      Zombie Woman,
-
-      Soldier cepat
+      Zombie, Soldier
 
       Rintangan:
 
-      listrik, turret
+      kolam limbah
 
-      Puzzle: fuse dan panel
+      Secret: Ruang Pompa B1
 
-      Secret: Hidden Armory'
+      (Amunisi Listrik)'
   - name: Contaminated Zone
     scene: Level3_ContaminatedZone
-    features: 'Musuh baru:
+    features: 'Musuh:
 
-      Wild Zombie,
-
-      Soldier granat
+      Zombie, Soldier
 
       Rintangan:
 
-      gas beracun
+      duri, lumpur beracun
 
-      Puzzle: katup gas
+      Secret: Lab Proyek-07
 
-      Secret: CORE Laboratory'
+      (Amunisi CORE)'
   - name: The CORE Facility
     scene: Final_CoreFacility
     features: 'Semua musuh

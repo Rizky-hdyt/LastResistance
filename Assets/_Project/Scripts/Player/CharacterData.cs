@@ -4,7 +4,7 @@ using UnityEngine;
 namespace LastResistance.Player
 {
     /// <summary>
-    /// Angka yang membedakan Rex dan Kai (revisi GDD 9 Desember 2026: Nova dihapus).
+    /// Angka karakter. Sejak 13 Desember 2026 hanya Rex (Kai dan Nova dihapus).
     /// Sumber: GDD B.4, 4.1, 4.2 (modifier karakter). Semua nilai awal untuk playtest.
     /// </summary>
     [CreateAssetMenu(menuName = "Last Resistance/Character Data", fileName = "Character_")]
@@ -16,15 +16,16 @@ namespace LastResistance.Player
         [Min(1)] public int maxHP = 150;
 
         [Header("Senjata tetap (GDD A.4, 4.1)")]
-        [Tooltip("Senjata tembak karakter per tingkat: 0 Common, 1 Uncommon, 2 Rare. Rex shotgun, Kai rifle. " +
+        [Tooltip("Senjata tembak karakter per tingkat: 0 Common, 1 Uncommon, 2 Rare. Rex rifle (13 Desember 2026, " +
+                 "sesuai senjata di sprite ronde 2; sebelumnya shotgun). " +
                  "Kit upgrade menaikkan 1 tingkat")]
         public RangedWeaponData[] weaponLevels = new RangedWeaponData[3];
 
         [Tooltip("Amunisi cadangan di storage saat awal permainan, dalam magazine. GDD 4.1: sekitar 1 magazine")]
         [Min(0)] public int startingReserveMagazines = 1;
 
-        [Tooltip("Jumlah peluru amunisi khusus dari peti Secret Mission. Tabel Data 4: Rex 18 (3 magazine shotgun), " +
-                 "Kai 60 (2 magazine rifle)")]
+        [Tooltip("Jumlah peluru amunisi khusus dari peti Secret Mission. Tabel Data 4: " +
+                 "60 untuk rifle (2 magazine)")]
         [Min(1)] public int specialAmmoRounds = 18;
 
         [Header("Modifier (GDD 4.2)")]
@@ -41,12 +42,12 @@ namespace LastResistance.Player
         [Min(0f)] public float rangedRangeMultiplier = 1f;
 
         [Header("Tampilan dan kartu Pilih Karakter (GDD 6.4)")]
-        [Tooltip("Animasi karakter (sprite craftpix Raider): Rex Raider_1, Kai Raider_2")]
+        [Tooltip("Animasi karakter: Rex_R2 (sprite ronde 2)")]
         public RuntimeAnimatorController animator;
         [Tooltip("Lama animasi terkena serangan dan lempar granat, detik (panjang klip Hit dan Grenade karakter ini)")]
         [Min(0.01f)] public float hitAnimDuration = 0.2f;
         [Min(0.01f)] public float grenadeAnimDuration = 0.3f;
-        [Tooltip("Data melee: Rex pukulan popor dan tinju, Kai ayunan popor (angka sama, Tabel Data 2)")]
+        [Tooltip("Data melee: pukulan popor (Tabel Data 2)")]
         public LastResistance.Combat.MeleeData melee;
         [Tooltip("Gambar karakter di kartu Pilih Karakter")]
         public Sprite portrait;

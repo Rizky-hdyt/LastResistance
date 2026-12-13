@@ -9,9 +9,11 @@ using UnityEngine.InputSystem;
 namespace LastResistance.Weapons
 {
     /// <summary>
-    /// Menembak senjata tembak aktif lurus horizontal ke sisi kursor (GDD A.4, revisi 9 Desember 2026: tidak ada bidikan
-    /// atas, bawah, atau diagonal), reload manual (R) atau otomatis saat magazine habis, reload batal saat ganti slot atau
-    /// terkena serangan. Saat melee aktif, klik kiri melakukan melee. Cadangan J menembak ke arah hadap karakter (GDD 6.1).
+    /// Menembak senjata tembak aktif ke arah kursor, dibulatkan ke 5 arah: atas, serong atas, depan, serong bawah, dan bawah
+    /// (bawah hanya saat di udara). Revisi 13 Desember 2026 (permintaan tim, sprite Rex ronde 2 punya pose tembak 4 arah):
+    /// menggantikan aturan tembak horizontal 9 Desember. Reload manual (R) atau otomatis saat magazine habis, reload batal
+    /// saat ganti slot atau terkena serangan. Saat melee aktif, klik kiri melakukan melee. Cadangan J menembak ke arah hadap;
+    /// W menahan bidikan ke atas (serong saat bergerak), S ke serong bawah (lurus bawah saat di udara) (GDD 6.1).
     /// Karakter sprite badan penuh (craftpix Raider) tidak memakai badan atas terpisah: pose tembak dan reload dimainkan
     /// oleh <see cref="PlayerAnimator"/>.
     /// </summary>
@@ -53,7 +55,8 @@ namespace LastResistance.Weapons
         [Tooltip("Layer yang menghentikan peluru: tanah dan musuh")]
         [SerializeField] LayerMask hitMask;
 
-        InputAction fireAction, reloadAction;
+        InputAction fireAction, reloadAction, climbAction;
+        PlayerMovement movement;
         float nextFireTime;
         float reloadEndTime;
         float flashUntil;
@@ -72,6 +75,8 @@ namespace LastResistance.Weapons
         {
             fireAction = InputSystem.actions.FindAction("Gameplay/Fire", true);
             reloadAction = InputSystem.actions.FindAction("Gameplay/Reload", true);
+            climbAction = InputSystem.actions.FindAction("Gameplay/Climb", false); // W/S: arah bidik tembakan J
+            movement = GetComponent<PlayerMovement>();
         }
 
         void OnEnable()
@@ -93,8 +98,7 @@ namespace LastResistance.Weapons
             var slot = weapons.ActiveRanged;
             bool keyboardFire = fireAction.activeControl != null && fireAction.activeControl.device is Keyboard;
 
-            // Arah tembak hanya horizontal (GDD A.4): ke sisi kursor; tembakan dari J ke arah hadap.
-            AimDirection = new Vector2(keyboardFire ? facing.Direction : facing.CursorSide, 0f);
+            AimDirection = ComputeAim(keyboardFire);
 
             if (playerAnimator != null)
             {
@@ -148,6 +152,26 @@ namespace LastResistance.Weapons
             }
         }
 
+        // Arah bidik mentah: dari bahu ke kursor, atau dari tombol W/S untuk tembakan J. Dibulatkan ke 5 pose di UpdateAimPose.
+        Vector2 ComputeAim(bool keyboardFire)
+        {
+            if (keyboardFire)
+            {
+                float side = facing.Direction;
+                float v = climbAction != null ? climbAction.ReadValue<float>() : 0f;
+                bool moving = movement != null && Mathf.Abs(movement.Velocity.x) > 0.01f;
+                bool air = movement != null && !movement.IsGrounded;
+                if (v > 0.5f) return moving ? new Vector2(side, 1f) : Vector2.up;
+                if (v < -0.5f) return air ? Vector2.down : new Vector2(side, -1f);
+                return new Vector2(side, 0f);
+            }
+            Vector2 origin = aimPivot != null ? (Vector2)aimPivot.position : (Vector2)transform.position + Vector2.up * 0.5f;
+            Vector2 d = facing.CursorWorldPosition - origin;
+            if (d.sqrMagnitude < 0.0001f) return new Vector2(facing.CursorSide, 0f);
+            if (Mathf.Abs(d.x) < 0.0001f) d.x = 0.0001f * facing.CursorSide;
+            return d.normalized;
+        }
+
         static bool HasAimSprites(RangedWeaponData d)
         {
             if (d.aimSprites == null) return false;
@@ -155,8 +179,8 @@ namespace LastResistance.Weapons
             return false;
         }
 
-        // Sejak revisi 9 Desember 2026 arah tembak selalu horizontal, jadi pose yang dipakai selalu "depan" (indeks 2).
-        // Ujung laras diambil dari aimMuzzles[2]. Pose lain dibiarkan untuk sprite badan atas lama.
+        // Pose bidik: 0 atas, 1 serong atas, 2 depan, 3 serong bawah, 4 bawah (hanya di udara; di tanah menjadi serong bawah).
+        // Ujung laras tiap pose dari aimMuzzles (diukur dari sprite Rex ronde 2, BuildSpriteRonde2).
         static readonly float[] PoseAngles = { 90f, 45f, 0f, -45f, -90f };
         float recoilUntil;
 
@@ -168,6 +192,7 @@ namespace LastResistance.Weapons
             float elevation = Mathf.Atan2(dir.y, Mathf.Abs(dir.x)) * Mathf.Rad2Deg;
             AimPose = elevation > verticalFrom ? 0 : elevation > diagonalFrom ? 1 : elevation >= -diagonalFrom ? 2
                     : elevation >= -verticalFrom ? 3 : 4;
+            if (AimPose == 4 && movement != null && movement.IsGrounded) AimPose = 3;
 
             if (d.aimSprites != null && AimPose < d.aimSprites.Length && d.aimSprites[AimPose] != null)
                 upperBody.sprite = d.aimSprites[AimPose];
@@ -198,9 +223,10 @@ namespace LastResistance.Weapons
 
             int damage = GameRound.ToInt(d.damagePerProjectile * character.rangedDamageMultiplier);
             float range = d.range * character.rangedRangeMultiplier;
-            // Peluru lurus horizontal (GDD A.4). Shotgun tetap menyebar di sekitar garis mendatar (Tabel Data 3).
-            float baseAngle = AimDirection.x >= 0f ? 0f : 180f;
-            if (playerAnimator != null) playerAnimator.PlayShot(d.fireInterval);
+            // Peluru searah pose bidik, ke sisi hadap kursor. Shotgun menyebar di sekitar arah itu (Tabel Data 3).
+            float pose = PoseAngles[AimPose];
+            float baseAngle = AimDirection.x >= 0f ? pose : 180f - pose;
+            if (playerAnimator != null) playerAnimator.PlayShot(d.fireInterval, AimPose);
             for (int i = 0; i < d.projectilesPerShot; i++)
             {
                 float t = d.projectilesPerShot == 1 ? 0.5f : i / (float)(d.projectilesPerShot - 1);

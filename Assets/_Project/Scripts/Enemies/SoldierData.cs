@@ -24,6 +24,10 @@ namespace LastResistance.Enemies
         [Min(0f)] public float telegraphTime = 0.4f;
         [Tooltip("Jeda antar tembakan, detik. Ruined City 2, mulai Abandoned Factory 1,2")]
         [Min(0.1f)] public float fireInterval = 2f;
+        [Tooltip("Peluru per tembakan (rentetan). Revisi 13 Desember 2026, permintaan tim: 3 (usulan)")]
+        [Min(1)] public int burstCount = 3;
+        [Tooltip("Jeda antar peluru dalam rentetan, detik. Usulan 13 Desember 2026: 0,08 (hampir bersamaan)")]
+        [Min(0.01f)] public float burstSpacing = 0.08f;
 
         [Header("Memanggil bantuan (GDD 5.1, Tabel Data 6)")]
         [Tooltip("Soldier terakhir di kelompoknya yang tidak dikalahkan dalam waktu ini memakai radio, detik: 3")]

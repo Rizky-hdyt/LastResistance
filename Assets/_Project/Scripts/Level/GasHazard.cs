@@ -11,7 +11,7 @@ namespace LastResistance.Level
     /// dan tanpa kebal 1 detik. Sebagian bisa dimatikan lewat katup (GDD 5.3); kondisinya mengikuti checkpoint (GDD A.8).
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
-    public class GasHazard : MonoBehaviour, ICheckpointState, IPuzzleSwitchable
+    public class GasHazard : MonoBehaviour, ICheckpointState, IPuzzleSwitchable, IHazardState
     {
         [SerializeField] HazardData data;
         [Tooltip("Semburan berselang. False = kabut diam yang aktif terus")]

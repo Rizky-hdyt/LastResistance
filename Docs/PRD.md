@@ -56,10 +56,8 @@ Aturan setiap fitur ditulis di GDD. Tabel ini hanya menunjukkan letak aturannya 
 ### 4.1 Scene
 
 ```
-MainMenu
-UsernameInput
-CharacterSelect
-LevelSelect          (Pilih Arena, GDD 6.13, revisi 9 Desember 2026)
+MainMenu             (Start Game langsung ke LevelSelect; UsernameInput dan CharacterSelect dihapus 13 Desember 2026)
+LevelSelect          (Pilih Arena / menu map, GDD 6.13)
 Cutscene_Opening
 Level1_RuinedCity
 Secret1_ShelterB12
@@ -154,7 +152,7 @@ Batas scope mengikuti GDD: Design Document 1 (Scope tetap kecil), C.2 (tanpa tok
 
 Game dianggap selesai jika pemain dapat:
 
-* Memasukkan username dan memilih karakter
+* Membuka menu map dari Start Game dan memilih arena yang sudah terbuka (revisi 13 Desember 2026)
 * Bergerak, melompat, dan memakai kemampuan karakter
 * Memakai melee, senjata tembak, granat, dan medkit
 * Membawa maksimal 2 ranged weapon, menukarnya, dan reload

@@ -27,8 +27,8 @@ Cara membaca rujukan: huruf + angka (A.8, C.4) = bagian elemen formal dan dinami
 
 ## Aturan kerja
 
-1. **Ikuti urutan Development Priority** (PRD 6) dan MVP (PRD 5). MVP memakai satu karakter dulu: Rex.
-2. **Jangan menambah fitur di luar scope**: tanpa open world, multiplayer, crafting kompleks, skill tree, toko/mata uang, simpan di tengah area. Yang disimpan hanya Time Record, Ranking lokal, dan progres arena per username + karakter di pintu keluar area (GDD A.8 dan 2, revisi 9 Desember 2026). Ide baru ditandai sebagai **usulan** dan ditanyakan dulu.
+1. **Ikuti urutan Development Priority** (PRD 6) dan MVP (PRD 5). Karakter hanya Rex dengan rifle (revisi 13 Desember 2026; Kai dihapus). Musuh hanya Zombie Man dan Soldier dasar dulu; NPC dan puzzle map lama dihapus dari Level 1–3 (revisi 13 Desember 2026 malam).
+2. **Jangan menambah fitur di luar scope**: tanpa open world, multiplayer, crafting kompleks, skill tree, toko/mata uang, simpan di tengah area. Yang disimpan hanya Time Record, Ranking lokal, dan progres arena di pintu keluar area (GDD A.8 dan 2, revisi 9 Desember 2026; sejak 13 Desember 2026 satu profil lokal, tanpa username dan pilih karakter). Ide baru ditandai sebagai **usulan** dan ditanyakan dulu.
 3. **Angka gameplay tidak di-hardcode.** Simpan di ScriptableObject di `Assets/_Project/Data/`, dengan nilai awal dari Docs/Tabel-Data.md. Semua angka di sana masih nilai awal untuk playtest.
 4. **Jangan mengarang angka atau aturan.** Jika sesuatu belum ada di dokumen atau tercatat di PRD 11, tanyakan dulu.
 5. **Satu MonoBehaviour per file `.cs`**, nama file sama dengan nama class (agar build player tidak rusak).
@@ -67,10 +67,9 @@ Assets/_Project/
 
 ## Scene (PRD 4.1)
 
-MainMenu, UsernameInput, CharacterSelect, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ending, Ranking.
+MainMenu, LevelSelect, Cutscene_Opening, Level1_RuinedCity, Secret1_ShelterB12, Level2_Factory, Secret2_HiddenArmory, Level3_ContaminatedZone, Secret3_CoreLaboratory, Final_CoreFacility, Cutscene_Ending, Ending, Ranking.
 Area Result, Game Over, Pause, Inventory, dan Settings adalah panel UI di dalam scene level.
 
 ## Usulan yang belum disetujui tim
 
-- Memanjat tangga (W/S). Jangan dibuat sebelum GDD 4.1 dan 6.1 memuatnya dan saya minta.
 - Warna aksen Secret Mission (GDD 7.3) masih keputusan terbuka. Pakai warna placeholder.

@@ -1,0 +1,277 @@
+{
+  "catatan": "RUANG RAHASIA: Ruang Pemancar RADIO KOTA (lantai 3 & 2 stasiun radio). Koordinat piksel game (gambar 960x540 = asli 480x270 x2). Masuk dari palka atap (tangga di kiri atas). Misi: ambil jeriken bensin di rak kiri bawah -> isi genset -> lampu menyala -> siarkan SOS di meja siaran -> keluar lewat tangga palka.",
+  "level_size": {
+    "w": 960,
+    "h": 540
+  },
+  "view_size": {
+    "w": 640,
+    "h": 360,
+    "catatan": "kamera mengikuti pemain (atau zoom out 960x540 seperti ruang boss)"
+  },
+  "ground_y": 480,
+  "spawn": {
+    "x": 176,
+    "y": 216
+  },
+  "pintu_kembali": {
+    "nama": "tangga_palka",
+    "area": {
+      "x": 120,
+      "y": 28,
+      "w": 40,
+      "h": 48
+    },
+    "tombol": "atas",
+    "keterangan": "panjat tangga sampai atas lalu tekan ATAS",
+    "menuju": "level kota (atap radio)",
+    "spawn_di_level": {
+      "x": 3136,
+      "y": 256
+    }
+  },
+  "solids": [
+    {
+      "name": "plafon",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 40
+    },
+    {
+      "name": "dinding kiri",
+      "x": 0,
+      "y": 0,
+      "w": 24,
+      "h": 480
+    },
+    {
+      "name": "dinding kanan",
+      "x": 936,
+      "y": 0,
+      "w": 24,
+      "h": 480
+    },
+    {
+      "name": "lantai bawah",
+      "x": 0,
+      "y": 480,
+      "w": 960,
+      "h": 60
+    },
+    {
+      "name": "lantai atas kiri (pelat)",
+      "x": 24,
+      "y": 216,
+      "w": 504,
+      "h": 24
+    },
+    {
+      "name": "lantai atas kanan (pelat)",
+      "x": 624,
+      "y": 216,
+      "w": 312,
+      "h": 24
+    },
+    {
+      "name": "meja siaran",
+      "x": 232,
+      "y": 168,
+      "w": 128,
+      "h": 48
+    },
+    {
+      "name": "lemari arsip",
+      "x": 88,
+      "y": 408,
+      "w": 48,
+      "h": 72
+    },
+    {
+      "name": "peti pijakan",
+      "x": 344,
+      "y": 448,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "puing lantai jebol",
+      "x": 544,
+      "y": 468,
+      "w": 64,
+      "h": 12
+    },
+    {
+      "name": "genset",
+      "x": 640,
+      "y": 400,
+      "w": 136,
+      "h": 80
+    }
+  ],
+  "one_way_platforms": [
+    {
+      "name": "rak dinding",
+      "x": 40,
+      "y": 324,
+      "w": 96,
+      "h": 8
+    }
+  ],
+  "ladders": [
+    {
+      "name": "tangga palka (keluar ke atap)",
+      "x": 128,
+      "y": 28,
+      "w": 24,
+      "h": 188
+    },
+    {
+      "name": "tangga lantai bawah > lantai atas kanan",
+      "x": 880,
+      "y": 204,
+      "w": 24,
+      "h": 276
+    }
+  ],
+  "hazards": [
+    {
+      "name": "genangan air bersetrum",
+      "x": 300,
+      "y": 466,
+      "w": 120,
+      "h": 14,
+      "tipe": "listrik",
+      "selalu_aktif": true
+    }
+  ],
+  "hazards_berkala": [
+    {
+      "name": "kabel putus memercik",
+      "x": 404,
+      "y": 124,
+      "w": 40,
+      "h": 92,
+      "tipe": "listrik",
+      "periode": 2.4,
+      "nyala": 0.9,
+      "mulai": 0.0,
+      "sprite": "sprite/percikan_kabel_4frame_40x104.png",
+      "sprite_x": 400,
+      "sprite_y": 112,
+      "frame_aman": [
+        0,
+        3
+      ],
+      "frame_bahaya": [
+        1,
+        2
+      ]
+    }
+  ],
+  "item": [
+    {
+      "nama": "jeriken_bensin",
+      "x": 56,
+      "y": 296,
+      "w": 24,
+      "h": 28,
+      "sprite": "sprite/item_jeriken_6frame_24x28.png",
+      "frame": 6,
+      "fps": 8,
+      "keterangan": "di rak dinding kiri bawah (naik lemari arsip)"
+    }
+  ],
+  "objek_misi": [
+    {
+      "nama": "genset",
+      "urutan": 1,
+      "butuh_item": "jeriken_bensin",
+      "tombol": "atas / E",
+      "area": {
+        "x": 632,
+        "y": 340,
+        "w": 152,
+        "h": 140
+      },
+      "sprite": "sprite/genset_3frame_152x112.png",
+      "sprite_x": 628,
+      "sprite_y": 372,
+      "frame": {
+        "mati": [
+          0
+        ],
+        "menyala": [
+          1,
+          2
+        ]
+      },
+      "efek": "genset menyala: tampilkan layer/1b_lampu_menyala_960x540.png dan lampu ON AIR"
+    },
+    {
+      "nama": "meja_siaran",
+      "urutan": 2,
+      "syarat": "genset menyala",
+      "tombol": "atas / E",
+      "area": {
+        "x": 232,
+        "y": 100,
+        "w": 128,
+        "h": 68
+      },
+      "sprite_layar": "sprite/layar_siaran_3frame_18x14.png",
+      "layar_x": 334,
+      "layar_y": 148,
+      "frame": {
+        "mati": [
+          0
+        ],
+        "siap": [
+          1
+        ],
+        "terkirim": [
+          2
+        ]
+      },
+      "efek": "SOS terkirim ke Zona Aman (misi selesai)"
+    }
+  ],
+  "lampu_on_air": {
+    "sprite": "sprite/lampu_on_air_2frame_64x30.png",
+    "x": 262,
+    "y": 56,
+    "frame": {
+      "mati": [
+        0
+      ],
+      "nyala": [
+        1
+      ]
+    }
+  },
+  "kilat_genangan": {
+    "sprite": "sprite/kilat_genangan_3frame_128x20.png",
+    "x": 300,
+    "y": 462,
+    "fps": 10,
+    "keterangan": "hiasan di atas genangan bersetrum (selalu berbahaya)"
+  },
+  "layers": [
+    {
+      "file": "layer/0_latar_960x540.png",
+      "draw": "paling belakang"
+    },
+    {
+      "file": "layer/1_main_960x540.png",
+      "draw": "di belakang pemain (lantai, perabot, platform)"
+    },
+    {
+      "file": "layer/1b_lampu_menyala_960x540.png",
+      "draw": "tampilkan setelah genset menyala (di atas layer 1)"
+    },
+    {
+      "file": "layer/2_depan_960x540.png",
+      "draw": "di depan pemain"
+    }
+  ]
+}

@@ -864,6 +864,11 @@ public static class BuildUjiMap
     // map baru; geometri map lama (tile jalur utama, platform, mobil, puing, lubang, platform bergerak, latar) dibuang.
     // Ruang Secret Mission di kanan scene (x ≥ 300) tidak diubah. Semua penempatan baru berstatus usulan (map lebih pendek
     // dari tata letak LDD). Scene asli disalin ke _Cadangan sekali; menjalankan ulang selalu mulai dari salinan itu.
+    // Revisi 13 Desember 2026 (permintaan tim): rintangan map lama selain duri tidak dipindah lagi (duri jatuh, listrik,
+    // turret, kabut dan semburan gas, tuas listrik F2). Puzzle (tuas S1 + barikade, panel fuse, katup) tetap.
+    // Revisi 13 Desember 2026 malam: NPC, tuas + barikade, gerbang berkunci, panel fuse, dan katup dihapus, musuh varian diganti
+    // Zombie_Man/Soldier oleh AgentScripts/BuildDuaMusuhRifle.cs (jalankan sesudah BuildRuangRahasia). Prefab varian musuh sudah
+    // dihapus, jadi salinan cadangan berisi Missing Prefab untuk musuh itu: pulihkan prefabnya dari git sebelum menjalankan ulang.
     const string Cadangan = "_Cadangan/2026-12-13_sebelum-map-revisi/";
 
     static Ctx OpenLevel(string sceneName, string smRoot, int clearBeforeX, string[] keep)
@@ -897,6 +902,10 @@ public static class BuildUjiMap
             if (t.name != "Ground" && t.name != "Decor" && t.name != smRoot && t != isi) { Object.DestroyImmediate(t.gameObject); removed++; }
         int tiles = ClearTilesBefore(c.level.Find("Ground").GetComponent<Tilemap>(), clearBeforeX)
                   + ClearTilesBefore(c.level.Find("Decor").GetComponent<Tilemap>(), clearBeforeX);
+        // Bentuk CompositeCollider2D tilemap tidak dibuat ulang sendiri saat tile dihapus (lantai lama tak terlihat tertinggal).
+        var groundCol = c.level.Find("Ground").GetComponent<TilemapCollider2D>();
+        if (groundCol != null) { groundCol.compositeOperation = Collider2D.CompositeOperation.None; groundCol.compositeOperation = Collider2D.CompositeOperation.Merge; }
+        c.level.Find("Ground").GetComponent<CompositeCollider2D>()?.GenerateGeometry();
         foreach (Transform t in c.Find("Background").Cast<Transform>().ToList()) Object.DestroyImmediate(t.gameObject);
         var sky = c.Find("Main Camera").Find("BG_Sky"); if (sky != null) sky.gameObject.SetActive(false);
         c.Refresh();
@@ -982,10 +991,9 @@ public static class BuildUjiMap
         {
             S1 + "Spike_1", S1 + "Spike_2", S1 + "Tuas_S1", S1 + "Barikade_S1", "CP1/Checkpoint_CP1",
             S2 + "PetiBiasa_S2", S2 + "ZombieMan_1", S2 + "ZombieMan_2", S2 + "ZombieMan_3",
-            S3 + "Spike_S3_1", S3 + "Spike_S3_2", S3 + "Soldier_S3_Lantai2", S3 + "Soldier_S3_Lantai3", S3 + "PetiBiasa_S3", S3 + "Reruntuhan_S3", "CP2/Checkpoint_CP2",
+            S3 + "Spike_S3_1", S3 + "Spike_S3_2", S3 + "Soldier_S3_Lantai2", S3 + "Soldier_S3_Lantai3", S3 + "PetiBiasa_S3", "CP2/Checkpoint_CP2",
             S4 + "Lampu_Padam", S4 + "Lampu_Petunjuk", S4 + "ZombieMan_4", S4 + "Soldier_S4", S4 + "PetiBiasa_S4", S4 + "Semak_PetiS4", S4 + "TitikKembali_Shelter", S4 + "PintuGorong_S4", "CP3/Checkpoint_CP3",
-            S5 + "Spike_S5_1", S5 + "Spike_S5_2", S5 + "Reruntuhan_1", S5 + "Reruntuhan_2", S5 + "Reruntuhan_3", S5 + "Reruntuhan_4",
-            S5 + "Soldier_S5_1", S5 + "Soldier_S5_2", S5 + "PintuBantuan_228", S5 + "KelompokSoldier_S5", S5 + "PetiBiasa_S5", "CP4/Checkpoint_CP4",
+            S5 + "Spike_S5_1", S5 + "Spike_S5_2", S5 + "Soldier_S5_1", S5 + "Soldier_S5_2", S5 + "PintuBantuan_228", S5 + "KelompokSoldier_S5", S5 + "PetiBiasa_S5", "CP4/Checkpoint_CP4",
             S5b + "ZombieMan_5", S5b + "ZombieMan_6", S5b + "ZombieMan_7", S5b + "ZombieMan_8", S5b + "NPC_Penyintas", "CP5/Checkpoint_CP5",
             S6 + "PetiPersediaan", S6 + "GerbangKunci", S6 + "Gerbang_Keluar", S6 + "PintuKeluar_Area1",
         };
@@ -1004,7 +1012,6 @@ public static class BuildUjiMap
         Put(c, s, S3 + "Spike_S3_1", 1488, G); Put(c, s, S3 + "Spike_S3_2", 1520, G);
         Put(c, s, S3 + "Soldier_S3_Lantai2", 1690, 396, 4f); Put(c, s, S3 + "Soldier_S3_Lantai3", 1560, 312, 6f);
         Put(c, s, S3 + "PetiBiasa_S3", 1460, 224, 6f);
-        Put(c, s, S3 + "Reruntuhan_S3", 1776, G);
         Put(c, s, "CP2/Checkpoint_CP2", 1830, G);
         // S4 petunjuk Secret Mission: lampu padam, peti di semak, Soldier berjaga di atap bus, lampu menyala di samping gorong-gorong.
         Put(c, s, S4 + "Lampu_Padam", 1866, G);
@@ -1017,8 +1024,6 @@ public static class BuildUjiMap
         // S5 ujian gabungan: kubangan limbah (gambar map), duri, duri jatuh dari jembatan layang, peti di atap mobil biru,
         // kelompok 2 Soldier di depan Radio Kota, Soldier bantuan keluar dari pintu Radio Kota.
         Put(c, s, S5 + "Spike_S5_1", 2584, G); Put(c, s, S5 + "Spike_S5_2", 2616, G);
-        Put(c, s, S5 + "Reruntuhan_1", 2672, G);
-        Put(c, s, S5 + "Reruntuhan_2", 2744, G); Put(c, s, S5 + "Reruntuhan_3", 2808, G); Put(c, s, S5 + "Reruntuhan_4", 2872, G);
         Put(c, s, S5 + "PetiBiasa_S5", 2948, 444, 4f);
         Put(c, s, S5 + "Soldier_S5_1", 3060, G); Put(c, s, S5 + "Soldier_S5_2", 3124, G);
         Follow(c, S5 + "KelompokSoldier_S5", S5 + "Soldier_S5_1");
@@ -1060,11 +1065,10 @@ public static class BuildUjiMap
         var keep = new[]
         {
             F1 + "PetiBiasa_F1", F1 + "ZombieWoman_1", F1 + "ZombieMan_1", CP + "Checkpoint_CP1",
-            F2 + "Tuas_F2", F2 + "Genangan_F2_1", F2 + "Genangan_F2_2", F2 + "PetiBiasa_F2_Bawah", F2 + "Kabel_F2_1", F2 + "Kabel_F2_2",
-            F2 + "SoldierCepat_F2_1", F2 + "SoldierCepat_F2_2", F2 + "PetiBiasa_F2_Atas", CP + "Checkpoint_CP2",
-            F3 + "Turret_F3", F3 + "ZombieWoman_2", F3 + "ZombieWoman_3", F3 + "Soldier_F3", F3 + "PetiBiasa_F3", F3 + "Lampu",
+            F2 + "PetiBiasa_F2_Bawah", F2 + "SoldierCepat_F2_1", F2 + "SoldierCepat_F2_2", F2 + "PetiBiasa_F2_Atas", CP + "Checkpoint_CP2",
+            F3 + "ZombieWoman_2", F3 + "ZombieWoman_3", F3 + "Soldier_F3", F3 + "PetiBiasa_F3", F3 + "Lampu",
             F3 + "TitikKembali_Armory", F3 + "PintuServis_F3", CP + "Checkpoint_CP3",
-            F4 + "Kabel_F4_1", F4 + "Kabel_F4_2", F4 + "PetiBiasa_F4", F4 + "SoldierCepat_F4", F4 + "Soldier_F4", F4 + "PintuPabrik_202",
+            F4 + "PetiBiasa_F4", F4 + "SoldierCepat_F4", F4 + "Soldier_F4", F4 + "PintuPabrik_202",
             F4 + "PintuBantuan_202", F4 + "KelompokSoldier_F4", CP + "Checkpoint_CP4",
             F5 + "ZombieWoman_4", F5 + "ZombieWoman_5", F5 + "ZombieMan_2", F5 + "NPC_Penyintas", CP + "Checkpoint_CP5",
             F6 + "PetiPersediaan", F6 + "PanelFuse", F6 + "PanelFuse_Kunci", F6 + "Gerbang_Keluar", F6 + "PintuKeluar_Area2",
@@ -1078,25 +1082,19 @@ public static class BuildUjiMap
         Put(c, s, F1 + "ZombieWoman_1", 300, G); Put(c, s, F1 + "ZombieMan_1", 380, G);
         Put(c, s, CP + "Checkpoint_CP1", 575, G);
         // F2 lorong listrik: tuas mematikan 2 genangan, kabel di atas kontainer dan konveyor, Soldier cepat di catwalk dan kontainer.
-        Put(c, s, F2 + "Tuas_F2", 604, G);
-        Put(c, s, F2 + "Genangan_F2_1", 650, G); Put(c, s, F2 + "Genangan_F2_2", 714, G);
         Put(c, s, F2 + "PetiBiasa_F2_Bawah", 752, G);
         Put(c, s, F2 + "PetiBiasa_F2_Atas", 562, 166, 4f);
         Put(c, s, F2 + "SoldierCepat_F2_1", 690, 166, 2f);
-        Put(c, s, F2 + "Kabel_F2_1", 860, 246);
         Put(c, s, F2 + "SoldierCepat_F2_2", 930, 246, 4f);
-        Put(c, s, F2 + "Kabel_F2_2", 1052, 222);
         Put(c, s, CP + "Checkpoint_CP2", 1000, G);
         // F3 koridor turret: 2 Zombie Woman, Soldier, peti di perancah, turret di tiang menghadap kiri, pintu servis Hidden Armory.
         Put(c, s, F3 + "ZombieWoman_2", 1070, G); Put(c, s, F3 + "ZombieWoman_3", 1120, G);
         Put(c, s, F3 + "PetiBiasa_F3", 1190, 206, 2f);
         Put(c, s, F3 + "Soldier_F3", 1220, G);
-        Put(c, s, F3 + "Turret_F3", 1300, G);
         Put(c, s, F3 + "PintuServis_F3", 1340, G); Follow(c, F3 + "Lampu", F3 + "PintuServis_F3");
         Put(c, s, F3 + "TitikKembali_Armory", 1372, G);
         Put(c, s, CP + "Checkpoint_CP3", 1400, G);
         // F4 ujian gabungan: kabel di lantai, peti di lantai beton atas, kelompok Soldier, Soldier bantuan dari pintu di bawah tangga.
-        Put(c, s, F4 + "Kabel_F4_1", 1430, G); Put(c, s, F4 + "Kabel_F4_2", 1490, G);
         Put(c, s, F4 + "PetiBiasa_F4", 1450, 190, 2f);
         Put(c, s, F4 + "SoldierCepat_F4", 1540, 190);
         Put(c, s, F4 + "Soldier_F4", 1520, G);
@@ -1128,16 +1126,15 @@ public static class BuildUjiMap
                      C5 = "C5_PenyelamatanNPC/", C6 = "C6_RuangKatup/", CP = "Checkpoint/";
         var keep = new[]
         {
-            C1 + "Kabut_C1_1", C1 + "Kabut_C1_2", C1 + "WildZombie_1", C1 + "ZombieWoman_1", C1 + "WildZombie_2", C1 + "PetiBiasa_C1", CP + "Checkpoint_CP1",
-            C2 + "Semburan_C2_1", C2 + "Semburan_C2_2", C2 + "Semburan_C2_3", C2 + "PetiBiasa_C2", C2 + "SoldierGranat_C2", C2 + "ZombieMan_1",
+            C1 + "WildZombie_1", C1 + "ZombieWoman_1", C1 + "WildZombie_2", C1 + "PetiBiasa_C1", CP + "Checkpoint_CP1",
+            C2 + "PetiBiasa_C2", C2 + "SoldierGranat_C2", C2 + "ZombieMan_1",
             C2 + "ZombieWoman_2", C2 + "AnakTangga_C2_Langkan", CP + "Checkpoint_CP2",
-            C3 + "Spike_C3_1", C3 + "Spike_C3_2", C3 + "Kabel_C3", C3 + "SoldierCepat_C3_1", C3 + "WildZombie_3", C3 + "SoldierCepat_C3_2",
+            C3 + "Spike_C3_1", C3 + "Spike_C3_2", C3 + "SoldierCepat_C3_1", C3 + "WildZombie_3", C3 + "SoldierCepat_C3_2",
             C3 + "PetiBiasa_C3", C3 + "Lampu", C3 + "TitikKembali_Lab", C3 + "PintuLab_C3", CP + "Checkpoint_CP3",
-            C4 + "ZombieWoman_3", C4 + "Kabut_C4", C4 + "PetiBiasa_C4", C4 + "SoldierGranat_C4", C4 + "SoldierCepat_C4", C4 + "PintuBantuan_211",
+            C4 + "ZombieWoman_3", C4 + "PetiBiasa_C4", C4 + "SoldierGranat_C4", C4 + "SoldierCepat_C4", C4 + "PintuBantuan_211",
             C4 + "KelompokSoldier_C4", CP + "Checkpoint_CP4",
             C5 + "WildZombie_4", C5 + "ZombieWoman_4", C5 + "ZombieMan_2", C5 + "NPC_Penyintas", C5 + "PetiBiasa_C5", CP + "Checkpoint_CP5",
-            C6 + "Gerbang_Keluar", C6 + "PintuRuangKatup", C6 + "PintuKeluar_Area3", C6 + "PintuKeycard", C6 + "Semburan_Keluar_1",
-            C6 + "Semburan_Keluar_2", C6 + "Katup_1", C6 + "Katup_2", C6 + "PetiPersediaan", C6 + "KatupGerbangKeluar",
+            C6 + "Gerbang_Keluar", C6 + "PintuRuangKatup", C6 + "PintuKeluar_Area3", C6 + "PintuKeycard", C6 + "Katup_1", C6 + "Katup_2", C6 + "PetiPersediaan", C6 + "KatupGerbangKeluar",
         };
         var c = OpenLevel("Level3_ContaminatedZone", "SM_CoreLaboratory", 307, keep);
         var l = LabMap(c, false);
@@ -1145,7 +1142,6 @@ public static class BuildUjiMap
 
         // C1: peti di meja lab, 2 kabut gas, Wild Zombie + Zombie Woman di lantai, Wild Zombie di catwalk.
         Put(c, s, C1 + "PetiBiasa_C1", 200, 440);
-        Put(c, s, C1 + "Kabut_C1_1", 430, G); Put(c, s, C1 + "Kabut_C1_2", 640, G);
         Put(c, s, C1 + "WildZombie_1", 480, G); Put(c, s, C1 + "ZombieWoman_1", 580, G);
         Put(c, s, C1 + "WildZombie_2", 600, 304);
         Put(c, s, CP + "Checkpoint_CP1", 930, G);
@@ -1162,13 +1158,11 @@ public static class BuildUjiMap
         Put(c, s, C2 + "PetiBiasa_C2", 1180, 396, 2f);
         Put(c, s, C2 + "ZombieWoman_2", 1250, G);
         Put(c, s, C2 + "SoldierGranat_C2", 1280, 292, 4f);
-        Put(c, s, C2 + "Semburan_C2_1", 1336, G); Put(c, s, C2 + "Semburan_C2_2", 1376, G); Put(c, s, C2 + "Semburan_C2_3", 1416, G);
         Put(c, s, CP + "Checkpoint_CP2", 1660, G);
         // C3 gerbang lab: peti, duri, Soldier cepat, kabel, Wild Zombie di bawah lengkungan pipa, Soldier cepat di atas pipa, pintu lab.
         Put(c, s, C3 + "PetiBiasa_C3", 1690, G);
         Put(c, s, C3 + "Spike_C3_1", 1720, G); Put(c, s, C3 + "Spike_C3_2", 1752, G);
         Put(c, s, C3 + "SoldierCepat_C3_1", 1800, G);
-        Put(c, s, C3 + "Kabel_C3", 1940, G);
         Put(c, s, C3 + "SoldierCepat_C3_2", 1960, 352);
         Put(c, s, C3 + "WildZombie_3", 1990, G);
         Put(c, s, C3 + "PintuLab_C3", 2030, G); Follow(c, C3 + "Lampu", C3 + "PintuLab_C3");
@@ -1177,8 +1171,7 @@ public static class BuildUjiMap
         // C4 (lantai di bawah tangga besi dan mezzanine): Zombie Woman, kabut, peti, kelompok Soldier, bantuan dari pintu gambar map.
         Put(c, s, CP + "Checkpoint_CP4", 2290, G);
         Put(c, s, C4 + "ZombieWoman_3", 2350, G);
-        Put(c, s, C4 + "Kabut_C4", 2420, G);
-        Put(c, s, C4 + "PetiBiasa_C4", 2470, G);
+        Put(c, s, C4 + "PetiBiasa_C4", 2470, G, 2f); // di scene lama peti ini di pijakan setinggi 2 tile
         Put(c, s, C4 + "SoldierGranat_C4", 2520, G); Put(c, s, C4 + "SoldierCepat_C4", 2552, G);
         Put(c, s, C4 + "PintuBantuan_211", 2600, G);
         // C5 ruang di bawah mezzanine (buntu): penyintas di pojok kanan, 3 penjaga, peti. Kembali ke tangga besi untuk naik.
@@ -1191,7 +1184,6 @@ public static class BuildUjiMap
         Put(c, s, C6 + "PintuKeycard", 2540, M); Put(c, s, C6 + "PintuRuangKatup", 2566, M);
         Put(c, s, CP + "Checkpoint_CP5", 2590, M);
         Put(c, s, C6 + "Katup_1", 2620, M); Put(c, s, C6 + "Katup_2", 2664, M);
-        Put(c, s, C6 + "Semburan_Keluar_1", 2700, M); Put(c, s, C6 + "Semburan_Keluar_2", 2730, M);
         Put(c, s, C6 + "PetiPersediaan", 2752, M);
         Put(c, s, C6 + "Gerbang_Keluar", 2776, M);
         Put(c, s, C6 + "PintuKeluar_Area3", 2824, M);

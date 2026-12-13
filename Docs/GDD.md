@@ -19,9 +19,16 @@
 
 ### 1. Players
 
-Game dimainkan oleh 1 pemain (single player). Setiap kali pemain menekan Start Game, pemain diminta memasukkan username (maksimal 10 karakter dan tidak boleh kosong) agar Time Record dan progres tersimpan atas namanya. Progres arena disimpan secara lokal per username dan per karakter, sehingga pemain bisa melanjutkan dari arena yang sudah terbuka (revisi 9 Desember 2026, rinciannya di 2. Game Design Definitions).
+Game dimainkan oleh 1 pemain (single player). **Revisi 13 Desember 2026 (permintaan tim)**: tidak ada lagi input username dan pilih karakter. Start Game langsung membuka menu map (Pilih Arena, 6.13), dan Time Record serta progres disimpan di satu profil lokal **(usulan: nama di Ranking "PEMAIN")**.
 
-Pemain memilih salah satu karakter: Rex atau Kai. Pemain berperan sebagai penyintas yang berhadapan dengan musuh, trap, puzzle, boss final, dan waktu.
+Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan sprite craftpix pemain dihapus). Pemain berperan sebagai penyintas yang berhadapan dengan musuh, trap, puzzle, boss final, dan waktu. Bagian lain dokumen yang masih menyebut Kai tidak berlaku lagi.
+
+**Revisi 13 Desember 2026 malam (permintaan tim):**
+- Rex memakai **rifle**, sesuai senjata yang ia pegang di sprite ronde 2 (sebelumnya shotgun).
+- Musuh **hanya 2 jenis dulu**, keduanya sprite baru buatan tim: **Zombie Man** dan **Soldier dasar**. Zombie Woman, Wild Zombie, Soldier cepat, dan Soldier granat tidak dipakai dulu, dan sprite craftpix-nya dihapus. Posisi mereka di level diisi Zombie Man atau Soldier dasar.
+- **NPC penyintas dihapus dulu** dari Level 1–3. Sprite NPC baru dibuat tim menyusul, dan sampai saat itu aturan 5.4 belum berlaku.
+- **Puzzle map lama dihapus dari Level 1–3**, karena art-nya tidak cocok dengan map baru: tuas dan barikade di awal Ruined City, gerbang berkunci mall, panel fuse Abandoned Factory, serta pintu keycard dan katup Contaminated Zone. Pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area (uji coba 12 Desember 2026) kalah. Pintu keluar Contaminated Zone langsung terbuka sampai boss Level 3 siap **(usulan)**. The CORE Facility belum diubah.
+- Bagian lain dokumen yang masih menyebut shotgun Rex, keempat musuh itu, NPC, atau puzzle tersebut di Level 1–3 tidak berlaku sampai tim memutuskan lagi.
 
 ### 2. Objectives
 
@@ -42,10 +49,10 @@ Pemain memilih salah satu karakter: Rex atau Kai. Pemain berperan sebagai penyin
 ### 4. Rules
 
 - Pemain selalu punya 1 melee permanen yang tidak bisa dibuang.
-- **Senjata tembak tetap per karakter (revisi 9 Desember 2026):** Rex memakai shotgun dan Kai memakai rifle sejak awal permainan. Senjata ini tidak bisa diganti, ditukar, atau dibuang. Di awal Ruined City, senjata terisi 1 magazine penuh ditambah sekitar 1 magazine amunisi cadangan di storage (nilai awal).
+- **Senjata tembak tetap per karakter (revisi 9 Desember 2026):** Rex memakai rifle sejak awal permainan (revisi 13 Desember 2026; sebelumnya shotgun, Kai dihapus). Senjata ini tidak bisa diganti, ditukar, atau dibuang. Di awal Ruined City, senjata terisi 1 magazine penuh ditambah sekitar 1 magazine amunisi cadangan di storage (nilai awal).
 - Senjata punya 2 slot ranged: **slot 1** berisi senjata dengan amunisi biasa, dan **slot 2** berisi senjata yang sama dengan amunisi khusus dari Secret Mission. Slot 2 kosong sampai pemain mendapatkan amunisi khusus. Isi magazine kedua slot dicatat terpisah, jadi berganti slot tidak membuang peluru **(usulan)**.
-- **Tembakan hanya horizontal (revisi 9 Desember 2026):** pemain menembak lurus ke kiri atau ke kanan dengan klik kiri mouse, ke arah sisi kursor. Tidak ada bidikan ke atas, ke bawah, atau diagonal. Musuh di lantai atau platform yang lebih tinggi dikenai dengan berdiri sejajar dengannya atau dengan menembak sambil melompat. Aturan yang sama berlaku untuk tembakan musuh. Saat bergerak, karakter menghadap arah geraknya. Saat diam, menembak, atau menyerang melee, karakter menghadap ke sisi kursor, jadi kursor di belakang karakter membuatnya berbalik (revisi 26 November 2026, agar gerak mundur tidak terasa kaku).
-- Setiap senjata memakai jenis amunisinya sendiri: amunisi shotgun untuk Rex dan amunisi rifle untuk Kai. Amunisi khusus hanya didapat dari peti Secret Mission, dan tidak dijatuhkan musuh maupun ditemukan di peti biasa. Jumlahnya disamakan menurut total damage: Rex 18 peluru (3 magazine shotgun) dan Kai 60 peluru (2 magazine rifle), nilai awal di Tabel Data 4 (disetujui 9 Desember 2026). Setelah amunisi khusus habis, slot 2 kosong kembali.
+- **Tembakan 5 arah (Revisi 13 Desember 2026 (permintaan tim), menggantikan tembakan horizontal 9 Desember):** pemain menembak ke arah kursor mouse dengan klik kiri, dibulatkan ke 5 arah: lurus atas, serong atas, depan, serong bawah, dan lurus bawah (lurus bawah hanya saat di udara; di tanah menjadi serong bawah). Sprite Rex punya pose tembak untuk setiap arah saat diam, lari, dan di udara. Tembakan musuh tidak berubah. Saat bergerak, karakter menghadap arah geraknya. Saat diam, menembak, atau menyerang melee, karakter menghadap ke sisi kursor, jadi kursor di belakang karakter membuatnya berbalik (revisi 26 November 2026, agar gerak mundur tidak terasa kaku).
+- Senjata memakai jenis amunisinya sendiri: amunisi rifle untuk Rex. Amunisi khusus hanya didapat dari peti Secret Mission, dan tidak dijatuhkan musuh maupun ditemukan di peti biasa. Jumlahnya 60 peluru (2 magazine rifle, revisi 13 Desember 2026; sebelumnya 18 peluru shotgun), nilai awal di Tabel Data 4. Setelah amunisi khusus habis, slot 2 kosong kembali.
 - Reload dilakukan dengan tombol R, atau otomatis saat magazine habis, dan membutuhkan 2–4 detik tergantung senjata. Amunisi untuk reload diambil dari storage. Reload batal jika pemain mengganti slot atau terkena serangan.
 - **Tingkat senjata (rarity, revisi 9 Desember 2026):** senjata setiap karakter punya tingkat Common, Uncommon, dan Rare, dimulai dari Common. Pemain menaikkan tingkat senjata 1 tingkat setiap kali mengambil **kit upgrade**. Tingkat membedakan damage, fire rate, jangkauan, dan magazine. Tingkat senjata dibawa ke area berikutnya. Angka pengali setiap tingkat dicatat di dokumen pendukung Tabel Data.
 - Item storage terbatas 6 slot. Setiap jenis item hanya menempati satu slot, dan slot itu kosong kembali saat tumpukannya habis. Key item (kunci gerbang, fuse, keycard) disimpan terpisah dan tidak memakai slot storage.
@@ -72,7 +79,7 @@ Pemain memilih salah satu karakter: Rex atau Kai. Pemain berperan sebagai penyin
 
 ### 6. Conflict
 
-- Musuh: zombie (Zombie Man, Zombie Woman, Wild Zombie), Soldier (tiga jenis, termasuk Soldier pelempar granat), dan 1 boss final di The CORE Facility.
+- Musuh: Zombie Man dan Soldier dasar (revisi 13 Desember 2026: Zombie Woman, Wild Zombie, Soldier cepat, dan Soldier granat tidak dipakai dulu), dan 1 boss final di The CORE Facility.
 - Hambatan: duri, lubang, duri jatuh, listrik, gas beracun, turret, dan puzzle.
 - Dilema pemain: slot terakhir untuk medkit, amunisi, atau amunisi khusus, kapan memakai amunisi khusus yang terbatas, serta memburu Secret Mission atau mengejar waktu.
 
@@ -91,9 +98,11 @@ Secret Mission bersifat opsional dan ditemukan melalui petunjuk lingkungan. Kont
 
 Konsep tiap Secret Mission (aturan umumnya di bagian 9 Level Specs, susunannya di Level Design Document):
 
-- **Ruined City – Shelter B-12:** bekas bunker penyintas yang dimasuki lewat gorong-gorong bawah kota. Jalurnya bercabang dengan lubang dan duri jatuh, dijaga Zombie Man. Hadiah: Amunisi Kejut.
-- **Abandoned Factory – Hidden Armory:** gudang senjata tersembunyi di ruang mesin pabrik. Jalurnya vertikal dan dinaiki dengan platform bergerak, dihalangi aliran listrik dan turret, dijaga Soldier. Hadiah: Amunisi Listrik.
-- **Contaminated Zone – CORE Laboratory:** laboratorium bawah tanah dengan lorong gelap yang dipenuhi gas beracun, dijaga Wild Zombie. Hadiah: Amunisi CORE.
+Revisi 13 Desember 2026 (map ruang rahasia dari tim): setiap Secret Mission sekarang satu ruang 960 × 540 px (30 × 17 tile) dengan gambar sendiri. Pintunya berada di layar terakhir sebelum ruang boss dan terkunci sampai pemain menemukan **key item** di level itu. Di dalam ruang, pemain menyelesaikan **misi kecil**, lalu peti amunisi khusus terbuka **(usulan)**. Nama lama (Shelter B-12, Hidden Armory, CORE Laboratory) diganti nama ruang baru di bawah. Musuh di dalam ruang: 2 per ruang **(usulan)**.
+
+- **Ruined City – Ruang Pemancar Radio Kota:** lantai 3 dan 2 stasiun Radio Kota, dimasuki lewat palka bergembok di atap. Kunci palka ada di atas jembatan layang **(usulan; paket meletakkannya di menara jaga, tetapi itu di balik checkpoint CP4)**. Misi: ambil jeriken bensin, isi genset sampai lampu menyala, lalu siarkan SOS ke Zona Aman di meja siaran. Rintangan: lantai jebol, kabel putus memercik berkala, dan genangan air bersetrum. Dijaga 2 Zombie Man. Hadiah: Amunisi Kejut.
+- **Abandoned Factory – Ruang Pompa B1:** ruang bawah tanah berisi pompa yang mengalirkan limbah ke arena boss, dimasuki lewat pintu besi di kolong catwalk dekat generator. Pintunya terkunci listrik dan butuh sekring dari atas pipa hijau besar. Misi: tutup 3 katup; setelah itu semburan uap berhenti. Rintangan: kolam limbah beracun dan 3 semburan uap berselang. Dijaga 2 Soldier. Hadiah: Amunisi Listrik.
+- **Contaminated Zone – Lab Rahasia Proyek-07:** lab tempat SUBJECT-07 dibuat, dimasuki lewat loker 07 di bawah mezzanine. Loker butuh kartu ID dari papan scaffold paling atas. Misi: ambil serum penawar dari lemari dan unduh data Proyek-07 di terminal. Rintangan: kolam cairan beracun, tetesan racun berkala, dan pagar listrik berkala. Dijaga 2 Wild Zombie. Hadiah: Amunisi CORE.
 
 Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titik pintu masuk Secret Mission di area side-scrolling. Sebuah checkpoint diletakkan tepat setelah titik tersebut, sehingga amunisi khusus yang baru didapat menjadi aman begitu pemain melewati checkpoint itu. Seluruh permainan berlatar dunia Post-Apocalyptic.
 
@@ -150,9 +159,9 @@ Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titi
 
 ### 4. Character
 
-- **Rex (Assault, tangguh, shotgun):** HP 150, damage melee +30%, damage yang diterima -15%.
+- **Rex (Assault, tangguh, rifle):** HP 150, damage melee +30%, damage yang diterima -15%.
 - **Kai (Specialist, jarak jauh, rifle):** HP 90, damage senjata tembak +25% dan jangkauan tembak 15% lebih jauh.
-- **Musuh:** Zombie Man, Zombie Woman, Wild Zombie, dan tiga jenis Soldier Dominion.
+- **Musuh:** Zombie Man dan Soldier Dominion (revisi 13 Desember 2026: jenis lain tidak dipakai dulu).
 - **NPC penyintas:** penyintas yang terjebak di setiap area utama dan memberi key item setelah diselamatkan.
 - **Boss:** 1 boss final di The CORE Facility, yaitu The Commander (nama sementara; sprite dan pola serangan menyusul, **keputusan terbuka**).
 
@@ -183,7 +192,7 @@ Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titi
 
 - Pemain menyesuaikan strategi dengan kondisi lingkungan, sisa amunisi, dan jenis musuh.
 - Rex dengan shotgun unggul melawan musuh yang dekat dan bergerombol, sedangkan Kai dengan rifle unggul melawan musuh jauh. Granat dipakai saat musuh berkumpul, dan melee dipakai untuk menghemat amunisi.
-- Karena tembakan hanya horizontal, posisi menjadi penting: pemain harus berdiri sejajar atau melompat untuk mengenai musuh di platform lain, dan musuh pun begitu.
+- Pemain bisa menembak ke atas dan ke bawah (revisi 13 Desember 2026), tetapi musuh tetap menembak hampir mendatar, jadi posisi tetap penting: pemain bisa menyerang dari platform yang lebih tinggi atau lebih rendah, sementara musuh harus sejajar.
 - Amunisi khusus terbatas, jadi pemain memilih kapan memakainya: dorongan Amunisi Kejut di dekat lubang, Amunisi Listrik untuk kelompok musuh dan turret, atau Amunisi CORE untuk barisan musuh di lorong.
 - Musuh punya kemampuan tersembunyi: Wild Zombie mengamuk saat HP tinggal 20%, dan Soldier terakhir dalam kelompoknya memanggil bantuan. Rinciannya ada di Design Document bagian 5.1.
 - Boss final memakai struktur tiga fase.
@@ -237,7 +246,7 @@ Single player (1 pemain)
 
 ## Game Play
 
-Lampu jalan berkedip di atas mobil-mobil terbalik saat Rex turun ke jalanan Ruined City dengan shotgun di tangan dan sedikit amunisi cadangan. Ia melompat ke atap mobil untuk melewati deretan duri. Seorang Zombie Man terhuyung keluar dari reruntuhan gedung, dan Rex menghantamnya dengan popor shotgun agar amunisi tetap hemat. Di ujung jalan, beberapa Soldier Dominion berdiri di atas puing dan melepaskan tembakan yang lambat. Tembakan Rex hanya lurus ke depan, jadi ia melompat agar sejajar dengan mereka dan membalas sampai magazine kosong, lalu reload otomatis berjalan beberapa detik yang terasa sangat lama. Di atas sebuah mobil, seorang penyintas berpemukul bat terjebak dikepung zombie. Setelah diselamatkan, ia menyerahkan kunci gerbang yang menghalangi jalan keluar kota. HP Rex tinggal separuh, tetapi memakai medkit butuh tiga detik tanpa terkena serangan: pakai sekarang, atau simpan untuk jalan di depan? Di dinding gedung terlihat tanda yang mengarah ke gorong-gorong, petunjuk menuju Secret Mission. Masuk ke sana berarti waktu terbuang, tetapi amunisi khusus menunggu di dalamnya. Timer di pojok layar terus berjalan sampai Rex melewati gerbang keluar kota.
+Lampu jalan berkedip di atas mobil-mobil terbalik saat Rex turun ke jalanan Ruined City dengan shotgun di tangan dan sedikit amunisi cadangan. Ia melompat ke atap mobil untuk melewati deretan duri. Seorang Zombie Man terhuyung keluar dari reruntuhan gedung, dan Rex menghantamnya dengan popor shotgun agar amunisi tetap hemat. Di ujung jalan, beberapa Soldier Dominion berdiri di atas puing dan melepaskan tembakan yang lambat. Tembakan Rex hanya lurus ke depan, jadi ia melompat agar sejajar dengan mereka dan membalas sampai magazine kosong, lalu reload otomatis berjalan beberapa detik yang terasa sangat lama. Di atas sebuah mobil, seorang penyintas berpemukul bat terjebak dikepung zombie. Setelah diselamatkan, ia menyerahkan kunci gerbang yang menghalangi jalan keluar kota. HP Rex tinggal separuh, tetapi memakai medkit butuh tiga detik tanpa terkena serangan: pakai sekarang, atau simpan untuk jalan di depan? Di atap stasiun Radio Kota sebuah palka bergembok berkilau, dan kuncinya tergeletak di atas jembatan layang: petunjuk menuju Secret Mission. Masuk ke sana berarti waktu terbuang, tetapi amunisi khusus menunggu di dalamnya. Timer di pojok layar terus berjalan sampai Rex melewati gerbang keluar kota.
 
 ### Game Play Outline
 
@@ -286,19 +295,19 @@ Game ini berjalan dalam satu mode, **Single Player**, dengan sudut pandang side-
 
 **Karakter yang bisa dipilih** (revisi 9 Desember 2026: Nova dihapus)
 
-- **Rex (Assault)** dengan HP 150 dan **shotgun**. Serangan melee-nya (pukulan popor dan tinju) 30% lebih kuat dan damage yang ia terima berkurang 15%. Cocok untuk pemain yang suka menghadapi musuh dari jarak dekat.
+- **Rex (Assault)** dengan HP 150 dan **rifle** (revisi 13 Desember 2026). Serangan melee-nya (pukulan popor dan tinju) 30% lebih kuat dan damage yang ia terima berkurang 15%. Cocok untuk pemain yang suka menghadapi musuh dari jarak dekat.
 - **Kai (Specialist)** dengan HP 90 dan **rifle**. Melee-nya berupa ayunan popor. Damage senjata tembaknya 25% lebih besar dan jangkauan tembaknya 15% lebih jauh. Cocok untuk pemain yang suka menembak dari kejauhan.
 
 **Musuh** (revisi 9 Desember 2026: hanya zombie dan Soldier; Mutant, Robot, dan Monster dihapus)
 
 - **Zombie Man** zombie dasar yang mengejar dan mencakar pemain dari dekat.
-- **Zombie Woman** lebih cepat daripada Zombie Man, tetapi HP-nya lebih rendah.
-- **Wild Zombie** merangkak, lalu menerjang dari jarak dekat. Saat HP-nya tinggal 20%, ia mengamuk dan bergerak serta menyerang lebih cepat.
+- **Zombie Woman** (tidak dipakai dulu, revisi 13 Desember 2026) lebih cepat daripada Zombie Man, tetapi HP-nya lebih rendah.
+- **Wild Zombie** (tidak dipakai dulu, revisi 13 Desember 2026) merangkak, lalu menerjang dari jarak dekat. Saat HP-nya tinggal 20%, ia mengamuk dan bergerak serta menyerang lebih cepat.
 - **Soldier** anggota Dominion yang menembak lurus horizontal. Jika menjadi Soldier terakhir di kelompoknya dan tidak segera dikalahkan, ia memanggil bantuan lewat radio. Ada tiga jenis: Soldier dasar yang menembak lambat (Ruined City), Soldier yang menembak lebih cepat (mulai Abandoned Factory), dan Soldier pelempar granat yang hanya ditempatkan di beberapa titik (mulai Contaminated Zone). Rincian perilaku setiap musuh ada di Design Document bagian 5.1.
 
 **NPC penyintas**
 
-- Di setiap area utama ada penyintas yang terjebak dan dikepung zombie. Setelah zombie di sekitarnya dikalahkan, pemain berbicara dengannya (E) dan menerima key item untuk puzzle area itu. NPC tidak bisa mati. Rinciannya ada di Design Document bagian 5.4.
+- Di setiap area utama ada penyintas yang terjebak dan dikepung zombie. Setelah zombie di sekitarnya dikalahkan, pemain berbicara dengannya (E) dan menerima key item untuk puzzle area itu. NPC tidak bisa mati. Rinciannya ada di Design Document bagian 5.4. **Revisi 13 Desember 2026: NPC dihapus dulu dari Level 1–3 sampai sprite NPC baru siap.**
 
 **Boss**
 
@@ -311,7 +320,7 @@ Hanya ada 1 boss, yaitu boss final di The CORE Facility (revisi 9 Desember 2026:
 **Senjata dan item**
 
 - Pemain selalu membawa **1 melee permanen** yang tidak bisa dibuang, tanpa amunisi.
-- Setiap karakter memakai **1 senjata tembak tetap**: shotgun untuk Rex dan rifle untuk Kai. Senjata ini tidak bisa diganti atau dibuang, dan hanya menembak lurus ke kiri atau ke kanan.
+- Rex memakai **1 senjata tembak tetap**, yaitu rifle (revisi 13 Desember 2026). Senjata ini tidak bisa diganti atau dibuang, dan menembak ke 5 arah bidik (A.4).
 - Senjata punya 2 slot: slot 1 untuk amunisi biasa dan slot 2 untuk amunisi khusus dari Secret Mission (3 magazine). Reload dilakukan dengan tombol R atau otomatis saat magazine habis (2–4 detik tergantung senjata), dan batal jika pemain mengganti slot atau terkena serangan.
 - **Tingkat senjata:** Common, Uncommon, dan Rare. Senjata naik 1 tingkat setiap kali pemain mengambil kit upgrade dari peti.
 - **Storage 6 slot** menyimpan amunisi (maks. 60 per jenis), amunisi khusus, medkit (maks. 3), dan granat (maks. 5). Key item seperti kunci gerbang, fuse, dan keycard disimpan terpisah dan tidak memakai slot. Item dapat dibuang dengan tombol G atau di-drag keluar dari inventory dengan mouse, lalu jatuh sebagai pickup.
@@ -334,9 +343,10 @@ Alur inti di setiap area: **Explore → Fight → Loot → Manage Storage → Fi
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026) |
 | Lompat | Spasi |
 | Pilih sisi tembak (kiri / kanan) | Kursor mouse |
-| Tembak (lurus horizontal) | Klik kiri mouse (cadangan: J, ke arah hadap) |
+| Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
 | Melee | Klik kanan mouse atau F |
 | Reload | R |
 | Lempar granat (ke arah kursor) | Q |
@@ -414,8 +424,8 @@ Bagian ini menjelaskan cara kerja objek di dalam game (karakter, senjata, item, 
   - Jika pemain memilih arena lewat Pilih Arena (6.13), ia mulai dengan bekal yang tersimpan untuk arena itu. Jika arena yang lebih awal dimainkan ulang dan diselesaikan, bekal arena sesudahnya diganti dengan bekal yang baru **(usulan)**.
   - **New Game** menghapus progres username dan karakter itu setelah konfirmasi. Time Record dan Ranking tidak ikut terhapus.
 - **Masuk area (usulan, revisi 28 November 2026):** saat area dimulai, layar tertutup kabut malam. Kabut tersibak ke kiri dan kanan, karakter terlihat dari dekat, lalu kamera mundur (zoom out) ke pandangan normal. Jadi karakter tidak muncul tiba-tiba. Selama sekitar 3,5 detik itu kendali dan HUD belum aktif, dan timer area belum berjalan. Timer mulai saat pemain bisa mengendalikan karakter (A.8). Versi penuh hanya saat pertama kali masuk area; setelah Ulangi Area, kabut cukup menipis singkat. Angkanya di Tabel Data 11.
-- **Transisi ke Secret Mission:** pemain berinteraksi (E) dengan pintu tersembunyi yang ditemukan lewat petunjuk lingkungan. Setelah keluar, pemain kembali ke pintu masuk, dan checkpoint diletakkan tepat setelahnya.
-- **Arah gerak dan kamera (usulan):** pemain boleh bergerak ke kiri dan ke kanan di antara checkpoint terakhir dan checkpoint berikutnya, tetapi tidak bisa kembali melewati checkpoint yang sudah dilewati. Kamera mengikuti pemain secara horizontal dan vertikal, karena Secret Mission dan jalur atas membutuhkan gerak vertikal. Tepi bawah layar dibatasi 3 tile di bawah permukaan tanah tempat pemain berpijak: satu baris permukaan tanah, lalu dua baris tanah yang makin gelap agar tidak mencolok. Kamera tidak turun saat pemain melompat (revisi 26 November 2026). Saat pertarungan boss final, pintu arena tertutup dan kamera dibatasi di dalam arena sampai boss kalah.
+- **Transisi ke Secret Mission:** pemain berinteraksi (E) dengan pintu tersembunyi yang ditemukan lewat petunjuk lingkungan. Revisi 13 Desember 2026 **(usulan)**: pintu terkunci sampai pemain membawa key item Secret Mission dari level itu (kunci palka, sekring, kartu ID). E pertama memakai key item dan membuka pintu, E berikutnya masuk. Tanpa key item muncul pesan terkunci. Key item ini tidak memakai slot storage (A.4). Setelah keluar, pemain kembali ke pintu masuk, dan checkpoint diletakkan tepat setelahnya.
+- **Arah gerak dan kamera (usulan):** pemain boleh bergerak ke kiri dan ke kanan dengan bebas. **Revisi 13 Desember 2026 (permintaan tim)**: checkpoint tetap menyimpan kondisi dan menjadi titik respawn, tetapi **bukan lagi batas satu arah**, jadi pemain boleh kembali ke arah checkpoint sebelumnya. Kamera mengikuti pemain secara horizontal dan vertikal, karena Secret Mission dan jalur atas membutuhkan gerak vertikal. Tepi bawah layar dibatasi 3 tile di bawah permukaan tanah tempat pemain berpijak: satu baris permukaan tanah, lalu dua baris tanah yang makin gelap agar tidak mencolok. Kamera tidak turun saat pemain melompat (revisi 26 November 2026). Saat pertarungan boss final, pintu arena tertutup dan kamera dibatasi di dalam arena sampai boss kalah.
 - **Akhir sesi:** setelah ending, atau saat memilih Main Menu dari menu Pause, pemain kembali ke Main Menu. Kemajuan di area yang sedang dimainkan tidak disimpan, tetapi progres arena yang tersimpan di pintu keluar area sebelumnya tetap ada.
 
 ### 3. Game Flowchart
@@ -428,13 +438,13 @@ Flowchart di bawah menunjukkan hubungan antara layar, alur permainan, kontrol pe
 
 - Game dibuka → logo di atas latar reruntuhan kota → Main Menu.
 - Main Menu: **Start Game**, **Ranking**, **Settings**, **Exit**.
-- Start Game → input username → pilih karakter → jika belum ada progres: Synopsis (3.2) → Ruined City. Jika sudah ada progres: Pilih Arena (6.13) → arena yang dipilih, atau New Game → Synopsis → Ruined City.
+- Start Game → **Pilih Arena / menu map (6.13)** **Revisi 13 Desember 2026 (permintaan tim)**: input username dan pilih karakter dihapus. Ruined City dimulai dari Synopsis (3.2). Arena lain yang sudah terbuka dimulai dengan bekal tersimpan. New Game → Synopsis → Ruined City.
 - Ranking dan Settings kembali ke Main Menu. Exit menutup game.
 
 #### 3.2 Synopsis
 
 - Saat memulai permainan baru, cutscene pembuka menceritakan The Collapse, serangan zombie ke kamp, dan pesan radio tentang The Dominion **(usulan: cutscene berupa 4 panel pixel art berlapis yang bergerak pelan, misalnya parallax, ledakan CORE berdenyut, monster berjalan, dan radio menyala, dengan narasi dan teks; isi panelnya ada di Story Synopsis. Revisi 28 November 2026)**.
-- Cutscene sama untuk Rex dan Kai. Timer berhenti selama cutscene, dan cutscene bisa dilewati dengan menekan Spasi. Teks kecil "\[Spasi\] Lewati" tampil di pojok kanan bawah selama cutscene **(usulan)**.
+- Timer berhenti selama cutscene, dan cutscene bisa dilewati dengan menekan Spasi. Teks kecil "\[Spasi\] Lewati" tampil di pojok kanan bawah selama cutscene **(usulan)**.
 
 #### 3.3 Game Play
 
@@ -466,19 +476,19 @@ Pemain mengendalikan satu penyintas, yaitu Rex atau Kai. Keduanya memakai kontro
 
 **Weapons**
 
-Bagian ini direvisi 9 Desember 2026: senjata tetap per karakter, tembakan horizontal, tingkat senjata lewat kit upgrade, dan Unique Weapon diganti amunisi khusus. Sprite karakter memakai craftpix Raider_1 (Rex) dan Raider_2 (Kai).
+Bagian ini direvisi 9 Desember 2026: senjata tetap per karakter, tembakan horizontal, tingkat senjata lewat kit upgrade, dan Unique Weapon diganti amunisi khusus. Sprite Kai memakai craftpix Raider_2. Sejak 13 Desember 2026 Rex memakai sprite buatan tim (ronde 2, frame 96 × 96, tinggi 64 px), termasuk pose lari sambil menembak dan memanjat. Pose tembak serong dan ke atas di sheet tidak dipakai karena tembakan hanya horizontal.
 
-- **Senjata awal:** Rex membawa **shotgun** dan Kai membawa **rifle** sejak awal Ruined City, dengan 1 magazine penuh dan sekitar 1 magazine amunisi cadangan di storage (nilai awal). Tidak ada lagi peti senjata awal, peti senjata tetap, maupun pistol.
-- **Melee:** 1 serangan permanen, tanpa amunisi, jeda 0,4 detik. Rex memakai pukulan popor shotgun dan tinju, sedangkan Kai memakai ayunan popor rifle.
-- **Senjata tembak:** tetap per karakter dan tidak bisa diganti, ditukar, atau dibuang. Shotgun Rex menembakkan sebaran butir jarak dekat, sedangkan rifle Kai menembak otomatis dengan jangkauan jauh. Semua tembakan lurus horizontal ke sisi kursor (A.4).
+- **Senjata awal:** Rex membawa **rifle** sejak awal Ruined City (revisi 13 Desember 2026; sebelumnya shotgun), dengan 1 magazine penuh dan sekitar 1 magazine amunisi cadangan di storage (nilai awal). Tidak ada lagi peti senjata awal, peti senjata tetap, maupun pistol.
+- **Melee:** 1 serangan permanen, tanpa amunisi, jeda 0,4 detik. Rex memakai pukulan popor senjata dan tinju.
+- **Senjata tembak:** tetap dan tidak bisa diganti, ditukar, atau dibuang. Rifle Rex menembak otomatis selama tombol tembak ditahan, satu peluru lurus per tembakan (Tabel Data 3). Tembakan mengikuti 5 arah bidik (A.4, revisi 13 Desember 2026).
 - **Slot ranged:** slot 1 berisi amunisi biasa dan slot 2 berisi amunisi khusus. Keduanya memakai senjata yang sama, dan isi magazine setiap slot dicatat terpisah **(usulan)**.
 - **Tingkat senjata:** Common → Uncommon → Rare. Senjata naik 1 tingkat setiap kali pemain mengambil kit upgrade (4.3). Pengali damage, magazine, jeda tembak, dan jangkauan setiap tingkat ada di Tabel Data. Tingkat senjata juga berlaku saat memakai amunisi khusus.
 - **Amunisi khusus:** 1 jenis per Secret Mission, dari peti Secret Mission: Rex 18 peluru, Kai 60 peluru (Tabel Data 4). Damage-nya mengikuti senjata dan tingkatnya, ditambah efek berikut **(usulan)**:
-  - **Amunisi Kejut (Shelter B-12):** musuh biasa yang terkena terdorong ke belakang dan berhenti menyerang sesaat. Musuh yang terdorong ke lubang langsung kalah. Untuk shotgun, dorongan dihitung sekali per tembakan untuk setiap musuh. Untuk rifle, dorongan pada musuh yang sama paling sering sekali selama musuh itu masih berhenti menyerang.
-  - **Amunisi Listrik (Hidden Armory):** peluru yang mengenai musuh memercikkan petir ke beberapa musuh lain di dekatnya. Turret yang terkena mati sesaat.
-  - **Amunisi CORE (CORE Laboratory):** peluru menembus semua musuh biasa dalam satu garis sampai batas jangkauannya. Boss menghentikan peluru ini.
+  - **Amunisi Kejut (Ruang Pemancar Radio Kota):** musuh biasa yang terkena terdorong ke belakang dan berhenti menyerang sesaat. Musuh yang terdorong ke lubang langsung kalah. Untuk shotgun, dorongan dihitung sekali per tembakan untuk setiap musuh. Untuk rifle, dorongan pada musuh yang sama paling sering sekali selama musuh itu masih berhenti menyerang.
+  - **Amunisi Listrik (Ruang Pompa B1):** peluru yang mengenai musuh memercikkan petir ke beberapa musuh lain di dekatnya. Turret yang terkena mati sesaat.
+  - **Amunisi CORE (Lab Rahasia Proyek-07):** peluru menembus semua musuh biasa dalam satu garis sampai batas jangkauannya. Boss menghentikan peluru ini.
   - Boss tidak terdorong atau terhenti oleh efek amunisi khusus, tetapi tetap menerima damage. Angka setiap efek dicatat di Tabel Data.
-- **Granat:** dilempar ke arah kursor dengan lintasan melengkung dan memberi damage ke beberapa musuh sekaligus. Granat tidak termasuk aturan tembakan horizontal.
+- **Granat:** dilempar ke arah kursor dengan lintasan melengkung dan memberi damage ke beberapa musuh sekaligus.
 - Angka damage, fire rate, magazine, jangkauan, dan waktu reload setiap senjata dicatat di Tabel Data.
 
 **Actions**
@@ -487,13 +497,14 @@ Bagian ini direvisi 9 Desember 2026: senjata tetap per karakter, tembakan horizo
 | --- | --- |
 | Bergerak | Kiri dan kanan. Karakter menghadap arah gerak; saat diam, menembak, atau melee menghadap ke sisi kursor (A.4) |
 | Lompat | Tinggi lompat bergantung pada lama tombol ditahan, dengan coyote time dan jump buffer sekitar 0,1 detik (nilai awal). Pemain bisa menembak sambil melompat untuk mengenai musuh di platform yang lebih tinggi |
+| Memanjat tangga | **(revisi 13 Desember 2026, disetujui 12 Desember)** Di depan tangga, W naik dan S turun (dari atas tangga juga bisa turun). Platform satu arah di jalur tangga dilewati. Di puncak, pemain berdiri di pijakan atasnya. Spasi melompat dari tangga. Selama memanjat pemain tidak bisa menembak, melee, melempar granat, atau memakai medkit, dan terlepas dari tangga jika terkena serangan **(usulan)**. Kecepatan panjat di Tabel Data 1 |
 | Melee | Tanpa amunisi, jeda 0,4 detik |
-| Tembak | Lurus horizontal ke sisi kursor (kiri atau kanan) |
+| Tembak | Ke arah kursor, dibulatkan ke 5 arah: atas, serong atas, depan, serong bawah, bawah (bawah hanya di udara). Revisi 13 Desember 2026 |
 | Reload | Manual dengan R atau otomatis saat magazine habis, 2–4 detik. Batal jika ganti slot atau terkena serangan |
 | Ganti slot | 1 melee, 2 amunisi biasa, 3 amunisi khusus (tekan lagi untuk berganti jenis amunisi khusus) |
 | Lempar granat | Ke arah kursor, lintasan melengkung, damage area |
 | Pakai medkit | +50 HP, 3 detik. Diawali jongkok sebentar tanpa bisa bergerak (lama di Tabel Data 1), lalu pemain bisa bergerak, tetapi lebih lambat, dan tidak bisa menyerang **(usulan)**. Batal jika terkena serangan dan medkit tidak terpakai |
-| Interaksi | Membuka peti, mengambil item, berbicara dengan NPC, menarik tuas, memutar katup, panel puzzle, pintu Secret Mission |
+| Interaksi | Membuka peti, mengambil item, berbicara dengan NPC, menarik tuas, memutar katup, panel puzzle, pintu Secret Mission, objek misi di dalam Secret Mission (genset, meja siaran, katup, lemari serum, terminal) |
 | Buang item | G atau drag keluar inventory. Item jatuh sebagai pickup |
 
 #### 4.2 Player Properties
@@ -558,12 +569,14 @@ Bagian ini menjelaskan perilaku musuh, aturan umum boss, dan cara kerja rintanga
 
 Revisi 9 Desember 2026: musuh hanya zombie dan Soldier, memakai sprite craftpix (Zombie Man, Zombie Woman, Wild Zombie, dan tiga Soldier). Mutant, Robot, dan Monster dihapus. Variasi didapat dari jenis-jenis berikut, dan setiap level memperkenalkan jenis baru (C.4).
 
+**Revisi 13 Desember 2026 malam:** hanya Zombie Man dan Soldier dasar yang dipakai, dengan sprite baru buatan tim. Baris Zombie Woman, Wild Zombie, Soldier cepat, dan Soldier granat di bawah disimpan sebagai rancangan tetapi tidak dipakai dulu. Posisi mereka di level diisi Zombie Man atau Soldier dasar, jadi jumlah musuh tetap.
+
 | Musuh | Muncul di | Pengali HP | Perilaku | Kemampuan tersembunyi | Tanda |
 | --- | --- | --- | --- | --- | --- |
 | Zombie Man | Semua area | ×1,5 (mengikuti Mutant lama, ditinjau saat playtest) | Mendekati pemain yang terlihat, lalu mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), ia memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing | — | — |
 | Zombie Woman | Mulai Abandoned Factory | ×1 (lebih rendah dari Zombie Man) | Seperti Zombie Man, tetapi bergerak lebih cepat | — | — |
 | Wild Zombie | Mulai Contaminated Zone | ×2 | Merangkak mendekati pemain, lalu menerjang dari jarak dekat | Mengamuk saat HP tinggal 20% | Tubuh bergetar dan menggeram keras |
-| Soldier dasar | Semua area | ×1 | Berpatroli, lalu berhenti dan menembak lurus horizontal saat pemain terlihat. Tidak mengejar ke platform lain. Menembak lambat | Soldier terakhir dalam kelompoknya memanggil bantuan | Memegang radio |
+| Soldier dasar | Semua area | ×1 | Berpatroli, lalu berhenti dan menembak saat pemain terlihat. Setiap tembakan berupa rentetan 3 peluru yang keluar hampir bersamaan (revisi 13 Desember 2026, angka di Tabel Data 6). Tidak mengejar ke platform lain | Soldier terakhir dalam kelompoknya memanggil bantuan | Memegang radio |
 | Soldier cepat | Mulai Abandoned Factory | ×1 | Seperti Soldier dasar, tetapi menembak lebih cepat | Sama dengan Soldier dasar | Memegang radio |
 | Soldier granat | Mulai Contaminated Zone, hanya di beberapa titik (Level Design Document) | ×1 | Berjaga di tempat dan melempar granat dengan lintasan melengkung ke arah pemain. Granatnya meledak dengan damage area | Sama dengan Soldier dasar | Menarik pin dan mengayunkan lengan sebelum melempar |
 
@@ -623,6 +636,8 @@ Sebagian rintangan aktif terus, dan sebagian aktif berselang dengan tanda pering
 
 Revisi 9 Desember 2026: puzzle menggantikan boss area sebagai syarat membuka pintu keluar, jadi setiap area, termasuk Ruined City, punya puzzle. Semua puzzle memakai interaksi yang sama (tuas, katup, panel, dan key item), sehingga tidak perlu sistem baru per level.
 
+**Revisi 13 Desember 2026 malam:** puzzle di tabel ini dihapus dari Level 1–3, karena art map lama (tuas, barikade, gerbang rolling door, panel fuse, katup) tidak cocok dengan map baru. Untuk sementara pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area kalah, dan pintu keluar Contaminated Zone langsung terbuka **(usulan)**. Puzzle baru menunggu art dari tim. The CORE Facility belum diubah.
+
 | Area | Puzzle |
 | --- | --- |
 | Ruined City | Paling sederhana. Selamatkan NPC → dapat kunci gerbang → gerbang keluar kota terbuka. Ditambah 1 tuas untuk mengajarkan interaksi E |
@@ -636,6 +651,8 @@ Revisi 9 Desember 2026: puzzle menggantikan boss area sebagai syarat membuka pin
 - Susunan puzzle di setiap level ada di Level Design Document.
 
 #### 5.4 NPC Penyintas (revisi 9 Desember 2026)
+
+**Revisi 13 Desember 2026 malam:** NPC dihapus dulu dari Level 1–3, dan sprite craftpix Raider_3 dihapus. Aturan di bawah dipakai lagi saat sprite NPC baru dari tim siap.
 
 - Setiap main level punya 1 NPC penyintas yang terjebak, misalnya di atap mobil atau di balik barikade, dan dikepung zombie. Sprite-nya craftpix Raider_3 (penyintas berpemukul bat). Warna bajunya berbeda di setiap level, karena setiap NPC adalah penyintas yang berbeda.
 - **NPC ikut bertarung (revisi 9 Desember 2026, permintaan tim):** saat pemain mendekat (Tabel Data 12), zombie penjaga mulai menyerang NPC dan NPC membalas dengan bat di posisinya. Bat NPC lemah, jadi NPC tidak bisa menang sendirian. Zombie penjaga mengincar sasaran terdekat, NPC atau pemain.
@@ -654,9 +671,10 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026) |
 | Lompat | Spasi |
 | Pilih sisi tembak (kiri / kanan) | Kursor mouse |
-| Tembak (lurus horizontal) | Klik kiri mouse (cadangan: J, ke arah hadap) |
+| Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
 | Melee | Klik kanan mouse atau F |
 | Reload | R |
 | Lempar granat (ke arah kursor) | Q |
@@ -670,19 +688,27 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 
 *Pemetaan tombol masih usulan awal dan dapat berubah setelah playtest.*
 
-**Uji tata letak terburuk:** jika pemain memakai laptop tanpa mouse, game tetap bisa dimainkan dengan keyboard saja. J menembak lurus ke arah hadap karakter, dan melee memakai F. Karena tembakan hanya horizontal, tidak perlu tombol bidik atas atau bawah (revisi 9 Desember 2026). Granat (Q) dan medkit (C) berada dekat tombol gerak, jadi bisa ditekan bergantian dengan A/D tanpa melepas mouse. Tanpa mouse, granat dilempar ke arah hadap karakter **(usulan)**. Semua tombol dapat diubah di Settings. Tombol cadangan J masih **(usulan)**.
+**Uji tata letak terburuk:** jika pemain memakai laptop tanpa mouse, game tetap bisa dimainkan dengan keyboard saja. J menembak ke arah hadap karakter; menahan W membidik ke atas (serong atas sambil bergerak) dan S ke serong bawah (lurus bawah saat di udara) (revisi 13 Desember 2026). W dan S juga memanjat tangga jika pemain berdiri di depan tangga. Melee memakai F. Granat (Q) dan medkit (C) berada dekat tombol gerak, jadi bisa ditekan bergantian dengan A/D tanpa melepas mouse. Tanpa mouse, granat dilempar ke arah hadap karakter **(usulan)**. Semua tombol dapat diubah di Settings. Tombol cadangan J masih **(usulan)**.
 
 #### 6.2 Main Menu
 
 - Latar reruntuhan kota pixel art dengan kabut dan logo Last Resistance.
 - Tombol: Start Game, Ranking, Settings, Exit. Dipilih dengan mouse. Start Game mengarah ke Input Username, Pilih Karakter, lalu Pilih Arena (6.13) jika sudah ada progres.
 
-#### 6.3 Input Username
+#### 6.3 Input Username (dihapus 13 Desember 2026)
+
+- Layar ini dihapus (permintaan tim). Start Game langsung membuka Pilih Arena (6.13). Progres dan Time Record memakai satu profil lokal **(usulan: "PEMAIN")**.
+
+Aturan lama (tidak berlaku):
 
 - Kolom teks dengan batas 10 karakter dan tombol Lanjut.
 - Jika kolom kosong, tombol Lanjut tidak aktif dan muncul pesan "Username tidak boleh kosong".
 
-#### 6.4 Pilih Karakter
+#### 6.4 Pilih Karakter (dihapus 13 Desember 2026)
+
+- Layar ini dihapus (permintaan tim). Karakter hanya Rex.
+
+Aturan lama (tidak berlaku):
 
 - Dua kartu karakter: Rex dan Kai. Setiap kartu menampilkan sprite, senjata (shotgun atau rifle), HP, serta skill dan kelebihannya.
 - Kartu karakter yang sudah punya progres untuk username ini menampilkan arena terjauh yang sudah terbuka **(usulan)**.
@@ -751,12 +777,12 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 
 #### 6.13 Pilih Arena (revisi 9 Desember 2026)
 
-- Muncul setelah Pilih Karakter jika username dan karakter itu sudah punya progres (2. Game Design Definitions).
+- **Revisi 13 Desember 2026 (permintaan tim)**: muncul langsung setelah Start Game (menu map). Judul menampilkan jumlah map yang sudah terbuka, misalnya "1 DARI 4 MAP TERBUKA".
 - Menampilkan 4 kartu arena: Ruined City, Abandoned Factory, Contaminated Zone, dan The CORE Facility. Arena yang sudah terbuka bisa dipilih. Arena yang belum terbuka tampil gelap dengan gembok dan tidak bisa dipilih.
 - Setiap kartu menampilkan ciri khas arenanya, yaitu musuh baru, rintangan baru, puzzle, dan hadiah Secret Mission (9.3), agar perbedaan antar-level terlihat jelas.
 - Memilih arena memulai arena itu dengan bekal yang tersimpan untuknya.
-- Tombol **New Game** menghapus progres username dan karakter ini setelah konfirmasi "Progres \[karakter\] akan dihapus. Time Record tetap tersimpan. Lanjut?", lalu memutar cutscene pembuka dan memulai Ruined City.
-- Tombol **Kembali** ke Pilih Karakter.
+- Tombol **New Game** menghapus progres setelah konfirmasi "Progres Rex akan dihapus. Time Record tetap tersimpan. Lanjut?", lalu memutar cutscene pembuka dan memulai Ruined City.
+- Tombol **Kembali** ke Main Menu. Ruined City selalu dimulai dari cutscene pembuka (bisa dilewati).
 
 ### 7. Visuals
 
@@ -781,9 +807,9 @@ Resolusi dasar 640 × 360 dan tile 32 × 32 px (Technical Specs). Ukuran di bawa
 | Elemen | Tinggi | Dalam tile |
 | --- | --- | --- |
 | Pemain (Rex dan Kai, craftpix Raider_1 dan Raider_2) | 64 px | 2 |
-| NPC penyintas (craftpix Raider_3) | 64 px | 2 |
+| NPC penyintas (sprite baru menyusul; craftpix Raider_3 dihapus 13 Desember 2026) | 64 px | 2 |
 | Soldier (tiga jenis craftpix) | 64 px | 2 |
-| Zombie Man, Zombie Woman, Wild Zombie (craftpix) | Sekitar 64 px, Wild Zombie lebih rendah karena merangkak | 2 |
+| Zombie Man (sprite ronde 2 buatan tim, 13 Desember 2026; Zombie Woman dan Wild Zombie tidak dipakai dulu) | Sekitar 64 px | 2 |
 | Boss final (The Commander) | Paling tinggi 240 px (3,75× pemain, dua pertiga tinggi layar). Ukuran pastinya mengikuti sprite yang dipilih **(keputusan terbuka)** | ≤ 7,5 |
 | Ikon item dan senjata di HUD dan inventory | 32 × 32 px | 1 |
 
@@ -887,7 +913,7 @@ Tile 32 × 32 px dan tinggi pemain 2 tile (7.2). Semua angka adalah nilai awal d
 - Setiap area dibagi menjadi beberapa segmen. Setiap segmen mengajarkan atau menguji satu hal, dan segmen terakhir sebelum pintu keluar area (atau arena boss final) menggabungkan semua yang sudah dipelajari.
 - Checkpoint diletakkan di awal segmen penting, tepat setelah pintu keluar Secret Mission (wajib, A.7), tepat sebelum dan sesudah zona penyelamatan NPC (5.4), dan tepat sebelum arena boss final.
 - Setiap main level diakhiri peti persediaan lalu pintu keluar area yang terkunci sampai puzzle selesai (5.3).
-- Checkpoint juga menjadi batas satu arah, sehingga pemain tidak bisa kembali melewatinya (2. Game Design Definitions). Karena itu pintu Secret Mission selalu berada sebelum checkpoint wajibnya.
+- **Revisi 13 Desember 2026 (permintaan tim)**: checkpoint **bukan lagi batas satu arah**; pemain boleh kembali ke arah checkpoint sebelumnya. Pintu Secret Mission tetap diletakkan sebelum checkpoint wajibnya.
 - Kondisi saat respawn mengikuti A.8.
 
 #### 9.3 Isi Setiap Area
@@ -896,11 +922,13 @@ Jumlah musuh mengikuti C.4 dan hanya menghitung musuh di jalur utama, termasuk z
 
 Revisi 9 Desember 2026: boss per area diganti puzzle, dan setiap level memperkenalkan musuh baru (ditebalkan).
 
+**Revisi 13 Desember 2026 malam:** di game sekarang semua musuh varian di tabel ini diganti Zombie Man dan Soldier dasar di posisi yang sama, sedangkan NPC dan puzzle Level 1–3 dihapus (5.1, 5.3, 5.4). Tabel menunggu revisi tim.
+
 | Area | Musuh jalur utama | Rintangan | Puzzle (5.3) | Peti biasa | Peti lain | Secret Mission (hadiah) | Akhir area |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ruined City | 13: 8 **Zombie Man** dan 5 **Soldier dasar** **(usulan: 4 zombie tambahan di segmen S5b, di atas rumus C.4)** | Duri, lubang, duri jatuh, platform bergerak **(usulan, hanya di S5)** | Selamatkan NPC → kunci gerbang, ditambah 1 tuas | 4 | Peti Secret Mission, peti persediaan | Shelter B-12 (Amunisi Kejut) | Gerbang keluar kota |
-| Abandoned Factory | 12: **Zombie Woman**, Zombie Man, Soldier dasar, dan **Soldier cepat** | Platform bergerak, listrik, turret | NPC → fuse → panel listrik, ditambah tuas listrik | 5 | Peti Secret Mission, peti persediaan | Hidden Armory (Amunisi Listrik) | Pintu keluar pabrik |
-| Contaminated Zone | 15: **Wild Zombie**, Zombie Woman, Zombie Man, Soldier cepat, dan **Soldier granat** di beberapa titik | Gas beracun dan bahaya lingkungan, ditambah rintangan sebelumnya | NPC → keycard → katup gas | 5 | Peti Secret Mission, peti persediaan | CORE Laboratory (Amunisi CORE) | Pintu keluar laboratorium |
+| Ruined City | 13: 8 **Zombie Man** dan 5 **Soldier dasar** **(usulan: 4 zombie tambahan di segmen S5b, di atas rumus C.4)** | Duri, lubang, duri jatuh, platform bergerak **(usulan, hanya di S5)** | Selamatkan NPC → kunci gerbang, ditambah 1 tuas | 4 | Peti Secret Mission, peti persediaan | Ruang Pemancar Radio Kota (Amunisi Kejut) | Gerbang keluar kota |
+| Abandoned Factory | 12: **Zombie Woman**, Zombie Man, Soldier dasar, dan **Soldier cepat** | Platform bergerak, listrik, turret | NPC → fuse → panel listrik, ditambah tuas listrik | 5 | Peti Secret Mission, peti persediaan | Ruang Pompa B1 (Amunisi Listrik) | Pintu keluar pabrik |
+| Contaminated Zone | 15: **Wild Zombie**, Zombie Woman, Zombie Man, Soldier cepat, dan **Soldier granat** di beberapa titik | Gas beracun dan bahaya lingkungan, ditambah rintangan sebelumnya | NPC → keycard → katup gas | 5 | Peti Secret Mission, peti persediaan | Lab Rahasia Proyek-07 (Amunisi CORE) | Pintu keluar laboratorium |
 | The CORE Facility | 18: semua jenis musuh | Semua rintangan | Gabungan ketiga puzzle | 5 | Peti persediaan sebelum arena boss final | Tidak ada | Boss final The Commander |
 
 Komposisi pasti setiap jenis musuh per area dicatat di Level Design Document.
@@ -909,7 +937,9 @@ Komposisi pasti setiap jenis musuh per area dicatat di Level Design Document.
 
 - Pintu Secret Mission tidak ditandai langsung, tetapi didahului minimal 2 petunjuk lingkungan yang terlihat dari jalur utama, misalnya lampu yang masih menyala, kabel, catatan, radio, simbol, atau pintu yang mencurigakan **(usulan)**.
 - Bentuk dan konsep setiap Secret Mission mengikuti A.7.
-- Ruang peti di ujung Secret Mission tidak berisi musuh **(usulan)**, agar pemain bisa mengatur storage dengan aman, karena amunisi khusus memakai satu slot storage.
+- Ruang peti di ujung Secret Mission tidak berisi musuh **(usulan)**, agar pemain bisa mengatur storage dengan aman, karena amunisi khusus memakai satu slot storage. Revisi 13 Desember 2026: ruang rahasia sekarang hanya satu ruang, jadi peti diletakkan di ujung jalur misi dan aman setelah 2 penjaganya dikalahkan **(usulan)**.
+- Revisi 13 Desember 2026 **(usulan)**: key item pintu Secret Mission diletakkan di jalur atas atau cabang di level yang sama. Karena checkpoint bukan lagi batas satu arah, key item boleh berada setelah checkpoint (kunci palka Kota di menara jaga, letak dari paket map).
+- Revisi 13 Desember 2026 **(usulan)**: peti amunisi khusus terkunci sampai semua objek misi di ruang itu selesai. Bahaya berselang di dalam ruang memakai angka listrik dan gas di Tabel Data 8. Misi Ruang Pompa B1 juga mematikan semburan uap.
 
 #### 9.5 Arena Boss Final
 

@@ -1,0 +1,384 @@
+fileFormatVersion: 2
+guid: 5672a34410794e141884a534028cf5a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3281532438301041095
+    second: rex_kena_mati_96x96_8frame_0
+  - first:
+      213: 424294507511129640
+    second: rex_kena_mati_96x96_8frame_1
+  - first:
+      213: -2446621919792566582
+    second: rex_kena_mati_96x96_8frame_2
+  - first:
+      213: -138903212638936182
+    second: rex_kena_mati_96x96_8frame_3
+  - first:
+      213: -6402761930699911297
+    second: rex_kena_mati_96x96_8frame_4
+  - first:
+      213: 2664825873108125205
+    second: rex_kena_mati_96x96_8frame_5
+  - first:
+      213: -8307912911866695747
+    second: rex_kena_mati_96x96_8frame_6
+  - first:
+      213: -2588893337528415482
+    second: rex_kena_mati_96x96_8frame_7
+  - first:
+      213: -4822387332129691636
+    second: rex_kena_mati_96x96_8frame_8
+  - first:
+      213: -7231760862710281499
+    second: rex_kena_mati_96x96_8frame_9
+  - first:
+      213: -8008964736050373192
+    second: rex_kena_mati_96x96_8frame_10
+  - first:
+      213: -7602975768823837400
+    second: rex_kena_mati_0
+  - first:
+      213: -2302388354712871127
+    second: rex_kena_mati_1
+  - first:
+      213: -9001144205980803672
+    second: rex_kena_mati_2
+  - first:
+      213: 8333137014572828458
+    second: rex_kena_mati_3
+  - first:
+      213: 3043944161846741137
+    second: rex_kena_mati_4
+  - first:
+      213: -4037205330330914447
+    second: rex_kena_mati_5
+  - first:
+      213: 3088608454298909464
+    second: rex_kena_mati_6
+  - first:
+      213: 8818698214766389297
+    second: rex_kena_mati_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rex_kena_mati_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d4a5f02ddcc7690800000000000000
+      internalID: -7602975768823837400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fd75e6df54c00e0800000000000000
+      internalID: -2302388354712871127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8add276e803851380800000000000000
+      internalID: -9001144205980803672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27c542c6ff35a370800000000000000
+      internalID: 8333137014572828458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198cff276134e3a20800000000000000
+      internalID: 3043944161846741137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171ff406427f8f7c0800000000000000
+      internalID: -4037205330330914447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b31c86601fcda20800000000000000
+      internalID: 3088608454298909464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rex_kena_mati_7
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138a5888d4f426a70800000000000000
+      internalID: 8818698214766389297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rex_kena_mati_0: -7602975768823837400
+      rex_kena_mati_1: -2302388354712871127
+      rex_kena_mati_2: -9001144205980803672
+      rex_kena_mati_3: 8333137014572828458
+      rex_kena_mati_4: 3043944161846741137
+      rex_kena_mati_5: -4037205330330914447
+      rex_kena_mati_6: 3088608454298909464
+      rex_kena_mati_7: 8818698214766389297
+      rex_kena_mati_96x96_8frame_0: 3281532438301041095
+      rex_kena_mati_96x96_8frame_1: 424294507511129640
+      rex_kena_mati_96x96_8frame_10: -8008964736050373192
+      rex_kena_mati_96x96_8frame_2: -2446621919792566582
+      rex_kena_mati_96x96_8frame_3: -138903212638936182
+      rex_kena_mati_96x96_8frame_4: -6402761930699911297
+      rex_kena_mati_96x96_8frame_5: 2664825873108125205
+      rex_kena_mati_96x96_8frame_6: -8307912911866695747
+      rex_kena_mati_96x96_8frame_7: -2588893337528415482
+      rex_kena_mati_96x96_8frame_8: -4822387332129691636
+      rex_kena_mati_96x96_8frame_9: -7231760862710281499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

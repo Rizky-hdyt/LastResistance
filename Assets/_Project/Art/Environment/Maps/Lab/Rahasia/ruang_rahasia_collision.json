@@ -1,0 +1,243 @@
+{
+  "info": "RUANG RAHASIA: Lab Rahasia PROYEK-07. Koordinat piksel game (960x540 = asli 480x270 x2). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Masuk dari lorong loker (pintu KELUAR di kiri). Misi: ambil serum penawar di lemari (catwalk B) + unduh data di terminal (panggung kanan).",
+  "ukuran": [
+    960,
+    540
+  ],
+  "kamera": "mengikuti pemain 640x360 (atau terkunci 1 layar penuh seperti ruang boss)",
+  "lantai": [
+    {
+      "x": 0,
+      "y": 480,
+      "w": 400
+    },
+    {
+      "x": 528,
+      "y": 480,
+      "w": 432
+    }
+  ],
+  "lubang": [
+    {
+      "x": 400,
+      "w": 128,
+      "y_permukaan": 492,
+      "tipe": "hazard_cairan_beracun"
+    }
+  ],
+  "dinding": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 480
+    },
+    {
+      "x": 944,
+      "y": 0,
+      "w": 16,
+      "h": 480
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 32,
+      "nama": "plafon"
+    }
+  ],
+  "platform": [
+    {
+      "nama": "meja_lab",
+      "tipe": "solid",
+      "x": 160,
+      "y": 432,
+      "w": 96
+    },
+    {
+      "nama": "catwalk_A",
+      "tipe": "one_way",
+      "x": 176,
+      "y": 336,
+      "w": 176
+    },
+    {
+      "nama": "platform_gantung_D",
+      "tipe": "one_way",
+      "x": 448,
+      "y": 300,
+      "w": 64
+    },
+    {
+      "nama": "platform_gantung_C",
+      "tipe": "one_way",
+      "x": 432,
+      "y": 404,
+      "w": 64
+    },
+    {
+      "nama": "catwalk_B",
+      "tipe": "one_way",
+      "x": 560,
+      "y": 272,
+      "w": 240
+    },
+    {
+      "nama": "panggung_terminal",
+      "tipe": "solid",
+      "x": 816,
+      "y": 432,
+      "w": 128
+    }
+  ],
+  "tangga_panjat": [
+    {
+      "nama": "tangga_A",
+      "x": 328,
+      "w": 28,
+      "y_atas": 336,
+      "y_bawah": 480
+    },
+    {
+      "nama": "tangga_B",
+      "x": 564,
+      "w": 28,
+      "y_atas": 272,
+      "y_bawah": 480
+    }
+  ],
+  "bahaya_berkala": [
+    {
+      "nama": "tetesan_racun",
+      "tipe": "racun",
+      "x": 240,
+      "y": 34,
+      "w": 20,
+      "h": 302,
+      "periode": 2.2,
+      "nyala": 0.8,
+      "mulai": 0.0,
+      "sprite": "sprite/tetesan_racun_4frame_20x308.png",
+      "sprite_x": 240,
+      "sprite_y": 34,
+      "frame_aman": [
+        0,
+        1
+      ],
+      "frame_bahaya": [
+        2,
+        3
+      ]
+    },
+    {
+      "nama": "pagar_listrik",
+      "tipe": "listrik",
+      "x": 652,
+      "y": 184,
+      "w": 32,
+      "h": 88,
+      "periode": 3.0,
+      "nyala": 1.4,
+      "mulai": 0.5,
+      "sprite": "sprite/pagar_listrik_4frame_40x88.png",
+      "sprite_x": 648,
+      "sprite_y": 184,
+      "frame_aman": [
+        0,
+        1
+      ],
+      "frame_bahaya": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pintu_kembali": {
+    "x": 32,
+    "y": 368,
+    "w": 80,
+    "h": 112,
+    "tombol": "atas",
+    "label": "KELUAR",
+    "menuju": "level lab (loker 07)",
+    "spawn_di_level": {
+      "x": 2600,
+      "y": 480
+    }
+  },
+  "spawn_pemain_saran": {
+    "x": 132,
+    "y": 480
+  },
+  "objek_misi": [
+    {
+      "nama": "lemari_serum",
+      "urutan": 1,
+      "tombol": "atas / E",
+      "area": {
+        "x": 704,
+        "y": 192,
+        "w": 96,
+        "h": 80
+      },
+      "sprite": "sprite/lemari_serum_2frame_56x72.png",
+      "sprite_x": 724,
+      "sprite_y": 200,
+      "frame": {
+        "berisi": [
+          0
+        ],
+        "diambil": [
+          1
+        ]
+      },
+      "hadiah": "serum_penawar"
+    },
+    {
+      "nama": "terminal_data",
+      "urutan": 2,
+      "tombol": "atas / E",
+      "area": {
+        "x": 816,
+        "y": 352,
+        "w": 128,
+        "h": 80
+      },
+      "sprite": "sprite/terminal_data_3frame_128x104.png",
+      "sprite_x": 816,
+      "sprite_y": 328,
+      "frame": {
+        "terkunci": [
+          0
+        ],
+        "mengunduh": [
+          1
+        ],
+        "selesai": [
+          2
+        ]
+      },
+      "durasi_unduh_saran": 3.0,
+      "hadiah": "data_proyek_07"
+    }
+  ],
+  "layers": [
+    {
+      "file": "layers/layer0_dinding.png",
+      "parallax_saran": 1.0
+    },
+    {
+      "file": "layers/layer1_peralatan_rahasia.png",
+      "parallax_saran": 1.0
+    },
+    {
+      "file": "layers/layer2_platform_gameplay.png",
+      "parallax_saran": 1.0
+    },
+    {
+      "file": "layers/layer3_foreground.png",
+      "parallax_saran": 1.0,
+      "gambar_di_depan_pemain": true
+    }
+  ]
+}

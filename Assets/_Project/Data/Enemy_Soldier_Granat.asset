@@ -18,6 +18,8 @@ MonoBehaviour:
   bulletSpeed: 6
   telegraphTime: 0.6
   fireInterval: 3
+  burstCount: 1
+  burstSpacing: 0.08
   callDelay: 3
   radioTime: 1.5
   reinforcementCount: 7

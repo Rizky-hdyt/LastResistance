@@ -10,7 +10,8 @@ namespace LastResistance.Level
 {
     /// <summary>
     /// NPC penyintas (GDD 5.4, revisi 9 Desember 2026). Terjebak dan dikepung zombie penjaga. Saat pemain mendekat
-    /// (activationRange), zombie penjaga menyerang NPC dan NPC membalas dengan bat (Raider_3).
+    /// (activationRange), zombie penjaga menyerang NPC dan NPC membalas dengan bat. Sejak 13 Desember 2026 (malam) NPC dihapus dari
+    /// Level 1–3 dan sprite craftpix Raider_3 dihapus; script ini disimpan untuk sprite NPC baru dari tim.
     /// - NPC selamat (semua penjaga kalah selagi NPC hidup): bicara dengannya (E) untuk menerima key item.
     /// - NPC gugur: key item jatuh di tempatnya (ikon di atas jasad) dan bisa diambil (E), jadi pemain tidak pernah buntu.
     /// Hanya cakaran zombie yang melukai NPC; serangan pemain dan Soldier tidak. Jika pemain mati sebelum key item

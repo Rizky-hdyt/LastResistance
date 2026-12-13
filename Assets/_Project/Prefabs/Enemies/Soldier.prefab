@@ -175,7 +175,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2ad5c05cb379ca94185a38ff9887fb0c, type: 3}
+  m_Sprite: {fileID: 375026436664217407, guid: 46f4aa8cfd1e01047a980b4190336006, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -196,7 +196,7 @@ Animator:
   m_GameObject: {fileID: 1119931700278610467}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: ed846086d5ec3a5489ced18d16d4f415, type: 2}
+  m_Controller: {fileID: 9100000, guid: 1291ca25e82c2af47ae192f090aa275a, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -233,7 +233,7 @@ Transform:
   m_GameObject: {fileID: 3897826466545405168}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.96875, y: 1.140625, z: 0}
+  m_LocalPosition: {x: 1.09375, y: 1.453125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -521,6 +521,7 @@ MonoBehaviour:
   bodyLight: {fileID: 5596062854413359478}
   glow: {fileID: 0}
   bulletPrefab: {fileID: 1546127357904152722, guid: d398deff4ba87f04c96207fa1063e259, type: 3}
+  grenadePrefab: {fileID: 0}
   radioVoice: {fileID: 1459614077649679476}
   sightBlockers:
     serializedVersion: 2

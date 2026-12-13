@@ -1,5 +1,5 @@
 {
-  "catatan": "Koordinat dalam piksel game (gambar 3840x540 = gambar asli 1920x270 diperbesar 2x). (0,0) kiri-atas, y ke bawah. Revisi untuk Rex 64 px: ruang di bawah platform minimal 72 px, area tangga 24 px.",
+  "catatan": "Koordinat dalam piksel game (gambar 3840x540 = gambar asli 1920x270 diperbesar 2x). (0,0) kiri-atas, y ke bawah. Revisi untuk Rex 64 px: ruang di bawah platform minimal 72 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): palka bergembok di atap stasiun RADIO KOTA (lihat \"pintu_rahasia\"), butuh item \"kunci_atap\" dari platform menara jaga (lihat \"item_kunci\").",
   "level_size": {
     "w": 3840,
     "h": 540
@@ -491,6 +491,74 @@
       "factor": 1.0,
       "repeat_x": false,
       "draw_in_front_of_player": true
+    }
+  ],
+  "pintu_rahasia": [
+    {
+      "nama": "palka_atap_radio",
+      "keterangan": "Palka bergembok di atap stasiun RADIO KOTA (sebelum mall). Gembok berkilau = tanda. Bawa kunci_atap lalu tekan BAWAH/E di atas palka: gembok lepas, tutup terbuka. Tekan BAWAH lagi di atas palka yang terbuka untuk turun ke ruang rahasia.",
+      "butuh_item": "kunci_atap",
+      "sprite": "pintu_rahasia/palka_rahasia_8frame_60x60.png",
+      "frame_w": 60,
+      "frame_h": 60,
+      "sprite_x": 3104,
+      "sprite_y": 200,
+      "frame": {
+        "terkunci": [
+          0,
+          1
+        ],
+        "membuka": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "terbuka": [
+          6,
+          7
+        ]
+      },
+      "fps": 8,
+      "gambar_tertutup_sudah_di_layer": "layer_parallax/3_level_main_3840x540.png (frame 0)",
+      "area_interaksi": {
+        "x": 3092,
+        "y": 192,
+        "w": 92,
+        "h": 64
+      },
+      "area_masuk": {
+        "x": 3114,
+        "y": 208,
+        "w": 44,
+        "h": 48
+      },
+      "tombol_buka": "bawah atau E (saat membawa kunci_atap)",
+      "tombol_masuk": "bawah",
+      "menuju": "ruang_rahasia",
+      "spawn_di_ruang": {
+        "x": 176,
+        "y": 216
+      },
+      "spawn_kembali": {
+        "x": 3136,
+        "y": 256
+      },
+      "ikon_tanda": "pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
+    }
+  ],
+  "item_kunci": [
+    {
+      "nama": "kunci_atap",
+      "keterangan": "di platform menara jaga (tepat sebelum mall), dekat radio jaga",
+      "x": 3386,
+      "y": 320,
+      "w": 16,
+      "h": 16,
+      "sprite": "pintu_rahasia/item_kunci_6frame_16x16.png",
+      "frame": 6,
+      "fps": 8,
+      "ikon_hud": "pintu_rahasia/ikon_hud_kunci_16x16.png"
     }
   ]
 }

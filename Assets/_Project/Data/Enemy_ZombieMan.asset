@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_ZombieMan
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.MutantData
   hpMultiplier: 1.5
-  moveSpeed: 2
+  moveSpeed: 3
   sightRange: 8
   lungeDistance: 2
   clawRange: 1.5

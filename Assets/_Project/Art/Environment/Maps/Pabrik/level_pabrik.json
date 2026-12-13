@@ -1,5 +1,5 @@
 {
-  "keterangan": "Level Pabrik Tua Terbengkalai (koridor + arena boss). Koordinat objek = piksel gambar segmen (0,0 kiri atas, y ke bawah). offset segmen & spawn = piksel dunia (0,0 kiri bawah, y ke atas). Revisi Rex 64 px (Des 2026): catwalk A naik 9 px, papan perancah G1 dihapus, balkon arena naik 13/22 px, pintu arena 80 px, area tangga 24 px.",
+  "keterangan": "Level Pabrik Tua Terbengkalai (koridor + arena boss). Koordinat objek = piksel gambar segmen (0,0 kiri atas, y ke bawah). offset segmen & spawn = piksel dunia (0,0 kiri bawah, y ke atas). Revisi Rex 64 px (Des 2026): catwalk A naik 9 px, papan perancah G1 dihapus, balkon arena naik 13/22 px, pintu arena 80 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): pintu rahasia di kolong catwalk I (butuh item \"sekring\" dari atas pipa F, dipasang di kotak sekring) menuju segmen RuangRahasia \"Ruang Pompa B1\" (offset_x 3200). Misi: tutup 3 katup -> uap berhenti & boss tanpa hujan asam.",
   "ppu": 32,
   "spawn_x": 120,
   "spawn_y": 46,
@@ -244,6 +244,56 @@
           "w": 80,
           "h": 52,
           "one_way": false
+        },
+        {
+          "type": "pintu_rahasia",
+          "name": "pintu_rahasia_pompa",
+          "x": 1700,
+          "y": 246,
+          "w": 52,
+          "h": 72,
+          "area_x": 1706,
+          "area_y": 251,
+          "area_w": 40,
+          "area_h": 67,
+          "titik_x": 1726,
+          "titik_y": 318,
+          "file": "Sprites/Rahasia/pintu_rahasia",
+          "frame": 8,
+          "fps": 10,
+          "tujuan": "rr_pintu_kembali",
+          "tombol": "atas",
+          "kamera": "koridor",
+          "terbuka_awal": false
+        },
+        {
+          "type": "pengunci",
+          "name": "kotak_sekring",
+          "x": 1678,
+          "y": 262,
+          "w": 20,
+          "h": 28,
+          "area_x": 1666,
+          "area_y": 230,
+          "area_w": 92,
+          "area_h": 88,
+          "file": "Sprites/Rahasia/kotak_sekring",
+          "frame": 4,
+          "fps": 4,
+          "butuh_item": "sekring",
+          "untuk": "pintu_rahasia_pompa"
+        },
+        {
+          "type": "item",
+          "name": "item_sekring",
+          "x": 1346,
+          "y": 151,
+          "w": 16,
+          "h": 16,
+          "file": "Sprites/Rahasia/item_sekring",
+          "frame": 6,
+          "fps": 8,
+          "nama_item": "sekring"
         }
       ]
     },
@@ -449,6 +499,318 @@
           "h": 80
         }
       ]
+    },
+    {
+      "nama": "RuangRahasia",
+      "offset_x": 3200,
+      "offset_y": 0,
+      "lebar": 960,
+      "tinggi": 540,
+      "layer": [
+        {
+          "file": "Sprites/RuangRahasia/rr_0_dinding.png",
+          "urutan": -25,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/RuangRahasia/rr_1_mesin.png",
+          "urutan": -22,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/RuangRahasia/rr_2_cahaya.png",
+          "urutan": -20,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/RuangRahasia/rr_3_platform.png",
+          "urutan": 0,
+          "faktor": 1.0,
+          "ulang": false
+        },
+        {
+          "file": "Sprites/RuangRahasia/rr_4_depan.png",
+          "urutan": 20,
+          "faktor": 1.0,
+          "ulang": false
+        }
+      ],
+      "objek": [
+        {
+          "type": "dinding",
+          "name": "rr_atap",
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 36
+        },
+        {
+          "type": "dinding",
+          "name": "rr_dinding_kiri",
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 498
+        },
+        {
+          "type": "dinding",
+          "name": "rr_dinding_kanan",
+          "x": 936,
+          "y": 0,
+          "w": 24,
+          "h": 498
+        },
+        {
+          "type": "platform",
+          "name": "rr_landasan_masuk",
+          "x": 24,
+          "y": 188,
+          "w": 184,
+          "h": 22,
+          "one_way": false
+        },
+        {
+          "type": "stairs",
+          "name": "rr_tangga_besi_1",
+          "x": 208,
+          "y": 188,
+          "w": 144,
+          "h": 144,
+          "x1": 352,
+          "y1": 332,
+          "x2": 208,
+          "y2": 188
+        },
+        {
+          "type": "platform",
+          "name": "rr_catwalk_M",
+          "x": 352,
+          "y": 332,
+          "w": 112,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "ladder",
+          "name": "rr_tangga_L1",
+          "x": 440,
+          "y": 322,
+          "w": 24,
+          "h": 176
+        },
+        {
+          "type": "platform",
+          "name": "rr_lantai_kiri",
+          "x": 24,
+          "y": 498,
+          "w": 496,
+          "h": 42,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "rr_peti_1",
+          "x": 36,
+          "y": 466,
+          "w": 32,
+          "h": 32,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "rr_peti_2",
+          "x": 40,
+          "y": 442,
+          "w": 24,
+          "h": 24,
+          "one_way": false
+        },
+        {
+          "type": "hazard",
+          "name": "rr_kolam_limbah",
+          "x": 520,
+          "y": 506,
+          "w": 128,
+          "h": 34
+        },
+        {
+          "type": "platform",
+          "name": "rr_lantai_kanan",
+          "x": 648,
+          "y": 498,
+          "w": 288,
+          "h": 42,
+          "one_way": false
+        },
+        {
+          "type": "platform",
+          "name": "rr_gantung_H1",
+          "x": 556,
+          "y": 428,
+          "w": 56,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "rr_pipa_T",
+          "x": 528,
+          "y": 250,
+          "w": 244,
+          "h": 20,
+          "one_way": true
+        },
+        {
+          "type": "platform",
+          "name": "rr_pompa_utama",
+          "x": 712,
+          "y": 378,
+          "w": 128,
+          "h": 120,
+          "one_way": false
+        },
+        {
+          "type": "ladder",
+          "name": "rr_tangga_L2",
+          "x": 688,
+          "y": 368,
+          "w": 24,
+          "h": 130
+        },
+        {
+          "type": "platform",
+          "name": "rr_catwalk_U",
+          "x": 800,
+          "y": 222,
+          "w": 136,
+          "h": 9,
+          "one_way": true
+        },
+        {
+          "type": "pintu_rahasia",
+          "name": "rr_pintu_kembali",
+          "x": 56,
+          "y": 108,
+          "w": 52,
+          "h": 80,
+          "titik_x": 126,
+          "titik_y": 188,
+          "tujuan": "pintu_rahasia_pompa",
+          "tombol": "atas",
+          "kamera": "ruang_rahasia",
+          "terbuka_awal": true
+        },
+        {
+          "type": "katup",
+          "name": "rr_katup_1",
+          "x": 88,
+          "y": 446,
+          "w": 32,
+          "h": 32,
+          "area_x": 72,
+          "area_y": 430,
+          "area_w": 64,
+          "area_h": 68,
+          "file": "Sprites/RuangRahasia/katup",
+          "frame": 5
+        },
+        {
+          "type": "katup",
+          "name": "rr_katup_2",
+          "x": 798,
+          "y": 328,
+          "w": 32,
+          "h": 32,
+          "area_x": 784,
+          "area_y": 314,
+          "area_w": 56,
+          "area_h": 64,
+          "file": "Sprites/RuangRahasia/katup",
+          "frame": 5
+        },
+        {
+          "type": "katup",
+          "name": "rr_katup_3",
+          "x": 888,
+          "y": 168,
+          "w": 32,
+          "h": 32,
+          "area_x": 872,
+          "area_y": 154,
+          "area_w": 60,
+          "area_h": 68,
+          "file": "Sprites/RuangRahasia/katup",
+          "frame": 5
+        },
+        {
+          "type": "uap",
+          "name": "rr_uap_1",
+          "x": 284,
+          "y": 410,
+          "w": 16,
+          "h": 88,
+          "sprite_x": 272,
+          "sprite_y": 385,
+          "sprite_w": 40,
+          "sprite_h": 100,
+          "file": "Sprites/RuangRahasia/uap",
+          "frame": 6,
+          "periode": 3.0,
+          "nyala": 1.2,
+          "mulai": 0.0
+        },
+        {
+          "type": "uap",
+          "name": "rr_uap_2",
+          "x": 748,
+          "y": 296,
+          "w": 16,
+          "h": 82,
+          "sprite_x": 736,
+          "sprite_y": 267,
+          "sprite_w": 40,
+          "sprite_h": 100,
+          "file": "Sprites/RuangRahasia/uap",
+          "frame": 6,
+          "periode": 2.6,
+          "nyala": 1.0,
+          "mulai": 0.8
+        },
+        {
+          "type": "uap",
+          "name": "rr_uap_3",
+          "x": 840,
+          "y": 146,
+          "w": 16,
+          "h": 76,
+          "sprite_x": 828,
+          "sprite_y": 111,
+          "sprite_w": 40,
+          "sprite_h": 100,
+          "file": "Sprites/RuangRahasia/uap",
+          "frame": 6,
+          "periode": 2.8,
+          "nyala": 1.1,
+          "mulai": 1.6
+        },
+        {
+          "type": "panel",
+          "name": "rr_panel_katup",
+          "x": 126,
+          "y": 124,
+          "w": 40,
+          "h": 36,
+          "file": "Sprites/RuangRahasia/panel_katup",
+          "frame": 4
+        }
+      ]
     }
-  ]
+  ],
+  "ruang_rahasia_x": 3200,
+  "ruang_rahasia_y": 0,
+  "ruang_rahasia_lebar": 960,
+  "ruang_rahasia_tinggi": 540
 }

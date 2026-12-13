@@ -17,7 +17,9 @@ MonoBehaviour:
   sightRange: 12
   bulletSpeed: 9
   telegraphTime: 0.4
-  fireInterval: 1.2
+  fireInterval: 1
+  burstCount: 3
+  burstSpacing: 0.08
   callDelay: 3
   radioTime: 1.5
   reinforcementCount: 6
@@ -36,5 +38,11 @@ MonoBehaviour:
   shootPoseTime: 0.15
   corpseTime: 2
   corpseFadeTime: 0.6
+  throwsGrenades: 0
+  grenadeDamageMultiplier: 1.5
+  grenadeRadius: 2
+  grenadeMaxRange: 8
+  grenadeFlightTime: {x: 0.4, y: 0.9}
+  grenadeGravity: 30
   dropItemChance: 0.3
   dropLoot: {fileID: 11400000, guid: f8eeb4631869ae246a15e601394139ba, type: 2}

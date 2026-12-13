@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b913b021b66c824ba94f0a74851ba18, type: 3}
+  m_Name: Item_Key_KartuID
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Inventory.ItemData
+  itemName: Kartu ID Proyek-07
+  kind: 3
+  ammoType: 0
+  icon: {fileID: 21300000, guid: c1c91ff2365e68749804786b0ee64980, type: 3}
+  worldSprite: {fileID: -7778599128144066273, guid: 77fba65e95ea33146bf1f7e67371a924, type: 3}
+  maxStack: 1

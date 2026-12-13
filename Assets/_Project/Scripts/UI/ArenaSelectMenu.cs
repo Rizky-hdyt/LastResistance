@@ -7,10 +7,11 @@ using UnityEngine.UI;
 namespace LastResistance.UI
 {
     /// <summary>
-    /// Layar Pilih Arena (GDD 6.13, revisi 9 Desember 2026): muncul setelah Pilih Karakter jika username + karakter sudah
-    /// punya progres. Empat kartu arena dengan ciri khasnya; arena terbuka bisa dipilih dan dimulai dengan bekal yang
-    /// tersimpan untuknya, arena terkunci tampil gelap. New Game menghapus progres setelah konfirmasi (Time Record tetap),
-    /// lalu memutar cutscene pembuka dan Ruined City.
+    /// Layar Pilih Arena / menu map (GDD 6.13). Revisi 13 Desember 2026: langsung muncul setelah Start Game (tanpa Input
+    /// Username dan Pilih Karakter). Judul menampilkan jumlah map yang sudah terbuka. Empat kartu arena dengan ciri khasnya;
+    /// arena terbuka bisa dipilih dan dimulai dengan bekal yang tersimpan untuknya, arena terkunci tampil gelap. Ruined City
+    /// selalu dimulai dari cutscene pembuka (bisa dilewati). New Game menghapus progres setelah konfirmasi (Time Record
+    /// tetap), lalu memutar cutscene pembuka dan Ruined City.
     /// </summary>
     public class ArenaSelectMenu : MonoBehaviour
     {
@@ -28,22 +29,22 @@ namespace LastResistance.UI
         [SerializeField] Button confirmYes;
         [SerializeField] Button confirmNo;
         [SerializeField] string openingScene = "Cutscene_Opening";
-        [SerializeField] string characterScene = "CharacterSelect";
+        [SerializeField] string menuScene = "MainMenu";
 
-        string User => PlayerSession.Username;
-        string Character => CharacterSelection.Selected != null ? CharacterSelection.Selected.characterName : "Rex";
+        static string User => string.IsNullOrEmpty(PlayerSession.Username) ? PlayerSession.DefaultUsername : PlayerSession.Username;
+        static string Character => CharacterSelection.Selected != null ? CharacterSelection.Selected.characterName : "Rex";
 
         void Awake()
         {
             Time.timeScale = 1f;
-            header.text = $"{User} - {Character}".ToUpperInvariant();
+            PlayerSession.Username = User;
             for (int i = 0; i < cards.Length; i++)
             {
                 int k = i;
                 cards[i].onClick.AddListener(() => Play(k));
             }
             newGameButton.onClick.AddListener(AskNewGame);
-            backButton.onClick.AddListener(() => SceneManager.LoadScene(characterScene));
+            backButton.onClick.AddListener(() => SceneManager.LoadScene(menuScene));
             confirmYes.onClick.AddListener(NewGame);
             confirmNo.onClick.AddListener(() => { confirmPanel.SetActive(false); Select(newGameButton); });
             confirmPanel.SetActive(false);
@@ -63,6 +64,9 @@ namespace LastResistance.UI
         void Refresh()
         {
             var dim = new Color(0.35f, 0.34f, 0.38f);
+            int opened = 0, total = Mathf.Min(cards.Length, catalog.arenas.Length);
+            for (int i = 0; i < total; i++) if (Unlocked(i)) opened++;
+            header.text = $"{opened} DARI {total} MAP TERBUKA";
             for (int i = 0; i < cards.Length && i < catalog.arenas.Length; i++)
             {
                 var a = catalog.arenas[i];
@@ -85,7 +89,7 @@ namespace LastResistance.UI
             RunSession.StartNewRun();
             RunSession.FullRun = i == 0;
             RunSession.PendingLoadout = i == 0 ? null : SaveSystem.GetLoadout(User, Character, a.name);
-            SceneManager.LoadScene(a.scene);
+            SceneManager.LoadScene(i == 0 ? openingScene : a.scene); // Ruined City lewat cutscene pembuka
         }
 
         void AskNewGame()

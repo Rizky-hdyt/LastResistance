@@ -72,6 +72,9 @@ namespace LastResistance.Enemies
         float emergeStart, emergeUntil, deadAt;
         bool aiming;
         int currentAnim;
+        int burstLeft;          // sisa peluru rentetan (revisi 13 Desember 2026)
+        float nextBurstTime;
+        Vector2 burstDir;
 
         public State CurrentState { get; private set; } = State.Patrol;
         public int MaxHP { get; private set; }
@@ -115,7 +118,8 @@ namespace LastResistance.Enemies
 
         void FixedUpdate()
         {
-            if (IsDead || player == null) return;
+            if (IsDead || player == null) { burstLeft = 0; return; }
+            if (burstLeft > 0 && Time.time >= nextBurstTime && Time.time >= stunUntil) FireBullet(); // sisa rentetan
             float now = Time.time;
             // Amunisi Kejut (GDD 4.1): terdorong, lalu diam tanpa menyerang sampai stunUntil.
             if (now < knockUntil) { body.linearVelocity = new Vector2(knockVelocity, body.linearVelocity.y); return; }
@@ -192,16 +196,25 @@ namespace LastResistance.Enemies
             nextShotTime = Time.time + data.fireInterval;
             shootPoseUntil = Time.time + data.shootPoseTime;
             if (data.throwsGrenades) { ThrowGrenade(); return; }
-            muzzleUntil = Time.time + MuzzleFlashTime;
 
-            // Peluru lurus ke arah pemain saat menembak, dibatasi sudut bidik dari arah hadap (usulan).
-            Vector2 from = muzzle.position;
-            Vector2 to = (Vector2)player.transform.position - from;
+            // Peluru lurus ke arah pemain saat menembak, dibatasi sudut bidik dari arah hadap (usulan). Revisi 13 Desember
+            // 2026 (permintaan tim): satu tembakan = rentetan burstCount peluru berjarak burstSpacing detik, semua searah.
+            Vector2 to = (Vector2)player.transform.position - (Vector2)muzzle.position;
             float angle = Mathf.Atan2(to.y, Mathf.Abs(to.x)) * Mathf.Rad2Deg;
             angle = Mathf.Clamp(angle, -data.maxAimAngle, data.maxAimAngle) * Mathf.Deg2Rad;
-            var dir = new Vector2(Facing * Mathf.Cos(angle), Mathf.Sin(angle));
+            burstDir = new Vector2(Facing * Mathf.Cos(angle), Mathf.Sin(angle));
+            burstLeft = Mathf.Max(1, data.burstCount);
+            FireBullet();
+        }
+
+        void FireBullet()
+        {
+            burstLeft--;
+            nextBurstTime = Time.time + data.burstSpacing;
+            muzzleUntil = Time.time + MuzzleFlashTime;
+            shootPoseUntil = Time.time + data.shootPoseTime;
             int mask = sightBlockers | (1 << player.gameObject.layer);
-            Instantiate(bulletPrefab, from, Quaternion.identity).Launch(dir, data.bulletSpeed, data.bulletRange, TouchDamage, mask, transform.position);
+            Instantiate(bulletPrefab, muzzle.position, Quaternion.identity).Launch(burstDir, data.bulletSpeed, data.bulletRange, TouchDamage, mask, transform.position);
             GameAudio.Play(SfxId.SoldierFire);
         }
 
@@ -404,6 +417,7 @@ namespace LastResistance.Enemies
             CurrentState = State.Patrol;
             aiming = false;
             pauseUntil = nextShotTime = hurtUntil = shootPoseUntil = flashUntil = muzzleUntil = 0f;
+            burstLeft = 0;
             currentAnim = 0;
         }
 
