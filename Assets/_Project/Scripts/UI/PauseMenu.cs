@@ -1,4 +1,5 @@
 using LastResistance.Core;
+using LastResistance.Level;
 using LastResistance.Lives;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -11,6 +12,7 @@ namespace LastResistance.UI
     /// <summary>
     /// Menu Pause (GDD 6.7): Esc membuka/menutup, layar diredupkan, timer berhenti. Tombol Lanjutkan, Settings,
     /// Main Menu (dengan konfirmasi "Kemajuan di area ini akan hilang. Arena yang terbuka tetap tersimpan. Lanjut?", GDD 6.7 usulan). Tidak ada Restart.
+    /// Revisi 14 Desember 2026 (desain "Pause@1x"): di bawah judul tampil nama area dan waktu area saat ini.
     /// </summary>
     public class PauseMenu : MonoBehaviour
     {
@@ -24,6 +26,10 @@ namespace LastResistance.UI
         [SerializeField] Button confirmNo;
         [SerializeField] SettingsMenu settings;
         [SerializeField] string mainMenuScene = "MainMenu";
+        [Tooltip("Nama area di bawah judul (opsional)")]
+        [SerializeField] Text areaText;
+        [Tooltip("Waktu area saat dijeda (opsional)")]
+        [SerializeField] Text timeText;
 
         InputAction pauseAction;
 
@@ -58,6 +64,12 @@ namespace LastResistance.UI
             InventoryPanel.CloseIfOpen();
             Time.timeScale = 0f;             // gameplay dan timer area berhenti (GDD 6.7, A.8)
             GameplayInput.SetEnabled(false);
+            if (areaText != null) areaText.text = AreaContext.Current != null ? AreaContext.Current.Data.areaName.ToUpperInvariant() : "";
+            if (timeText != null)
+            {
+                var timer = FindAnyObjectByType<LastResistance.Meta.AreaTimer>();
+                timeText.text = LastResistance.Meta.AreaTimer.Format(timer != null ? timer.Elapsed : 0f);
+            }
             panel.SetActive(true);
             buttons.SetActive(true);
             confirm.SetActive(false);

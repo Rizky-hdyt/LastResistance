@@ -135,8 +135,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,10 +155,10 @@ TextureImporter:
       name: rantai_6frame_12fps_1
       rect:
         serializedVersion: 2
-        x: 160
+        x: 288
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -177,10 +177,10 @@ TextureImporter:
       name: rantai_6frame_12fps_2
       rect:
         serializedVersion: 2
-        x: 320
+        x: 576
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,10 +199,10 @@ TextureImporter:
       name: rantai_6frame_12fps_3
       rect:
         serializedVersion: 2
-        x: 480
+        x: 864
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,10 +221,10 @@ TextureImporter:
       name: rantai_6frame_12fps_4
       rect:
         serializedVersion: 2
-        x: 640
+        x: 1152
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,10 +243,10 @@ TextureImporter:
       name: rantai_6frame_12fps_5
       rect:
         serializedVersion: 2
-        x: 800
+        x: 1440
         y: 0
-        width: 160
-        height: 96
+        width: 288
+        height: 128
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

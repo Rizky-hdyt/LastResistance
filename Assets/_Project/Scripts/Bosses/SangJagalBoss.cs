@@ -50,7 +50,11 @@ namespace LastResistance.Bosses
         [Tooltip("Tetes hujan asam (BossSpore yang jatuh lurus)")]
         [SerializeField] BossSpore acidDropPrefab;
         [SerializeField] BossVfx slashVfx;
+        [Tooltip("Satu efek per tebasan cakar beruntun (opsional, sprite ronde 3). Kosong = slashVfx")]
+        [SerializeField] BossVfx[] slashCombo;
         [SerializeField] BossVfx dustVfx;
+        [Tooltip("Jejak debu saat menerjang (opsional). Kosong = dustVfx")]
+        [SerializeField] BossVfx trailVfx;
         [SerializeField] BossVfx splashVfx;
         [Tooltip("Penanda merah di lantai sebelum tetes asam jatuh")]
         [SerializeField] BossVfx markerVfx;
@@ -63,6 +67,9 @@ namespace LastResistance.Bosses
         [SerializeField] float arenaLeft, arenaRight, ceilingY;
         [Tooltip("Titik keluarnya bola racun relatif terhadap kaki saat menghadap kanan, unit. Paket: (1,2; 1,5)")]
         [SerializeField] Vector2 mouthOffset = new Vector2(1.2f, 1.5f);
+        [Tooltip("Pengali ukuran tubuh terhadap sprite paket pertama (70 px). Sprite v2 (14 Desember 2026, 96 px): 1,37. " +
+                 "Dipakai untuk letak efek tebasan, tinggi sabetan cakar dan rantai, dan debu mendarat")]
+        [Min(0.1f)] [SerializeField] float spriteScale = 1f;
         [SerializeField] Color rageTint = new Color(0.75f, 1f, 0.6f);
         [SerializeField] Color stunTint = new Color(0.75f, 0.85f, 1f);
         [SerializeField] FrameAnim[] animations;
@@ -216,11 +223,13 @@ namespace LastResistance.Bosses
                 CurrentAction = "Claw";
                 ReleaseHold();
                 // Tiga tebasan pada frame 2, 5, 6 (pola paket).
+                int k = 0;
                 foreach (int f in new[] { 2, 5, 6 })
                 {
                     while (frame < f && !animDone) yield return null;
-                    Spawn(slashVfx, Feet + new Vector2(Facing * 1.6f, 1.3f), Facing);
-                    MeleeHit(data.clawRange, -0.5f, 2.8f, data.slashDamage);
+                    var fx = slashCombo != null && slashCombo.Length > 0 ? slashCombo[k++ % slashCombo.Length] : slashVfx;
+                    Spawn(fx, Feet + new Vector2(Facing * 1.6f, 1.3f) * spriteScale, Facing);
+                    MeleeHit(data.clawRange, -0.5f, 2.8f * spriteScale, data.slashDamage);
                 }
                 yield return WaitAnim();
             }
@@ -254,7 +263,11 @@ namespace LastResistance.Bosses
             while (!BlockedAhead() && Time.time - started < 6f)
             {
                 desiredVx = Facing * data.chargeSpeed * Speed;
-                if (Time.time >= dustAt) { Spawn(dustVfx, Feet + new Vector2(-Facing * 0.8f, 0.1f), Facing); dustAt = Time.time + 0.1f; }
+                if (Time.time >= dustAt)
+                {
+                    Spawn(trailVfx != null ? trailVfx : dustVfx, Feet + new Vector2(-Facing * 0.8f, 0.1f), Facing);
+                    dustAt = Time.time + (trailVfx != null ? 0.2f : 0.1f); // jejak debu ronde 3 lebih lebar, jadi lebih jarang
+                }
                 yield return null;
             }
             IsCharging = false;
@@ -335,8 +348,8 @@ namespace LastResistance.Bosses
             Vector2 point = Feet;
             GameAudio.Play(SfxId.BruteSlam);
             CameraFollow.Shake(0.22f, 0.4f);
-            Spawn(dustVfx, point + new Vector2(0.9f, 0.1f), 1);
-            Spawn(dustVfx, point + new Vector2(-0.9f, 0.1f), -1);
+            Spawn(dustVfx, point + new Vector2(0.9f * spriteScale, 0.1f), 1);
+            Spawn(dustVfx, point + new Vector2(-0.9f * spriteScale, 0.1f), -1);
             var closest = playerCollider.ClosestPoint(point);
             if (Vector2.Distance(closest, point) <= data.slamRadius) player.TakeDamage(Dmg(data.slamDamage), point);
             for (int d = -1; d <= 1; d += 2)
@@ -387,7 +400,7 @@ namespace LastResistance.Bosses
             foreach (var (f, lo, hi) in zones)
             {
                 while (frame < f && !animDone) yield return null;
-                if (MeleeHit(data.chainRange, lo, hi, data.chainDamage)) break;
+                if (MeleeHit(data.chainRange, lo * spriteScale, hi * spriteScale, data.chainDamage)) break;
             }
             yield return WaitAnim();
         }

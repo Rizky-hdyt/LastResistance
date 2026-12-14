@@ -261,3 +261,66 @@ Catatan:
 1. Ditemukan bug lama dari pemasangan map revisi: collider tilemap map lama masih tersimpan walau tile-nya sudah kosong, sehingga ada lantai tak terlihat di y 0. Pemain yang jatuh ke lubang map baru (misalnya lumpur beracun Contaminated Zone) tertahan lantai itu dan tidak kehilangan nyawa. Collider-nya sudah dibuat ulang (kosong), dan semua checkpoint, titik kembali, dan arena boss tetap berpijak.
 2. Karena Soldier cepat diganti Soldier dasar, Soldier di Abandoned Factory dan Contaminated Zone sekarang menembak dengan jeda 1,6 detik (sebelumnya 1 detik).
 3. Zip craftpix di folder `Assets/` tidak dihapus (file sumber milik tim, tidak dilacak git).
+
+## 13. Revisi 14 Desember 2026: boss baru, map revisi 5, tampilan menu baru, cutscene pembuka dihapus
+
+Permintaan tim: pakai sheet boss Level 1 dan 2 yang baru, pakai semua map revisi, ganti tampilan Pause, Ranking, Area Selesai, dan Pilih Map, dan hapus cutscene pembuka.
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1; Art & Audio Guide 8 | Boss Level 1 sprite Mutant Zombie (±160 px), Sang Jagal 70 px | **Satpam Mutan** (96 px; cakar = cambuk sulur, terjang, hantam tanah, sembur = aum, animasi mati) dan **Sang Jagal v2** (96 px, badan dan jangkauan efek ×1,37). Angka boss tetap | Disetujui (permintaan tim) |
+| GDD A.1; LDD (catatan awal) | Map revisi Rex 64 px | **Map revisi 5**: bangunan Kota ditinggikan, pagar dan tangga seukuran Pabrik, tangga baru stasiun radio, palka naik, objek hidup animasi. Ruang boss SUBJECT-07 dipasang di Contaminated Zone, pintu keluar area di sana (**usulan**) | Disetujui (permintaan tim), letak pintu keluar usulan |
+| GDD 6.13, 6.12, 6.7, 6.9 | Kartu teks ciri khas arena; tabel ranking polos; Pause dan Area Result sederhana | Tampilan desain tim. Pilih Map: gambar kecil, status SELESAI/BARU/terkunci, panel rincian dengan **kesulitan (usulan)**, rekor, dan **ruang rahasia ditemukan (usulan, disimpan bersama progres arena)** | Disetujui (permintaan tim), dua isi usulan |
+| GDD Story Synopsis, 9.1, 6.13; PRD 4.1; CLAUDE.md | Ruined City dimulai dari cutscene pembuka | **Cutscene pembuka dihapus** (scene dan 10 aset khususnya). Panel pembuka tetap dipakai cutscene ending | Disetujui (permintaan tim) |
+
+Catatan:
+
+1. Builder ulang: `BuildUjiMap levels` → `BuildRuangRahasia all` → `BuildDuaMusuhRifle` → `BuildObjekHidup` → `BuildLayarMenu`. Sprite boss disalin dulu oleh `ImporBossBaru`.
+2. Gambar kecil The CORE Facility sementara diambil dari ruang lab SUBJECT-07 karena map CORE belum ada.
+3. Perbaikan tangga ruang rahasia Kota (laporan tim): tangga kanan menembus lubang pelat lantai selebar 1 tile, sedangkan badan Rex 0,9 tile, jadi kepala tersangkut di sudut pelat dan pemain terjebak di lantai bawah. Badan Rex sekarang dirampingkan menjadi 0,6 tile selama memanjat (Tabel Data 1, **usulan**) dan kembali normal saat turun dari tangga. Semua tangga ruang rahasia Level 1–3 diuji naik dan turun.
+4. Catatan uji yang tidak sengaja tersimpan (Time Record Contaminated Zone 00:04.03, map 3–4 terbuka) sudah dibatalkan atas persetujuan pengguna.
+
+## 14. Revisi 14 Desember 2026 (lanjutan): cukup 3 map, zombie lebih lemah
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, 6.11–6.13; PRD 4.1; CLAUDE.md | 4 map, Contaminated Zone → The CORE Facility | **3 map dulu.** The CORE Facility disembunyikan (ArenaCatalog, Build Settings; scene dan data disimpan). Contaminated Zone area terakhir: Area Result "Semua map selesai", waktu total masuk Ranking Total, Lanjut → layar Ending tanpa cutscene ending | Disetujui (permintaan tim) |
+| GDD 5.1; Tabel Data 6 | Zombie Man pengali HP ×1,5 (45 / 60 / 75) | **×0,32** (10 / 13 / 16): mati dengan 2 peluru rifle Common di ketiga map | Disetujui (permintaan tim) |
+
+Catatan:
+
+1. Melee Rex (16) sekarang mengalahkan zombie dalam satu pukulan, dan rifle Rare (10) mengalahkan zombie Ruined City dengan satu peluru.
+2. Builder: `AgentScripts/BuildTigaMap.cs`, lalu `BuildLayarMenu` (kartu dan tab mengikuti katalog). Uji: `AgentScripts/UjiTigaMapZombie.cs`.
+
+## 15. Revisi 14 Desember 2026 (lanjutan): tangga miring bisa dijalani
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 4.1 (Memanjat tangga), Player's Controls; Tabel Data 1 | Tangga miring = anak tangga satu arah setinggi 1 tile yang harus dilompati satu per satu. Tangga ruang rahasia Pabrik (naik ke kiri) salah pasang: semua anak tangga bertumpuk di ujung atas, jadi pemain langsung jatuh | **Lereng satu arah** yang dijalani dengan A/D (kecepatan sama dengan gerak biasa, diam tidak meluncur, bisa menembak dan melompat). Lereng mulai 1 tile di atas lantai agar lantai di bawah tangga tetap bisa dilewati; **W di kaki tangga** langsung naik ke lereng (jangkauan 1 tile, **usulan**) | Laporan tim, cara naik usulan |
+
+Catatan: berlaku untuk tangga besi Lab, tangga besi koridor Pabrik, dan tangga besi ruang rahasia Pabrik (`AgentScripts/BuildTanggaMiring.cs`; BuildUjiMap dan BuildRuangRahasia membuat lereng yang sama saat dijalankan ulang). Gambar Rex diturunkan saat berdiri di lereng agar kakinya pas di anak tangga.
+
+## 16. Revisi 14 Desember 2026 (lanjutan): sprite boss ronde 3, pintu map lama dihapus, crosshair, cahaya dan dither dihaluskan
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1 (revisi 14 Desember), Art Guide 8 | Satpam Mutan dan Sang Jagal v2 | Satpam Mutan seluruhnya sheet ronde 3. Sang Jagal: diam, cakar, ludah, terjang, lompat-hantam dari ronde 3; jalan, cambuk rantai, aum, sakit, mati tetap v2. Efek ronde 3: sulur Satpam saat cakar kena, 3 efek cakar Jagal (satu per tebasan), gumpalan debu, jejak debu saat Jagal menerjang | Permintaan tim |
+| GDD 5.1 (Soldier bantuan), Tabel Data 6, LDD (revisi 14 Desember lanjutan) | Soldier bantuan keluar dari pintu gedung yang menyala merah (art map lama) | Pintu bantuan dan pintu pabrik lama dihapus. Bantuan muncul 1 tile di luar tepi kanan layar lalu berjalan masuk | Penghapusan: permintaan tim. Cara masuk: **usulan** |
+| LDD (revisi 14 Desember lanjutan) | Rolling door di pintu KELUAR ruang boss mall; lampu jalan dan semak di S4; anak tangga tile Ruined City di depan tabung kaca C2 | Dihapus. Tabung kaca C2 menjadi platform satu arah: dilewati di depannya, tetap bisa dipijak | Penghapusan: permintaan tim. Tabung: **usulan** |
+| GDD A.4, Player's Controls, 4.1, 6.1 | Menghadap arah gerak; menghadap kursor hanya saat diam, menembak, atau melee. Pose bidik atas/serong hanya saat menembak | **Crosshair** di posisi mouse. Rex selalu menghadap sisi crosshair dan langsung memakai pose bidiknya saat diam, lari (langkah mundur bila crosshair di belakang), dan di udara. Tembakan J mematikan mode mouse sampai mouse digerakkan. Di menu, kursor biasa | Permintaan tim |
+| GDD A.1, Art Guide 5 | Halo api dan lampu berupa lingkaran titik-titik, berkas cahaya Pabrik bertitik putih, dither di bangunan dan objek | Cahaya diratakan dan dipudarkan. Dither padat di bangunan dan objek dihaluskan (tulisan, outline, dan detail kontras tinggi tetap) | Permintaan tim |
+
+Catatan:
+- Urutan pembangunan ulang: ImporBossBaru, pulihkan prefab varian musuh dari `cdccb68`, BuildUjiMap levels, BuildRuangRahasia all, BuildDuaMusuhRifle, BuildObjekHidup, BuildTigaMap, BuildLayarMenu, BuildTanggaMiring, **BuildHapusPintuLama**, **BuildCrosshair**, lalu **HaluskanCahaya**.
+- HaluskanCahaya menimpa gambar map di Assets; gambar asli paket disimpan di `_TinjauMap/cahaya_asli`.
+- Uji: `UjiBossBaru`, `UjiCakarBoss`, `FotoEfekBoss`, `UjiCrosshair`, `UjiBantuanTepi`, `UjiTabungLab`.
+
+## 17. Revisi 14 Desember 2026 (lanjutan): tutorial awal, tombol Lanjut
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 6.5 (Petunjuk tombol) | Petunjuk singkat di awal Ruined City yang hilang setelah aksinya dilakukan (belum dibuat) | Tutorial 5 halaman di bawah tengah layar (Bergerak, Menembak, Bertarung, Lainnya, Tujuan), berganti tiap 4 detik, tombol mengikuti pengaturan kontrol. Spasi melewati seluruh tutorial tanpa melompat. Satu kali per game dijalankan | Permintaan tim. Lama halaman dan "satu kali": **usulan** |
+| GDD 6.9 (Area Result) | Tombol LANJUT dengan tutup tombol ENTER | Tombol LANJUT saja, diklik dengan mouse (Enter tetap bisa) | Permintaan tim |
+| GDD 6.2, 6.7, 6.13 | Tutup tombol ENTER di tombol MULAI dan petunjuk bawah Pilih Map ("ENTER MULAI") serta petunjuk Main Menu ("ENTER PILIH"); petunjuk tombol Pause menggantung di bawah kotak | Semua tulisan ENTER dihapus (tombol tetap bisa diklik atau Enter). Main Menu: "W S PILIH". Petunjuk Pause di dalam kotak. Ranking, Pengaturan, dan HUD (ESC, C, Q) sudah rapi, tidak diubah | Permintaan tim |
+
+Catatan: tutorial dan tombol dibangun `AgentScripts/BuildLayarMenu.cs` (lalu BuildCrosshair dijalankan ulang). Komponen `UI/TutorialHint.cs`; PlayerMovement mengabaikan Spasi yang menutup tutorial. Uji: `AgentScripts/UjiTutorial.cs` (tutorial, lewati, hasil, klik).

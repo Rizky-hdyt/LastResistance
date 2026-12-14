@@ -1,5 +1,5 @@
 {
-  "keterangan": "Level Pabrik Tua Terbengkalai (koridor + arena boss). Koordinat objek = piksel gambar segmen (0,0 kiri atas, y ke bawah). offset segmen & spawn = piksel dunia (0,0 kiri bawah, y ke atas). Revisi Rex 64 px (Des 2026): catwalk A naik 9 px, papan perancah G1 dihapus, balkon arena naik 13/22 px, pintu arena 80 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): pintu rahasia di kolong catwalk I (butuh item \"sekring\" dari atas pipa F, dipasang di kotak sekring) menuju segmen RuangRahasia \"Ruang Pompa B1\" (offset_x 3200). Misi: tutup 3 katup -> uap berhenti & boss tanpa hujan asam.",
+  "keterangan": "Level Pabrik Tua Terbengkalai (koridor + arena boss). Koordinat objek = piksel gambar segmen (0,0 kiri atas, y ke bawah). offset segmen & spawn = piksel dunia (0,0 kiri bawah, y ke atas). Revisi Rex 64 px (Des 2026): catwalk A naik 9 px, papan perancah G1 dihapus, balkon arena naik 13/22 px, pintu arena 80 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): pintu rahasia di kolong catwalk I (butuh item \"sekring\" dari atas pipa F, dipasang di kotak sekring) menuju segmen RuangRahasia \"Ruang Pompa B1\" (offset_x 3200). Misi: tutup 3 katup -> uap berhenti & boss tanpa hujan asam. REVISI 5 (Des 2026): pagar & tangga Ruang Pompa B1 seukuran koridor; api unggun, permukaan limbah dan aliran lendir jadi objek animasi (segmen[].objek_hidup -> Data/).",
   "ppu": 32,
   "spawn_x": 120,
   "spawn_y": 46,
@@ -295,7 +295,8 @@
           "fps": 8,
           "nama_item": "sekring"
         }
-      ]
+      ],
+      "objek_hidup": "objek_hidup_pabrik_koridor.json"
     },
     {
       "nama": "ArenaBoss",
@@ -498,7 +499,8 @@
           "w": 6,
           "h": 80
         }
-      ]
+      ],
+      "objek_hidup": "objek_hidup_pabrik_arena.json"
     },
     {
       "nama": "RuangRahasia",
@@ -806,7 +808,8 @@
           "file": "Sprites/RuangRahasia/panel_katup",
           "frame": 4
         }
-      ]
+      ],
+      "objek_hidup": "objek_hidup_pabrik_rahasia.json"
     }
   ],
   "ruang_rahasia_x": 3200,

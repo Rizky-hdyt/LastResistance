@@ -30,6 +30,19 @@ Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan spri
 - **Puzzle map lama dihapus dari Level 1–3**, karena art-nya tidak cocok dengan map baru: tuas dan barikade di awal Ruined City, gerbang berkunci mall, panel fuse Abandoned Factory, serta pintu keycard dan katup Contaminated Zone. Pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area (uji coba 12 Desember 2026) kalah. Pintu keluar Contaminated Zone langsung terbuka sampai boss Level 3 siap **(usulan)**. The CORE Facility belum diubah.
 - Bagian lain dokumen yang masih menyebut shotgun Rex, keempat musuh itu, NPC, atau puzzle tersebut di Level 1–3 tidak berlaku sampai tim memutuskan lagi.
 
+**Revisi 14 Desember 2026 (permintaan tim):**
+- **Boss area (uji coba 12 Desember 2026) memakai sprite baru dari tim:** Level 1 = **Satpam Mutan** (menggantikan sprite Mutant Zombie; serangannya tetap cakar = cambuk sulur, terjang, hantam tanah, dan sembur = aum, dengan animasi mati), Level 2 = **Sang Jagal v2** (setinggi 96 px, sebelumnya 70 px). Angka boss tetap dari Tabel Data 7.
+- **Map revisi 5 dipakai di semua level:** bangunan Kota ditinggikan (70–80 px per lantai), pagar dan tangga seukuran Pabrik (tangga baru di dinding stasiun Radio Kota, palka rahasia ikut naik), serta "objek hidup" (api, jendela berapi, cairan beracun, tetesan, aliran lendir, busur listrik) sebagai animasi 8 frame. Ruang boss SUBJECT-07 dipasang di Contaminated Zone; boss Level 3 belum ada, jadi pintu keluar area ada di pintu EXIT ruang itu dan langsung terbuka **(usulan)**.
+- **Cutscene pembuka dihapus.** Ruined City langsung dimulai dari Pilih Map (Story Synopsis cutscene pembuka dan 9.1 tidak berlaku). Cutscene ending tetap.
+- **Tampilan baru** Pilih Map (6.13), Ranking (6.12), Pause (6.7), dan Area Result (6.9) mengikuti desain tim.
+- **Game cukup 3 map dulu** (permintaan tim, 14 Desember 2026): The CORE Facility disembunyikan dari Pilih Map, Ranking, dan build (scene dan datanya disimpan untuk nanti). Contaminated Zone menjadi area terakhir: Area Result menampilkan "Semua map selesai", waktu total permainan utuh masuk Ranking Total, lalu Lanjut membuka layar Ending (6.11) tanpa cutscene ending.
+- **Zombie Man lebih lemah:** mati dengan 2 peluru rifle Common. Pengali HP 1,5 → 0,32 (HP 10 / 13 / 16 di Ruined City / Abandoned Factory / Contaminated Zone, Tabel Data 6). Pukulan melee Rex (16) sekarang mengalahkan zombie dalam satu pukulan.
+- **Sprite boss ronde 3** (14 Desember 2026): Satpam Mutan memakai ketujuh sheet ronde 3. Sang Jagal memakai sheet ronde 3 untuk diam, cakar beruntun, ludah, terjang, dan lompat-hantam; jalan, cambuk rantai, aum, sakit, dan mati tetap dari sheet v2 karena belum ada di ronde 3. Efek ronde 3 dipakai: cambuk sulur Satpam saat cakar kena, tiga efek cakar Jagal (satu per tebasan beruntun), gumpalan debu saat hantam/mendarat/tabrak, dan jejak debu saat Jagal menerjang. Angka boss tidak berubah.
+- **Mekanisme pintu map lama dihapus dari Level 1–3** (map sepenuhnya revisi 5): pintu bantuan Soldier (pintu gedung yang menyala merah), pintu pabrik lama di Abandoned Factory, rolling door di pintu KELUAR ruang boss mall (gambar map sudah punya pintu kaca KELUAR; pintu keluar area tetap terbuka setelah Satpam Mutan kalah), lampu jalan dan semak lama di Ruined City, serta anak tangga lama di depan tabung kaca pecah Contaminated Zone (tabung kini bisa dilewati di depannya dan tetap bisa dipijak, **usulan**). Soldier bantuan masuk dari luar tepi kanan layar (5.1, **usulan**).
+- **Crosshair dan bidik langsung** (A.4, 6.1): crosshair tampil di posisi mouse selama gameplay. Rex langsung menghadap sisi crosshair dan memakai pose bidik arahnya (atas, serong, bawah) saat diam, lari, dan di udara, tanpa menunggu menembak; lari dengan crosshair di belakang = langkah mundur. Setelah menembak dengan J (cadangan keyboard), crosshair disembunyikan dan Rex menghadap arah gerak sampai mouse digerakkan lagi. Di menu (jeda, pengaturan, inventory, hasil area, game over) crosshair diganti kursor biasa.
+- **Tutorial awal** di bawah layar saat Ruined City dimulai, bisa dilewati dengan Spasi (6.5). Tulisan ENTER dihapus dari tombol LANJUT (Area Selesai, 6.9), tombol MULAI dan petunjuk bawah Pilih Map (6.13), serta petunjuk bawah Main Menu (6.2, kini "W S PILIH"). Petunjuk tombol Pause dipindah ke dalam kotak Pause (6.7). Enter dan klik tetap bisa dipakai.
+- **Cahaya dan dither dihaluskan** (7.1): bintik putih dan gradasi titik-titik (dither) di sekitar lampu, api, berkas cahaya, serta di bangunan dan objek map dihaluskan dan cahaya dibuat lebih pudar. Tulisan, garis tepi, dan detail kontras tinggi tetap tajam.
+
 ### 2. Objectives
 
 - Utama: menghentikan The Dominion sebelum CORE SYSTEM aktif.
@@ -51,7 +64,7 @@ Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan spri
 - Pemain selalu punya 1 melee permanen yang tidak bisa dibuang.
 - **Senjata tembak tetap per karakter (revisi 9 Desember 2026):** Rex memakai rifle sejak awal permainan (revisi 13 Desember 2026; sebelumnya shotgun, Kai dihapus). Senjata ini tidak bisa diganti, ditukar, atau dibuang. Di awal Ruined City, senjata terisi 1 magazine penuh ditambah sekitar 1 magazine amunisi cadangan di storage (nilai awal).
 - Senjata punya 2 slot ranged: **slot 1** berisi senjata dengan amunisi biasa, dan **slot 2** berisi senjata yang sama dengan amunisi khusus dari Secret Mission. Slot 2 kosong sampai pemain mendapatkan amunisi khusus. Isi magazine kedua slot dicatat terpisah, jadi berganti slot tidak membuang peluru **(usulan)**.
-- **Tembakan 5 arah (Revisi 13 Desember 2026 (permintaan tim), menggantikan tembakan horizontal 9 Desember):** pemain menembak ke arah kursor mouse dengan klik kiri, dibulatkan ke 5 arah: lurus atas, serong atas, depan, serong bawah, dan lurus bawah (lurus bawah hanya saat di udara; di tanah menjadi serong bawah). Sprite Rex punya pose tembak untuk setiap arah saat diam, lari, dan di udara. Tembakan musuh tidak berubah. Saat bergerak, karakter menghadap arah geraknya. Saat diam, menembak, atau menyerang melee, karakter menghadap ke sisi kursor, jadi kursor di belakang karakter membuatnya berbalik (revisi 26 November 2026, agar gerak mundur tidak terasa kaku).
+- **Tembakan 5 arah (Revisi 13 Desember 2026 (permintaan tim), menggantikan tembakan horizontal 9 Desember):** pemain menembak ke arah kursor mouse dengan klik kiri, dibulatkan ke 5 arah: lurus atas, serong atas, depan, serong bawah, dan lurus bawah (lurus bawah hanya saat di udara; di tanah menjadi serong bawah). Sprite Rex punya pose tembak untuk setiap arah saat diam, lari, dan di udara. Tembakan musuh tidak berubah. ~~Saat bergerak, karakter menghadap arah geraknya. Saat diam, menembak, atau menyerang melee, karakter menghadap ke sisi kursor (revisi 26 November 2026).~~ **Revisi 14 Desember 2026 (permintaan tim):** crosshair tampil di posisi mouse, dan karakter selalu menghadap sisi crosshair serta langsung memakai pose bidik arahnya (atas, serong, bawah) tanpa menunggu menembak, juga saat lari (crosshair di belakang = langkah mundur) dan di udara. Setelah tembakan keyboard J, karakter menghadap arah gerak sampai mouse digerakkan lagi.
 - Senjata memakai jenis amunisinya sendiri: amunisi rifle untuk Rex. Amunisi khusus hanya didapat dari peti Secret Mission, dan tidak dijatuhkan musuh maupun ditemukan di peti biasa. Jumlahnya 60 peluru (2 magazine rifle, revisi 13 Desember 2026; sebelumnya 18 peluru shotgun), nilai awal di Tabel Data 4. Setelah amunisi khusus habis, slot 2 kosong kembali.
 - Reload dilakukan dengan tombol R, atau otomatis saat magazine habis, dan membutuhkan 2–4 detik tergantung senjata. Amunisi untuk reload diambil dari storage. Reload batal jika pemain mengganti slot atau terkena serangan.
 - **Tingkat senjata (rarity, revisi 9 Desember 2026):** senjata setiap karakter punya tingkat Common, Uncommon, dan Rare, dimulai dari Common. Pemain menaikkan tingkat senjata 1 tingkat setiap kali mengambil **kit upgrade**. Tingkat membedakan damage, fire rate, jangkauan, dan magazine. Tingkat senjata dibawa ke area berikutnya. Angka pengali setiap tingkat dicatat di dokumen pendukung Tabel Data.
@@ -208,7 +221,7 @@ Setelah menyelesaikan Secret Mission atau keluar darinya, pemain kembali ke titi
 
 - Pemain memakai keyboard dan mouse. Keyboard dipakai untuk bergerak, melompat, melee, mengganti slot, reload, melempar granat, memakai medkit, berinteraksi, dan membuang item. Mouse dipakai untuk memilih sisi tembak, menembak, membidik granat, dan menyeret item di inventory.
 - Ganti slot: tombol 1 untuk melee, tombol 2 untuk amunisi biasa (slot 1), tombol 3 untuk amunisi khusus (slot 2). Jika pemain punya lebih dari satu jenis amunisi khusus, menekan 3 lagi berganti ke jenis berikutnya **(usulan)**.
-- Tombol lain: A/D gerak, Spasi lompat dan melewati cutscene, kursor mouse menentukan sisi tembak (kiri atau kanan), klik kiri tembak (cadangan keyboard: J, ke arah hadap), klik kanan atau F melee, R reload, Q granat, C medkit, E interaksi, G buang item, Tab inventory, Esc pause. Pemetaan tombol masih usulan awal dan dapat berubah setelah playtest.
+- Tombol lain: A/D gerak, Spasi lompat dan melewati cutscene, mouse menggerakkan crosshair yang menentukan arah bidik dan arah hadap (revisi 14 Desember 2026), klik kiri tembak (cadangan keyboard: J, ke arah hadap), klik kanan atau F melee, R reload, Q granat, C medkit, E interaksi, G buang item, Tab inventory, Esc pause. Pemetaan tombol masih usulan awal dan dapat berubah setelah playtest.
 - HUD menampilkan HP, sisa nyawa, senjata dan tingkatnya, jenis amunisi aktif, amunisi dalam format "isi magazine / cadangan di storage" (misalnya 6 / 24), HP boss final, dan timer.
 - Pemain berkedip dan terdorong saat terkena serangan, dan boss memberi tanda sebelum menyerang.
 
@@ -343,9 +356,9 @@ Alur inti di setiap area: **Explore → Fight → Loot → Manage Storage → Fi
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
-| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026) |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). W di kaki tangga miring = naik ke tangga miring (14 Desember 2026) |
 | Lompat | Spasi |
-| Pilih sisi tembak (kiri / kanan) | Kursor mouse |
+| Bidik dan arah hadap (crosshair, revisi 14 Desember 2026) | Mouse |
 | Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
 | Melee | Klik kanan mouse atau F |
 | Reload | R |
@@ -495,9 +508,9 @@ Bagian ini direvisi 9 Desember 2026: senjata tetap per karakter, tembakan horizo
 
 | Aksi | Keterangan |
 | --- | --- |
-| Bergerak | Kiri dan kanan. Karakter menghadap arah gerak; saat diam, menembak, atau melee menghadap ke sisi kursor (A.4) |
+| Bergerak | Kiri dan kanan. Karakter selalu menghadap sisi crosshair (A.4, revisi 14 Desember 2026); setelah tembakan keyboard J menghadap arah gerak |
 | Lompat | Tinggi lompat bergantung pada lama tombol ditahan, dengan coyote time dan jump buffer sekitar 0,1 detik (nilai awal). Pemain bisa menembak sambil melompat untuk mengenai musuh di platform yang lebih tinggi |
-| Memanjat tangga | **(revisi 13 Desember 2026, disetujui 12 Desember)** Di depan tangga, W naik dan S turun (dari atas tangga juga bisa turun). Platform satu arah di jalur tangga dilewati. Di puncak, pemain berdiri di pijakan atasnya. Spasi melompat dari tangga. Selama memanjat pemain tidak bisa menembak, melee, melempar granat, atau memakai medkit, dan terlepas dari tangga jika terkena serangan **(usulan)**. Kecepatan panjat di Tabel Data 1 |
+| Memanjat tangga | **(revisi 13 Desember 2026, disetujui 12 Desember)** Di depan tangga, W naik dan S turun (dari atas tangga juga bisa turun). Platform satu arah di jalur tangga dilewati. Di puncak, pemain berdiri di pijakan atasnya. Spasi melompat dari tangga. Selama memanjat pemain tidak bisa menembak, melee, melempar granat, atau memakai medkit, dan terlepas dari tangga jika terkena serangan **(usulan)**. Kecepatan panjat di Tabel Data 1. **Tangga miring (14 Desember 2026, usulan):** dijalani seperti lantai miring dengan A/D (bisa menembak dan melompat), diam di tengah tidak meluncur. Lereng mulai 1 tile di atas lantai agar lantai di bawah tangga tetap bisa dilewati; W di kaki tangga langsung naik ke lereng, atau lompat ke lereng |
 | Melee | Tanpa amunisi, jeda 0,4 detik |
 | Tembak | Ke arah kursor, dibulatkan ke 5 arah: atas, serong atas, depan, serong bawah, bawah (bawah hanya di udara). Revisi 13 Desember 2026 |
 | Reload | Manual dengan R atau otomatis saat magazine habis, 2–4 detik. Batal jika ganti slot atau terkena serangan |
@@ -573,7 +586,7 @@ Revisi 9 Desember 2026: musuh hanya zombie dan Soldier, memakai sprite craftpix 
 
 | Musuh | Muncul di | Pengali HP | Perilaku | Kemampuan tersembunyi | Tanda |
 | --- | --- | --- | --- | --- | --- |
-| Zombie Man | Semua area | ×1,5 (mengikuti Mutant lama, ditinjau saat playtest) | Mendekati pemain yang terlihat, lalu mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), ia memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing | — | — |
+| Zombie Man | Semua area | **×0,32** (revisi 14 Desember 2026: mati dengan 2 peluru rifle; sebelumnya ×1,5) | Mendekati pemain yang terlihat, lalu mencakar dari jarak dekat. Saat terhalang rintangan rendah (maksimal 2 tile), ia memanjat atau melompatinya agar pemain tidak bisa berlindung di balik puing | — | — |
 | Zombie Woman | Mulai Abandoned Factory | ×1 (lebih rendah dari Zombie Man) | Seperti Zombie Man, tetapi bergerak lebih cepat | — | — |
 | Wild Zombie | Mulai Contaminated Zone | ×2 | Merangkak mendekati pemain, lalu menerjang dari jarak dekat | Mengamuk saat HP tinggal 20% | Tubuh bergetar dan menggeram keras |
 | Soldier dasar | Semua area | ×1 | Berpatroli, lalu berhenti dan menembak saat pemain terlihat. Setiap tembakan berupa rentetan 3 peluru yang keluar hampir bersamaan (revisi 13 Desember 2026, angka di Tabel Data 6). Tidak mengejar ke platform lain | Soldier terakhir dalam kelompoknya memanggil bantuan | Memegang radio |
@@ -600,6 +613,7 @@ Revisi 9 Desember 2026: musuh hanya zombie dan Soldier, memakai sprite craftpix 
     - Pintu gedung menyala merah-jingga dari dalam (cahaya darurat Dominion) dan berbunyi.
     - Soldier bantuan melangkah keluar satu per satu, mula-mula berupa siluet gelap yang makin terang. Yang keluar berikutnya melangkah lebih jauh agar tidak bertumpuk di ambang pintu.
     - Pintu hanya dipakai jika berada di depan pemain (arah level), dalam jarak tertentu. Jika belum ada pintu yang memenuhi, bantuan menunggu.
+    - **Revisi 14 Desember 2026 (usulan):** pintu bantuan map lama dihapus dari Level 1–3 karena art-nya tidak cocok dengan map revisi 5. Tanpa pintu, Soldier bantuan muncul 1 tile di luar tepi kanan layar (arah level, jadi tetap di depan pemain) di pijakan terdekat dengan tinggi pemain, lalu berjalan masuk. Jarak di Tabel Data 6.
     - Mayat Soldier bantuan memudar setelah beberapa detik.
 - **Soldier granat (usulan):** granat dilempar dengan lintasan melengkung, jadi bisa mengenai pemain di platform yang lebih tinggi atau lebih rendah. Granat meledak saat menyentuh tanah dengan damage area, dan bayangan atau titik merah di tanah menandai tempat jatuhnya. Soldier granat hanya ditempatkan di beberapa titik agar tidak membuat aturan tembakan horizontal kehilangan arti. Angkanya dicatat di Tabel Data.
 
@@ -671,9 +685,9 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
-| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026) |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). W di kaki tangga miring = naik ke tangga miring (14 Desember 2026) |
 | Lompat | Spasi |
-| Pilih sisi tembak (kiri / kanan) | Kursor mouse |
+| Bidik dan arah hadap (crosshair, revisi 14 Desember 2026) | Mouse |
 | Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
 | Melee | Klik kanan mouse atau F |
 | Reload | R |
@@ -723,7 +737,7 @@ Aturan lama (tidak berlaku):
 - **Atas tengah:** bar HP dan nama boss final, hanya muncul saat pertarungan boss final.
 - **Di sekitar karakter:** bar progres reload dan medkit **(usulan)**.
 - **Penanda interaksi:** ikon tombol "\[E\]" muncul di atas peti, pintu, tuas, katup, panel, NPC, pickup, dan pintu Secret Mission saat pemain berada tepat di dekatnya.
-- **Petunjuk tombol:** di awal Ruined City, petunjuk singkat muncul untuk gerak, lompat, tembak, melee, dan interaksi, lalu hilang setelah pemain melakukan aksi itu.
+- **Petunjuk tombol:** ~~di awal Ruined City, petunjuk singkat muncul untuk gerak, lompat, tembak, melee, dan interaksi, lalu hilang setelah pemain melakukan aksi itu.~~ **Revisi 14 Desember 2026 (permintaan tim): tutorial di bawah tengah layar** saat Ruined City dimulai, 5 halaman yang berganti sendiri (4 detik per halaman, **usulan**): Bergerak (gerak, lompat, panjat), Menembak (bidik mouse, tembak, isi peluru), Bertarung (pukul, granat, medkit), Lainnya (interaksi, inventory, jeda), dan Tujuan (kalahkan boss lalu masuk pintu KELUAR). Tombol yang tertulis mengikuti pengaturan kontrol. **Spasi melewati seluruh tutorial** (penekanan itu tidak membuat karakter melompat). Tutorial tampil satu kali setiap game dijalankan, jadi tidak muncul lagi saat mengulang area setelah Game Over **(usulan)**. Gameplay dan timer area tetap berjalan selama tutorial.
 - **Petunjuk Soldier bantuan:** saat Soldier pertama kali memakai radio di Ruined City, teks "Kalahkan Soldier sebelum bantuan datang!" muncul satu kali.
 - **Notifikasi singkat di tengah layar:** "storage penuh", "\[nama item\] penuh" **(usulan)**, "Senjata naik ke \[tingkat\]" **(usulan)**, "Pintu terkunci" saat puzzle belum selesai **(usulan)**, dan "Checkpoint".
 
@@ -742,6 +756,7 @@ Aturan lama (tidak berlaku):
 
 - Layar diredupkan dan timer berhenti.
 - Tombol: **Lanjutkan**, **Settings**, **Main Menu**.
+- Revisi 14 Desember 2026 (desain tim): di bawah judul PAUSE tampil nama area dan waktu area saat ini; tombol terpilih bergaris oranye; petunjuk W/S pilih dan Esc lanjutkan.
 - Memilih Main Menu memunculkan konfirmasi "Kemajuan di area ini akan hilang. Arena yang sudah terbuka tetap tersimpan. Lanjut?" **(usulan)**.
 
 #### 6.8 Settings
@@ -756,6 +771,8 @@ Aturan lama (tidak berlaku):
 - Muncul di tiga area pertama saat pemain melewati pintu keluar area. Progres sudah tersimpan saat layar ini tampil. Di Final Area tidak ada Area Result: kemenangan atas The Commander langsung diikuti cutscene ending.
 - Menampilkan nama area, waktu area (split time), total waktu sementara (hanya jika permainan dimulai dari Ruined City tanpa kembali ke Main Menu), apakah Secret Mission ditemukan, dan berapa kali Game Over terjadi di area itu. Jumlah Game Over tidak memengaruhi Ranking.
 - Tombol: **Lanjut** ke area berikutnya dan **Main Menu** **(usulan)**.
+- Revisi 14 Desember 2026 (permintaan tim): tombol LANJUT tanpa tulisan ENTER; diklik dengan mouse (Enter tetap bisa).
+- Revisi 14 Desember 2026 (desain tim): nama area di bawah judul "AREA n SELESAI", baris berikon (waktu area, total sementara, Secret Mission, Game Over), dan kotak "Berikutnya" berisi gambar kecil serta nama area berikutnya. Tombol Main Menu belum dibuat (masih usulan).
 
 #### 6.10 Game Over
 
@@ -774,6 +791,7 @@ Aturan lama (tidak berlaku):
 - Setiap tab menampilkan Top 10: peringkat, username, dan waktu terbaik. Kolom karakter yang dipakai **(usulan)**.
 - Tab Total hanya berisi waktu dari permainan utuh yang dimulai dari Ruined City tanpa kembali ke Main Menu (A.8).
 - Tombol Kembali ke Main Menu.
+- Revisi 14 Desember 2026 (desain tim): tab aktif oranye, tab map yang belum terbuka bergembok, medali untuk peringkat 1–3, baris kosong "---", Esc kembali, A/D berpindah tab.
 
 #### 6.13 Pilih Arena (revisi 9 Desember 2026)
 
@@ -781,8 +799,9 @@ Aturan lama (tidak berlaku):
 - Menampilkan 4 kartu arena: Ruined City, Abandoned Factory, Contaminated Zone, dan The CORE Facility. Arena yang sudah terbuka bisa dipilih. Arena yang belum terbuka tampil gelap dengan gembok dan tidak bisa dipilih.
 - Setiap kartu menampilkan ciri khas arenanya, yaitu musuh baru, rintangan baru, puzzle, dan hadiah Secret Mission (9.3), agar perbedaan antar-level terlihat jelas.
 - Memilih arena memulai arena itu dengan bekal yang tersimpan untuknya.
-- Tombol **New Game** menghapus progres setelah konfirmasi "Progres Rex akan dihapus. Time Record tetap tersimpan. Lanjut?", lalu memutar cutscene pembuka dan memulai Ruined City.
-- Tombol **Kembali** ke Main Menu. Ruined City selalu dimulai dari cutscene pembuka (bisa dilewati).
+- Tombol **New Game** menghapus progres setelah konfirmasi "Progres akan dihapus. Time Record tetap tersimpan. Lanjut?", lalu memulai Ruined City (revisi 14 Desember 2026: tanpa cutscene pembuka; tombol N).
+- Tombol **Kembali** ke Main Menu (Esc).
+- **Revisi 14 Desember 2026 (desain tim "Pilih map"):** kartu berisi gambar kecil map, nomor (MAP 01), nama pendek, dan status: "SELESAI" + waktu terbaik, "BARU – belum dimainkan", atau gembok "Selesaikan map sebelumnya". Panel rincian map yang dipilih menampilkan subjudul, nama, **kesulitan** (1–4 tengkorak, **usulan**), **rekor** (waktu terbaik dari Time Record), dan **ruang rahasia ditemukan atau belum** (**usulan**: dicatat bersama progres arena saat area selesai), serta tombol MULAI. A/D memilih kartu, Enter memulai. Ciri khas arena tidak lagi tampil di kartu.
 
 ### 7. Visuals
 

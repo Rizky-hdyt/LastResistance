@@ -58,14 +58,14 @@ Aturan setiap fitur ditulis di GDD. Tabel ini hanya menunjukkan letak aturannya 
 ```
 MainMenu             (Start Game langsung ke LevelSelect; UsernameInput dan CharacterSelect dihapus 13 Desember 2026)
 LevelSelect          (Pilih Arena / menu map, GDD 6.13)
-Cutscene_Opening
+Cutscene_Opening     (dihapus 14 Desember 2026: Ruined City langsung dimulai)
 Level1_RuinedCity
 Secret1_ShelterB12
 Level2_Factory
 Secret2_HiddenArmory
 Level3_ContaminatedZone
 Secret3_CoreLaboratory
-Final_CoreFacility
+Final_CoreFacility   (disembunyikan dulu 14 Desember 2026: game cukup 3 map, Contaminated Zone → Ending)
 Cutscene_Ending
 Ending               (layar Ending, GDD 6.11, usulan scene sendiri, 9 Desember 2026)
 Ranking

@@ -22,6 +22,14 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 - Semua Zombie Woman dan Wild Zombie diganti **Zombie Man**, dan semua Soldier cepat dan Soldier granat diganti **Soldier dasar**, di posisi yang sama (termasuk penjaga ruang rahasia dan The CORE Facility). Kelompok Soldier memanggil bantuan Soldier dasar.
 - Tabel segmen di bawah yang masih menyebut NPC, puzzle, atau keempat musuh itu tidak berlaku untuk map revisi.
 
+**Revisi 14 Desember 2026 (map revisi 5):** bangunan Kota ditinggikan dan atap stasiun Radio Kota naik ke y 216 px. Palka rahasia ikut naik, dan tangga baru di dinding stasiun radio (x 3268) jadi jalan naik ke atap. Dari menara jaga, atap radio tidak lagi bisa dicapai dengan lompatan; lewat tangga atau jembatan layang. Tangga Lab dirampingkan (16 px). Contaminated Zone sekarang memasang ruang boss SUBJECT-07: pintu LAB di mezzanine membawa ke ruang itu, dan pintu keluar area ada di pintu EXIT kanan ruang (langsung terbuka sampai boss Level 3 ada, **usulan**). Objek hidup (api, cairan, tetesan, aliran lendir, listrik) hanya tampilan; bahayanya tetap dari collision.json.
+
+**Revisi 14 Desember 2026 (lanjutan, permintaan tim "full pakai map revisi 5"):** sisa objek dan mekanisme pintu dari tata letak lama dihapus dari Level 1–3:
+- Pintu bantuan Soldier di S5, F4, dan C4 (pintu gedung yang menyala merah) dan pintu pabrik lama F4. Kelompok Soldier tetap ada; bantuannya masuk dari luar tepi kanan layar (**usulan**, GDD 5.1, Tabel Data 6). Kolom "pintu bantuan Soldier" di tabel segmen tidak berlaku.
+- Ruined City: rolling door di pintu KELUAR ruang boss mall (pintu kaca KELUAR sudah tergambar di map; pintu keluar area tetap terkunci sampai Satpam Mutan kalah), lampu jalan padam/menyala dan semak di S4.
+- Contaminated Zone C2: anak tangga lama (tile Ruined City) di depan tabung kaca pecah. Tabung kaca (126 px, lebih tinggi dari lompatan) menjadi platform satu arah setinggi tutupnya: pemain lewat di depan tabung di lantai dan masih bisa berdiri di atasnya; scaffold tetap dicapai lewat tangga panjat atau lompatan ke scaffold bawah (**usulan**).
+- Gerbang arena Pabrik (gambar map revisi) tetap.
+
 **Fokus belajar (revisi 9 Desember 2026):** gerak, lompat, melee, menembak lurus horizontal (berdiri sejajar atau melompat), peti dan storage, tuas, menyelamatkan NPC, serta menghindari duri, lubang, dan duri jatuh. Platform bergerak dikenalkan sekali di S5 **(usulan)** sebagai persiapan Abandoned Factory.
 
 ### 1.1 Peta Segmen

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b981ea78714267e428332d8714c7d1de, type: 3}
   m_Name: Boss_MutantZombie
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.MutantBossData
-  bossName: Mutant Zombie
+  bossName: Satpam Mutan
   maxHP: 480
   chargeDamage: 26
   chargeSpeed: 9
@@ -30,5 +30,6 @@ MonoBehaviour:
   spitFlightTime: 0.9
   spitGravity: 20
   farDistance: 7
+  maxClimbHeight: 1.5
   hitFlashTime: 0.08
   corpseTime: 2

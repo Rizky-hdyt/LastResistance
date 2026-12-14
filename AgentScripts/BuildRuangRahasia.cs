@@ -196,13 +196,22 @@ public static class BuildRuangRahasia
 
     static void Stairs(Section s, string name, float xBottom, float yBottom, float xTop, float yTop)
     {
-        float rise = yBottom - yTop;
-        int steps = Mathf.Max(1, Mathf.RoundToInt(rise / 32f));
-        for (int i = 1; i <= steps; i++)
-        {
-            float k = (float)i / steps;
-            OneWay(s, $"{name}_anak{i}", Mathf.Min(Mathf.Lerp(xBottom, xTop, k), xTop) - 24f, yBottom - rise * k, 48f);
-        }
+        // 14 Desember 2026: lereng satu arah yang bisa dijalani (StairSlope), mulai 1 tile di atas lantai agar lantai di bawahnya tetap
+        // bisa dilewati; W di kaki tangga langsung naik ke lereng. Sebelumnya anak tangga 1 tile yang harus dilompati (dan tangga yang
+        // naik ke kiri salah pasang: semua anak tangga bertumpuk di ujung atas).
+        Vector2 foot = s.W(xBottom, yBottom), top = s.W(xTop, yTop);
+        var go = new GameObject("TanggaMiring_" + name) { layer = GroundLayer };
+        go.transform.SetParent(s.kolisi, false);
+        go.transform.position = Vector3.zero;
+        var start = Vector2.Lerp(foot, top, Mathf.Clamp01(1f / Mathf.Max(top.y - foot.y, 1f)));
+        int dir = top.x >= foot.x ? 1 : -1;
+        var edge = go.AddComponent<EdgeCollider2D>();
+        edge.points = new[] { start, top, top + new Vector2(dir * 0.4f, 0f) };
+        edge.usedByEffector = true;
+        var eff = go.AddComponent<PlatformEffector2D>(); eff.useOneWay = true; eff.surfaceArc = 160f;
+        var so = new SerializedObject(go.AddComponent<LastResistance.Level.StairSlope>());
+        so.FindProperty("foot").vector2Value = foot; so.FindProperty("start").vector2Value = start; so.FindProperty("top").vector2Value = top;
+        so.ApplyModifiedPropertiesWithoutUndo();
     }
 
     static void LadderAt(Section s, Transform parent, string name, float x, float yTop, float w, float yBottom)

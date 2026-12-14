@@ -27,7 +27,7 @@
     "menuju": "level kota (atap radio)",
     "spawn_di_level": {
       "x": 3136,
-      "y": 256
+      "y": 216
     }
   },
   "solids": [
@@ -70,7 +70,14 @@
       "name": "lantai atas kanan (pelat)",
       "x": 624,
       "y": 216,
-      "w": 312,
+      "w": 252,
+      "h": 24
+    },
+    {
+      "name": "lantai atas kanan (pelat, kanan lubang tangga)",
+      "x": 908,
+      "y": 216,
+      "w": 28,
       "h": 24
     },
     {
@@ -115,6 +122,13 @@
       "x": 40,
       "y": 324,
       "w": 96,
+      "h": 8
+    },
+    {
+      "name": "bibir lubang tangga kanan (bisa dinaiki dari bawah)",
+      "x": 876,
+      "y": 216,
+      "w": 32,
       "h": 8
     }
   ],

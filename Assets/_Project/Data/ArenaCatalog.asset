@@ -26,6 +26,10 @@ MonoBehaviour:
       Secret: Ruang Pemancar
 
       (Amunisi Kejut)'
+    shortName: RUINED CITY
+    subtitle: Pusat Kota
+    difficulty: 1
+    thumbnail: {fileID: 21300000, guid: f4d9d190dae56fc46ad0c4ab1815a39d, type: 3}
   - name: Abandoned Factory
     scene: Level2_Factory
     features: 'Musuh:
@@ -39,6 +43,10 @@ MonoBehaviour:
       Secret: Ruang Pompa B1
 
       (Amunisi Listrik)'
+    shortName: FACTORY
+    subtitle: Kawasan Pabrik
+    difficulty: 2
+    thumbnail: {fileID: 21300000, guid: 2c748b38d568bb447ad785e49ba4c016, type: 3}
   - name: Contaminated Zone
     scene: Level3_ContaminatedZone
     features: 'Musuh:
@@ -52,15 +60,7 @@ MonoBehaviour:
       Secret: Lab Proyek-07
 
       (Amunisi CORE)'
-  - name: The CORE Facility
-    scene: Final_CoreFacility
-    features: 'Semua musuh
-
-      dan rintangan
-
-      Puzzle: gabungan
-
-
-      Boss final:
-
-      The Commander'
+    shortName: CONTAMINATED
+    subtitle: Lab Terbengkalai
+    difficulty: 3
+    thumbnail: {fileID: 21300000, guid: 33851c9fd4bb0fe43a3223a54ffee2ec, type: 3}

@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: e5ece8207ac2d9a46a65eac6b6478eca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8427352440387729523
+    second: jagal_efek_cakar_192x128_6frame_0
+  - first:
+      213: -3655092380695337932
+    second: jagal_efek_cakar_192x128_6frame_1
+  - first:
+      213: -1200666675762398904
+    second: jagal_efek_cakar_192x128_6frame_2
+  - first:
+      213: 3455776271645522290
+    second: jagal_efek_cakar_192x128_6frame_3
+  - first:
+      213: 6828228507401733402
+    second: jagal_efek_cakar_192x128_6frame_4
+  - first:
+      213: -6361572133202904500
+    second: jagal_efek_cakar_192x128_6frame_5
+  - first:
+      213: -2923125583354122410
+    second: jagal_efek_cakar_192x128_6frame_6
+  - first:
+      213: -3308581787125748286
+    second: jagal_efek_cakar_192x128_6frame_7
+  - first:
+      213: -6286829562168395597
+    second: jagal_efek_cakar_192x128_6frame_8
+  - first:
+      213: -1116383867854671334
+    second: jagal_efek_cakar_192x128_6frame_9
+  - first:
+      213: 653804754050892755
+    second: jagal_efek_cakar_192x128_6frame_10
+  - first:
+      213: -254610931377596649
+    second: jagal_efek_cakar_192x128_6frame_11
+  - first:
+      213: -1214442844959983777
+    second: jagal_efek_cakar_192x128_6frame_12
+  - first:
+      213: 691561896522052265
+    second: jagal_efek_cakar_192x128_6frame_13
+  - first:
+      213: 2726889817165095037
+    second: jagal_efek_cakar_192x128_6frame_14
+  - first:
+      213: 4070283978147823883
+    second: jagal_efek_cakar_192x128_6frame_15
+  - first:
+      213: 7839545045762398960
+    second: jagal_efek_cakar_192x128_6frame_16
+  - first:
+      213: 6105451359363115658
+    second: jagal_efek_cakar_192x128_6frame_17
+  - first:
+      213: -7753969730462313690
+    second: jagal_efek_cakar_192x128_6frame_18
+  - first:
+      213: 995902271251889701
+    second: jagal_efek_cakar_192x128_6frame_19
+  - first:
+      213: 5627748235773117535
+    second: jagal_efek_cakar_192x128_6frame_20
+  - first:
+      213: 7191534548754856838
+    second: jagal_efek_cakar_192x128_6frame_21
+  - first:
+      213: -2582250350848016191
+    second: jagal_efek_cakar_192x128_6frame_22
+  - first:
+      213: -5329718014074817990
+    second: jagal_efek_cakar_192x128_6frame_23
+  - first:
+      213: -8036195537481302738
+    second: jagal_efek_cakar_192x128_6frame_24
+  - first:
+      213: 5994043592301406292
+    second: jagal_efek_cakar_192x128_6frame_25
+  - first:
+      213: -1244241390393623828
+    second: jagal_efek_cakar_192x128_6frame_26
+  - first:
+      213: 294285075192743950
+    second: jagal_efek_cakar_192x128_6frame_27
+  - first:
+      213: -7089647820024022556
+    second: jagal_efek_cakar_192x128_6frame_28
+  - first:
+      213: 745099971761902137
+    second: jagal_efek_cakar_192x128_6frame_29
+  - first:
+      213: 3591828987532324395
+    second: jagal_efek_cakar_192x128_6frame_30
+  - first:
+      213: 7478889760968949891
+    second: jagal_efek_cakar_192x128_6frame_31
+  - first:
+      213: -1130472078379247430
+    second: jagal_efek_cakar_192x128_6frame_32
+  - first:
+      213: 1993083770845088567
+    second: jagal_efek_cakar_192x128_6frame_33
+  - first:
+      213: -6692055075935996893
+    second: jagal_efek_cakar_192x128_6frame_34
+  - first:
+      213: -8385961745626463401
+    second: jagal_efek_cakar_192x128_6frame_35
+  - first:
+      213: -7990932163932819894
+    second: jagal_efek_cakar_192x128_6frame_36
+  - first:
+      213: 4332297876592065818
+    second: jagal_efek_cakar_192x128_6frame_37
+  - first:
+      213: 6650361503159547913
+    second: jagal_efek_cakar_192x128_6frame_38
+  - first:
+      213: 5515419645041403266
+    second: jagal_efek_cakar_192x128_6frame_39
+  - first:
+      213: -1325007731276599476
+    second: jagal_efek_cakar_192x128_6frame_40
+  - first:
+      213: 2261393876812463941
+    second: jagal_efek_cakar_192x128_6frame_41
+  - first:
+      213: 5032592055464998837
+    second: jagal_efek_cakar_192x128_6frame_42
+  - first:
+      213: -8613550766726610297
+    second: jagal_efek_cakar_192x128_6frame_43
+  - first:
+      213: 255937954571880760
+    second: jagal_efek_cakar_192x128_6frame_44
+  - first:
+      213: 3490115813070494529
+    second: jagal_efek_cakar_192x128_6frame_45
+  - first:
+      213: 6278713722238096948
+    second: jagal_efek_cakar_192x128_6frame_46
+  - first:
+      213: 2526578035992831669
+    second: jagal_efek_cakar_192x128_6frame_47
+  - first:
+      213: -3568562567974201312
+    second: jagal_efek_cakar_192x128_6frame_48
+  - first:
+      213: 6854230256189298874
+    second: jagal_efek_cakar_192x128_6frame_49
+  - first:
+      213: 1652185743509905061
+    second: jagal_efek_cakar_192x128_6frame_50
+  - first:
+      213: -2103393864422798136
+    second: jagal_efek_cakar_192x128_6frame_51
+  - first:
+      213: 7976866633601951678
+    second: jagal_efek_cakar_192x128_6frame_52
+  - first:
+      213: 7859203642699146149
+    second: jagal_efek_cakar_192x128_6frame_53
+  - first:
+      213: -1364484718050198120
+    second: jagal_efek_cakar_192x128_6frame_54
+  - first:
+      213: 5893976082378538858
+    second: jagal_efek_cakar_192x128_6frame_55
+  - first:
+      213: -3599819298011414187
+    second: jagal_efek_cakar_192x128_6frame_56
+  - first:
+      213: -3913602097735179216
+    second: jagal_efek_cakar_192x128_6frame_57
+  - first:
+      213: -8938291082030038575
+    second: jagal_efek_cakar_192x128_6frame_58
+  - first:
+      213: -3058638591335771299
+    second: jagal_efek_cakar_192x128_6frame_59
+  - first:
+      213: -5837082922530425952
+    second: jagal_efek_cakar_192x128_6frame_60
+  - first:
+      213: -8263176331907432634
+    second: jagal_efek_cakar_192x128_6frame_61
+  - first:
+      213: 6709427994566139492
+    second: jagal_efek_cakar_192x128_6frame_62
+  - first:
+      213: 6998203773496308404
+    second: jagal_efek_cakar_192x128_6frame_63
+  - first:
+      213: 4982195166229092109
+    second: jagal_efek_cakar_192x128_6frame_64
+  - first:
+      213: 2069522913024297515
+    second: jagal_efek_cakar_192x128_6frame_65
+  - first:
+      213: 1412172122105900330
+    second: jagal_efek_cakar_192x128_6frame_66
+  - first:
+      213: 7045148493710248595
+    second: jagal_efek_cakar_192x128_6frame_67
+  - first:
+      213: -3141096373991227218
+    second: jagal_efek_cakar_192x128_6frame_68
+  - first:
+      213: 2159294081832351474
+    second: jagal_efek_cakar_192x128_6frame_69
+  - first:
+      213: -7987332698763909145
+    second: jagal_efek_cakar_192x128_6frame_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f45ef468f3f470800000000000000
+      internalID: 8427352440387729523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434ea6368d0864dc0800000000000000
+      internalID: -3655092380695337932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84978811500665fe0800000000000000
+      internalID: -1200666675762398904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279b7a6a53265ff20800000000000000
+      internalID: 3455776271645522290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1540e466adb2ce50800000000000000
+      internalID: 6828228507401733402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_cakar_192x128_6frame_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aba6399d727b7a0800000000000000
+      internalID: -6361572133202904500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_efek_cakar_192x128_6frame_0: 8427352440387729523
+      jagal_efek_cakar_192x128_6frame_1: -3655092380695337932
+      jagal_efek_cakar_192x128_6frame_10: 653804754050892755
+      jagal_efek_cakar_192x128_6frame_11: -254610931377596649
+      jagal_efek_cakar_192x128_6frame_12: -1214442844959983777
+      jagal_efek_cakar_192x128_6frame_13: 691561896522052265
+      jagal_efek_cakar_192x128_6frame_14: 2726889817165095037
+      jagal_efek_cakar_192x128_6frame_15: 4070283978147823883
+      jagal_efek_cakar_192x128_6frame_16: 7839545045762398960
+      jagal_efek_cakar_192x128_6frame_17: 6105451359363115658
+      jagal_efek_cakar_192x128_6frame_18: -7753969730462313690
+      jagal_efek_cakar_192x128_6frame_19: 995902271251889701
+      jagal_efek_cakar_192x128_6frame_2: -1200666675762398904
+      jagal_efek_cakar_192x128_6frame_20: 5627748235773117535
+      jagal_efek_cakar_192x128_6frame_21: 7191534548754856838
+      jagal_efek_cakar_192x128_6frame_22: -2582250350848016191
+      jagal_efek_cakar_192x128_6frame_23: -5329718014074817990
+      jagal_efek_cakar_192x128_6frame_24: -8036195537481302738
+      jagal_efek_cakar_192x128_6frame_25: 5994043592301406292
+      jagal_efek_cakar_192x128_6frame_26: -1244241390393623828
+      jagal_efek_cakar_192x128_6frame_27: 294285075192743950
+      jagal_efek_cakar_192x128_6frame_28: -7089647820024022556
+      jagal_efek_cakar_192x128_6frame_29: 745099971761902137
+      jagal_efek_cakar_192x128_6frame_3: 3455776271645522290
+      jagal_efek_cakar_192x128_6frame_30: 3591828987532324395
+      jagal_efek_cakar_192x128_6frame_31: 7478889760968949891
+      jagal_efek_cakar_192x128_6frame_32: -1130472078379247430
+      jagal_efek_cakar_192x128_6frame_33: 1993083770845088567
+      jagal_efek_cakar_192x128_6frame_34: -6692055075935996893
+      jagal_efek_cakar_192x128_6frame_35: -8385961745626463401
+      jagal_efek_cakar_192x128_6frame_36: -7990932163932819894
+      jagal_efek_cakar_192x128_6frame_37: 4332297876592065818
+      jagal_efek_cakar_192x128_6frame_38: 6650361503159547913
+      jagal_efek_cakar_192x128_6frame_39: 5515419645041403266
+      jagal_efek_cakar_192x128_6frame_4: 6828228507401733402
+      jagal_efek_cakar_192x128_6frame_40: -1325007731276599476
+      jagal_efek_cakar_192x128_6frame_41: 2261393876812463941
+      jagal_efek_cakar_192x128_6frame_42: 5032592055464998837
+      jagal_efek_cakar_192x128_6frame_43: -8613550766726610297
+      jagal_efek_cakar_192x128_6frame_44: 255937954571880760
+      jagal_efek_cakar_192x128_6frame_45: 3490115813070494529
+      jagal_efek_cakar_192x128_6frame_46: 6278713722238096948
+      jagal_efek_cakar_192x128_6frame_47: 2526578035992831669
+      jagal_efek_cakar_192x128_6frame_48: -3568562567974201312
+      jagal_efek_cakar_192x128_6frame_49: 6854230256189298874
+      jagal_efek_cakar_192x128_6frame_5: -6361572133202904500
+      jagal_efek_cakar_192x128_6frame_50: 1652185743509905061
+      jagal_efek_cakar_192x128_6frame_51: -2103393864422798136
+      jagal_efek_cakar_192x128_6frame_52: 7976866633601951678
+      jagal_efek_cakar_192x128_6frame_53: 7859203642699146149
+      jagal_efek_cakar_192x128_6frame_54: -1364484718050198120
+      jagal_efek_cakar_192x128_6frame_55: 5893976082378538858
+      jagal_efek_cakar_192x128_6frame_56: -3599819298011414187
+      jagal_efek_cakar_192x128_6frame_57: -3913602097735179216
+      jagal_efek_cakar_192x128_6frame_58: -8938291082030038575
+      jagal_efek_cakar_192x128_6frame_59: -3058638591335771299
+      jagal_efek_cakar_192x128_6frame_6: -2923125583354122410
+      jagal_efek_cakar_192x128_6frame_60: -5837082922530425952
+      jagal_efek_cakar_192x128_6frame_61: -8263176331907432634
+      jagal_efek_cakar_192x128_6frame_62: 6709427994566139492
+      jagal_efek_cakar_192x128_6frame_63: 6998203773496308404
+      jagal_efek_cakar_192x128_6frame_64: 4982195166229092109
+      jagal_efek_cakar_192x128_6frame_65: 2069522913024297515
+      jagal_efek_cakar_192x128_6frame_66: 1412172122105900330
+      jagal_efek_cakar_192x128_6frame_67: 7045148493710248595
+      jagal_efek_cakar_192x128_6frame_68: -3141096373991227218
+      jagal_efek_cakar_192x128_6frame_69: 2159294081832351474
+      jagal_efek_cakar_192x128_6frame_7: -3308581787125748286
+      jagal_efek_cakar_192x128_6frame_70: -7987332698763909145
+      jagal_efek_cakar_192x128_6frame_8: -6286829562168395597
+      jagal_efek_cakar_192x128_6frame_9: -1116383867854671334
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

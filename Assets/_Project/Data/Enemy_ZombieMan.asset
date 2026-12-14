@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3928d5cc440a7fa41904aef98051c1f0, type: 3}
   m_Name: Enemy_ZombieMan
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Enemies.MutantData
-  hpMultiplier: 1.5
+  hpMultiplier: 0.32
   moveSpeed: 3
   sightRange: 8
   lungeDistance: 2

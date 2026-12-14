@@ -1,311 +1,313 @@
 {
-  "info": "Koordinat piksel game (gambar 2880x540 = gambar asli 1440x270 diperbesar 2x). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Revisi Rex 64 px: scaffold_bawah & scaffold_tengah digeser 4 px supaya ruang 72 px. REVISI RUANG RAHASIA (Des 2026): loker rahasia \"07\" di bawah mezzanine (lihat \"pintu_rahasia\"), butuh item \"kartu_id\" dari papan scaffold atas (lihat \"item_kunci\").",
-  "ukuran": [
-    2880,
-    540
-  ],
-  "lantai": [
-    {
-      "x": 0,
-      "y": 480,
-      "w": 784
-    },
-    {
-      "x": 896,
-      "y": 480,
-      "w": 544
-    },
-    {
-      "x": 1632,
-      "y": 480,
-      "w": 544
-    },
-    {
-      "x": 2272,
-      "y": 480,
-      "w": 608
-    }
-  ],
-  "lubang": [
-    {
-      "x": 784,
-      "w": 112,
-      "y_permukaan": 510,
-      "tipe": "hazard_lumpur_beracun"
-    },
-    {
-      "x": 1440,
-      "w": 192,
-      "y_permukaan": 510,
-      "tipe": "hazard_lumpur_beracun"
-    },
-    {
-      "x": 2176,
-      "w": 96,
-      "y_permukaan": 510,
-      "tipe": "hazard_lumpur_beracun"
-    }
-  ],
-  "platform": [
-    {
-      "nama": "meja_lab",
-      "tipe": "one_way",
-      "x": 120,
-      "y": 440,
-      "w": 120
-    },
-    {
-      "nama": "peti_kayu_bawah",
-      "tipe": "solid",
-      "x": 272,
-      "y": 432,
-      "w": 96
-    },
-    {
-      "nama": "peti_kayu_atas",
-      "tipe": "solid",
-      "x": 296,
-      "y": 384,
-      "w": 48
-    },
-    {
-      "nama": "catwalk_1",
-      "tipe": "one_way",
-      "x": 384,
-      "y": 304,
-      "w": 336
-    },
-    {
-      "nama": "platform_gantung_1",
-      "tipe": "one_way",
-      "x": 784,
-      "y": 288,
-      "w": 80
-    },
-    {
-      "nama": "lempeng_beton",
-      "tipe": "solid",
-      "x": 928,
-      "y": 256,
-      "w": 144
-    },
-    {
-      "nama": "tabung_kaca_pecah",
-      "tipe": "solid",
-      "x": 1076,
-      "y": 354,
-      "w": 48
-    },
-    {
-      "nama": "scaffold_bawah",
-      "tipe": "one_way",
-      "x": 1148,
-      "y": 396,
-      "w": 168
-    },
-    {
-      "nama": "scaffold_tengah",
-      "tipe": "one_way",
-      "x": 1148,
-      "y": 292,
-      "w": 164
-    },
-    {
-      "nama": "scaffold_atas",
-      "tipe": "one_way",
-      "x": 1148,
-      "y": 208,
-      "w": 168
-    },
-    {
-      "nama": "catwalk_2",
-      "tipe": "one_way",
-      "x": 1312,
-      "y": 208,
-      "w": 384
-    },
-    {
-      "nama": "platform_gantung_2",
-      "tipe": "one_way",
-      "x": 1504,
-      "y": 424,
-      "w": 64
-    },
-    {
-      "nama": "pipa_besar",
-      "tipe": "solid",
-      "x": 1768,
-      "y": 352,
-      "w": 304
-    },
-    {
-      "nama": "karung_pasir",
-      "tipe": "solid",
-      "x": 1848,
-      "y": 456,
-      "w": 72
-    },
-    {
-      "nama": "tong_bawah",
-      "tipe": "solid",
-      "x": 2096,
-      "y": 440,
-      "w": 60
-    },
-    {
-      "nama": "tong_atas",
-      "tipe": "solid",
-      "x": 2112,
-      "y": 400,
-      "w": 28
-    },
-    {
-      "nama": "mezzanine",
-      "tipe": "one_way",
-      "x": 2512,
-      "y": 272,
-      "w": 368
-    },
-    {
-      "nama": "saluran_ventilasi",
-      "tipe": "solid",
-      "x": 2576,
-      "y": 160,
-      "w": 160
-    }
-  ],
-  "tangga_panjat": [
-    {
-      "nama": "tangga_1",
-      "x": 656,
-      "w": 28,
-      "y_atas": 304,
-      "y_bawah": 480
-    },
-    {
-      "nama": "tangga_scaffold",
-      "x": 1236,
-      "w": 28,
-      "y_atas": 208,
-      "y_bawah": 480
-    },
-    {
-      "nama": "tangga_mezzanine",
-      "x": 2704,
-      "w": 28,
-      "y_atas": 160,
-      "y_bawah": 272
-    }
-  ],
-  "tangga_miring": [
-    {
-      "nama": "tangga_besi",
-      "x0": 2304,
-      "y0": 480,
-      "x1": 2512,
-      "y1": 272
-    }
-  ],
-  "pintu_keluar": {
-    "x": 2784,
-    "y": 160,
-    "w": 80,
-    "h": 112,
-    "sprite_x": 2752,
-    "sprite_y": 144,
-    "label": "LAB",
-    "menuju": "ruang_boss"
+ "info": "Koordinat piksel game (gambar 2880x540 = gambar asli 1440x270 diperbesar 2x). Origin kiri-atas, y ke bawah. 'y' platform = permukaan atas. Revisi Rex 64 px: scaffold_bawah & scaffold_tengah digeser 4 px supaya ruang 72 px. REVISI RUANG RAHASIA (Des 2026): loker rahasia \"07\" di bawah mezzanine (lihat \"pintu_rahasia\"), butuh item \"kartu_id\" dari papan scaffold atas (lihat \"item_kunci\").",
+ "ukuran": [
+  2880,
+  540
+ ],
+ "lantai": [
+  {
+   "x": 0,
+   "y": 480,
+   "w": 784
   },
-  "spawn_pemain_saran": {
-    "x": 80,
-    "y": 480
+  {
+   "x": 896,
+   "y": 480,
+   "w": 544
   },
-  "saran_parallax": {
-    "layer0_dinding_belakang": 0.2,
-    "layer1_peralatan_lab": 0.5,
-    "layer2_platform_gameplay": 1.0,
-    "layer3_foreground": 1.25
+  {
+   "x": 1632,
+   "y": 480,
+   "w": 544
   },
-  "pintu_rahasia": {
-    "nama": "loker_07",
-    "keterangan": "Loker tengah di bawah mezzanine (sebelum pintu LAB). Lampu pembaca kartu merah berkedip & cahaya hijau dari ventilasi loker = tanda. Bawa kartu_id lalu tekan ATAS/E di depan loker: pintu loker terayun, panel belakang turun jadi lorong. Tekan ATAS lagi untuk masuk.",
-    "butuh_item": "kartu_id",
-    "sprite": "5_pintu_rahasia/loker_rahasia_8frame_64x116.png",
-    "frame_w": 64,
-    "frame_h": 116,
-    "sprite_x": 2562,
-    "sprite_y": 364,
-    "frame": {
-      "terkunci": [
-        0,
-        1
-      ],
-      "membuka": [
-        2,
-        3,
-        4,
-        5
-      ],
-      "terbuka": [
-        6,
-        7
-      ]
-    },
-    "fps": 8,
-    "gambar_tertutup_sudah_di_layer": "layers/layer2_platform_gameplay.png (frame 0)",
-    "pembaca_kartu": {
-      "sprite": "5_pintu_rahasia/pembaca_kartu_4frame_18x24.png",
-      "x": 2520,
-      "y": 394,
-      "w": 18,
-      "h": 24,
-      "frame": {
-        "terkunci": [
-          0,
-          1
-        ],
-        "diterima": [
-          2,
-          3
-        ]
-      },
-      "fps": 4
-    },
-    "area_interaksi": {
-      "x": 2508,
-      "y": 360,
-      "w": 150,
-      "h": 120
-    },
-    "area_masuk": {
-      "x": 2580,
-      "y": 370,
-      "w": 40,
-      "h": 110
-    },
-    "tombol_buka": "atas atau E (saat membawa kartu_id)",
-    "tombol_masuk": "atas",
-    "menuju": "ruang_rahasia",
-    "spawn_di_ruang": {
-      "x": 132,
-      "y": 480
-    },
-    "spawn_kembali": {
-      "x": 2600,
-      "y": 480
-    },
-    "ikon_tanda": "5_pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
-  },
-  "item_kunci": {
-    "nama": "kartu_id",
-    "keterangan": "di papan scaffold paling atas, dekat kain yang tergantung",
-    "x": 1280,
-    "y": 192,
-    "w": 16,
-    "h": 16,
-    "sprite": "5_pintu_rahasia/item_kartu_id_6frame_16x16.png",
-    "frame": 6,
-    "fps": 8,
-    "ikon_hud": "5_pintu_rahasia/ikon_hud_kartu_id_16x16.png"
+  {
+   "x": 2272,
+   "y": 480,
+   "w": 608
   }
+ ],
+ "lubang": [
+  {
+   "x": 784,
+   "w": 112,
+   "y_permukaan": 510,
+   "tipe": "hazard_lumpur_beracun"
+  },
+  {
+   "x": 1440,
+   "w": 192,
+   "y_permukaan": 510,
+   "tipe": "hazard_lumpur_beracun"
+  },
+  {
+   "x": 2176,
+   "w": 96,
+   "y_permukaan": 510,
+   "tipe": "hazard_lumpur_beracun"
+  }
+ ],
+ "platform": [
+  {
+   "nama": "meja_lab",
+   "tipe": "one_way",
+   "x": 120,
+   "y": 440,
+   "w": 120
+  },
+  {
+   "nama": "peti_kayu_bawah",
+   "tipe": "solid",
+   "x": 272,
+   "y": 432,
+   "w": 96
+  },
+  {
+   "nama": "peti_kayu_atas",
+   "tipe": "solid",
+   "x": 296,
+   "y": 384,
+   "w": 48
+  },
+  {
+   "nama": "catwalk_1",
+   "tipe": "one_way",
+   "x": 384,
+   "y": 304,
+   "w": 336
+  },
+  {
+   "nama": "platform_gantung_1",
+   "tipe": "one_way",
+   "x": 784,
+   "y": 288,
+   "w": 80
+  },
+  {
+   "nama": "lempeng_beton",
+   "tipe": "solid",
+   "x": 928,
+   "y": 256,
+   "w": 144
+  },
+  {
+   "nama": "tabung_kaca_pecah",
+   "tipe": "solid",
+   "x": 1076,
+   "y": 354,
+   "w": 48
+  },
+  {
+   "nama": "scaffold_bawah",
+   "tipe": "one_way",
+   "x": 1148,
+   "y": 396,
+   "w": 168
+  },
+  {
+   "nama": "scaffold_tengah",
+   "tipe": "one_way",
+   "x": 1148,
+   "y": 292,
+   "w": 164
+  },
+  {
+   "nama": "scaffold_atas",
+   "tipe": "one_way",
+   "x": 1148,
+   "y": 208,
+   "w": 168
+  },
+  {
+   "nama": "catwalk_2",
+   "tipe": "one_way",
+   "x": 1312,
+   "y": 208,
+   "w": 384
+  },
+  {
+   "nama": "platform_gantung_2",
+   "tipe": "one_way",
+   "x": 1504,
+   "y": 424,
+   "w": 64
+  },
+  {
+   "nama": "pipa_besar",
+   "tipe": "solid",
+   "x": 1768,
+   "y": 352,
+   "w": 304
+  },
+  {
+   "nama": "karung_pasir",
+   "tipe": "solid",
+   "x": 1848,
+   "y": 456,
+   "w": 72
+  },
+  {
+   "nama": "tong_bawah",
+   "tipe": "solid",
+   "x": 2096,
+   "y": 440,
+   "w": 60
+  },
+  {
+   "nama": "tong_atas",
+   "tipe": "solid",
+   "x": 2112,
+   "y": 400,
+   "w": 28
+  },
+  {
+   "nama": "mezzanine",
+   "tipe": "one_way",
+   "x": 2512,
+   "y": 272,
+   "w": 368
+  },
+  {
+   "nama": "saluran_ventilasi",
+   "tipe": "solid",
+   "x": 2576,
+   "y": 160,
+   "w": 160
+  }
+ ],
+ "tangga_panjat": [
+  {
+   "nama": "tangga_1",
+   "x": 657,
+   "w": 24,
+   "y_atas": 304,
+   "y_bawah": 480
+  },
+  {
+   "nama": "tangga_scaffold",
+   "x": 1237,
+   "w": 24,
+   "y_atas": 208,
+   "y_bawah": 480
+  },
+  {
+   "nama": "tangga_mezzanine",
+   "x": 2705,
+   "w": 24,
+   "y_atas": 160,
+   "y_bawah": 272
+  }
+ ],
+ "tangga_miring": [
+  {
+   "nama": "tangga_besi",
+   "x0": 2304,
+   "y0": 480,
+   "x1": 2512,
+   "y1": 272
+  }
+ ],
+ "pintu_keluar": {
+  "x": 2784,
+  "y": 160,
+  "w": 80,
+  "h": 112,
+  "sprite_x": 2752,
+  "sprite_y": 144,
+  "label": "LAB",
+  "menuju": "ruang_boss"
+ },
+ "spawn_pemain_saran": {
+  "x": 80,
+  "y": 480
+ },
+ "saran_parallax": {
+  "layer0_dinding_belakang": 0.2,
+  "layer1_peralatan_lab": 0.5,
+  "layer2_platform_gameplay": 1.0,
+  "layer3_foreground": 1.25
+ },
+ "catatan_revisi_5": "Pagar disamakan dengan pagar Pabrik (16 px, tiang tiap 22 px, terbuka di ujung tangga). Tangga panjat dirampingkan dari 32 px jadi 16 px (area panjat 24 px) supaya sama dengan tangga Pabrik. Api tong, tetesan pipa dan 3 lubang lumpur kini objek animasi (lihat ../6_objek_hidup/level/objek_hidup.json).",
+ "pintu_rahasia": {
+  "nama": "loker_07",
+  "keterangan": "Loker tengah di bawah mezzanine (sebelum pintu LAB). Lampu pembaca kartu merah berkedip & cahaya hijau dari ventilasi loker = tanda. Bawa kartu_id lalu tekan ATAS/E di depan loker: pintu loker terayun, panel belakang turun jadi lorong. Tekan ATAS lagi untuk masuk.",
+  "butuh_item": "kartu_id",
+  "sprite": "5_pintu_rahasia/loker_rahasia_8frame_64x116.png",
+  "frame_w": 64,
+  "frame_h": 116,
+  "sprite_x": 2562,
+  "sprite_y": 364,
+  "frame": {
+   "terkunci": [
+    0,
+    1
+   ],
+   "membuka": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "terbuka": [
+    6,
+    7
+   ]
+  },
+  "fps": 8,
+  "gambar_tertutup_sudah_di_layer": "layers/layer2_platform_gameplay.png (frame 0)",
+  "pembaca_kartu": {
+   "sprite": "5_pintu_rahasia/pembaca_kartu_4frame_18x24.png",
+   "x": 2520,
+   "y": 394,
+   "w": 18,
+   "h": 24,
+   "frame": {
+    "terkunci": [
+     0,
+     1
+    ],
+    "diterima": [
+     2,
+     3
+    ]
+   },
+   "fps": 4
+  },
+  "area_interaksi": {
+   "x": 2508,
+   "y": 360,
+   "w": 150,
+   "h": 120
+  },
+  "area_masuk": {
+   "x": 2580,
+   "y": 370,
+   "w": 40,
+   "h": 110
+  },
+  "tombol_buka": "atas atau E (saat membawa kartu_id)",
+  "tombol_masuk": "atas",
+  "menuju": "ruang_rahasia",
+  "spawn_di_ruang": {
+   "x": 132,
+   "y": 480
+  },
+  "spawn_kembali": {
+   "x": 2600,
+   "y": 480
+  },
+  "ikon_tanda": "5_pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
+ },
+ "item_kunci": {
+  "nama": "kartu_id",
+  "keterangan": "di papan scaffold paling atas, dekat kain yang tergantung",
+  "x": 1280,
+  "y": 192,
+  "w": 16,
+  "h": 16,
+  "sprite": "5_pintu_rahasia/item_kartu_id_6frame_16x16.png",
+  "frame": 6,
+  "fps": 8,
+  "ikon_hud": "5_pintu_rahasia/ikon_hud_kartu_id_16x16.png"
+ },
+ "objek_hidup": "../6_objek_hidup/level/objek_hidup.json"
 }

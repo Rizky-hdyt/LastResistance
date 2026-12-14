@@ -55,6 +55,8 @@ namespace LastResistance.Player
         float actionUntil = float.NegativeInfinity;
         float aimUntil = float.NegativeInfinity; // pose membidik (lari/udara) ditahan sampai jeda tembak selesai
         int aimPose = 2;
+        bool liveAim;                     // pose bidik mengikuti crosshair walau belum menembak (revisi 14 Desember 2026)
+        int liveAimPose = 2;
         bool armed;
         RuntimeAnimatorController checkedController;
         bool hasRunShot, hasClimb, hasDirectional;
@@ -84,6 +86,10 @@ namespace LastResistance.Player
 
         /// <summary>Memegang senjata tembak (slot ranged aktif).</summary>
         public void SetArmed(bool value) => armed = value;
+
+        /// <summary>Bidik langsung ke crosshair (dipanggil PlayerGun tiap frame). Arah atas, serong, dan bawah langsung memakai pose
+        /// bidik (tanpa kilatan) saat diam, lari, dan di udara; arah depan memakai pose biasa sampai menembak.</summary>
+        public void SetLiveAim(bool on, int pose) { liveAim = on; liveAimPose = Mathf.Clamp(pose, 0, 4); }
 
         /// <summary>Lama klip terkena serangan dan lempar granat karakter pilihan (PlayerCharacterApplier).</summary>
         public void SetDurations(float hit, float grenade) { hitDuration = hit; grenadeDuration = grenade; }
@@ -153,12 +159,14 @@ namespace LastResistance.Player
                 return;
             }
             RefreshStates();
-            bool aimingNow = gun && Time.time < aimUntil;
+            bool live = gun && liveAim && hasDirectional && liveAimPose != 2;
+            bool aimingNow = (gun && Time.time < aimUntil) || live;
+            int pose = gun && liveAim ? liveAimPose : aimPose;
             if (!movement.IsGrounded)
-                next = aimingNow && hasDirectional ? AimByPose[aimPose] : v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
+                next = aimingNow && hasDirectional ? AimByPose[pose] : v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
             else if (Mathf.Abs(v.x) > 0.01f)
-                next = gun ? (aimingNow && hasDirectional ? RunShotByPose[aimPose] : aimingNow && hasRunShot ? RunShot : GunRun) : Run;
-            else next = gun ? (fullBodyGun && Reloading ? Reload : GunIdle) : Idle;
+                next = gun ? (aimingNow && hasDirectional ? RunShotByPose[pose] : aimingNow && hasRunShot ? RunShot : GunRun) : Run;
+            else next = gun ? (fullBodyGun && Reloading ? Reload : live ? AimByPose[pose] : GunIdle) : Idle;
 
             // Menembak ke belakang sambil bergerak: badan menghadap kursor, kaki melangkah mundur (animasi lari dibalik).
             bool backwards = facing != null && Mathf.Abs(v.x) > 0.01f && Mathf.Sign(v.x) != facing.Direction;

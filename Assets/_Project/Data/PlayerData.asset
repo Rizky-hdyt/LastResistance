@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Player.PlayerData
   moveSpeed: 5.5
   medkitMoveSpeed: 2.75
+  climbSpeed: 3
+  ladderReach: 0.3
+  climbBodyWidth: 0.6
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   maxJumpHeight: 3
@@ -24,4 +27,10 @@ MonoBehaviour:
   knockbackDuration: 0.15
   hitFlashInterval: 0.1
   livesPerArea: 3
+  deathDuration: 1.4
+  respawnRiseDuration: 0.6
+  medkitHealAmount: 50
+  medkitUseDuration: 3
+  medkitKneelDuration: 0.6
+  storageSlots: 6
   interactRange: 1

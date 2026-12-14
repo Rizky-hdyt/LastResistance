@@ -16,5 +16,5 @@ MonoBehaviour:
   areaNumber: 3
   touchDamage: 17
   enemyBaseHP: 50
-  nextScene: Final_CoreFacility
-  nextAreaName: The CORE Facility
+  nextScene: Ending
+  nextAreaName: 

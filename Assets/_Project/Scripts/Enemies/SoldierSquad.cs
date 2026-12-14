@@ -23,9 +23,11 @@ namespace LastResistance.Enemies
         [SerializeField] SoldierData data;
         [Tooltip("Anggota kelompok. Soldier yang berjaga sendiri tidak memakai SoldierSquad (tidak memanggil bantuan)")]
         [SerializeField] Soldier[] members;
-        [Tooltip("Titik masuk Soldier bantuan: pintu gedung (Level Design Document 1.2a)")]
+        [Tooltip("Titik masuk Soldier bantuan: pintu gedung (Level Design Document 1.2a). Kosong = masuk dari luar tepi kanan layar")]
         [SerializeField] ReinforcementDoor[] doors;
         [SerializeField] Soldier reinforcementPrefab;
+        [Tooltip("Lapisan pijakan untuk Soldier bantuan yang masuk dari tepi layar (kosong = layer Ground)")]
+        [SerializeField] LayerMask groundMask;
 
         [Header("Petunjuk sekali tampil (GDD 6.5). Revisi 29 Nov 2026: dimatikan, tanpa tulisan penjelas di dalam gim")]
         [SerializeField] bool showRadioHint;
@@ -134,20 +136,59 @@ namespace LastResistance.Enemies
             return best;
         }
 
+        bool HasDoors()
+        {
+            if (doors != null) foreach (var d in doors) if (d != null) return true;
+            return false;
+        }
+
+        // Revisi 14 Desember 2026 (usulan): pintu bantuan map lama dihapus dari Level 1–3. Tanpa pintu, Soldier bantuan berjalan
+        // masuk dari luar tepi kanan layar (arah level, jadi tetap di depan pemain), di pijakan terdekat dengan tinggi pemain.
+        bool EdgeSpawnPoint(out Vector2 point)
+        {
+            point = default;
+            var cam = Camera.main;
+            if (cam == null || !cam.orthographic) return false;
+            int mask = groundMask.value != 0 ? groundMask.value : LayerMask.GetMask("Ground");
+            float edge = cam.transform.position.x + cam.orthographicSize * cam.aspect + data.edgeSpawnOutside;
+            for (float x = edge; x <= edge + 3f; x += 0.5f)
+            {
+                if (x - player.position.x > data.doorMaxDistance) break;
+                var hit = Physics2D.Raycast(new Vector2(x, player.position.y + 3f), Vector2.down, 8f, mask);
+                if (hit.collider == null || hit.normal.y < 0.7f || hit.distance <= 0f) continue;
+                // Badan Soldier (±0,8 × 1,8 tile) harus muat di atas pijakan.
+                if (Physics2D.OverlapBox(hit.point + new Vector2(0f, 1.1f), new Vector2(0.8f, 1.6f), 0f, mask) != null) continue;
+                point = hit.point;
+                return true;
+            }
+            return false;
+        }
+
         void TrySpawn()
         {
             int alive = AliveReinforcements();
             if (alive >= data.maxReinforcementsOnScreen) return;
-            var door = PickDoor();
-            if (door == null) return;                 // tidak ada pintu di depan pemain: bantuan menunggu
-            door.Open();
-            if (!door.IsOpen) return;                 // tunggu pintu terbuka dulu, baru Soldier melangkah keluar
+            Vector2 at;
+            float extraWalk = 0f;
+            if (HasDoors())
+            {
+                var door = PickDoor();
+                if (door == null) return;             // tidak ada pintu di depan pemain: bantuan menunggu
+                door.Open();
+                if (!door.IsOpen) return;             // tunggu pintu terbuka dulu, baru Soldier melangkah keluar
+                at = door.SpawnPoint;
+            }
+            else
+            {
+                if (!EdgeSpawnPoint(out at)) return;  // belum ada pijakan di luar tepi layar: bantuan menunggu
+                extraWalk = data.edgeSpawnOutside;
+            }
 
-            var s = Instantiate(reinforcementPrefab, door.SpawnPoint, Quaternion.identity, transform);
+            var s = Instantiate(reinforcementPrefab, at, Quaternion.identity, transform);
             s.name = $"SoldierBantuan_{spawnIndex + 1}";
-            int facing = player.position.x < door.SpawnPoint.x ? -1 : 1;
+            int facing = player.position.x < at.x ? -1 : 1;
             // Melangkah keluar makin jauh untuk setiap Soldier yang masih berdiri agar tidak bertumpuk di ambang pintu.
-            float walkOut = 1.4f + 1.2f * alive;
+            float walkOut = 1.4f + 1.2f * alive + extraWalk;
             s.BeginEmerge(facing, walkOut);
             spawned.Add(s);
             spawnIndex++;

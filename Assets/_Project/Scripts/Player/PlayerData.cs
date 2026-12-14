@@ -24,6 +24,15 @@ namespace LastResistance.Player
         [Tooltip("Jarak tengah badan dari tepi tangga yang masih bisa dipanjat, tile. USULAN, Tabel Data 1: 0,3")]
         [Min(0f)] public float ladderReach = 0.3f;
 
+        [Tooltip("Lebar badan selama memanjat, tile (badan normal 0,9). Tangga yang menembus lubang lantai (lubang 1 tile di ruang " +
+                 "rahasia Kota) menyisakan celah terlalu sempit untuk badan penuh. USULAN, Tabel Data 1: 0,6 (±20 px seperti kolider " +
+                 "patokan paket map)")]
+        [Min(0.1f)] public float climbBodyWidth = 0.6f;
+
+        [Tooltip("Jarak dari kaki tangga miring yang masih bisa naik ke lereng dengan W, tile (14 Desember 2026). USULAN, " +
+                 "Tabel Data 1: 1")]
+        [Min(0f)] public float stairMountReach = 1f;
+
         [Header("Lompat (GDD 4.1 dan 9.1)")]
         [Tooltip("Coyote time, detik. GDD 4.1: sekitar 0,1")]
         [Min(0f)] public float coyoteTime = 0.1f;

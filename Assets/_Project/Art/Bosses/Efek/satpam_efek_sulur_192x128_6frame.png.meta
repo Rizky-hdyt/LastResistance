@@ -1,0 +1,368 @@
+fileFormatVersion: 2
+guid: 22def73591de38e47a26b3674ad41d4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3872992189900479744
+    second: satpam_efek_sulur_192x128_6frame_0
+  - first:
+      213: 1404416077087204914
+    second: satpam_efek_sulur_192x128_6frame_1
+  - first:
+      213: -889238644616187863
+    second: satpam_efek_sulur_192x128_6frame_2
+  - first:
+      213: 7653713193479694302
+    second: satpam_efek_sulur_192x128_6frame_3
+  - first:
+      213: 5151301998452074910
+    second: satpam_efek_sulur_192x128_6frame_4
+  - first:
+      213: -6449549277318313650
+    second: satpam_efek_sulur_192x128_6frame_5
+  - first:
+      213: 7566649834707267910
+    second: satpam_efek_sulur_192x128_6frame_6
+  - first:
+      213: 4010616796637762921
+    second: satpam_efek_sulur_192x128_6frame_7
+  - first:
+      213: 6221913598869006474
+    second: satpam_efek_sulur_192x128_6frame_8
+  - first:
+      213: 7535033139118106213
+    second: satpam_efek_sulur_192x128_6frame_9
+  - first:
+      213: 8849062677073986975
+    second: satpam_efek_sulur_192x128_6frame_10
+  - first:
+      213: 9094235592775252769
+    second: satpam_efek_sulur_192x128_6frame_11
+  - first:
+      213: 2875758467946948626
+    second: satpam_efek_sulur_192x128_6frame_12
+  - first:
+      213: -1856370516412149148
+    second: satpam_efek_sulur_192x128_6frame_13
+  - first:
+      213: -8251196687115246695
+    second: satpam_efek_sulur_192x128_6frame_14
+  - first:
+      213: 1608165938620731256
+    second: satpam_efek_sulur_192x128_6frame_15
+  - first:
+      213: 3537932836535860352
+    second: satpam_efek_sulur_192x128_6frame_16
+  - first:
+      213: 7663850518914993600
+    second: satpam_efek_sulur_192x128_6frame_17
+  - first:
+      213: -4651866229906955969
+    second: satpam_efek_sulur_192x128_6frame_18
+  - first:
+      213: 6580248080253500637
+    second: satpam_efek_sulur_192x128_6frame_19
+  - first:
+      213: -1056601801701511792
+    second: satpam_efek_sulur_192x128_6frame_20
+  - first:
+      213: -6688415581086654588
+    second: satpam_efek_sulur_192x128_6frame_21
+  - first:
+      213: -6997839344406440125
+    second: satpam_efek_sulur_192x128_6frame_22
+  - first:
+      213: -2929147488600440622
+    second: satpam_efek_sulur_192x128_6frame_23
+  - first:
+      213: -2538374565245741958
+    second: satpam_efek_sulur_192x128_6frame_24
+  - first:
+      213: -1221347101959668647
+    second: satpam_efek_sulur_192x128_6frame_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d51e070e1afb530800000000000000
+      internalID: 3872992189900479744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23661af2bfc7d7310800000000000000
+      internalID: 1404416077087204914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9203a130a2ac8a3f0800000000000000
+      internalID: -889238644616187863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7e31e2993773a60800000000000000
+      internalID: 7653713193479694302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99ee74ffd91d7740800000000000000
+      internalID: 5151301998452074910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_sulur_192x128_6frame_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49801c7a199e76a0800000000000000
+      internalID: -6449549277318313650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satpam_efek_sulur_192x128_6frame_0: 3872992189900479744
+      satpam_efek_sulur_192x128_6frame_1: 1404416077087204914
+      satpam_efek_sulur_192x128_6frame_10: 8849062677073986975
+      satpam_efek_sulur_192x128_6frame_11: 9094235592775252769
+      satpam_efek_sulur_192x128_6frame_12: 2875758467946948626
+      satpam_efek_sulur_192x128_6frame_13: -1856370516412149148
+      satpam_efek_sulur_192x128_6frame_14: -8251196687115246695
+      satpam_efek_sulur_192x128_6frame_15: 1608165938620731256
+      satpam_efek_sulur_192x128_6frame_16: 3537932836535860352
+      satpam_efek_sulur_192x128_6frame_17: 7663850518914993600
+      satpam_efek_sulur_192x128_6frame_18: -4651866229906955969
+      satpam_efek_sulur_192x128_6frame_19: 6580248080253500637
+      satpam_efek_sulur_192x128_6frame_2: -889238644616187863
+      satpam_efek_sulur_192x128_6frame_20: -1056601801701511792
+      satpam_efek_sulur_192x128_6frame_21: -6688415581086654588
+      satpam_efek_sulur_192x128_6frame_22: -6997839344406440125
+      satpam_efek_sulur_192x128_6frame_23: -2929147488600440622
+      satpam_efek_sulur_192x128_6frame_24: -2538374565245741958
+      satpam_efek_sulur_192x128_6frame_25: -1221347101959668647
+      satpam_efek_sulur_192x128_6frame_3: 7653713193479694302
+      satpam_efek_sulur_192x128_6frame_4: 5151301998452074910
+      satpam_efek_sulur_192x128_6frame_5: -6449549277318313650
+      satpam_efek_sulur_192x128_6frame_6: 7566649834707267910
+      satpam_efek_sulur_192x128_6frame_7: 4010616796637762921
+      satpam_efek_sulur_192x128_6frame_8: 6221913598869006474
+      satpam_efek_sulur_192x128_6frame_9: 7535033139118106213
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

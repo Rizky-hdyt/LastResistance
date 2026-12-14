@@ -1,564 +1,573 @@
 {
-  "catatan": "Koordinat dalam piksel game (gambar 3840x540 = gambar asli 1920x270 diperbesar 2x). (0,0) kiri-atas, y ke bawah. Revisi untuk Rex 64 px: ruang di bawah platform minimal 72 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): palka bergembok di atap stasiun RADIO KOTA (lihat \"pintu_rahasia\"), butuh item \"kunci_atap\" dari platform menara jaga (lihat \"item_kunci\").",
-  "level_size": {
-    "w": 3840,
-    "h": 540
+ "catatan": "Koordinat dalam piksel game (gambar 3840x540 = gambar asli 1920x270 diperbesar 2x). (0,0) kiri-atas, y ke bawah. Revisi untuk Rex 64 px: ruang di bawah platform minimal 72 px, area tangga 24 px. REVISI RUANG RAHASIA (Des 2026): palka bergembok di atap stasiun RADIO KOTA (lihat \"pintu_rahasia\"), butuh item \"kunci_atap\" dari platform menara jaga (lihat \"item_kunci\").",
+ "level_size": {
+  "w": 3840,
+  "h": 540
+ },
+ "tile_size": 32,
+ "view_size": {
+  "w": 640,
+  "h": 360,
+  "catatan": "layar game 640x360 (kamera ikut pemain, juga ke atas/bawah karena level 540 px)"
+ },
+ "ground_y": 480,
+ "spawn": {
+  "x": 112,
+  "y": 480
+ },
+ "goal": {
+  "name": "pintu kaca mall (masuk ke ruang boss)",
+  "next_scene": "ruang_boss",
+  "x": 3704,
+  "y": 396,
+  "w": 72,
+  "h": 84
+ },
+ "solids": [
+  {
+   "name": "mobil di atap parkiran (kabin)",
+   "x": 1558,
+   "y": 188,
+   "w": 44,
+   "h": 10
   },
-  "tile_size": 32,
-  "view_size": {
-    "w": 640,
-    "h": 360,
-    "catatan": "layar game 640x360 (kamera ikut pemain, juga ke atas/bawah karena level 540 px)"
+  {
+   "name": "mobil di atap parkiran (badan)",
+   "x": 1538,
+   "y": 198,
+   "w": 84,
+   "h": 26
   },
-  "ground_y": 480,
-  "spawn": {
-    "x": 112,
-    "y": 480
+  {
+   "name": "mobil di jembatan layang (kabin)",
+   "x": 2766,
+   "y": 236,
+   "w": 44,
+   "h": 10
   },
-  "goal": {
-    "name": "pintu kaca mall (masuk ke ruang boss)",
-    "next_scene": "ruang_boss",
-    "x": 3704,
-    "y": 396,
-    "w": 72,
-    "h": 84
+  {
+   "name": "mobil di jembatan layang (badan)",
+   "x": 2746,
+   "y": 246,
+   "w": 84,
+   "h": 26
   },
-  "solids": [
-    {
-      "name": "mobil di atap parkiran (kabin)",
-      "x": 1558,
-      "y": 188,
-      "w": 44,
-      "h": 10
-    },
-    {
-      "name": "mobil di atap parkiran (badan)",
-      "x": 1538,
-      "y": 198,
-      "w": 84,
-      "h": 26
-    },
-    {
-      "name": "mobil di jembatan layang (kabin)",
-      "x": 2766,
-      "y": 236,
-      "w": 44,
-      "h": 10
-    },
-    {
-      "name": "mobil di jembatan layang (badan)",
-      "x": 2746,
-      "y": 246,
-      "w": 84,
-      "h": 26
-    },
-    {
-      "name": "karung pasir depan mall",
-      "x": 3472,
-      "y": 440,
-      "w": 80,
-      "h": 40
-    },
-    {
-      "name": "jalan (kiri)",
-      "x": 0,
-      "y": 480,
-      "w": 2300,
-      "h": 60
-    },
-    {
-      "name": "jalan (kanan)",
-      "x": 2380,
-      "y": 480,
-      "w": 1460,
-      "h": 60
-    },
-    {
-      "name": "kontainer 1",
-      "x": 1168,
-      "y": 428,
-      "w": 112,
-      "h": 52
-    },
-    {
-      "name": "kontainer 2",
-      "x": 1280,
-      "y": 428,
-      "w": 128,
-      "h": 52
-    },
-    {
-      "name": "kontainer 3 (atas)",
-      "x": 1300,
-      "y": 376,
-      "w": 108,
-      "h": 52
-    },
-    {
-      "name": "barikade karung pasir (batas kiri)",
-      "x": 0,
-      "y": 424,
-      "w": 60,
-      "h": 56
-    },
-    {
-      "name": "tempat sampah besar",
-      "x": 536,
-      "y": 450,
-      "w": 52,
-      "h": 30
-    },
-    {
-      "name": "mobil merah (kabin)",
-      "x": 658,
-      "y": 444,
-      "w": 44,
-      "h": 10
-    },
-    {
-      "name": "mobil merah (badan)",
-      "x": 638,
-      "y": 454,
-      "w": 84,
-      "h": 26
-    },
-    {
-      "name": "bus terbengkalai",
-      "x": 1916,
-      "y": 408,
-      "w": 176,
-      "h": 72
-    },
-    {
-      "name": "pembatas beton",
-      "x": 2416,
-      "y": 452,
-      "w": 48,
-      "h": 28
-    },
-    {
-      "name": "mobil terbakar (kabin)",
-      "x": 2502,
-      "y": 444,
-      "w": 44,
-      "h": 10
-    },
-    {
-      "name": "mobil terbakar (badan)",
-      "x": 2482,
-      "y": 454,
-      "w": 84,
-      "h": 26
-    },
-    {
-      "name": "mobil biru (kabin)",
-      "x": 2926,
-      "y": 444,
-      "w": 44,
-      "h": 10
-    },
-    {
-      "name": "mobil biru (badan)",
-      "x": 2906,
-      "y": 454,
-      "w": 84,
-      "h": 26
-    },
-    {
-      "name": "batas kiri",
-      "x": -32,
-      "y": 0,
-      "w": 32,
-      "h": 540
-    },
-    {
-      "name": "batas kanan",
-      "x": 3840,
-      "y": 0,
-      "w": 32,
-      "h": 540
-    }
-  ],
-  "one_way_platforms": [
-    {
-      "name": "balok crane",
-      "x": 1200,
-      "y": 290,
-      "w": 144,
-      "h": 8
-    },
-    {
-      "name": "atap gedung 1",
-      "x": 268,
-      "y": 288,
-      "w": 264,
-      "h": 8
-    },
-    {
-      "name": "fire escape 1",
-      "x": 284,
-      "y": 396,
-      "w": 116,
-      "h": 8
-    },
-    {
-      "name": "atap gedung 2",
-      "x": 588,
-      "y": 224,
-      "w": 232,
-      "h": 8
-    },
-    {
-      "name": "catwalk billboard",
-      "x": 624,
-      "y": 140,
-      "w": 176,
-      "h": 8
-    },
-    {
-      "name": "jembatan papan",
-      "x": 808,
-      "y": 224,
-      "w": 112,
-      "h": 8
-    },
-    {
-      "name": "atap gedung 3 (kiri, tinggi)",
-      "x": 908,
-      "y": 224,
-      "w": 100,
-      "h": 8
-    },
-    {
-      "name": "atap gedung 3 (kanan, runtuh)",
-      "x": 1008,
-      "y": 304,
-      "w": 100,
-      "h": 8
-    },
-    {
-      "name": "lantai beton menjorok",
-      "x": 1016,
-      "y": 388,
-      "w": 124,
-      "h": 8
-    },
-    {
-      "name": "parkiran atap",
-      "x": 1424,
-      "y": 224,
-      "w": 240,
-      "h": 8
-    },
-    {
-      "name": "parkiran lantai 3 (P3)",
-      "x": 1424,
-      "y": 312,
-      "w": 296,
-      "h": 8
-    },
-    {
-      "name": "parkiran lantai 2 (P2)",
-      "x": 1424,
-      "y": 396,
-      "w": 336,
-      "h": 8
-    },
-    {
-      "name": "atap gedung kaca",
-      "x": 1900,
-      "y": 160,
-      "w": 232,
-      "h": 8
-    },
-    {
-      "name": "scaffolding 80",
-      "x": 1804,
-      "y": 160,
-      "w": 104,
-      "h": 8
-    },
-    {
-      "name": "jembatan kaca (kiri)",
-      "x": 2128,
-      "y": 256,
-      "w": 72,
-      "h": 8
-    },
-    {
-      "name": "jembatan kaca (kanan)",
-      "x": 2248,
-      "y": 256,
-      "w": 56,
-      "h": 8
-    },
-    {
-      "name": "balkon hotel 176",
-      "x": 2316,
-      "y": 352,
-      "w": 180,
-      "h": 8
-    },
-    {
-      "name": "atap hotel",
-      "x": 2300,
-      "y": 256,
-      "w": 232,
-      "h": 8
-    },
-    {
-      "name": "jembatan layang",
-      "x": 2560,
-      "y": 272,
-      "w": 416,
-      "h": 8
-    },
-    {
-      "name": "platform menara radio",
-      "x": 3144,
-      "y": 144,
-      "w": 96,
-      "h": 8
-    },
-    {
-      "name": "atap stasiun radio",
-      "x": 3036,
-      "y": 256,
-      "w": 264,
-      "h": 8
-    },
-    {
-      "name": "kanopi pintu mall",
-      "x": 3672,
-      "y": 372,
-      "w": 136,
-      "h": 8
-    },
-    {
-      "name": "menara jaga",
-      "x": 3348,
-      "y": 336,
-      "w": 104,
-      "h": 8
-    },
-    {
-      "name": "scaffolding 200",
-      "x": 1804,
-      "y": 400,
-      "w": 96,
-      "h": 8
-    },
-    {
-      "name": "scaffolding 160",
-      "x": 1804,
-      "y": 320,
-      "w": 96,
-      "h": 8
-    },
-    {
-      "name": "scaffolding 120",
-      "x": 1804,
-      "y": 240,
-      "w": 96,
-      "h": 8
-    }
-  ],
-  "ladders": [
-    {
-      "name": "tangga fire escape (jalan > lantai 2)",
-      "x": 368,
-      "y": 396,
-      "w": 24,
-      "h": 84
-    },
-    {
-      "name": "tangga fire escape (lantai 2 > atap)",
-      "x": 288,
-      "y": 288,
-      "w": 24,
-      "h": 108
-    },
-    {
-      "name": "tangga billboard",
-      "x": 736,
-      "y": 140,
-      "w": 24,
-      "h": 84
-    },
-    {
-      "name": "tangga tali gedung 3",
-      "x": 1112,
-      "y": 388,
-      "w": 24,
-      "h": 92
-    },
-    {
-      "name": "tangga hotel (jalan > balkon 1)",
-      "x": 2388,
-      "y": 352,
-      "w": 24,
-      "h": 128
-    },
-    {
-      "name": "tangga hotel (balkon 2 > atap)",
-      "x": 2324,
-      "y": 256,
-      "w": 24,
-      "h": 96
-    },
-    {
-      "name": "tangga tiang jembatan layang",
-      "x": 2644,
-      "y": 272,
-      "w": 24,
-      "h": 208
-    },
-    {
-      "name": "tangga menara radio",
-      "x": 3180,
-      "y": 144,
-      "w": 24,
-      "h": 112
-    },
-    {
-      "name": "tangga menara jaga",
-      "x": 3416,
-      "y": 336,
-      "w": 24,
-      "h": 144
-    },
-    {
-      "name": "tangga scaffolding 200-240",
-      "x": 1812,
-      "y": 400,
-      "w": 24,
-      "h": 80
-    },
-    {
-      "name": "tangga scaffolding 160-200",
-      "x": 1872,
-      "y": 320,
-      "w": 24,
-      "h": 80
-    },
-    {
-      "name": "tangga scaffolding 120-160",
-      "x": 1812,
-      "y": 240,
-      "w": 24,
-      "h": 80
-    },
-    {
-      "name": "tangga scaffolding 80-120",
-      "x": 1872,
-      "y": 160,
-      "w": 24,
-      "h": 80
-    }
-  ],
-  "hazards": [
-    {
-      "name": "kubangan limbah beracun",
-      "x": 2300,
-      "y": 514,
-      "w": 80,
-      "h": 26
-    }
-  ],
-  "parallax": [
-    {
-      "file": "layer_parallax/0_langit_960x540_diam.png",
-      "factor": 0.0,
-      "repeat_x": false
-    },
-    {
-      "file": "layer_parallax/1_kota_jauh_1920x540_tileable.png",
-      "factor": 0.15,
-      "repeat_x": true
-    },
-    {
-      "file": "layer_parallax/2_kota_tengah_1920x540_tileable.png",
-      "factor": 0.4,
-      "repeat_x": true
-    },
-    {
-      "file": "layer_parallax/3_level_main_3840x540.png",
-      "factor": 1.0,
-      "repeat_x": false
-    },
-    {
-      "file": "layer_parallax/4_depan_3840x540.png",
-      "factor": 1.0,
-      "repeat_x": false,
-      "draw_in_front_of_player": true
-    }
-  ],
-  "pintu_rahasia": [
-    {
-      "nama": "palka_atap_radio",
-      "keterangan": "Palka bergembok di atap stasiun RADIO KOTA (sebelum mall). Gembok berkilau = tanda. Bawa kunci_atap lalu tekan BAWAH/E di atas palka: gembok lepas, tutup terbuka. Tekan BAWAH lagi di atas palka yang terbuka untuk turun ke ruang rahasia.",
-      "butuh_item": "kunci_atap",
-      "sprite": "pintu_rahasia/palka_rahasia_8frame_60x60.png",
-      "frame_w": 60,
-      "frame_h": 60,
-      "sprite_x": 3104,
-      "sprite_y": 200,
-      "frame": {
-        "terkunci": [
-          0,
-          1
-        ],
-        "membuka": [
-          2,
-          3,
-          4,
-          5
-        ],
-        "terbuka": [
-          6,
-          7
-        ]
-      },
-      "fps": 8,
-      "gambar_tertutup_sudah_di_layer": "layer_parallax/3_level_main_3840x540.png (frame 0)",
-      "area_interaksi": {
-        "x": 3092,
-        "y": 192,
-        "w": 92,
-        "h": 64
-      },
-      "area_masuk": {
-        "x": 3114,
-        "y": 208,
-        "w": 44,
-        "h": 48
-      },
-      "tombol_buka": "bawah atau E (saat membawa kunci_atap)",
-      "tombol_masuk": "bawah",
-      "menuju": "ruang_rahasia",
-      "spawn_di_ruang": {
-        "x": 176,
-        "y": 216
-      },
-      "spawn_kembali": {
-        "x": 3136,
-        "y": 256
-      },
-      "ikon_tanda": "pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
-    }
-  ],
-  "item_kunci": [
-    {
-      "nama": "kunci_atap",
-      "keterangan": "di platform menara jaga (tepat sebelum mall), dekat radio jaga",
-      "x": 3386,
-      "y": 320,
-      "w": 16,
-      "h": 16,
-      "sprite": "pintu_rahasia/item_kunci_6frame_16x16.png",
-      "frame": 6,
-      "fps": 8,
-      "ikon_hud": "pintu_rahasia/ikon_hud_kunci_16x16.png"
-    }
-  ]
+  {
+   "name": "karung pasir depan mall",
+   "x": 3472,
+   "y": 440,
+   "w": 80,
+   "h": 40
+  },
+  {
+   "name": "jalan (kiri)",
+   "x": 0,
+   "y": 480,
+   "w": 2300,
+   "h": 60
+  },
+  {
+   "name": "jalan (kanan)",
+   "x": 2380,
+   "y": 480,
+   "w": 1460,
+   "h": 60
+  },
+  {
+   "name": "kontainer 1",
+   "x": 1168,
+   "y": 428,
+   "w": 112,
+   "h": 52
+  },
+  {
+   "name": "kontainer 2",
+   "x": 1280,
+   "y": 428,
+   "w": 128,
+   "h": 52
+  },
+  {
+   "name": "kontainer 3 (atas)",
+   "x": 1300,
+   "y": 376,
+   "w": 108,
+   "h": 52
+  },
+  {
+   "name": "barikade karung pasir (batas kiri)",
+   "x": 0,
+   "y": 424,
+   "w": 60,
+   "h": 56
+  },
+  {
+   "name": "tempat sampah besar",
+   "x": 536,
+   "y": 450,
+   "w": 52,
+   "h": 30
+  },
+  {
+   "name": "mobil merah (kabin)",
+   "x": 658,
+   "y": 444,
+   "w": 44,
+   "h": 10
+  },
+  {
+   "name": "mobil merah (badan)",
+   "x": 638,
+   "y": 454,
+   "w": 84,
+   "h": 26
+  },
+  {
+   "name": "bus terbengkalai",
+   "x": 1916,
+   "y": 408,
+   "w": 176,
+   "h": 72
+  },
+  {
+   "name": "pembatas beton",
+   "x": 2416,
+   "y": 452,
+   "w": 48,
+   "h": 28
+  },
+  {
+   "name": "mobil terbakar (kabin)",
+   "x": 2502,
+   "y": 444,
+   "w": 44,
+   "h": 10
+  },
+  {
+   "name": "mobil terbakar (badan)",
+   "x": 2482,
+   "y": 454,
+   "w": 84,
+   "h": 26
+  },
+  {
+   "name": "mobil biru (kabin)",
+   "x": 2926,
+   "y": 444,
+   "w": 44,
+   "h": 10
+  },
+  {
+   "name": "mobil biru (badan)",
+   "x": 2906,
+   "y": 454,
+   "w": 84,
+   "h": 26
+  },
+  {
+   "name": "batas kiri",
+   "x": -32,
+   "y": 0,
+   "w": 32,
+   "h": 540
+  },
+  {
+   "name": "batas kanan",
+   "x": 3840,
+   "y": 0,
+   "w": 32,
+   "h": 540
+  }
+ ],
+ "one_way_platforms": [
+  {
+   "name": "balok crane",
+   "x": 1200,
+   "y": 290,
+   "w": 144,
+   "h": 8
+  },
+  {
+   "name": "atap gedung 1",
+   "x": 268,
+   "y": 240,
+   "w": 264,
+   "h": 8
+  },
+  {
+   "name": "fire escape 1",
+   "x": 284,
+   "y": 400,
+   "w": 116,
+   "h": 8
+  },
+  {
+   "name": "atap gedung 2",
+   "x": 588,
+   "y": 184,
+   "w": 232,
+   "h": 8
+  },
+  {
+   "name": "catwalk billboard",
+   "x": 624,
+   "y": 100,
+   "w": 176,
+   "h": 8
+  },
+  {
+   "name": "jembatan papan",
+   "x": 808,
+   "y": 184,
+   "w": 112,
+   "h": 8
+  },
+  {
+   "name": "atap gedung 3 (kiri, tinggi)",
+   "x": 908,
+   "y": 184,
+   "w": 100,
+   "h": 8
+  },
+  {
+   "name": "atap gedung 3 (kanan, runtuh)",
+   "x": 1008,
+   "y": 304,
+   "w": 100,
+   "h": 8
+  },
+  {
+   "name": "lantai beton menjorok",
+   "x": 1016,
+   "y": 388,
+   "w": 124,
+   "h": 8
+  },
+  {
+   "name": "parkiran atap",
+   "x": 1424,
+   "y": 224,
+   "w": 240,
+   "h": 8
+  },
+  {
+   "name": "parkiran lantai 3 (P3)",
+   "x": 1424,
+   "y": 312,
+   "w": 296,
+   "h": 8
+  },
+  {
+   "name": "parkiran lantai 2 (P2)",
+   "x": 1424,
+   "y": 396,
+   "w": 336,
+   "h": 8
+  },
+  {
+   "name": "atap gedung kaca",
+   "x": 1900,
+   "y": 160,
+   "w": 232,
+   "h": 8
+  },
+  {
+   "name": "scaffolding 80",
+   "x": 1804,
+   "y": 160,
+   "w": 104,
+   "h": 8
+  },
+  {
+   "name": "jembatan kaca (kiri)",
+   "x": 2128,
+   "y": 240,
+   "w": 72,
+   "h": 8
+  },
+  {
+   "name": "jembatan kaca (kanan)",
+   "x": 2248,
+   "y": 240,
+   "w": 56,
+   "h": 8
+  },
+  {
+   "name": "balkon hotel 176",
+   "x": 2316,
+   "y": 338,
+   "w": 180,
+   "h": 8
+  },
+  {
+   "name": "atap hotel",
+   "x": 2300,
+   "y": 240,
+   "w": 232,
+   "h": 8
+  },
+  {
+   "name": "jembatan layang",
+   "x": 2560,
+   "y": 272,
+   "w": 416,
+   "h": 8
+  },
+  {
+   "name": "platform menara radio",
+   "x": 3144,
+   "y": 144,
+   "w": 96,
+   "h": 8
+  },
+  {
+   "name": "atap stasiun radio",
+   "x": 3036,
+   "y": 216,
+   "w": 264,
+   "h": 8
+  },
+  {
+   "name": "kanopi pintu mall",
+   "x": 3672,
+   "y": 372,
+   "w": 136,
+   "h": 8
+  },
+  {
+   "name": "menara jaga",
+   "x": 3348,
+   "y": 336,
+   "w": 104,
+   "h": 8
+  },
+  {
+   "name": "scaffolding 200",
+   "x": 1804,
+   "y": 400,
+   "w": 96,
+   "h": 8
+  },
+  {
+   "name": "scaffolding 160",
+   "x": 1804,
+   "y": 320,
+   "w": 96,
+   "h": 8
+  },
+  {
+   "name": "scaffolding 120",
+   "x": 1804,
+   "y": 240,
+   "w": 96,
+   "h": 8
+  }
+ ],
+ "ladders": [
+  {
+   "name": "tangga fire escape (jalan > lantai 2)",
+   "x": 368,
+   "y": 400,
+   "w": 24,
+   "h": 80
+  },
+  {
+   "name": "tangga fire escape (lantai 2 > atap)",
+   "x": 288,
+   "y": 240,
+   "w": 24,
+   "h": 160
+  },
+  {
+   "name": "tangga billboard",
+   "x": 736,
+   "y": 100,
+   "w": 24,
+   "h": 84
+  },
+  {
+   "name": "tangga tali gedung 3",
+   "x": 1112,
+   "y": 388,
+   "w": 24,
+   "h": 92
+  },
+  {
+   "name": "tangga hotel (jalan > balkon 1)",
+   "x": 2388,
+   "y": 338,
+   "w": 24,
+   "h": 142
+  },
+  {
+   "name": "tangga hotel (balkon 2 > atap)",
+   "x": 2324,
+   "y": 240,
+   "w": 24,
+   "h": 98
+  },
+  {
+   "name": "tangga tiang jembatan layang",
+   "x": 2644,
+   "y": 272,
+   "w": 24,
+   "h": 208
+  },
+  {
+   "name": "tangga menara radio",
+   "x": 3180,
+   "y": 144,
+   "w": 24,
+   "h": 72
+  },
+  {
+   "name": "tangga menara jaga",
+   "x": 3416,
+   "y": 336,
+   "w": 24,
+   "h": 144
+  },
+  {
+   "name": "tangga scaffolding 200-240",
+   "x": 1812,
+   "y": 400,
+   "w": 24,
+   "h": 80
+  },
+  {
+   "name": "tangga scaffolding 160-200",
+   "x": 1872,
+   "y": 320,
+   "w": 24,
+   "h": 80
+  },
+  {
+   "name": "tangga scaffolding 120-160",
+   "x": 1812,
+   "y": 240,
+   "w": 24,
+   "h": 80
+  },
+  {
+   "name": "tangga scaffolding 80-120",
+   "x": 1872,
+   "y": 160,
+   "w": 24,
+   "h": 80
+  },
+  {
+   "name": "tangga dinding stasiun radio (jalan > atap)",
+   "x": 3268,
+   "y": 216,
+   "w": 24,
+   "h": 264
+  }
+ ],
+ "hazards": [
+  {
+   "name": "kubangan limbah beracun",
+   "x": 2300,
+   "y": 514,
+   "w": 80,
+   "h": 26
+  }
+ ],
+ "parallax": [
+  {
+   "file": "layer_parallax/0_langit_960x540_diam.png",
+   "factor": 0.0,
+   "repeat_x": false
+  },
+  {
+   "file": "layer_parallax/1_kota_jauh_1920x540_tileable.png",
+   "factor": 0.15,
+   "repeat_x": true
+  },
+  {
+   "file": "layer_parallax/2_kota_tengah_1920x540_tileable.png",
+   "factor": 0.4,
+   "repeat_x": true
+  },
+  {
+   "file": "layer_parallax/3_level_main_3840x540.png",
+   "factor": 1.0,
+   "repeat_x": false
+  },
+  {
+   "file": "layer_parallax/4_depan_3840x540.png",
+   "factor": 1.0,
+   "repeat_x": false,
+   "draw_in_front_of_player": true
+  }
+ ],
+ "catatan_revisi_5": "Gedung bertingkat dinaikkan supaya tiap lantai > 64 px (tinggi Rex): toko kiri 80 px/lantai (atap 240, balkon 400 sejajar garis lantai), gedung 2 & 3 70-80 px (atap 184, billboard 100), gedung kaca 3 lantai x 80 px (atap tetap 160, jembatan kaca 240), hotel 70-72 px (atap 240, balkon 338), stasiun RADIO KOTA 80 px (atap 216, tangga dinding baru x 3268). Pagar disamakan dengan pagar Pabrik (16 px, tiang tiap 22 px) dan dibuka di ujung tangga.",
+ "pintu_rahasia": [
+  {
+   "nama": "palka_atap_radio",
+   "keterangan": "Palka bergembok di atap stasiun RADIO KOTA (sebelum mall). Gembok berkilau = tanda. Bawa kunci_atap lalu tekan BAWAH/E di atas palka: gembok lepas, tutup terbuka. Tekan BAWAH lagi di atas palka yang terbuka untuk turun ke ruang rahasia.",
+   "butuh_item": "kunci_atap",
+   "sprite": "pintu_rahasia/palka_rahasia_8frame_60x60.png",
+   "frame_w": 60,
+   "frame_h": 60,
+   "sprite_x": 3104,
+   "sprite_y": 160,
+   "frame": {
+    "terkunci": [
+     0,
+     1
+    ],
+    "membuka": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "terbuka": [
+     6,
+     7
+    ]
+   },
+   "fps": 8,
+   "gambar_tertutup_sudah_di_layer": "layer_parallax/3_level_main_3840x540.png (frame 0)",
+   "area_interaksi": {
+    "x": 3092,
+    "y": 152,
+    "w": 92,
+    "h": 64
+   },
+   "area_masuk": {
+    "x": 3114,
+    "y": 168,
+    "w": 44,
+    "h": 48
+   },
+   "tombol_buka": "bawah atau E (saat membawa kunci_atap)",
+   "tombol_masuk": "bawah",
+   "menuju": "ruang_rahasia",
+   "spawn_di_ruang": {
+    "x": 176,
+    "y": 216
+   },
+   "spawn_kembali": {
+    "x": 3136,
+    "y": 216
+   },
+   "ikon_tanda": "pintu_rahasia/ikon_interaksi_4frame_14x16.png (0 = !, 1 = atas, 2 = bawah, 3 = gembok)"
+  }
+ ],
+ "item_kunci": [
+  {
+   "nama": "kunci_atap",
+   "keterangan": "di platform menara jaga (tepat sebelum mall), dekat radio jaga",
+   "x": 3386,
+   "y": 320,
+   "w": 16,
+   "h": 16,
+   "sprite": "pintu_rahasia/item_kunci_6frame_16x16.png",
+   "frame": 6,
+   "fps": 8,
+   "ikon_hud": "pintu_rahasia/ikon_hud_kunci_16x16.png"
+  }
+ ],
+ "objek_hidup": "objek_hidup/objek_hidup.json (api unggun, api tong, mobil terbakar, 3 jendela berapi, kubangan limbah)"
 }

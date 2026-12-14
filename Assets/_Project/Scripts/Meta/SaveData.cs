@@ -23,6 +23,9 @@ namespace LastResistance.Meta
         public string character;
         public List<string> unlocked = new List<string>();
         public List<Loadout> loadouts = new List<Loadout>();
+        /// <summary>Arena yang ruang rahasianya pernah ditemukan saat area itu diselesaikan (menu Pilih Map, 14 Desember 2026,
+        /// usulan). File simpan lama tanpa daftar ini tetap terbaca (daftar kosong).</summary>
+        public List<string> secrets = new List<string>();
     }
 
     /// <summary>

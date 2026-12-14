@@ -111,6 +111,10 @@ namespace LastResistance.Weapons
             bool splitBody = slot != null && HasAimSprites(slot.data);
             upperBody.enabled = armedPose && splitBody && (damageFlash == null || !damageFlash.Hidden);
             if (slot != null) UpdateAimPose(slot.data);
+            // Revisi 14 Desember 2026: pose bidik mengikuti crosshair tanpa menunggu tembakan; tembakan keyboard (J) memakai W/S.
+            if (keyboardFire && fireAction.WasPressedThisFrame()) facing.UseKeyboardAim();
+            if (playerAnimator != null)
+                playerAnimator.SetLiveAim(slot != null && facing.MouseAiming && !IsReloading && !LastResistance.UI.InventoryPanel.IsOpen, AimPose);
             // Animasi tembak sprite badan penuh sudah menggambar kilatan sendiri.
             bool shotAnim = playerAnimator != null && playerAnimator.IsShotPlaying;
             muzzleFlash.enabled = Time.time < flashUntil && slot != null && !shotAnim && (!splitBody || armedPose);

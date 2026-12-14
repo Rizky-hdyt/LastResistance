@@ -87,7 +87,8 @@ Selain tile dan latar, yang dibutuhkan:
 * **Objek umum:** peti biasa, peti persediaan, peti Secret Mission, checkpoint, pintu Secret Mission, gerbang dan pintu (`Art/Objects/Gates`: barikade dan rolling door), tuas, katup, panel fuse, generator, pintu keycard, serta item kunci (kunci gerbang, fuse, keycard).
 * **Rintangan** dengan keadaan tanda dan aktif (GDD 5.3): duri, lubang, duri jatuh, aliran listrik (padam, memercik, aktif), gas beracun (kabut dan semburan), turret (diam, lampu merah, menembak, hancur, mati), dan platform bergerak.
 * **Penghalang arena boss final:** 2 penghalang setinggi 3 tile.
-* **Panel cutscene:** 4 panel pembuka dan 5 panel ending (GDD Story Synopsis). Panel ending sementara memakai ulang gambar cutscene pembuka sampai ada gambar boss final dan jembatan runtuh.
+* **Cahaya dan dither (revisi 14 Desember 2026, permintaan tim):** `AgentScripts/HaluskanCahaya.cs` memproses layer map revisi 5 dan frame objek hidup. Piksel cahaya setengah transparan yang terang (halo api dan lampu, berkas cahaya Pabrik, lampu alarm) diratakan (blur 5 × 5 dua kali) dan dipudarkan (alpha × 0,6), sehingga bintik putih dan gradasi titik-titik hilang. Dither padat di bangunan dan objek (gambar paket 2x: dicari per piksel asli) dihaluskan: piksel yang berbeda tipis dari keempat tetangganya (beda RGB ≤ 50, atau ≤ 72 bila salah satu warnanya cerah dan jenuh) dan berulang rapat (minimal 3 bintik dalam 5 × 5) diganti rata-rata tetangga yang mirip. Tulisan, outline, garis 1 piksel, dan detail kontras tinggi tetap. Gambar asli disimpan di `_TinjauMap/cahaya_asli`; jalankan ulang skrip setelah menyalin file paket baru.
+* **Panel cutscene:** 4 panel pembuka (cutscene pembuka dihapus 14 Desember 2026; gambarnya tetap dipakai ending) dan 5 panel ending (GDD Story Synopsis). Panel ending sementara memakai ulang gambar cutscene pembuka sampai ada gambar boss final dan jembatan runtuh.
 
 ## 6. Ikon dan Elemen UI
 
@@ -109,8 +110,8 @@ Gaya UI ada di GDD 7.5, dan tata letak setiap layar ada di GDD 6. Ikon berukuran
 | ----- | ----- | ----- |
 | Karakter | Rex (sprite ronde 2) | Frame lempar granat dan pakai medkit; **sprite NPC penyintas** (13 Desember 2026) |
 | Musuh | Zombie Man dan Soldier (sprite ronde 2). Sprite craftpix musuh dihapus 13 Desember 2026 | Sprite jenis musuh lain jika tim memakainya lagi |
-| Boss | — | **Sprite boss final** |
-| Lingkungan | Ruined City lengkap. Factory, Contaminated, dan CORE Facility berupa placeholder | Tileset dan latar final untuk tiga area itu |
+| Boss | Boss area uji coba: **Satpam Mutan** (Level 1, `Art/Bosses/SatpamMutan`, frame 192 × 128, tinggi 96 px, 7 animasi) dan **Sang Jagal** (Level 2, `Art/Bosses/SangJagal`, frame 192 × 128, cambuk rantai 288 × 128, tinggi 99 px), 14 Desember 2026. **Ronde 3** (`Assets/hasil_rapi_ronde3.zip`, 14 Desember 2026): Satpam Mutan seluruhnya ronde 3; Sang Jagal ronde 3 untuk diam, cakar, ludah, terjang (siap, lari, tabrak, pusing), dan lompat-hantam, sedangkan jalan, cambuk rantai, aum, sakit, dan mati tetap v2 (belum ada di ronde 3; tinggi patokan sama, 99 px). Efek ronde 3 di `Art/Bosses/Efek` (frame 192 × 128): debu 8 frame (1–4 gumpalan, 5–8 jejak lari; pivot bawah), cakar Jagal 6 frame (3 tebasan × 2 frame; pivot tengah), sulur Satpam 6 frame (pivot bawah). Impor: `AgentScripts/ImporBossBaru.cs` lalu BuildUjiMap | **Sprite boss final** dan boss Level 3 |
+| Lingkungan | Map revisi 5 Kota, Pabrik, dan Lab (14 Desember 2026) beserta objek hidup animasi 8 frame (`Maps/<map>/ObjekHidup`, dipasang `AgentScripts/BuildObjekHidup.cs`) | Map The CORE Facility |
 | Cutscene | 4 panel pembuka; 5 panel ending dari gambar pembuka | Gambar khusus ending (boss berlutut, jembatan runtuh) |
 | UI | Semua layar, ikon HUD, penanda [E] | — |
 | Audio | BGM Main Menu dan Ruined City, SFX dasar, ambience cutscene pembuka, koleksi SFX tim di `Assets/AUDIO PGIM` | **BGM Abandoned Factory, Contaminated Zone, The CORE Facility, boss final, dan ending** (sementara memakai musik Ruined City) |

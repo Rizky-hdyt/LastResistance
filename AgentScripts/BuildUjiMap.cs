@@ -26,6 +26,11 @@ public static class BuildUjiMap
     const string Maps = Root + "/Art/Environment/Maps/";
     const string BossArt = Root + "/Art/Bosses/MutantZombie/";
     const string JagalArt = Root + "/Art/Bosses/SangJagal/";
+    // 14 Desember 2026: boss Level 1 = Satpam Mutan (satpam_mutan_rapi_v2, frame 192 x 128, tinggi 96 px), boss Level 2 =
+    // Sang Jagal v2 (jagal_rapi_v2, frame 192 x 128, rantai 288 x 128, tinggi 96 px). Strip disalin AgentScripts/ImporBossBaru.cs.
+    const string SatpamArt = Root + "/Art/Bosses/SatpamMutan/";
+    const string EfekArt = Root + "/Art/Bosses/Efek/"; // efek boss ronde 3 (14 Desember 2026): debu, cakar Jagal, sulur Satpam
+    const float JagalScale = 96f / 70f; // tubuh Sang Jagal v2 dibanding sprite paket pertama (70 px), README paket: ±1,37
     const float Ppu = 32f;
     const string Src = Root + "/Scenes/Level1_RuinedCity.unity";
     const string SceneDir = Root + "/Scenes/Uji/";
@@ -56,8 +61,21 @@ public static class BuildUjiMap
     {
         foreach (var p in Directory("Kota", "Kota/Boss", "Lab", "Lab/Boss", "Pabrik", "Pabrik/Arena")) ImportLayer(p, Ppu);
         ImportJagal();
-        ImportSheet(BossArt + "boss_idle.png", 6, 196, 196, new Vector2(0.5f, 0.0294f));
-        foreach (var n in new[] { "claw", "lunge", "slam", "spit" }) ImportSheet(BossArt + $"boss_{n}.png", 8, 196, 196, new Vector2(0.5f, 0.0294f));
+        // Satpam Mutan: satpam_<animasi>_192x128_<N>frame.png, kaki di baris paling bawah (BACA_DULU: pivot Bottom).
+        foreach (var f in System.IO.Directory.GetFiles(SatpamArt, "satpam_*.png").Select(f => f.Replace('\\', '/')))
+        {
+            var m = System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileName(f), @"_(\d+)x(\d+)_(\d+)frame");
+            ImportSheet(f, int.Parse(m.Groups[3].Value), int.Parse(m.Groups[1].Value), int.Parse(m.Groups[2].Value), new Vector2(0.5f, 0f));
+        }
+        // Efek ronde 3: frame 192 x 128. BACA_DULU: pivot Bottom untuk efek GROUND (debu; sulur frame 4-6 rata lantai dan
+        // frame 1-3 di tengah tinggi frame), Center untuk efek CENTER (cakar Jagal).
+        if (System.IO.Directory.Exists(EfekArt))
+            foreach (var f in System.IO.Directory.GetFiles(EfekArt, "*_192x128_*frame.png").Select(f => f.Replace("\\", "/")))
+            {
+                int n = int.Parse(System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileName(f), @"_(\d+)frame").Groups[1].Value);
+                bool center = System.IO.Path.GetFileName(f).StartsWith("jagal_efek_cakar");
+                ImportSheet(f, n, 192, 128, center ? new Vector2(0.5f, 0.5f) : new Vector2(0.5f, 0f));
+            }
         ImportSheet(BossArt + "VFX/projectile_fly.png", 4, 61, 31, new Vector2(0.65f, 0.5f));
         ImportSheet(BossArt + "VFX/projectile_impact.png", 4, 66, 65, new Vector2(0.5f, 0.5f));
         ImportSingle(BossArt + "VFX/slam_shockwave.png", new Vector2(0.5f, 0.1f));
@@ -135,7 +153,9 @@ public static class BuildUjiMap
         foreach (var f in System.IO.Directory.GetFiles(JagalArt, "*.png").Select(f => f.Replace('\\', '/')))
         {
             var m = System.Text.RegularExpressions.Regex.Match(System.IO.Path.GetFileName(f), @"_(\d+)frame_");
-            ImportSheet(f, int.Parse(m.Groups[1].Value), 160, 96, new Vector2(0.5f, 0f));
+            int n = int.Parse(m.Groups[1].Value);
+            var size = PngSize(f); // v2: 192 x 128 (rantai 288 x 128); paket pertama 160 x 96
+            ImportSheet(f, n, size.x / n, size.y, new Vector2(0.5f, 0f));
         }
         foreach (var f in System.IO.Directory.GetFiles(JagalArt + "Efek", "*.png").Select(f => f.Replace('\\', '/')))
         {
@@ -143,6 +163,12 @@ public static class BuildUjiMap
             bool bottom = n.StartsWith("gelombang") || n.StartsWith("debu") || n.StartsWith("genangan") || n.StartsWith("cipratan") || n.StartsWith("aura");
             ImportSingle(f, bottom ? new Vector2(0.5f, 0f) : new Vector2(0.5f, 0.5f));
         }
+    }
+
+    static Vector2Int PngSize(string path)
+    {
+        var b = System.IO.File.ReadAllBytes(path); // header PNG: lebar dan tinggi big-endian di byte 16..23
+        return new Vector2Int((b[16] << 24) | (b[17] << 16) | (b[18] << 8) | b[19], (b[20] << 24) | (b[21] << 16) | (b[22] << 8) | b[23]);
     }
 
     static string JagalSheet(string anim) => System.IO.Directory.GetFiles(JagalArt, anim + "_*frame_*fps.png")
@@ -329,17 +355,22 @@ public static class BuildUjiMap
     /// <summary>Tangga miring sebagai anak tangga satu arah, tiap 1 tile naik (tangga panjat/miring menunggu GDD).</summary>
     static void Stairs(Section s, string name, float xBottom, float yBottom, float xTop, float yTop)
     {
-        const float tilePx = 32f; // 1 tile = 32 px piksel game
-        float rise = yBottom - yTop;
-        int steps = Mathf.Max(1, Mathf.RoundToInt(rise / tilePx));
-        for (int i = 1; i <= steps; i++)
-        {
-            float k = (float)i / steps;
-            float y = yBottom - rise * k;
-            float x = Mathf.Lerp(xBottom, xTop, k);
-            float half = tilePx * 0.75f;
-            OneWay(s, $"{name}_anak{i}", Mathf.Min(x, xTop) - half, y, half * 2f);
-        }
+        // 14 Desember 2026: lereng satu arah yang bisa dijalani (StairSlope), mulai 1 tile di atas lantai agar lantai di bawahnya tetap
+        // bisa dilewati; W di kaki tangga langsung naik ke lereng. Sebelumnya anak tangga 1 tile yang harus dilompati (dan tangga yang
+        // naik ke kiri salah pasang: semua anak tangga bertumpuk di ujung atas).
+        Vector2 foot = s.W(xBottom, yBottom), top = s.W(xTop, yTop);
+        var go = new GameObject("TanggaMiring_" + name) { layer = GroundLayer };
+        go.transform.SetParent(s.kolisi, false);
+        go.transform.position = Vector3.zero;
+        var start = Vector2.Lerp(foot, top, Mathf.Clamp01(1f / Mathf.Max(top.y - foot.y, 1f)));
+        int dir = top.x >= foot.x ? 1 : -1;
+        var edge = go.AddComponent<EdgeCollider2D>();
+        edge.points = new[] { start, top, top + new Vector2(dir * 0.4f, 0f) };
+        edge.usedByEffector = true;
+        var eff = go.AddComponent<PlatformEffector2D>(); eff.useOneWay = true; eff.surfaceArc = 160f;
+        var so = new SerializedObject(go.AddComponent<LastResistance.Level.StairSlope>());
+        so.FindProperty("foot").vector2Value = foot; so.FindProperty("start").vector2Value = start; so.FindProperty("top").vector2Value = top;
+        so.ApplyModifiedPropertiesWithoutUndo();
     }
 
     static Checkpoint MakeCheckpoint(Section s, string name, Vector2 feetWorld)
@@ -543,7 +574,7 @@ public static class BuildUjiMap
         Finish(c, l.s.W(l.j.spawn_pemain_saran.x, l.j.spawn_pemain_saran.y), l.lvMin, l.lvMax);
     }
 
-    class LabParts { public LabJ j; public Section s; public Vector2 lvMin, lvMax; }
+    class LabParts { public LabJ j, jb; public Section s, r; public Vector2 lvMin, lvMax; }
 
     /// <summary>Map lab. bossRoom: ruang boss SUBJECT-07 dipasang dan pintu LAB membawa ke sana (boss Level 3 belum ada).</summary>
     static LabParts LabMap(Ctx c, bool bossRoom)
@@ -575,6 +606,7 @@ public static class BuildUjiMap
         LabCollision(r, jb);
         var entry = MakeCheckpoint(r, "Checkpoint_MasukRuangBoss", r.W(jb.spawn_pemain_saran.x + 48f, 480f));
         Door(s, "LAB", j.pintu_keluar, entry, c.cam, rMin, rMax);
+        parts.r = r; parts.jb = jb;
         return parts;
     }
 
@@ -615,6 +647,8 @@ public static class BuildUjiMap
         string dataPath = Root + "/Data/Boss_MutantZombie.asset";
         var data = AssetDatabase.LoadAssetAtPath<MutantBossData>(dataPath);
         if (data == null) { data = ScriptableObject.CreateInstance<MutantBossData>(); AssetDatabase.CreateAsset(data, dataPath); }
+        data.bossName = "Satpam Mutan"; // sprite boss Kota baru (14 Desember 2026); angka tetap dari Tabel Data 7
+        EditorUtility.SetDirty(data);
         var common = AssetDatabase.LoadAssetAtPath<BossData>(Root + "/Data/Boss_Common.asset");
         LayerMask solid = 1 << GroundLayer;
 
@@ -623,20 +657,26 @@ public static class BuildUjiMap
         var puddle = MakeVfx("Vfx_GenanganRacun", new[] { Single(BossArt + "VFX/poison_puddle.png") }, 1f, 2.5f, 1.05f, 0.4f, 5);
         var spore = MakeSpore(impact, puddle);
         var splash = MakeVfx("Vfx_PercikanAsam", new[] { Single(BossArt + "VFX/acid_splash.png") }, 1f, 0.45f, 1.2f, 0.7f, 25);
-        var dust = MakeVfx("Vfx_DebuHantam", new[] { Single(BossArt + "VFX/spore_cloud_a.png") }, 1f, 0.6f, 1.3f, 0.7f, 25);
+        // Efek ronde 3 (14 Desember 2026): debu hantaman = efek_debu frame 1-4 (gumpalan), cambuk sulur = 6 frame sulur.
+        var debu = EfekFrames("efek_debu");
+        var dust = debu.Length >= 4 ? MakeVfx("Vfx_DebuHantam", debu.Take(4).ToArray(), 10f, 0.4f, 1f, 0.3f, 25, 0.9f)
+                                    : MakeVfx("Vfx_DebuHantam", new[] { Single(BossArt + "VFX/spore_cloud_a.png") }, 1f, 0.6f, 1.3f, 0.7f, 25);
+        var sulur = EfekFrames("satpam_efek_sulur");
+        var clawFx = sulur.Length > 0 ? MakeVfx("Vfx_CambukSulur", sulur, 16f, sulur.Length / 16f + 0.05f, 1f, 0.25f, 22) : null;
 
-        var go = new GameObject("Boss_MutantZombie") { layer = EnemyLayer };
+        var go = new GameObject("Boss_SatpamMutan") { layer = EnemyLayer };
         go.transform.SetParent(r.root, false);
         go.transform.position = feet;
         var rb = go.AddComponent<Rigidbody2D>();
         rb.gravityScale = 3f; rb.mass = 1000f; rb.freezeRotation = true; rb.interpolation = RigidbodyInterpolation2D.Interpolate;
         rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-        var body = go.AddComponent<BoxCollider2D>(); body.size = new Vector2(2.6f, 4.6f); body.offset = new Vector2(0f, 2.3f);
+        // Satpam Mutan setinggi 96 px (3 tile), badan bungkuk ±50 px: badan 1,6 × 2,9 tile (sebelumnya Mutant 160 px: 2,6 × 4,6).
+        var body = go.AddComponent<BoxCollider2D>(); body.size = new Vector2(1.6f, 2.9f); body.offset = new Vector2(0f, 1.45f);
         // Tanpa gesekan: saat menerjang menekan sisi rintangan, gesekan menahan lompatan langkahnya.
         body.sharedMaterial = AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>(Root + "/Settings/NoFriction.physicsMaterial2D");
         var touch = new GameObject("Sentuh") { layer = EnemyLayer };
         touch.transform.SetParent(go.transform, false);
-        var tc = touch.AddComponent<BoxCollider2D>(); tc.isTrigger = true; tc.size = new Vector2(2.2f, 4.2f); tc.offset = new Vector2(0f, 2.1f);
+        var tc = touch.AddComponent<BoxCollider2D>(); tc.isTrigger = true; tc.size = new Vector2(1.4f, 2.7f); tc.offset = new Vector2(0f, 1.35f);
         var visual = new GameObject("Visual");
         visual.transform.SetParent(go.transform, false);
         var sr = visual.AddComponent<SpriteRenderer>(); sr.sortingOrder = 8;
@@ -653,28 +693,70 @@ public static class BuildUjiMap
         so.FindProperty("sporePrefab").objectReferenceValue = spore;
         so.FindProperty("acidSplashPrefab").objectReferenceValue = splash;
         so.FindProperty("slamVfxPrefab").objectReferenceValue = dust;
+        so.FindProperty("clawVfxPrefab").objectReferenceValue = clawFx;
         so.FindProperty("solidMask").intValue = solid;
-        // Titik semburan di sprite pack: (235, -260) px dari kaki, skala 0,36 → unit.
-        so.FindProperty("mouthOffset").vector2Value = new Vector2(235f, 260f) * 0.36f / 32f;
+        // Mulut Satpam Mutan dari frame aum (mulut terbuka): ujung kanan kepala di seperempat atas tubuh.
+        so.FindProperty("mouthOffset").vector2Value = SatpamMouth(SatpamSheet("aum"), 2);
+        // Animasi Satpam Mutan dipetakan ke serangan Mutant (nama state di kode tetap): cakar = cambuk sulur, terjang = terjang,
+        // hantam = hantam tanah, sembur = aum (mulut terbuka, bola spora keluar dari mulut), aum = awal pertarungan dan ganti fase,
+        // mati = kena serang/mati frame 3–8. tell = frame ancang-ancang yang ditahan, hit = frame serangan kena.
+        var defs = new (string name, string sheet, int[] frames, float fps, bool loop, int tell, int hit)[]
+        {
+            ("idle", "diam", null, 6f, true, -1, -1),
+            ("claw", "cambuk_sulur", null, 10f, false, 1, 3),
+            ("lunge", "terjang", null, 10f, false, 1, 3),
+            ("slam", "hantam_tanah", null, 10f, false, 2, 3),
+            ("spit", "aum", null, 8f, false, 1, 2),
+            ("roar", "aum", null, 8f, true, -1, -1),
+            ("death", "kena_serang_mati", new[] { 2, 3, 4, 5, 6, 7 }, 8f, false, -1, -1),
+        };
         var anims = so.FindProperty("animations");
-        var defs = new[] { ("idle", 8f, true), ("claw", 12f, false), ("lunge", 12f, false), ("slam", 12f, false), ("spit", 12f, false) };
         anims.arraySize = defs.Length;
         for (int i = 0; i < defs.Length; i++)
         {
+            var d = defs[i];
+            var all = Frames(SatpamSheet(d.sheet));
+            var fr = d.frames != null ? d.frames.Select(k => all[k]).ToArray() : all;
             var e = anims.GetArrayElementAtIndex(i);
-            var fr = Frames(BossArt + $"boss_{defs[i].Item1}.png");
-            e.FindPropertyRelative("name").stringValue = defs[i].Item1;
-            e.FindPropertyRelative("fps").floatValue = defs[i].Item2;
-            e.FindPropertyRelative("loop").boolValue = defs[i].Item3;
+            e.FindPropertyRelative("name").stringValue = d.name;
+            e.FindPropertyRelative("fps").floatValue = d.fps;
+            e.FindPropertyRelative("loop").boolValue = d.loop;
+            e.FindPropertyRelative("tellFrame").intValue = d.tell;
+            e.FindPropertyRelative("hitFrame").intValue = d.hit;
             var fp = e.FindPropertyRelative("frames"); fp.arraySize = fr.Length;
             for (int k = 0; k < fr.Length; k++) fp.GetArrayElementAtIndex(k).objectReferenceValue = fr[k];
             if (i == 0) sr.sprite = fr[0];
-            log.Append($"  boss anim {defs[i].Item1}: {fr.Length} frame\n");
+            log.Append($"  boss anim {d.name} ({d.sheet}): {fr.Length} frame\n");
         }
         so.ApplyModifiedPropertiesWithoutUndo();
         sr.flipX = false;
         visual.transform.localScale = new Vector3(-1f, 1f, 1f); // menghadap kiri saat diam
         return boss;
+    }
+
+    static Sprite[] EfekFrames(string fx)
+    {
+        var f = System.IO.Directory.Exists(EfekArt) ? System.IO.Directory.GetFiles(EfekArt, fx + "_192x128_*frame.png").FirstOrDefault() : null;
+        return f == null ? new Sprite[0] : Frames(f.Replace("\\", "/"));
+    }
+
+    static string SatpamSheet(string anim) => System.IO.Directory.GetFiles(SatpamArt, $"satpam_{anim}_*frame.png")
+        .Select(f => f.Replace('\\', '/')).First(f => System.Text.RegularExpressions.Regex.IsMatch(System.IO.Path.GetFileName(f), $"^satpam_{anim}_\\d+x\\d+_"));
+
+    /// <summary>Titik mulut (unit dari kaki, menghadap kanan): piksel terkanan di seperempat atas tubuh pada frame itu.</summary>
+    static Vector2 SatpamMouth(string sheet, int frame)
+    {
+        var sp = Frames(sheet)[frame];
+        var tex = new Texture2D(2, 2); tex.LoadImage(System.IO.File.ReadAllBytes(sheet));
+        var r = sp.rect; int top = -1, right = -1;
+        for (int y = (int)r.yMax - 1; y >= (int)r.y && top < 0; y--)
+            for (int x = (int)r.x; x < (int)r.xMax; x++) if (tex.GetPixel(x, y).a > 0.5f) { top = y; break; }
+        int bottom = (int)r.y, bandLo = top - (top - bottom) / 4;
+        for (int y = bandLo; y <= top; y++) for (int x = (int)r.xMax - 1; x >= (int)r.x; x--) if (tex.GetPixel(x, y).a > 0.5f) { right = Mathf.Max(right, x); break; }
+        Object.DestroyImmediate(tex);
+        var p = new Vector2(right - 2 - (r.x + r.width * 0.5f), (top - bottom) * 0.8f) / Ppu;
+        log.Append($"  mulut Satpam Mutan {p}\n");
+        return p;
     }
 
     static BossShockwave MakeShockwave(LayerMask solid)
@@ -708,10 +790,11 @@ public static class BuildUjiMap
         return SavePrefab(go, "Boss_BolaSpora").GetComponent<BossSpore>();
     }
 
-    static BossVfx MakeVfx(string name, Sprite[] frames, float fps, float life, float grow, float fade, int order)
+    static BossVfx MakeVfx(string name, Sprite[] frames, float fps, float life, float grow, float fade, int order, float scale = 1f)
     {
         var go = new GameObject(name);
         var child = new GameObject("Sprite"); child.transform.SetParent(go.transform, false);
+        child.transform.localScale = Vector3.one * scale;
         var sr = child.AddComponent<SpriteRenderer>(); sr.sprite = frames[0]; sr.sortingOrder = order;
         var v = go.AddComponent<BossVfx>();
         var so = new SerializedObject(v);
@@ -745,10 +828,19 @@ public static class BuildUjiMap
 
         // Efek paket (frame satuan): lama tampil = jumlah frame / fps.
         var splash = MakeVfx("Jagal_Cipratan", JagalFx("cipratan"), 14f, 3 / 14f, 1f, 0.3f, 25);
-        var slash = MakeVfx("Jagal_Tebasan", JagalFx("tebasan"), 20f, 3 / 20f + 0.05f, 1f, 0.3f, 22);
-        var dust = MakeVfx("Jagal_Debu", JagalFx("debu"), 14f, 4 / 14f, 1f, 0.4f, 9);
+        var slash = MakeVfx("Jagal_Tebasan", JagalFx("tebasan"), 20f, 3 / 20f + 0.05f, 1f, 0.3f, 22, JagalScale);
+        // Efek ronde 3 (14 Desember 2026, sudah seukuran boss 99 px): cakar 6 frame = 3 tebasan x 2 frame, satu per tebasan cakar
+        // beruntun; debu frame 1-4 = gumpalan (mendarat, hantam, tabrak), frame 5-8 = jejak debu saat menerjang.
+        var cakar = EfekFrames("jagal_efek_cakar");
+        var combo = new List<BossVfx>();
+        for (int i = 0; i + 1 < cakar.Length; i += 2)
+            combo.Add(MakeVfx("Jagal_Tebasan" + (i / 2 + 1), new[] { cakar[i], cakar[i + 1] }, 20f, 2 / 20f + 0.08f, 1f, 0.35f, 22));
+        var debu = EfekFrames("efek_debu");
+        var dust = debu.Length >= 8 ? MakeVfx("Jagal_Debu", debu.Take(4).ToArray(), 12f, 4 / 12f, 1f, 0.35f, 9, 0.7f)
+                                    : MakeVfx("Jagal_Debu", JagalFx("debu"), 14f, 4 / 14f, 1f, 0.4f, 9);
+        var trail = debu.Length >= 8 ? MakeVfx("Jagal_JejakDebu", debu.Skip(4).Take(4).ToArray(), 12f, 4 / 12f, 1f, 0.4f, 9, 0.6f) : null;
         var puddle = MakeVfx("Jagal_Genangan", JagalFx("genangan"), 6f, 2.5f, 1f, 0.4f, 5);
-        var roar = MakeVfx("Jagal_CincinAum", JagalFx("aum"), 12f, 4 / 12f + 0.1f, 1.1f, 0.4f, 23);
+        var roar = MakeVfx("Jagal_CincinAum", JagalFx("aum"), 12f, 4 / 12f + 0.1f, 1.1f, 0.4f, 23, JagalScale);
         // Penanda tetes asam: dihapus boss setelah waktu penanda, jadi lifetime panjang tanpa memudar.
         var marker = MakeVfx("Jagal_Penanda", JagalFx("penanda"), 8f, 5f, 1f, 0f, 6);
         var spit = MakeFallingSpore("Jagal_BolaRacun", JagalFx("bola_racun"), splash, puddle, false);
@@ -775,18 +867,19 @@ public static class BuildUjiMap
         var rb = go.AddComponent<Rigidbody2D>();
         rb.gravityScale = 3f; rb.mass = 1000f; rb.freezeRotation = true; rb.interpolation = RigidbodyInterpolation2D.Interpolate;
         rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-        // Ukuran badan dari paket: 1,0 × 2,1 unit.
-        var body = go.AddComponent<BoxCollider2D>(); body.size = new Vector2(1.0f, 2.1f); body.offset = new Vector2(0f, 1.05f);
+        // Ukuran badan dari paket: 1,0 × 2,1 unit untuk sprite 70 px, dikali JagalScale untuk sprite v2 96 px.
+        var body = go.AddComponent<BoxCollider2D>(); body.size = new Vector2(1.0f, 2.1f) * JagalScale; body.offset = new Vector2(0f, 1.05f * JagalScale);
         body.sharedMaterial = AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>(Root + "/Settings/NoFriction.physicsMaterial2D");
         var touch = new GameObject("Sentuh") { layer = EnemyLayer };
         touch.transform.SetParent(go.transform, false);
-        var tc = touch.AddComponent<BoxCollider2D>(); tc.isTrigger = true; tc.size = new Vector2(0.9f, 1.9f); tc.offset = new Vector2(0f, 0.95f);
+        var tc = touch.AddComponent<BoxCollider2D>(); tc.isTrigger = true; tc.size = new Vector2(0.9f, 1.9f) * JagalScale; tc.offset = new Vector2(0f, 0.95f * JagalScale);
         var visual = new GameObject("Visual");
         visual.transform.SetParent(go.transform, false);
         var sr = visual.AddComponent<SpriteRenderer>(); sr.sortingOrder = 8;
         var auraGo = new GameObject("Aura");
         auraGo.transform.SetParent(visual.transform, false);
-        auraGo.transform.localPosition = new Vector3(0.1f, -0.05f, 0f);
+        auraGo.transform.localPosition = new Vector3(0.1f, -0.05f, 0f) * JagalScale;
+        auraGo.transform.localScale = Vector3.one * JagalScale;
         var auraFrames = JagalFx("aura");
         var asr = auraGo.AddComponent<SpriteRenderer>(); asr.sprite = auraFrames[0]; asr.sortingOrder = 7;
 
@@ -806,6 +899,9 @@ public static class BuildUjiMap
         so.FindProperty("acidDropPrefab").objectReferenceValue = drop;
         so.FindProperty("slashVfx").objectReferenceValue = slash;
         so.FindProperty("dustVfx").objectReferenceValue = dust;
+        so.FindProperty("trailVfx").objectReferenceValue = trail;
+        var sc = so.FindProperty("slashCombo"); sc.arraySize = combo.Count;
+        for (int i = 0; i < combo.Count; i++) sc.GetArrayElementAtIndex(i).objectReferenceValue = combo[i];
         so.FindProperty("splashVfx").objectReferenceValue = splash;
         so.FindProperty("markerVfx").objectReferenceValue = marker;
         so.FindProperty("roarVfx").objectReferenceValue = roar;
@@ -814,6 +910,8 @@ public static class BuildUjiMap
         so.FindProperty("arenaLeft").floatValue = left;
         so.FindProperty("arenaRight").floatValue = right;
         so.FindProperty("ceilingY").floatValue = ceiling;
+        so.FindProperty("mouthOffset").vector2Value = new Vector2(1.2f, 1.5f) * JagalScale;
+        so.FindProperty("spriteScale").floatValue = JagalScale;
 
         var loops = new HashSet<string> { "diam", "jalan", "terjang_lari", "pusing", "aum" }; // boss_spesimen.json
         var names = new[] { "diam", "jalan", "cakar", "terjang_siap", "terjang_lari", "tabrak", "pusing", "lompat_siap", "lompat_naik",
@@ -1137,7 +1235,9 @@ public static class BuildUjiMap
             C6 + "Gerbang_Keluar", C6 + "PintuRuangKatup", C6 + "PintuKeluar_Area3", C6 + "PintuKeycard", C6 + "Katup_1", C6 + "Katup_2", C6 + "PetiPersediaan", C6 + "KatupGerbangKeluar",
         };
         var c = OpenLevel("Level3_ContaminatedZone", "SM_CoreLaboratory", 307, keep);
-        var l = LabMap(c, false);
+        // 14 Desember 2026: ruang boss SUBJECT-07 dipasang (map revisi dipakai semua). Boss Level 3 belum ada, jadi pintu keluar
+        // area ada di pintu keluar ruang boss dan langsung terbuka.
+        var l = LabMap(c, true);
         var s = l.s; const float G = 480f, M = 272f; // M = mezzanine (ruang katup dan pintu LAB)
 
         // C1: peti di meja lab, 2 kabut gas, Wild Zombie + Zombie Woman di lantai, Wild Zombie di catwalk.
@@ -1186,7 +1286,7 @@ public static class BuildUjiMap
         Put(c, s, C6 + "Katup_1", 2620, M); Put(c, s, C6 + "Katup_2", 2664, M);
         Put(c, s, C6 + "PetiPersediaan", 2752, M);
         Put(c, s, C6 + "Gerbang_Keluar", 2776, M);
-        Put(c, s, C6 + "PintuKeluar_Area3", 2824, M);
+        Put(c, l.r, C6 + "PintuKeluar_Area3", l.jb.pintu_keluar.x + l.jb.pintu_keluar.w * 0.5f, 480f);
 
         Finish(c, s.W(l.j.spawn_pemain_saran.x, l.j.spawn_pemain_saran.y), l.lvMin, l.lvMax);
     }

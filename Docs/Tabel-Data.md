@@ -18,6 +18,8 @@
 | Kecepatan gerak saat memakai medkit | 2,75 tile/detik | 50% dari kecepatan normal |
 | Kecepatan memanjat tangga | 3 tile/detik **(usulan, 13 Desember 2026)** | Naik dan turun sama (GDD 4.1 Memanjat tangga). Sekitar 55% kecepatan gerak |
 | Jangkauan meraih tangga | 0,3 tile **(usulan)** | Jarak tengah badan dari tepi tangga yang masih bisa dipanjat dengan W/S |
+| Jangkauan naik tangga miring | 1 tile **(usulan, 14 Desember 2026)** | Jarak dari kaki tangga miring yang masih bisa naik ke lereng dengan W. Di lereng, kecepatan sepanjang lereng = kecepatan gerak biasa |
+| Lebar badan saat memanjat | 0,6 tile **(usulan, 14 Desember 2026)** | Badan normal 0,9 tile. Tangga ruang rahasia Kota menembus lubang lantai selebar 1 tile; dengan badan penuh, kepala Rex tersangkut di sudut pelat. Lebar normal kembali saat turun dari tangga |
 | Jarak terdorong saat terkena serangan | 1 tile | |
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |
 | Lama dorongan saat terkena serangan | 0,15 detik | Disetujui tim 26 November 2026. Selama itu input gerak dikunci; jarak dorongan tetap 1 tile |
@@ -108,7 +110,7 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 
 | Musuh | Pengali HP (GDD 5.1) | HP L1 / L2 / L3 / Final | Kecepatan gerak | Mulai bereaksi | Serangan | Tanda sebelum menyerang | Jeda antar serangan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Zombie Man | ×1,5 | 45 / 60 / 75 / 90 | **3 tile/detik** (revisi 13 Desember 2026, permintaan tim: lebih cepat agar lebih sulit; sebelumnya 2) | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
+| Zombie Man | **×0,32** (revisi 14 Desember 2026, permintaan tim: mati dengan 2 peluru rifle Common; sebelumnya ×1,5) | **10 / 13 / 16** / 19 (sebelumnya 45 / 60 / 75 / 90) | **3 tile/detik** (revisi 13 Desember 2026, permintaan tim: lebih cepat agar lebih sulit; sebelumnya 2) | Pemain terlihat dalam 8 tile | Menerjang 2 tile, cakaran kena dalam 1,5 tile | 0,4 detik | 1,2 detik |
 | Zombie Woman | ×1 | – / 40 / 50 / 60 | **4,5 tile/detik** (revisi 13 Desember 2026; sebelumnya 4) | Pemain terlihat dalam 8 tile | Sama seperti Zombie Man | 0,4 detik | 1,2 detik |
 | Wild Zombie | ×2 | – / – / 100 / 120 | Merangkak **3,25 tile/detik** (revisi 13 Desember 2026; sebelumnya 2,5) | Pemain terlihat dalam 8 tile | Menerjang 4 tile | 0,5 detik | 1,5 detik |
 | Wild Zombie mengamuk | — | — | **4,5 tile/detik** (revisi 13 Desember 2026; sebelumnya 3,75) | — | Sama seperti Wild Zombie | 0,3 detik | 0,8 detik |
@@ -143,6 +145,7 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 | Tetap siaga setelah pemain hilang dari pandangan | 1,5 detik |
 | Jeda antar Soldier bantuan yang keluar dari pintu | 1,2 detik |
 | Jarak pintu bantuan di depan pemain | 3–16 tile |
+| Tanpa pintu bantuan (revisi 14 Desember 2026): Soldier bantuan muncul di luar tepi kanan layar sejauh | 1 tile (**usulan**), lalu berjalan masuk; tetap paling jauh 16 tile dari pemain |
 | Lama Soldier bantuan keluar dari kegelapan pintu | 0,6 detik |
 | Mayat Soldier bantuan memudar setelah | 2 detik |
 | Damage peluru Soldier | Damage sentuhan area (Ruined City 11, diterima Rex 9) |

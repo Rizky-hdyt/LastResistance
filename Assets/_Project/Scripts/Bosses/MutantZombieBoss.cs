@@ -32,6 +32,10 @@ namespace LastResistance.Bosses
             public Sprite[] frames;
             [Min(1f)] public float fps = 12f;
             public bool loop;
+            [Tooltip("Frame yang ditahan selama tanda serangan (pose ancang-ancang). -1 = 2 (sheet 8 frame lama)")]
+            public int tellFrame = -1;
+            [Tooltip("Frame saat serangan kena (cakar, hantaman, semburan) atau pose ditahan saat berlari menerjang. -1 = 4 / 3")]
+            public int hitFrame = -1;
         }
 
         [SerializeField] BossData common;
@@ -46,6 +50,10 @@ namespace LastResistance.Bosses
         [SerializeField] BossVfx acidSplashPrefab;
         [Tooltip("Debu saat hantaman dan tabrakan (opsional)")]
         [SerializeField] BossVfx slamVfxPrefab;
+        [Tooltip("Efek cambuk sulur di depan boss saat cakar kena (opsional, sprite ronde 3)")]
+        [SerializeField] BossVfx clawVfxPrefab;
+        [Tooltip("Jarak efek cambuk sulur di depan kaki boss, unit")]
+        [SerializeField] float clawVfxAhead = 2.2f;
         [Tooltip("Layer yang menghentikan terjangan dan menjadi pijakan: tanah dan dinding ruang boss")]
         [SerializeField] LayerMask solidMask;
         [Tooltip("Titik keluarnya bola spora dari mulut, relatif terhadap kaki boss saat menghadap kanan, unit")]
@@ -72,7 +80,8 @@ namespace LastResistance.Bosses
         PlayerHealth player;
         Collider2D playerCollider;
         Vector3 spawnPosition;
-        float desiredVx, flashUntil, defeatedAt;
+        float desiredVx, flashUntil, defeatedAt, fadeFrom;
+        bool hasDeathAnim;
         Coroutine loop;
         readonly Dictionary<string, FrameAnim> lookup = new Dictionary<string, FrameAnim>();
         int dedupeFrame = -1; HitKind dedupeKind; int dedupeApplied;
@@ -126,7 +135,7 @@ namespace LastResistance.Bosses
             {
                 FacePlayer();
                 CurrentAction = "Roar";
-                PlayAnim("idle");
+                PlayAnim(lookup.ContainsKey("roar") ? "roar" : "idle"); // Satpam Mutan: animasi aum
                 GameAudio.Play(SfxId.BruteRoar);
                 CameraFollow.Shake(0.12f, 0.6f);
                 yield return Wait(common.phaseChangeTime);
@@ -168,12 +177,14 @@ namespace LastResistance.Bosses
         IEnumerator Claw()
         {
             CurrentAction = "ClawTell";
-            PlayAnim("claw", 2); // tangan terangkat = tanda serangan
+            PlayAnim("claw", Tell("claw")); // tangan/sulur terangkat = tanda serangan
             GameAudio.Play(SfxId.BruteGrowl);
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Claw";
             ReleaseHold();
-            while (frame < 4 && !animDone) yield return null;
+            int hit = Hit("claw", 4);
+            while (frame < hit && !animDone) yield return null;
+            Spawn(clawVfxPrefab, transform.position + new Vector3(Facing * clawVfxAhead, 0f, 0f), Facing);
             float dx = (player.transform.position.x - transform.position.x) * Facing;
             float dy = player.transform.position.y - transform.position.y;
             if (dx > -0.3f && dx <= HalfWidth + data.clawRange && dy > -1f && dy < 4.5f)
@@ -192,12 +203,12 @@ namespace LastResistance.Bosses
         IEnumerator Charge()
         {
             CurrentAction = "ChargeTell";
-            PlayAnim("lunge", 2); // ancang-ancang
+            PlayAnim("lunge", Tell("lunge")); // ancang-ancang
             GameAudio.Play(SfxId.BruteStomp);
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Charge";
             ReleaseHold();
-            holdFrame = 3; // pose menerjang ditahan selama berlari
+            holdFrame = Hit("lunge", 3); // pose menerjang ditahan selama berlari
             GameAudio.Play(SfxId.BruteGrowl);
             IsCharging = true;
             float started = Time.time;
@@ -261,12 +272,13 @@ namespace LastResistance.Bosses
             {
                 FacePlayer();
                 CurrentAction = "SlamTell";
-                PlayAnim("slam", 2); // kedua tangan terangkat
+                PlayAnim("slam", Tell("slam")); // tangan terangkat
                 GameAudio.Play(SfxId.BruteGrowl);
                 yield return Wait(common.Telegraph(Phase));
                 CurrentAction = "Slam";
                 ReleaseHold();
-                while (frame < 4 && !animDone) yield return null;
+                int hit = Hit("slam", 4);
+                while (frame < hit && !animDone) yield return null;
                 SlamImpact();
                 yield return WaitAnim();
             }
@@ -292,12 +304,13 @@ namespace LastResistance.Bosses
         IEnumerator Spit()
         {
             CurrentAction = "SpitTell";
-            PlayAnim("spit", 2); // dada menggembung
+            PlayAnim("spit", Tell("spit")); // mulut terbuka / dada menggembung
             GameAudio.Play(SfxId.BruteGrowl);
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Spit";
             ReleaseHold();
-            while (frame < 4 && !animDone) yield return null;
+            int hit = Hit("spit", 4);
+            while (frame < hit && !animDone) yield return null;
             int n = data.spitCount[Mathf.Clamp(Phase - 1, 0, data.spitCount.Length - 1)];
             Vector2 mouth = (Vector2)transform.position + new Vector2(mouthOffset.x * Facing, mouthOffset.y);
             Vector2 target = player.transform.position;
@@ -317,7 +330,7 @@ namespace LastResistance.Bosses
             IsInvulnerable = true;
             CurrentAction = "PhaseChange";
             desiredVx = 0f;
-            PlayAnim("idle");
+            PlayAnim(lookup.ContainsKey("roar") ? "roar" : "idle"); // Satpam Mutan: animasi aum
             GameAudio.Play(SfxId.BruteRoar);
             CameraFollow.Shake(0.12f, 0.6f);
             yield return Wait(common.phaseChangeTime);
@@ -379,7 +392,8 @@ namespace LastResistance.Bosses
             CurrentAction = "Defeated";
             body.linearVelocity = Vector2.zero;
             contactTrigger.enabled = false;
-            PlayAnim("idle");
+            hasDeathAnim = lookup.ContainsKey("death");
+            PlayAnim(hasDeathAnim ? "death" : "idle");
             GameAudio.Play(SfxId.BruteDeath);
             CameraFollow.Shake(0.2f, 0.8f);
             Defeated?.Invoke();
@@ -404,10 +418,12 @@ namespace LastResistance.Bosses
         {
             if (IsDefeated)
             {
-                // Kalah: tubuh memudar dan tenggelam sedikit, lalu hilang dari ruang boss (sprite pack tidak punya animasi mati).
-                float k = Mathf.Clamp01((Time.time - defeatedAt) / data.corpseTime);
-                sprite.color = new Color(1f, 1f - 0.4f * k, 1f - 0.4f * k, 1f - k);
-                visual.localPosition = new Vector3(0f, -0.6f * k, 0f);
+                // Kalah: animasi mati (jika ada) sampai rebah, lalu tubuh memudar dan hilang dari ruang boss.
+                // Tanpa animasi mati: memudar dan tenggelam sedikit (sprite pack Mutant lama).
+                if (hasDeathAnim && !animDone) { StepAnim(); visual.localPosition = Vector3.zero; sprite.color = Color.white; fadeFrom = Time.time; return; }
+                float k = Mathf.Clamp01((Time.time - (hasDeathAnim ? fadeFrom : defeatedAt)) / data.corpseTime);
+                sprite.color = hasDeathAnim ? new Color(1f, 1f, 1f, 1f - k) : new Color(1f, 1f - 0.4f * k, 1f - 0.4f * k, 1f - k);
+                visual.localPosition = new Vector3(0f, hasDeathAnim ? 0f : -0.6f * k, 0f);
                 if (k >= 1f && visual.gameObject.activeSelf)
                 {
                     visual.gameObject.SetActive(false);
@@ -467,6 +483,9 @@ namespace LastResistance.Bosses
                 sprite.sprite = anim.frames[frame];
             }
         }
+
+        int Tell(string name) => lookup.TryGetValue(name, out var a) && a.tellFrame >= 0 ? a.tellFrame : 2;
+        int Hit(string name, int fallback) => lookup.TryGetValue(name, out var a) && a.hitFrame >= 0 ? a.hitFrame : fallback;
 
         IEnumerator WaitAnim() { while (!animDone) yield return null; }
         IEnumerator Wait(float seconds) { float end = Time.time + seconds; while (Time.time < end) yield return null; }

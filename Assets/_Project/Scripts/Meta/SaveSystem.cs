@@ -66,13 +66,16 @@ namespace LastResistance.Meta
         /// Pintu keluar area dilewati: arena berikutnya terbuka dan bekalnya disimpan (GDD 2). Arena pertama selalu dianggap
         /// terbuka. Jika arena sesudahnya sudah punya bekal, bekal itu diganti dengan yang baru (usulan).
         /// </summary>
-        public static void SaveAreaCleared(string username, string character, string firstArena, string clearedArena, string nextArena, Loadout nextLoadout)
+        public static void SaveAreaCleared(string username, string character, string firstArena, string clearedArena, string nextArena, Loadout nextLoadout,
+            bool secretFound = false)
         {
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(character)) return;
             var p = GetProfile(username, character);
             if (p == null) { p = new ProgressProfile { username = username, character = character }; Data.profiles.Add(p); }
             foreach (var a in new[] { firstArena, clearedArena, nextArena })
                 if (!string.IsNullOrEmpty(a) && !p.unlocked.Contains(a)) p.unlocked.Add(a);
+            if (p.secrets == null) p.secrets = new List<string>();
+            if (secretFound && !string.IsNullOrEmpty(clearedArena) && !p.secrets.Contains(clearedArena)) p.secrets.Add(clearedArena);
             if (!string.IsNullOrEmpty(nextArena) && nextLoadout != null)
             {
                 nextLoadout.arena = nextArena;
@@ -80,6 +83,20 @@ namespace LastResistance.Meta
                 p.loadouts.Add(nextLoadout);
             }
             Write();
+        }
+
+        /// <summary>Ruang rahasia arena ini pernah ditemukan (dicatat saat area selesai, usulan 14 Desember 2026).</summary>
+        public static bool SecretFound(string username, string character, string arena)
+        {
+            var p = GetProfile(username, character);
+            return p != null && p.secrets != null && p.secrets.Contains(arena);
+        }
+
+        /// <summary>Waktu terbaik username ini di satu arena (detik), atau -1 jika belum pernah menyelesaikannya.</summary>
+        public static float BestTime(string username, string arena)
+        {
+            var mine = Data.times.Where(t => t.arena == arena && Same(t.username, username)).ToList();
+            return mine.Count > 0 ? mine.Min(t => t.seconds) : -1f;
         }
 
         /// <summary>New Game: hapus progres username + karakter ini. Time Record tidak ikut terhapus (GDD 2).</summary>

@@ -414,14 +414,13 @@ public static class BuildMenuKit
             buttons[i] = b;
         }
 
-        // Petunjuk tombol di kiri bawah (navigasi UI bawaan: Enter memilih, W/S atau panah bergerak; mouse juga bisa).
+        // Petunjuk tombol di kiri bawah (navigasi UI bawaan: W/S atau panah bergerak, Enter atau klik memilih). Revisi 14 Desember
+        // 2026 (permintaan tim): tutup tombol ENTER dihapus, cukup W/S.
         var keys = R("PetunjukTombol", main, BL, new Vector2(34, 12), new Vector2(200, 11));
         float x = 0;
-        x += KeyCap(keys, BL, new Vector2(x, 0), "ENTER") + 4;
-        T("Pilih", keys, BL, new Vector2(x, 2), 40, "PILIH", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL; x += 30 + 10;
         x += KeyCap(keys, BL, new Vector2(x, 0), "W") + 3;
         x += KeyCap(keys, BL, new Vector2(x, 0), "S") + 4;
-        T("Gerak", keys, BL, new Vector2(x, 2), 40, "GERAK", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL;
+        T("Gerak", keys, BL, new Vector2(x, 2), 40, "PILIH", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL;
 
         SetRefs(mm, ("buttons", main.gameObject), ("startButton", buttons[0]), ("rankingButton", buttons[1]), ("settingsButton", buttons[2]), ("exitButton", buttons[3]));
 

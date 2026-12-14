@@ -58,6 +58,8 @@ namespace LastResistance.Enemies
         [Min(0f)] public float doorMinAhead = 3f;
         [Tooltip("...dan tidak lebih jauh dari ini dari pemain (masih tampak di layar), tile. Usulan: 16")]
         [Min(1f)] public float doorMaxDistance = 16f;
+        [Tooltip("Tanpa pintu bantuan: Soldier bantuan muncul sejauh ini di luar tepi kanan layar lalu berjalan masuk, tile. Usulan 14 Desember 2026: 1")]
+        [Min(0f)] public float edgeSpawnOutside = 1f;
         [Tooltip("Lama kilasan warna saat terkena serangan, detik. Usulan: 0,1")]
         [Min(0f)] public float hitFlashTime = 0.1f;
         [Tooltip("Lama pose tersentak saat terkena (tidak membatalkan bidikan atau radio), detik. Usulan: 0,2")]

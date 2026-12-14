@@ -48,7 +48,11 @@ namespace LastResistance.Level
             string character = applier != null && applier.Current != null ? applier.Current.characterName : "";
             if (string.IsNullOrEmpty(user)) return;
             SaveSystem.AddTime(user, character, area.areaName, split);
-            SaveSystem.SaveAreaCleared(user, character, firstArena, area.areaName, area.nextAreaName, loadout);
+            SaveSystem.SaveAreaCleared(user, character, firstArena, area.areaName, area.nextAreaName, loadout, SecretMission.FoundThisArea);
+            // Area terakhir (tanpa area berikutnya; sejak 14 Desember 2026 Contaminated Zone, karena The CORE Facility disembunyikan
+            // dulu): waktu total permainan utuh masuk Ranking, seperti GameVictory di Final Area (GDD A.8).
+            if (string.IsNullOrEmpty(area.nextAreaName) && RunSession.FullRun)
+                SaveSystem.AddTime(user, character, SaveSystem.TotalId, RunSession.TotalTime);
         }
 
         /// <summary>Kunci lagi saat pemain respawn ke checkpoint sebelum gerbang dibuka (GDD A.8).</summary>
