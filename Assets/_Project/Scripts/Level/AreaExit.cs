@@ -73,7 +73,8 @@ namespace LastResistance.Level
             SaveProgress(player, area, split);
             player.SetMovementLocked(true);
             GameplayInput.SetEnabled(false);
-            GameAudio.Play(SfxId.Checkpoint);
+            GameAudio.StopMusic();
+            GameAudio.Play(SfxId.AreaClear); // jingle Area Clear (GDD 8.2)
             resultPanel.Show(area, split, RunSession.TotalTime, SecretMission.FoundThisArea, gameOvers);
         }
     }

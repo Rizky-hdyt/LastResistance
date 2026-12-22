@@ -354,3 +354,29 @@ Catatan:
 - Kode: `MutantZombieBoss` (daftar `passThrough`, `loopEndFrame`, animasi `stun`), `BossShockwave` dan `BossSpore` (tidak berhenti di objek tempatnya muncul). SUBJECT-07 tidak memakai daftar itu.
 - Pasang: `AgentScripts/PasangSatpamPentungan.cs` (sheet, pasang). Uji: `AgentScripts/UjiSatpamPentungan.cs` (lari, aksi, tamat). `PasangBossBaru` "level1" memasang sprite lama, jangan dijalankan lagi untuk Level 1.
 - Cadangan scene, data, dan skrip sebelum revisi: `_Cadangan/SatpamMutanLama_22Des`.
+
+## 20. Revisi 22 Desember 2026 (lanjutan): layar pembuka dan loading
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, 3.1, 6.14 (baru) | Logo sebelum Main Menu sudah tertulis (3.1), tetapi belum dibuat; game langsung membuka Main Menu | **Layar pembuka dan loading** satu kali saat game dibuka: judul, bar yang mengikuti proses muat Main Menu, "TEKAN TOMBOL APA SAJA", lalu Main Menu | Permintaan tim. Masuk sendiri, transisi gelap, dan tanpa musik: **usulan** |
+| PRD 4.1, 11 butir 13 | Scene pertama `MainMenu` | Scene pertama `SplashScreen`, lalu `MainMenu` | **Usulan** (scene sendiri) |
+| Tabel Data 13 (baru) | — | Lama waktu layar pembuka | **Usulan** |
+
+Catatan:
+- Bukan cutscene pembuka: panel cerita tetap dihapus (revisi 14 Desember 2026).
+- Kode: `UI/SplashScreen.cs`, `UI/SplashData.cs`; data `Data/SplashData.asset`. Scene `MainMenu` tidak diubah.
+- Pasang: `AgentScripts/BuildLayarPembuka.cs` (menyalin latar dari MainMenu; jalankan ulang jika latar Main Menu berubah). Uji: `AgentScripts/UjiLayarPembuka.cs` (mulai, tombol, klik, kembali).
+
+## 21. Revisi 22 Desember 2026 (lanjutan): musik per level, musik boss, dan jingle
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 8.2 | Level 1–3 memakai musik Ruined City; boss area tanpa musik sendiri | Abandoned Factory dan Contaminated Zone punya lagu sendiri; satu lagu untuk ketiga boss; aturan pergantian musik | Permintaan tim. Pilihan lagu dan aturan disetujui setelah didengar (23 Desember 2026) |
+| GDD 6.14 | Layar pembuka tanpa suara | Suara angin pelan, tetap tanpa musik | **Usulan** |
+| Tabel Data 13, 14 (baru) | — | Volume angin, volume tiap lagu, lama pergantian | **Usulan** |
+| PRD 11 butir 12, Art Guide 8 dan 9, Sumber Audio | BGM area dan lisensi dua BGM lama belum ada | Diperbarui; semua BGM CC0 | Selesai |
+
+Catatan:
+- Kode: `GameAudio` (musik boss, volume tiap lagu), `SoundLibrary` (musik boss dan daftar lagu), `BossArena`, `AreaExit`, `SplashScreen`, `SfxId.AreaClear`.
+- Pasang: `AgentScripts/PasangMusik.cs`, lalu `AgentScripts/BuildLayarPembuka.cs`. Uji: `AgentScripts/UjiMusik.cs` (menu, 1, 2, 3). Ukur keras-lembut: `AgentScripts/UkurAudio.cs`.

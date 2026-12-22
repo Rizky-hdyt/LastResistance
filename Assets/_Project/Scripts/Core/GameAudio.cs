@@ -4,7 +4,7 @@ namespace LastResistance.Core
 {
     /// <summary>
     /// Pemutar audio (GDD 8): BGM area di-loop dan efek suara 2D. Volume musik dan efek suara terpisah (GDD 8.1, 6.8),
-    /// nilainya nanti diatur dari Settings.
+    /// nilainya diatur dari Settings. Saat pertarungan boss, musik area berganti ke musik boss (GDD 8.2).
     /// </summary>
     public class GameAudio : MonoBehaviour
     {
@@ -18,19 +18,21 @@ namespace LastResistance.Core
         [Min(1)] [SerializeField] int voices = 12;
 
         static GameAudio instance;
-        AudioSource musicSource;
+        AudioSource musicSource, bossSource;
         AudioSource[] pool;
         int next;
 
-        public float MusicVolume { get => musicVolume; set { musicVolume = Mathf.Clamp01(value); if (musicSource) musicSource.volume = musicVolume * duck; } }
+        public float MusicVolume { get => musicVolume; set { musicVolume = Mathf.Clamp01(value); ApplyMusicVolume(); } }
         float duck = 1f;
+        float bossBlend;   // 0 = musik area, 1 = musik boss
+        bool bossPlaying;
 
         /// <summary>Kecilkan musik sementara (misalnya selama narasi cutscene). 1 = normal.</summary>
         public static void DuckMusic(float factor)
         {
             if (instance == null) return;
             instance.duck = Mathf.Clamp01(factor);
-            if (instance.musicSource) instance.musicSource.volume = instance.musicVolume * instance.duck;
+            instance.ApplyMusicVolume();
         }
 
         /// <summary>Volume efek suara dari Settings (narasi memakai volume ini).</summary>
@@ -40,10 +42,9 @@ namespace LastResistance.Core
         void Awake()
         {
             instance = this;
-            musicSource = gameObject.AddComponent<AudioSource>();
-            musicSource.loop = true;
-            musicSource.playOnAwake = false;
-            musicSource.volume = musicVolume;
+            musicSource = NewMusicSource();
+            bossSource = NewMusicSource();
+            ApplyMusicVolume();
             pool = new AudioSource[voices];
             for (int i = 0; i < voices; i++)
             {
@@ -51,6 +52,15 @@ namespace LastResistance.Core
                 pool[i].playOnAwake = false;
                 pool[i].spatialBlend = 0f;
             }
+        }
+
+        AudioSource NewMusicSource()
+        {
+            var s = gameObject.AddComponent<AudioSource>();
+            s.loop = true;
+            s.playOnAwake = false;
+            s.spatialBlend = 0f;
+            return s;
         }
 
         void OnDestroy()
@@ -66,6 +76,45 @@ namespace LastResistance.Core
             if (music != null) { musicSource.clip = music; musicSource.Play(); }
         }
 
+        // Pergantian musik area dan boss. Sumber yang sudah tidak terdengar dijeda (area) atau dihentikan (boss).
+        void Update()
+        {
+            float target = bossPlaying ? 1f : 0f;
+            if (bossBlend == target) return;
+            float fade = library.musicFadeTime;
+            bossBlend = fade > 0f ? Mathf.MoveTowards(bossBlend, target, Time.unscaledDeltaTime / fade) : target;
+            ApplyMusicVolume();
+            if (bossBlend >= 1f) musicSource.Pause();
+            else if (bossBlend <= 0f) bossSource.Stop();
+        }
+
+        void ApplyMusicVolume()
+        {
+            if (musicSource == null || bossSource == null) return;
+            float v = musicVolume * duck;
+            musicSource.volume = v * TrackVolume(music) * (1f - bossBlend);
+            bossSource.volume = v * TrackVolume(bossSource.clip) * bossBlend;
+        }
+
+        float TrackVolume(AudioClip clip) => library != null && clip != null ? library.TrackVolume(clip) : 1f;
+
+        /// <summary>Ganti ke musik boss dari awal lagu. Tanpa musik boss di SoundLibrary, musik area tetap berbunyi.</summary>
+        public static void PlayBossMusic()
+        {
+            if (instance == null || instance.library == null || instance.library.bossMusic == null) return;
+            instance.bossSource.clip = instance.library.bossMusic;
+            instance.bossSource.Play();
+            instance.bossPlaying = true;
+        }
+
+        /// <summary>Kembali ke musik area, dilanjutkan dari tempat terakhir.</summary>
+        public static void PlayAreaMusic()
+        {
+            if (instance == null || !instance.bossPlaying) return;
+            instance.bossPlaying = false;
+            instance.musicSource.UnPause();
+        }
+
         // Volume dari Settings (GDD 6.8).
         void ApplySettings()
         {
@@ -79,7 +128,7 @@ namespace LastResistance.Core
             if (instance == null || instance.library == null) return;
             var e = instance.library.Get(id);
             if (e == null || e.clips == null || e.clips.Length == 0) return;
-            bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver || id == SfxId.UiHover || id == SfxId.UiPause || id == SfxId.UiResume;
+            bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver || id == SfxId.UiHover || id == SfxId.UiPause || id == SfxId.UiResume || id == SfxId.AreaClear;
             instance.PlayInternal(e.clips[Random.Range(0, e.clips.Length)], e.volume, !ui);
         }
 
@@ -106,7 +155,9 @@ namespace LastResistance.Core
 
         public static void StopMusic()
         {
-            if (instance != null) instance.musicSource.Stop();
+            if (instance == null) return;
+            instance.musicSource.Stop();
+            instance.bossSource.Stop();
         }
 
         void PlayInternal(AudioClip clip, float volume, bool vary)

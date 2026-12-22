@@ -51,5 +51,7 @@ namespace LastResistance.Core
         BruteStep,
         // Langkah lari pemain (ditambah di akhir agar indeks SoundLibrary lama tidak bergeser).
         PlayerStep,
+        // Jingle layar Area Result (GDD 8.2).
+        AreaClear,
     }
 }

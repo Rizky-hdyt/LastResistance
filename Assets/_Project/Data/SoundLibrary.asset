@@ -198,3 +198,20 @@ MonoBehaviour:
     - {fileID: 8300000, guid: b043b1b4e47879741818e7a66aee313a, type: 3}
     - {fileID: 8300000, guid: 7a4a06771a2bc6648985a6259676c680, type: 3}
     volume: 0.44
+  - id: 44
+    clips:
+    - {fileID: 8300000, guid: 5642068e60118e54f87dbd6b5c0b98ba, type: 3}
+    volume: 0.8
+  bossMusic: {fileID: 8300000, guid: 002bdf82c2b36a344b46e7f8190b14fc, type: 3}
+  musicFadeTime: 0.8
+  tracks:
+  - clip: {fileID: 8300000, guid: 19350b5f00ec1504cb4fb2136320bbbc, type: 3}
+    volume: 1
+  - clip: {fileID: 8300000, guid: f9fdbfbd16e21384e91e0dbee92d867e, type: 3}
+    volume: 0.65
+  - clip: {fileID: 8300000, guid: f61b70e30e0ba3e448dfe1bce642fa39, type: 3}
+    volume: 1
+  - clip: {fileID: 8300000, guid: 7343c79516353e244a33d31e53c9f406, type: 3}
+    volume: 1
+  - clip: {fileID: 8300000, guid: 002bdf82c2b36a344b46e7f8190b14fc, type: 3}
+    volume: 0.5

@@ -5,7 +5,7 @@ using UnityEngine;
 namespace LastResistance.Core.EditorTools
 {
     /// <summary>
-    /// Tombol Play di Editor selalu mulai dari scene pertama di Build Settings (MainMenu, GDD 3.1), sama seperti
+    /// Tombol Play di Editor selalu mulai dari scene pertama di Build Settings (SplashScreen lalu MainMenu, GDD 3.1, 6.14), sama seperti
     /// game hasil build, apa pun scene yang sedang dibuka. Bisa dimatikan lewat menu
     /// "Last Resistance/Play Mulai dari Main Menu" untuk menguji satu level langsung. Hanya ada di Editor.
     /// </summary>

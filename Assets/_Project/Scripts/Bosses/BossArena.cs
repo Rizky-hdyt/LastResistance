@@ -44,10 +44,12 @@ namespace LastResistance.Bosses
             BattleStarted = true;
             if (entranceGate != null) entranceGate.Set(true);
             arenaBoss.BeginBattle();
+            GameAudio.PlayBossMusic(); // GDD 8.2
         }
 
         void OnBossDefeated()
         {
+            GameAudio.PlayAreaMusic();
             if (entranceGate != null) entranceGate.Set(false);
             if (exitGate != null) exitGate.Set(false);
             if (areaExit != null) areaExit.Unlock();
@@ -61,6 +63,7 @@ namespace LastResistance.Bosses
         {
             if (arenaBoss == null || arenaBoss.IsDefeated) return;
             BattleStarted = false;
+            GameAudio.PlayAreaMusic();
             if (entranceGate != null) entranceGate.Set(false, true);
             if (areaExit != null) areaExit.Lock();
         }

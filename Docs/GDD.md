@@ -56,6 +56,9 @@ Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan spri
 - **Angka dan pola serangan tidak berubah** (Tabel Data 7), hanya gerakannya: cakar, terjang, pukul tanah dengan gelombang, bola dilempar dengan ayunan pentungan (menggantikan semburan), dan serangan khusus **Hantaman Pentungan** (menggantikan Erupsi Akar Parasit; tetap 23 damage, 3 tile lurus ke depan, bisa dilompati, mulai fase 2). Tiup peluit hanya animasi pembuka pertarungan dan pindah fase, bukan serangan. Boss memakai animasi pusing saat terdiam setelah menabrak dinding.
 - **Boss berlari dan berjalan lurus di lantai ruang boss mall**, melewati kolam air mancur, alas patung, dan atap kios seolah tidak ada halangan. Bagi Rex objek itu tetap bisa dipijak dan tetap menghalangi.
 
+**Revisi 22 Desember 2026, layar pembuka (permintaan tim):**
+- **Layar pembuka dan loading** tampil satu kali saat game dibuka, sebelum Main Menu: judul LAST RESISTANCE di atas reruntuhan kota berkabut dengan bar loading (6.14). Ini bukan cutscene pembuka; panel cerita tetap dihapus.
+
 ### 2. Objectives
 
 - Utama: menghentikan The Dominion sebelum CORE SYSTEM aktif.
@@ -463,6 +466,7 @@ Flowchart di bawah menunjukkan hubungan antara layar, alur permainan, kontrol pe
 #### 3.1 Menu
 
 - Game dibuka → logo di atas latar reruntuhan kota → Main Menu.
+- Revisi 22 Desember 2026: logo itu adalah layar pembuka dan loading (6.14). Hanya tampil saat game dibuka, tidak saat kembali ke Main Menu.
 - Main Menu: **Start Game**, **Ranking**, **Settings**, **Exit**.
 - Start Game → **Pilih Arena / menu map (6.13)** **Revisi 13 Desember 2026 (permintaan tim)**: input username dan pilih karakter dihapus. Ruined City dimulai dari Synopsis (3.2). Arena lain yang sudah terbuka dimulai dengan bekal tersimpan. New Game → Synopsis → Ruined City.
 - Ranking dan Settings kembali ke Main Menu. Exit menutup game.
@@ -816,6 +820,16 @@ Aturan lama (tidak berlaku):
 - Tombol **Kembali** ke Main Menu (Esc).
 - **Revisi 14 Desember 2026 (desain tim "Pilih map"):** kartu berisi gambar kecil map, nomor (MAP 01), nama pendek, dan status: "SELESAI" + waktu terbaik, "BARU – belum dimainkan", atau gembok "Selesaikan map sebelumnya". Panel rincian map yang dipilih menampilkan subjudul, nama, **kesulitan** (1–4 tengkorak, **usulan**), **rekor** (waktu terbaik dari Time Record), dan **ruang rahasia ditemukan atau belum** (**usulan**: dicatat bersama progres arena saat area selesai), serta tombol MULAI. A/D memilih kartu, Enter memulai. Ciri khas arena tidak lagi tampil di kartu.
 
+#### 6.14 Layar Pembuka dan Loading (revisi 22 Desember 2026, permintaan tim)
+
+- Tampil satu kali saat game dibuka, sebelum Main Menu. Kembali ke Main Menu dari level, Pilih Arena, Ranking, atau Ending tidak menampilkannya lagi.
+- Judul LAST RESISTANCE di atas latar reruntuhan kota berkabut, dengan bar "MEMUAT" dan angka persen di bawahnya. Bar mengikuti proses muat Main Menu yang sebenarnya dan tidak pernah mendahuluinya.
+- Setelah muatan siap, muncul "TEKAN TOMBOL APA SAJA". Tombol keyboard atau klik mouse langsung masuk ke Main Menu. Tekanan tombol sebelum muatan siap diabaikan.
+- Tanpa ditekan, game masuk ke Main Menu sendiri setelah beberapa detik **(usulan)**.
+- Pindah ke Main Menu dengan layar menggelap lalu terang lagi **(usulan)**. Selama transisi, tombol Main Menu belum bisa ditekan, supaya tekanan untuk melewati layar tidak ikut memilih Start Game.
+- Tanpa cerita, narasi, dan musik. Hanya ada suara angin pelan yang ikut hilang saat layar menggelap; musik Main Menu mulai saat Main Menu muncul **(usulan)**.
+- Semua lama waktu ada di Tabel Data 13 **(usulan)**.
+
 ### 7. Visuals
 
 #### 7.1 Gaya dan Keterbacaan
@@ -903,10 +917,18 @@ Daftar animasi, ukuran frame, pengaturan impor di Unity, daftar aset, dan status
 | Contaminated Zone | Level 3 | Loop, nuansa asing |
 | The CORE Facility | Final Area | Loop, paling tegang |
 | Secret Mission | Ketiga Secret Mission | Lebih sunyi dan misterius **(usulan)** |
+| Boss area | Satpam Mutan, Sang Jagal, dan SUBJECT-07 (revisi 22 Desember 2026) | Loop, cepat dan keras. Satu lagu untuk ketiga boss (disetujui 23 Desember 2026) |
 | Final Boss | The Commander (boss final) | Cepat dan keras, makin intens saat Core Overload **(usulan)** |
 | Cutscene | Cutscene pembuka dan cutscene ending | — |
 | Jingle Area Clear | Layar Area Result | Pendek, tidak di-loop |
 | Jingle Game Over | Layar Game Over | Pendek, tidak di-loop |
+
+Aturan pergantian musik (revisi 22 Desember 2026, disetujui 23 Desember 2026):
+
+- Musik boss mulai bersamaan dengan pertarungan. Musik area memudar lalu dijeda.
+- Setelah boss kalah, atau pemain mati dan kembali ke checkpoint, musik area dilanjutkan dari tempat terakhir. Pertarungan ulang memulai musik boss dari awal.
+- Musik berhenti saat jingle Area Clear dan Game Over.
+- Keras-lembut setiap lagu disamakan supaya pergantian musik tidak mengagetkan (Tabel Data 14). Volume musik di Settings tetap mengatur semuanya.
 
 #### 8.3 Efek Suara (SFX)
 

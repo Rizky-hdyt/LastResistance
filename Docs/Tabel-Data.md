@@ -258,3 +258,31 @@ NPC ikut bertarung melawan zombie penjaga dan bisa gugur. Semua angka **usulan**
 | Bonus NPC selamat | 1 medkit | Hanya jika NPC diselamatkan hidup-hidup (permintaan tim 9 Desember 2026). Tidak ada bonus jika NPC gugur |
 
 Hasil uji (NPC melawan sendirian, pemain tidak menolong): Ruined City ±22 detik (4 Zombie Man), Abandoned Factory ±12 detik, Contaminated Zone ±11 detik. Setelah gugur, key item jatuh dan tetap bisa diambil.
+
+## 13. Layar Pembuka dan Loading (GDD 6.14, revisi 22 Desember 2026, usulan)
+
+Semua angka **usulan**, disimpan di `Data/SplashData.asset`.
+
+| Data | Nilai awal | Catatan |
+| --- | --- | --- |
+| Layar muncul dari gelap | 0,6 detik | — |
+| Bar 0 ke 100% paling cepat | 1,5 detik | Bar tidak pernah mendahului muatan sebenarnya; jika muatan lebih lama, bar ikut menunggu |
+| Masuk Main Menu sendiri setelah bar penuh | 3 detik | Langsung masuk jika tombol atau klik ditekan |
+| Layar menggelap sebelum Main Menu | 0,4 detik | — |
+| Main Menu muncul dari gelap | 0,6 detik | Tombol menu belum bisa ditekan |
+| Satu kedipan tulisan petunjuk | 1 detik | — |
+| Volume suara angin | 0,8 | Dikali volume efek suara di Settings |
+
+## 14. Musik (GDD 8.2, revisi 22 Desember 2026, usulan)
+
+Semua angka **usulan**, disimpan di `Data/SoundLibrary.asset`. Volume lagu dikali volume musik di Settings. Nilainya dipilih dari hasil ukur keras-lembut (RMS) setiap file, karena lagu boss aslinya jauh lebih keras daripada musik area.
+
+| Data | Nilai awal | RMS file asli |
+| --- | --- | --- |
+| Main Menu | 1,0 | −31 dB |
+| Ruined City | 0,65 | −21 dB |
+| Abandoned Factory | 1,0 | −27 dB |
+| Contaminated Zone | 1,0 | −24 dB |
+| Boss area | 0,5 | −14 dB |
+| Pergantian musik area dan boss | 0,8 detik | — |
+| Jingle Area Clear | 0,8 | — |

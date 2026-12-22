@@ -114,7 +114,7 @@ Gaya UI ada di GDD 7.5, dan tata letak setiap layar ada di GDD 6. Ikon berukuran
 | Lingkungan | Map revisi 5 Kota, Pabrik, dan Lab (14 Desember 2026) beserta objek hidup animasi 8 frame (`Maps/<map>/ObjekHidup`, dipasang `AgentScripts/BuildObjekHidup.cs`). Map The CORE Facility baru diimpor 17 Desember 2026 (`Maps/Core`), belum dipasang | Pemasangan map The CORE Facility (menunggu area itu dimunculkan lagi) |
 | Cutscene | 4 panel pembuka; 5 panel ending dari gambar pembuka | Gambar khusus ending (boss berlutut, jembatan runtuh) |
 | UI | Semua layar, ikon HUD, penanda [E] | — |
-| Audio | BGM Main Menu dan Ruined City, SFX dasar, ambience cutscene pembuka, koleksi SFX tim di `Assets/AUDIO PGIM` | **BGM Abandoned Factory, Contaminated Zone, The CORE Facility, boss final, dan ending** (sementara memakai musik Ruined City) |
+| Audio | BGM Main Menu, Ruined City, Abandoned Factory, Contaminated Zone, dan boss area (22 Desember 2026), jingle Area Clear, SFX dasar, ambience cutscene pembuka, koleksi SFX tim di `Assets/AUDIO PGIM` | **BGM The CORE Facility, boss final, dan ending** (ending sementara memakai musik Main Menu) |
 
 **Sumber aset dan lisensi:**
 
@@ -125,13 +125,13 @@ Gaya UI ada di GDD 7.5, dan tata letak setiap layar ada di GDD 6. Ikon berukuran
   * Dilarang dipakai untuk melatih AI.
   * Akibatnya, repo proyek sebaiknya tidak dibuat publik selama berisi PNG dan zip craftpix.
 * **Paket audio** di `Assets/AUDIO PGIM`: Juhani Junkala (*The Essential Retro Video Game Sound Effects Collection*, menurut INFO.txt) dan Kenney (*RPG Audio*, *Impact Sounds*, menurut License.txt) berlisensi **CC0**. Boleh dipakai untuk apa saja tanpa wajib kredit.
-* **Dua BGM** (`bgm_main_menu_loop` = EmptyCity, `bgm_ruined_city_loop` = *Post Apocalyptic Wastelands* karya Juhani Junkala) **tidak disertai file lisensi**. Sumber dan lisensinya perlu dicatat oleh anggota tim yang mengunduhnya.
+* **Semua BGM** berasal dari OpenGameArt dan berlisensi **CC0** (dicek 22 Desember 2026). Halaman sumbernya ada di `Docs/Sumber-Audio.md`.
 * Lingkungan umum dan SFX lain boleh memakai aset gratis berlisensi CC0, dengan sumber dan lisensinya dicatat.
 
 ## 9. Prioritas Aset Berikutnya
 
 1. Sprite boss final (penentu terakhir supaya game bisa ditamatkan).
-2. BGM untuk tiga area baru dan pertarungan boss final.
+2. BGM untuk The CORE Facility dan pertarungan boss final.
 3. Tileset dan latar final Abandoned Factory, Contaminated Zone, dan The CORE Facility.
 4. Frame lempar granat dan pakai medkit untuk Rex dan Kai.
 5. Gambar khusus cutscene ending.

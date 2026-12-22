@@ -11,8 +11,11 @@ Klip yang dipakai game disalin dari folder `Assets/AUDIO PGIM` ke `Assets/_Proje
 | The Essential Retro Video Game Sound Effects Collection [512 sounds] | Juhani Junkala | CC0 | `INFO.txt` di dalam paket |
 | Impact Sounds 1.0 | Kenney (kenney.nl) | CC0 | `License.txt` di dalam paket |
 | RPG Audio | Kenney (kenney.nl) | CC0 | `License.txt` di dalam paket |
-| Post Apocalyptic Wastelands [Loop Ready] | Juhani Junkala | **Perlu dicek** (kemungkinan CC0, OpenGameArt) | Tidak ada file lisensi di folder |
-| `EmptyCity.ogg` (BGM Main Menu) | Tidak diketahui | **Perlu dicek** | — |
+| Post Apocalyptic Wastelands [Loop Ready] (BGM Ruined City) | Juhani Junkala (SubspaceAudio) | CC0 | Halaman [Horror Atmosphere](https://opengameart.org/content/horror-atmosphere) di OpenGameArt, ukuran file sama persis (dicek 22 Desember 2026) |
+| `EmptyCity.ogg` (BGM Main Menu) | yd | CC0 | Halaman [EmptyCity: Background Music](https://opengameart.org/content/emptycity-background-music) di OpenGameArt, ukuran file sama persis (dicek 22 Desember 2026) |
+| `Factory.ogg` (BGM Abandoned Factory) | yd | CC0 | [Factory ambiance](https://opengameart.org/content/factory-ambiance), diunduh 22 Desember 2026 |
+| `Insistent.ogg` (BGM Contaminated Zone) | yd | CC0 | [Insistent: background loop](https://opengameart.org/content/insistent-background-loop), diunduh 22 Desember 2026 |
+| `heavy_boss_battle_1_bpm200.ogg` (BGM boss) | MintoDog | CC0 | [Heavy Boss Battle 1](https://opengameart.org/content/heavy-boss-battle-1), diunduh 22 Desember 2026 |
 | Narasi opening (versi sekarang), pesan radio The Dominion, dan seruan radio Soldier | Dibuat sendiri dengan model TTS lokal **VoxCPM2** (OpenBMB, paket Python `voxcpm` 2.0.3), dijalankan offline di laptop tim | **Apache-2.0**: boleh dipakai, termasuk untuk karya komersial | Model card Hugging Face `openbmb/VoxCPM2` |
 | Narasi opening versi lama (`Voice/Raw/`, `Voice/Raw2/`) | Suara neural Microsoft Edge Read Aloud lewat pustaka npm `msedge-tts` 2.1.1 | **Perlu dicek** (syarat pemakaian layanan Microsoft). Sudah tidak dipakai game | — |
 | `reload.wav`, `pickupCoin.wav`, `radio_noise_loop.wav`, `monsters-snarls-2.ogg` | Tidak diketahui | **Perlu dicek** | — |
@@ -22,10 +25,16 @@ CC0 tidak mewajibkan kredit, tetapi menyebut Juhani Junkala dan Kenney di layar 
 
 ## Klip yang Dipakai
 
+Catatan 22 Desember 2026: sebagian besar klip SFX di tabel ini sudah diganti pada 17 Desember 2026. Sumber barunya ada di `Assets/_Project/Audio/CREDITS_AUDIO.txt`, sebagian berlisensi **CC-BY 3.0 (wajib kredit)**. Baris BGM dan jingle sudah sesuai.
+
 | File di `_Project/Audio` | Dipakai untuk (GDD 8) | Sumber |
 | --- | --- | --- |
 | `BGM/bgm_ruined_city_loop.ogg` | BGM Ruined City (loop) | `BGM/Juhani Junkala - Post Apocalyptic Wastelands [Loop Ready].ogg` |
 | `BGM/bgm_main_menu_loop.ogg` | BGM Main Menu (loop) | `BGM/EmptyCity.ogg` |
+| `BGM/bgm_factory_loop.ogg` | BGM Abandoned Factory (loop) | `Factory.ogg` (yd), tidak diubah |
+| `BGM/bgm_contaminated_zone_loop.ogg` | BGM Contaminated Zone (loop) | `Insistent.ogg` (yd), tidak diubah |
+| `BGM/bgm_boss_loop.ogg` | Musik pertarungan ketiga boss (loop) | `heavy_boss_battle_1_bpm200.ogg` (MintoDog), tidak diubah |
+| `SFX/sfx_ui_area_clear_01.wav` | Jingle Area Clear | Junkala `General Sounds/Fanfares/sfx_sounds_fanfare1.wav` |
 | `SFX/sfx_player_land_01.wav` | Mendarat | Junkala `sfx_movement_jump9_landing.wav` |
 | `SFX/sfx_player_hit_01.wav` | Pemain terkena serangan | Junkala `General Sounds/Simple Damage Sounds/sfx_damage_hit2.wav` |
 | `SFX/sfx_player_death_01.wav` | Pemain mati | Junkala `Death Screams/Human/sfx_deathscream_human1.wav` |
@@ -74,7 +83,7 @@ Klip geraman Mutant aslinya 17–19 detik, jadi bagian paling kerasnya dipotong 
 
 - **SFX:** mono, Decompress On Load, ADPCM.
 - **BGM:** stereo, Streaming, Vorbis kualitas 0,6.
-- **Volume:** musik 0,6 dan efek suara 1,0, sebagai nilai bawaan, dan sekarang bisa diubah pemain di Settings (GDD 6.8). Efek suara diberi variasi pitch ±5% agar tidak monoton.
+- **Volume:** musik 0,6 dan efek suara 1,0, sebagai nilai bawaan, dan sekarang bisa diubah pemain di Settings (GDD 6.8). Efek suara diberi variasi pitch ±5% agar tidak monoton. Volume tiap lagu disetarakan di `Data/SoundLibrary.asset` (Tabel Data 14).
 
 ## Belum Ada Suaranya (GDD 8.3)
 

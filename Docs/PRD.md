@@ -56,6 +56,7 @@ Aturan setiap fitur ditulis di GDD. Tabel ini hanya menunjukkan letak aturannya 
 ### 4.1 Scene
 
 ```
+SplashScreen         (layar pembuka dan loading, GDD 6.14, scene pertama di Build Settings, usulan scene sendiri, 22 Desember 2026)
 MainMenu             (Start Game langsung ke LevelSelect; UsernameInput dan CharacterSelect dihapus 13 Desember 2026)
 LevelSelect          (Pilih Arena / menu map, GDD 6.13)
 Cutscene_Opening     (dihapus 14 Desember 2026: Ruined City langsung dimulai)
@@ -180,7 +181,8 @@ Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup meru
 9. **(usulan, 9 Desember 2026)** Secret Mission dibangun di dalam scene level-nya, bukan scene terpisah (4.1, LDD 1.3, 2.3, 3.3).
 10. **(usulan, 9 Desember 2026)** Rancangan Abandoned Factory, Contaminated Zone, dan Final Area di LDD 2–4, termasuk jenis puzzle dan letak musuh.
 11. **(usulan, 9 Desember 2026)** Layar Ending sebagai scene sendiri (`Ending`) setelah `Cutscene_Ending`. Panel cutscene ending memakai ulang gambar cutscene pembuka sampai ada gambar The Commander.
-12. BGM untuk Abandoned Factory, Contaminated Zone, The CORE Facility, dan boss final. Sementara ini semua level memakai musik Ruined City (Art & Audio Guide).
+12. BGM untuk The CORE Facility, boss final, dan ending. Abandoned Factory, Contaminated Zone, dan ketiga boss area sudah punya musik sendiri (22 Desember 2026, CC0); pilihan lagunya disetujui setelah didengar pada 23 Desember 2026.
+13. **(usulan, 22 Desember 2026)** Layar pembuka dan loading sebagai scene sendiri (`SplashScreen`) sebelum `MainMenu`, dengan lama waktu di Tabel Data 13. Logo Unity bawaan masih tampil sebelum layar ini di hasil build; apakah dimatikan, belum diputuskan.
 
 ## 12. Perubahan dari PRD Lama
 

@@ -1287,7 +1287,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -2946,7 +2946,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -3092,7 +3092,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -3546,7 +3546,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -3649,7 +3649,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -3814,7 +3814,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -4692,7 +4692,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -5000,7 +5000,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -5691,7 +5691,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -9277,6 +9277,7 @@ MonoBehaviour:
   solidMask:
     serializedVersion: 2
     m_Bits: 64
+  passThrough: []
   mouthOffset: {x: 2.109375, y: 1.703125}
   rageTint: {r: 1, g: 0.75, b: 0.45, a: 1}
   stunTint: {r: 0.75, g: 0.85, b: 1, a: 1}
@@ -9291,6 +9292,7 @@ MonoBehaviour:
     loop: 1
     tellFrame: -1
     hitFrame: -1
+    loopEndFrame: -1
   - name: walk
     frames:
     - {fileID: 4328595853876821923, guid: 5697b535b3d6c5d4cb8c2621f5be91b5, type: 3}
@@ -9303,6 +9305,7 @@ MonoBehaviour:
     loop: 1
     tellFrame: -1
     hitFrame: -1
+    loopEndFrame: -1
   - name: claw
     frames:
     - {fileID: -8471639832280645672, guid: 53c2b1b6146dd1243a0e2eafea384b1d, type: 3}
@@ -9315,6 +9318,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: 1
     hitFrame: 3
+    loopEndFrame: -1
   - name: lunge
     frames:
     - {fileID: -133707336027213834, guid: 62a53ab4d742c344ea32cf2ec34b586d, type: 3}
@@ -9327,6 +9331,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: 1
     hitFrame: 3
+    loopEndFrame: -1
   - name: slam
     frames:
     - {fileID: 37358797933975663, guid: 707dc063bbf50044cb310959ce4d4adf, type: 3}
@@ -9339,6 +9344,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: 2
     hitFrame: 3
+    loopEndFrame: -1
   - name: spit
     frames:
     - {fileID: 136458591549158033, guid: 3efba4fb5f2c5d443b56fb3eba982370, type: 3}
@@ -9349,6 +9355,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: 1
     hitFrame: 2
+    loopEndFrame: -1
   - name: roar
     frames:
     - {fileID: 678937439173917492, guid: 819dd5a4d27f11543aca9f789b7e397e, type: 3}
@@ -9358,6 +9365,7 @@ MonoBehaviour:
     loop: 1
     tellFrame: -1
     hitFrame: -1
+    loopEndFrame: -1
   - name: death
     frames:
     - {fileID: -764658236137772038, guid: 8f245cc21d245cc4bb9b39805f6d4721, type: 3}
@@ -9370,6 +9378,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: -1
     hitFrame: -1
+    loopEndFrame: -1
   - name: special
     frames:
     - {fileID: 678937439173917492, guid: 819dd5a4d27f11543aca9f789b7e397e, type: 3}
@@ -9384,6 +9393,7 @@ MonoBehaviour:
     loop: 0
     tellFrame: 2
     hitFrame: 3
+    loopEndFrame: -1
 --- !u!61 &609641553
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9552,7 +9562,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -11665,7 +11675,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -13926,7 +13936,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -14879,7 +14889,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 3
     m_AlignByGeometry: 0
@@ -16159,7 +16169,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -16654,7 +16664,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 3
     m_AlignByGeometry: 0
@@ -17233,7 +17243,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -18142,7 +18152,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -19373,7 +19383,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -19683,7 +19693,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -19988,7 +19998,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Core.GameAudio
   library: {fileID: 11400000, guid: dadab8b68e31acd4c8352ddeff2fa723, type: 2}
-  music: {fileID: 8300000, guid: f9fdbfbd16e21384e91e0dbee92d867e, type: 3}
+  music: {fileID: 8300000, guid: 7343c79516353e244a33d31e53c9f406, type: 3}
   musicVolume: 0.6
   sfxVolume: 1
   pitchVariation: 0.05
@@ -21111,7 +21121,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -21377,7 +21387,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -22225,7 +22235,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -24745,7 +24755,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -26641,7 +26651,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -27078,7 +27088,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -27973,7 +27983,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
@@ -28313,7 +28323,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -28475,7 +28485,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 3
     m_AlignByGeometry: 0
@@ -30037,7 +30047,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -30197,7 +30207,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -31592,7 +31602,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -31687,7 +31697,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 2
     m_AlignByGeometry: 0
@@ -31928,7 +31938,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -33337,7 +33347,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 1
     m_AlignByGeometry: 0
@@ -33432,7 +33442,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 0
     m_AlignByGeometry: 0
