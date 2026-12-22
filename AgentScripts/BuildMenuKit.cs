@@ -159,7 +159,7 @@ public static class BuildMenuKit
 
     static Text Fill(Text t)
     {
-        var rt = t.rectTransform; rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.pivot = MID; rt.sizeDelta = Vector2.zero; rt.anchoredPosition = new Vector2(0, 1);
+        var rt = t.rectTransform; rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.pivot = MID; rt.sizeDelta = Vector2.zero; rt.anchoredPosition = Vector2.zero;
         return t;
     }
 
@@ -178,12 +178,11 @@ public static class BuildMenuKit
         return b;
     }
 
-    // Tutup tombol krem dengan huruf gelap (statis), lebar mengikuti teks.
+    // Tutup tombol krem dengan huruf gelap (statis), lebar mengikuti teks dengan bantalan rapi.
     static float KeyCap(Transform parent, Vector2 anchor, Vector2 pos, string key)
     {
-        float w = key.Length * 6 + 5;
+        float w = key.Length * 6 + 8;
         var cap = I("Tombol_" + key, parent, anchor, pos, new Vector2(w, 11), S("Kit_TutupTombol"), null, true);
-        // Sama dengan tutup tombol HUD (BuildHudKit.KeyHint): tinggi teks 9 di dalam tutup 11, tanpa geser.
         var t = Fill(T("Huruf", cap.transform, MID, Vector2.zero, w, key, TextAnchor.MiddleCenter, Hex("161024"), 1, 0f));
         t.rectTransform.sizeDelta = new Vector2(0, -2); t.rectTransform.anchoredPosition = Vector2.zero;
         return w;
@@ -226,38 +225,40 @@ public static class BuildMenuKit
         for (int i = root.transform.childCount - 1; i >= 0; i--) Object.DestroyImmediate(root.transform.GetChild(i).gameObject);
 
         var content = Stretch("Content", root.transform);
-        var dim = content.gameObject.AddComponent<Image>(); dim.color = new Color(0.03f, 0.016f, 0.05f, 0.72f); // menahan klik ke menu di belakang
+        var dim = content.gameObject.AddComponent<Image>(); dim.color = new Color(0.03f, 0.016f, 0.05f, 0.85f); // menahan klik ke menu di belakang
 
-        var panel = I("Panel", content, MID, Vector2.zero, new Vector2(460, 292), S("Kit_Panel"), null, true).transform;
-        I("Gerigi", panel, TL, new Vector2(14, -12), new Vector2(11, 11), S("Kit_Gerigi"));
-        T("Judul", panel, TL, new Vector2(31, -9), 200, "SETTINGS", TextAnchor.UpperLeft, Teks, 2, 2f);
-        T("Esc_Label", panel, TR, new Vector2(-12, -13), 60, "KEMBALI", TextAnchor.UpperRight, Teks);
-        KeyCap(panel, TR, new Vector2(-58, -12), "ESC");
+        var panel = I("Panel", content, MID, Vector2.zero, new Vector2(480, 316), S("Kit_Panel"), null, true).transform;
+        I("Gerigi", panel, TL, new Vector2(14, -13), new Vector2(11, 11), S("Kit_Gerigi"));
+        T("Judul", panel, TL, new Vector2(31, -10), 200, "SETTINGS", TextAnchor.UpperLeft, Teks, 2, 2f);
+        T("Esc_Label", panel, TR, new Vector2(-14, -14), 56, "KEMBALI", TextAnchor.UpperRight, Lembut);
+        KeyCap(panel, TR, new Vector2(-62, -13), "ESC");
 
         // Tab
         string[] tabNames = { "AUDIO", "TAMPILAN", "KONTROL" };
-        float[] tabW = { 48, 64, 58 };
+        float[] tabW = { 58, 76, 70 };
         var tabButtons = new List<Button>(); var tabBgs = new List<Image>(); var tabLabels = new List<Text>(); var pages = new List<GameObject>();
         float tx = 14;
         for (int i = 0; i < tabNames.Length; i++)
         {
-            var b = Btn("Tab_" + tabNames[i], panel, TL, new Vector2(tx, -32), new Vector2(tabW[i], 19), S(i == 0 ? "Kit_TabAktif" : "Kit_TabDiam"), tabNames[i], i == 0 ? Hex("161024") : Lembut, out var bg, out var txt);
+            var b = Btn("Tab_" + tabNames[i], panel, TL, new Vector2(tx, -34), new Vector2(tabW[i], 19), S(i == 0 ? "Kit_TabAktif" : "Kit_TabDiam"), tabNames[i], i == 0 ? Hex("161024") : Lembut, out var bg, out var txt);
             tabButtons.Add(b); tabBgs.Add(bg); tabLabels.Add(txt);
-            tx += tabW[i] + 4;
+            tx += tabW[i] + 5;
         }
-        var pagesRoot = R("Halaman", panel, TL, new Vector2(14, -60), new Vector2(432, 184));
-        Transform Page(string n) { var p = R(n, pagesRoot, TL, Vector2.zero, new Vector2(432, 184)); pages.Add(p.gameObject); return p; }
-        Image Band(Transform p, float x, float y, float w) => I("Pita", p, TL, new Vector2(x, y), new Vector2(w, 22), S("Kit_Putih"), Pita, true);
+        I("GarisAtas", panel, TL, new Vector2(14, -56), new Vector2(452, 1), S("Kit_Putih"), Sorot);
+        var pagesRoot = R("Halaman", panel, TL, new Vector2(14, -62), new Vector2(452, 206));
+        Transform Page(string n) { var p = R(n, pagesRoot, TL, Vector2.zero, new Vector2(452, 206)); pages.Add(p.gameObject); return p; }
+        Image Band(Transform p, float x, float y, float w, float h = 22) => I("Pita", p, TL, new Vector2(x, y), new Vector2(w, h), S("Kit_Putih"), Pita, true);
 
         // Audio: musik dan efek suara (GDD 6.8).
         var audio = Page("Audio");
         VolumeStepper Stepper(string label, float y)
         {
-            var row = R("Baris_" + label, audio, TL, new Vector2(0, y), new Vector2(432, 22));
-            Band(row, 0, 0, 432);
-            T("Label", row, TL, new Vector2(10, -6), 200, label, TextAnchor.UpperLeft, Teks);
-            var minus = Btn("Kurang", row, TL, new Vector2(262, -2), new Vector2(18, 18), S("Kit_Slot"), "-", Teks, out _, out _);
-            var barRt = R("Bar", row, TL, new Vector2(286, -6), new Vector2(88, 10));
+            var row = R("Baris_" + label, audio, TL, new Vector2(0, y), new Vector2(452, 24));
+            Band(row, 0, 0, 452, 24);
+            var lbl = T("Label", row, new Vector2(0, 0.5f), new Vector2(10, 0), 200, label, TextAnchor.MiddleLeft, Teks);
+            lbl.rectTransform.pivot = new Vector2(0, 0.5f);
+            var minus = Btn("Kurang", row, TL, new Vector2(276, -3), new Vector2(18, 18), S("Kit_Slot"), "-", Teks, out _, out _);
+            var barRt = R("Bar", row, TL, new Vector2(300, -7), new Vector2(88, 10));
             var bar = barRt.gameObject.AddComponent<SegmentBar>();
             var bso = new SerializedObject(bar);
             bso.FindProperty("segment").objectReferenceValue = S("Kit_Putih");
@@ -266,28 +267,32 @@ public static class BuildMenuKit
             bso.FindProperty("maxWidth").intValue = 88; bso.FindProperty("maxPitch").intValue = 9;
             bso.FindProperty("gap").intValue = 2; bso.FindProperty("height").intValue = 10;
             bso.ApplyModifiedPropertiesWithoutUndo();
-            var plus = Btn("Tambah", row, TL, new Vector2(380, -2), new Vector2(18, 18), S("Kit_Slot"), "+", Teks, out _, out _);
-            var val = T("Nilai", row, TL, new Vector2(400, -6), 24, "0", TextAnchor.UpperRight, Oranye);
+            var plus = Btn("Tambah", row, TL, new Vector2(394, -3), new Vector2(18, 18), S("Kit_Slot"), "+", Teks, out _, out _);
+            var val = T("Nilai", row, new Vector2(1, 0.5f), new Vector2(-10, 0), 28, "0", TextAnchor.MiddleRight, Oranye);
+            val.rectTransform.pivot = new Vector2(1, 0.5f);
             var st = row.gameObject.AddComponent<VolumeStepper>();
             SetRefs(st, ("minusButton", minus), ("plusButton", plus), ("bar", bar), ("valueText", val));
             return st;
         }
         var music = Stepper("MUSIK", 0);
-        var sfx = Stepper("EFEK SUARA", -26);
+        var sfx = Stepper("EFEK SUARA", -30);
 
         // Tampilan: layar penuh atau jendela (GDD 6.8, Technical Specs).
         var display = Page("Tampilan");
-        var drow = R("Baris_Layar", display, TL, Vector2.zero, new Vector2(432, 22));
-        Band(drow, 0, 0, 432);
-        T("Label", drow, TL, new Vector2(10, -6), 200, "LAYAR", TextAnchor.UpperLeft, Teks);
-        var bOn = Btn("Penuh", drow, TL, new Vector2(306, -2), new Vector2(56, 18), S("Kit_TabAktif"), "PENUH", Hex("161024"), out var onBg, out var onTxt);
-        var bOff = Btn("Jendela", drow, TL, new Vector2(364, -2), new Vector2(62, 18), S("Kit_TabDiam"), "JENDELA", Lembut, out var offBg, out var offTxt);
+        var drow = R("Baris_Layar", display, TL, Vector2.zero, new Vector2(452, 24));
+        Band(drow, 0, 0, 452, 24);
+        var dlbl = T("Label", drow, new Vector2(0, 0.5f), new Vector2(10, 0), 200, "MODE LAYAR", TextAnchor.MiddleLeft, Teks);
+        dlbl.rectTransform.pivot = new Vector2(0, 0.5f);
+        var bOn = Btn("Penuh", drow, TL, new Vector2(304, -3), new Vector2(64, 18), S("Kit_TabAktif"), "PENUH", Hex("161024"), out var onBg, out var onTxt);
+        var bOff = Btn("Jendela", drow, TL, new Vector2(372, -3), new Vector2(72, 18), S("Kit_TabDiam"), "JENDELA", Lembut, out var offBg, out var offTxt);
         var sw = drow.gameObject.AddComponent<OptionSwitch>();
         SetRefs(sw, ("onButton", bOn), ("offButton", bOff), ("onBackground", onBg), ("offBackground", offBg), ("onLabel", onTxt), ("offLabel", offTxt),
             ("activeSprite", S("Kit_TabAktif")), ("idleSprite", S("Kit_TabDiam")));
-        T("Catatan", display, TL, new Vector2(10, -32), 420, "PENUH MENGIKUTI LAYAR LAPTOP. JENDELA 1280 X 720.", TextAnchor.UpperLeft, Redup, 1, 0f);
+        var dinfo = Band(display, 0, -32, 452, 22).transform;
+        var dcat = T("Catatan", dinfo, new Vector2(0, 0.5f), new Vector2(10, 0), 432, "PENUH MENGIKUTI LAYAR PERANGKAT. JENDELA 1280 X 720.", TextAnchor.MiddleLeft, Lembut, 1, 0f);
+        dcat.rectTransform.pivot = new Vector2(0, 0.5f);
 
-        // Kontrol: 2 kolom × 7 baris ubah tombol (GDD 6.8).
+        // Kontrol: 2 kolom × 9 baris ubah tombol dengan jarak rapi agar tidak menyentuh kaki panel (GDD 6.8).
         var controls = Page("Kontrol");
         var rebinds = new List<RebindRow>();
         int perCol = Mathf.CeilToInt(rows.Count / 2f);
@@ -295,10 +300,11 @@ public static class BuildMenuKit
         {
             var (label, action, index) = rows[i];
             int col = i < perCol ? 0 : 1, r = i < perCol ? i : i - perCol;
-            var row = R("Baris_" + label, controls, TL, new Vector2(col * 220, -r * 24), new Vector2(212, 22));
-            Band(row, 0, 0, 212);
-            T("Label", row, TL, new Vector2(8, -6), 120, label.ToUpperInvariant(), TextAnchor.UpperLeft, Teks);
-            var b = Btn("B_" + label, row, TL, new Vector2(124, -3), new Vector2(84, 16), S("Kit_Slot"), "-", Oranye, out _, out var keyText);
+            var row = R("Baris_" + label, controls, TL, new Vector2(col * 230, -r * 21), new Vector2(222, 19));
+            Band(row, 0, 0, 222, 19);
+            var klbl = T("Label", row, new Vector2(0, 0.5f), new Vector2(8, 0), 120, label.ToUpperInvariant(), TextAnchor.MiddleLeft, Teks);
+            klbl.rectTransform.pivot = new Vector2(0, 0.5f);
+            var b = Btn("B_" + label, row, TL, new Vector2(130, -2), new Vector2(88, 15), S("Kit_Slot"), "-", Oranye, out _, out var keyText);
             var rr = b.gameObject.AddComponent<RebindRow>();
             var so = new SerializedObject(rr);
             so.FindProperty("actionPath").stringValue = action;
@@ -309,11 +315,13 @@ public static class BuildMenuKit
             rebinds.Add(rr);
         }
 
-        // Kaki panel: petunjuk per tab, Atur Ulang (ke default), Kembali.
-        var hint = T("Petunjuk", panel, BL, new Vector2(14, 15), 250, "", TextAnchor.LowerLeft, Redup, 1, 0f);
-        hint.rectTransform.pivot = BL;
-        var back = Btn("Kembali", panel, BR, new Vector2(-14, 12), new Vector2(66, 20), S("Kit_TabAktif"), "KEMBALI", Hex("161024"), out _, out _);
-        var reset = Btn("AturUlang", panel, BR, new Vector2(-84, 12), new Vector2(80, 20), S("Kit_TabDiam"), "ATUR ULANG", Teks, out _, out _);
+        // Kaki panel: garis pemisah, petunjuk per tab, Atur Ulang (ke default), Kembali.
+        I("GarisBawah", panel, BL, new Vector2(14, 38), new Vector2(452, 1), S("Kit_Putih"), Sorot);
+        var hint = T("Petunjuk", panel, BL, new Vector2(14, 16), 272, "", TextAnchor.MiddleLeft, Lembut, 1, 0f);
+        hint.rectTransform.pivot = new Vector2(0, 0.5f);
+        hint.rectTransform.anchoredPosition = new Vector2(14, 22);
+        var back = Btn("Kembali", panel, BR, new Vector2(-14, 12), new Vector2(74, 20), S("Kit_TabAktif"), "KEMBALI", Hex("161024"), out _, out _);
+        var reset = Btn("AturUlang", panel, BR, new Vector2(-94, 12), new Vector2(88, 20), S("Kit_TabDiam"), "ATUR ULANG", Teks, out _, out _);
 
         var mso = new SerializedObject(menu);
         mso.FindProperty("root").objectReferenceValue = content.gameObject;
@@ -391,22 +399,28 @@ public static class BuildMenuKit
         var main = Stretch("MenuUtama", area);
         main.SetAsFirstSibling(); // Settings tetap di depan
 
+        // Latar gelap halus di sisi kiri agar judul dan tombol selalu terbaca jelas di atas gedung kota.
+        I("LatarKiri", main, TL, new Vector2(22, -26), new Vector2(216, 218), S("Kit_Putih"), Hex("0D0916", 155), true);
+
         // Judul (logo Last Resistance, GDD 6.2) gaya desain: kata pertama oranye besar, kata kedua krem.
-        T("Judul_Last", main, TL, new Vector2(34, -38), 200, "LAST", TextAnchor.UpperLeft, Oranye, 5, 2f);
-        T("Judul_Resistance", main, TL, new Vector2(36, -80), 240, "RESISTANCE", TextAnchor.UpperLeft, Teks, 3, 2f);
+        T("Judul_Last", main, TL, new Vector2(34, -34), 200, "LAST", TextAnchor.UpperLeft, Oranye, 5, 2f);
+        T("Judul_Resistance", main, TL, new Vector2(36, -78), 240, "RESISTANCE", TextAnchor.UpperLeft, Teks, 3, 2f);
+        I("GarisJudul", main, TL, new Vector2(34, -108), new Vector2(190, 2), S("Kit_Putih"), Oranye);
 
         // Panel pilihan: Start Game, Ranking, Settings, Exit (GDD 6.2).
-        var panel = I("PanelMenu", main, TL, new Vector2(33, -120), new Vector2(190, 108), S("Kit_Panel"), null, true).transform;
+        var panel = I("PanelMenu", main, TL, new Vector2(33, -118), new Vector2(194, 114), S("Kit_Panel"), null, true).transform;
         string[] labels = { "START GAME", "RANKING", "SETTINGS", "EXIT" };
         var buttons = new Button[labels.Length];
         for (int i = 0; i < labels.Length; i++)
         {
-            var item = I("Pilihan_" + labels[i].Replace(" ", ""), panel, TL, new Vector2(6, -6 - i * 24), new Vector2(178, 22), S("Kit_Putih"), C(255, 255, 255, 0), true);
+            var item = I("Pilihan_" + labels[i].Replace(" ", ""), panel, TL, new Vector2(7, -7 - i * 25), new Vector2(180, 23), S("Kit_Putih"), C(255, 255, 255, 0), true);
             item.raycastTarget = true;
             var b = item.gameObject.AddComponent<Button>(); b.targetGraphic = item; b.transition = Selectable.Transition.None;
-            var hl = I("Sorot", item.transform, TL, Vector2.zero, new Vector2(178, 22), S("Kit_Putih"), Sorot, true);
-            I("Panah", hl.transform, TL, new Vector2(7, -8), new Vector2(4, 7), S("Kit_Panah"));
-            var label = T("Label", item.transform, TL, new Vector2(18, -6), 150, labels[i], TextAnchor.UpperLeft, Teks);
+            var hl = I("Sorot", item.transform, TL, Vector2.zero, new Vector2(180, 23), S("Kit_Putih"), Sorot, true);
+            var panah = I("Panah", hl.transform, new Vector2(0, 0.5f), new Vector2(8, 0), new Vector2(4, 7), S("Kit_Panah"));
+            panah.rectTransform.pivot = new Vector2(0, 0.5f);
+            var label = T("Label", item.transform, new Vector2(0, 0.5f), new Vector2(20, 0), 152, labels[i], TextAnchor.MiddleLeft, Teks);
+            label.rectTransform.pivot = new Vector2(0, 0.5f);
             var h = item.gameObject.AddComponent<MenuItemHighlight>();
             SetRefs(h, ("highlight", hl.gameObject), ("label", label));
             hl.gameObject.SetActive(false);
@@ -414,13 +428,13 @@ public static class BuildMenuKit
             buttons[i] = b;
         }
 
-        // Petunjuk tombol di kiri bawah (navigasi UI bawaan: W/S atau panah bergerak, Enter atau klik memilih). Revisi 14 Desember
-        // 2026 (permintaan tim): tutup tombol ENTER dihapus, cukup W/S.
-        var keys = R("PetunjukTombol", main, BL, new Vector2(34, 12), new Vector2(200, 11));
-        float x = 0;
-        x += KeyCap(keys, BL, new Vector2(x, 0), "W") + 3;
-        x += KeyCap(keys, BL, new Vector2(x, 0), "S") + 4;
-        T("Gerak", keys, BL, new Vector2(x, 2), 40, "PILIH", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL;
+        // Petunjuk tombol di kiri bawah di dalam pil gelap rapi agar tidak tenggelam di lantai.
+        var hintPill = I("PetunjukTombol", main, BL, new Vector2(22, 10), new Vector2(88, 19), S("Kit_Panel"), null, true).transform;
+        float x = 6;
+        x += KeyCap(hintPill, new Vector2(0, 0.5f), new Vector2(x, 0), "W") + 3;
+        x += KeyCap(hintPill, new Vector2(0, 0.5f), new Vector2(x, 0), "S") + 5;
+        var gLbl = T("Gerak", hintPill, new Vector2(0, 0.5f), new Vector2(x, 0), 40, "PILIH", TextAnchor.MiddleLeft, Teks);
+        gLbl.rectTransform.pivot = new Vector2(0, 0.5f);
 
         SetRefs(mm, ("buttons", main.gameObject), ("startButton", buttons[0]), ("rankingButton", buttons[1]), ("settingsButton", buttons[2]), ("exitButton", buttons[3]));
 

@@ -17,18 +17,22 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 **Revisi 13 Desember 2026 (permintaan tim):** di ketiga main level (map revisi), rintangan dari tata letak lama yang ikut terbawa dihapus, kecuali **duri**: duri jatuh/reruntuhan, aliran listrik (genangan dan kabel), turret, kabut dan semburan gas, serta tuas listrik F2. Puzzle tetap (tuas + barikade S1, panel fuse, katup C6; katup tetap membuka gerbang keluar walau semburannya sudah tidak ada). Bahaya di dalam ruang rahasia tetap, karena bagian dari map baru. Checkpoint bukan lagi batas satu arah. Tabel segmen di bawah yang masih menyebut rintangan tersebut tidak berlaku untuk map revisi.
 
 **Revisi 13 Desember 2026 malam (permintaan tim):**
-- Puzzle map lama juga dihapus dari ketiga main level, karena art-nya tidak cocok: tuas + barikade S1, gerbang berkunci mall S6 (Ruined City), panel fuse + gerbang F6 (Abandoned Factory), serta pintu keycard, katup, dan gerbang C6 (Contaminated Zone). Pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area kalah, dan pintu keluar Contaminated Zone langsung terbuka **(usulan)**.
+- Puzzle map lama juga dihapus dari ketiga main level, karena art-nya tidak cocok: tuas + barikade S1, gerbang berkunci mall S6 (Ruined City), panel fuse + gerbang F6 (Abandoned Factory), serta pintu keycard, katup, dan gerbang C6 (Contaminated Zone). Pintu keluar Ruined City dan Abandoned Factory terbuka saat boss area kalah, dan pintu keluar Contaminated Zone langsung terbuka **(usulan)**; sejak 17 Desember 2026 terbuka saat SUBJECT-07 kalah.
 - NPC penyintas (S5b, F5, C5) dihapus dulu sampai sprite NPC baru siap. Zombie penjaganya tetap sebagai musuh biasa.
 - Semua Zombie Woman dan Wild Zombie diganti **Zombie Man**, dan semua Soldier cepat dan Soldier granat diganti **Soldier dasar**, di posisi yang sama (termasuk penjaga ruang rahasia dan The CORE Facility). Kelompok Soldier memanggil bantuan Soldier dasar.
 - Tabel segmen di bawah yang masih menyebut NPC, puzzle, atau keempat musuh itu tidak berlaku untuk map revisi.
 
-**Revisi 14 Desember 2026 (map revisi 5):** bangunan Kota ditinggikan dan atap stasiun Radio Kota naik ke y 216 px. Palka rahasia ikut naik, dan tangga baru di dinding stasiun radio (x 3268) jadi jalan naik ke atap. Dari menara jaga, atap radio tidak lagi bisa dicapai dengan lompatan; lewat tangga atau jembatan layang. Tangga Lab dirampingkan (16 px). Contaminated Zone sekarang memasang ruang boss SUBJECT-07: pintu LAB di mezzanine membawa ke ruang itu, dan pintu keluar area ada di pintu EXIT kanan ruang (langsung terbuka sampai boss Level 3 ada, **usulan**). Objek hidup (api, cairan, tetesan, aliran lendir, listrik) hanya tampilan; bahayanya tetap dari collision.json.
+**Revisi 14 Desember 2026 (map revisi 5):** bangunan Kota ditinggikan dan atap stasiun Radio Kota naik ke y 216 px. Palka rahasia ikut naik, dan tangga baru di dinding stasiun radio (x 3268) jadi jalan naik ke atap. Dari menara jaga, atap radio tidak lagi bisa dicapai dengan lompatan; lewat tangga atau jembatan layang. Tangga Lab dirampingkan (16 px). Contaminated Zone sekarang memasang ruang boss SUBJECT-07: pintu LAB di mezzanine membawa ke ruang itu, dan pintu keluar area ada di pintu EXIT kanan ruang (langsung terbuka sampai boss Level 3 dipasang 17 Desember 2026). Objek hidup (api, cairan, tetesan, aliran lendir, listrik) hanya tampilan; bahayanya tetap dari collision.json.
 
 **Revisi 14 Desember 2026 (lanjutan, permintaan tim "full pakai map revisi 5"):** sisa objek dan mekanisme pintu dari tata letak lama dihapus dari Level 1–3:
 - Pintu bantuan Soldier di S5, F4, dan C4 (pintu gedung yang menyala merah) dan pintu pabrik lama F4. Kelompok Soldier tetap ada; bantuannya masuk dari luar tepi kanan layar (**usulan**, GDD 5.1, Tabel Data 6). Kolom "pintu bantuan Soldier" di tabel segmen tidak berlaku.
 - Ruined City: rolling door di pintu KELUAR ruang boss mall (pintu kaca KELUAR sudah tergambar di map; pintu keluar area tetap terkunci sampai Satpam Mutan kalah), lampu jalan padam/menyala dan semak di S4.
 - Contaminated Zone C2: anak tangga lama (tile Ruined City) di depan tabung kaca pecah. Tabung kaca (126 px, lebih tinggi dari lompatan) menjadi platform satu arah setinggi tutupnya: pemain lewat di depan tabung di lantai dan masih bisa berdiri di atasnya; scaffold tetap dicapai lewat tangga panjat atau lompatan ke scaffold bawah (**usulan**).
 - Gerbang arena Pabrik (gambar map revisi) tetap.
+
+**Revisi 17 Desember 2026 (permintaan tim, boss baru 84–85 px):** ketiga boss area memakai sprite baru dan masing-masing punya 1 serangan khusus mulai fase 2 (GDD A.1 revisi 17 Desember, Tabel Data 7). Boss Level 3 **SUBJECT-07** dipasang di ruang boss Contaminated Zone (3.4). Satpam Mutan dan SUBJECT-07 kini berjalan mendekati pemain di sela serangan. Tata letak ruang boss tidak berubah.
+
+**Revisi 22 Desember 2026 (permintaan tim):** Satpam Mutan diganti versi pentungan setinggi 118 px (GDD A.1 revisi 22 Desember). Di ruang boss mall, boss berlari dan berjalan lurus di lantai melewati kolam air mancur, alas patung, dan atap kios; kolider objek itu tidak berubah bagi Rex.
 
 **Fokus belajar (revisi 9 Desember 2026):** gerak, lompat, melee, menembak lurus horizontal (berdiri sejajar atau melompat), peti dan storage, tuas, menyelamatkan NPC, serta menghindari duri, lubang, dan duri jatuh. Platform bergerak dikenalkan sekali di S5 **(usulan)** sebagai persiapan Abandoned Factory.
 
@@ -211,6 +215,23 @@ Menggantikan CORE Laboratory (ruang tile 152 tile). Dibangun `AgentScripts/Build
 * **Keluar:** pintu KELUAR di kiri → kembali ke depan loker (x 2600 px). Checkpoint berikutnya adalah CP5 di mezzanine, setelah zona NPC (tidak ada checkpoint tepat setelah loker karena batas satu arah akan memotong jalan ke tangga besi).
 
 **Art:** prototipe memakai tile dan latar pixel buatan sendiri dengan warna GDD 7.3 (hijau toksik, ungu mutasi) **(usulan)**.
+
+### 3.4 Boss Level 3 – SUBJECT-07 (17 Desember 2026)
+
+Dipasang di ruang boss Lab (960 × 540 px, 10 unit di kanan level), dimasuki lewat pintu LAB di mezzanine. Dibangun `AgentScripts/PasangBossBaru.cs`.
+
+* **Letak:** boss di x 480 px (saran paket map), menghadap pintu masuk. Pemicu pertarungan mulai x 192 px (4 tile dari checkpoint ruang boss), seperti ruang boss mall Level 1. Checkpoint ruang boss di x 112 px; zona kamera membatasi kamera di ruang itu setelah respawn.
+* **Pintu keluar area:** pintu EXIT kanan ruang (x 896 px), terkunci sampai SUBJECT-07 kalah, lalu Area Result.
+* **Serangan per fase** (pola Satpam Mutan, angka Tabel Data 7):
+
+| Fase | Serangan |
+| --- | --- |
+| 1 | Cakar (pemain dekat), terjang sampai menabrak dinding lalu terdiam (titik lemah ×1,5), hantam tanah + 2 gelombang yang bisa dilompati. Berjalan mendekati pemain di sela serangan |
+| 2 | Ditambah lontaran bulan sabit psikis (melengkung ke posisi pemain) dan **Ledakan Belenggu Psikis** (serangan khusus: tanda = memegangi kepala, lalu ledakan di sekeliling tubuh, radius 3 tile, 23 damage) |
+| 3 | Rage Mode: damage ×1,2, hantam dua kali, lontaran tiga bulan sabit |
+
+* **Titik lemah:** saat terdiam setelah terjang (GDD 5.2).
+* **Bar HP boss:** "SUBJECT-07" di atas tengah layar selama pertarungan.
 
 ## 4. Final Area – The CORE Facility (rancangan usulan, Tahap 7d, 9 Desember 2026)
 

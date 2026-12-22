@@ -664,15 +664,15 @@ Font:
       serializedVersion: 2
       x: 0.5078125
       y: 0.734375
-      width: 0.0234375
+      width: 0.03125
       height: 0.0703125
     vert:
       serializedVersion: 2
       x: 0
       y: 7
-      width: 3
+      width: 4
       height: -9
-    advance: 4
+    advance: 5
     flipped: 0
   - serializedVersion: 2
     index: 74

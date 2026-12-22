@@ -13,12 +13,16 @@ namespace LastResistance.Bosses
 {
     /// <summary>
     /// Boss Level 1 Mutant Zombie (uji coba 12 Desember 2026, pola dari The Mutated Brute, GDD 5.2 dan Tabel Data 7).
-    /// Sprite pack tidak punya animasi jalan, jadi boss berdiri di tempat dan berpindah lewat terjangan.
+    /// Dipakai boss Level 1 Satpam Mutan dan, sejak 17 Desember 2026, boss Level 3 SUBJECT-07 (aset data sendiri).
+    /// Jika ada animasi "walk", boss berjalan mendekati pemain di sela serangan (Tabel Data 7: 2 tile/detik);
+    /// tanpa animasi itu boss berdiri di tempat dan berpindah lewat terjangan.
     /// <list type="bullet">
     /// <item>Cakar: pemain dekat → tangan terangkat (tanda) → sabetan di depan tubuh.</item>
     /// <item>Terjang: ancang-ancang → menerjang sampai menabrak dinding → terdiam (celah menyerang).</item>
     /// <item>Hantam tanah: kedua tangan terangkat → damage di sekitar titik hantaman + dua gelombang yang bisa dilompati.</item>
     /// <item>Sembur spora (mulai fase 2): bola spora melengkung ke posisi pemain, juga mengenai pemain di platform.</item>
+    /// <item>Serangan khusus (mulai fase 2, animasi "special"): erupsi akar lurus ke depan (Satpam Mutan) atau ledakan
+    /// melingkar di sekitar tubuh (SUBJECT-07). Angka Ground Slam Brute (keputusan 17 Desember 2026).</item>
     /// <item>Fase 3: Rage Mode, damage ×1,2, hantam dua kali, sembur tiga bola.</item>
     /// </list>
     /// </summary>
@@ -36,6 +40,8 @@ namespace LastResistance.Bosses
             public int tellFrame = -1;
             [Tooltip("Frame saat serangan kena (cakar, hantaman, semburan) atau pose ditahan saat berlari menerjang. -1 = 4 / 3")]
             public int hitFrame = -1;
+            [Tooltip("Frame terakhir siklus lari saat menerjang (siklus: hitFrame..loopEndFrame). 0 atau kurang = otomatis")]
+            public int loopEndFrame = -1;
         }
 
         [SerializeField] BossData common;
@@ -52,10 +58,14 @@ namespace LastResistance.Bosses
         [SerializeField] BossVfx slamVfxPrefab;
         [Tooltip("Efek cambuk sulur di depan boss saat cakar kena (opsional, sprite ronde 3)")]
         [SerializeField] BossVfx clawVfxPrefab;
+        [Tooltip("Efek serangan khusus di lantai (misalnya erupsi akar parasit Satpam; opsional, kosong = slamVfxPrefab)")]
+        [SerializeField] BossVfx specialVfxPrefab;
         [Tooltip("Jarak efek cambuk sulur di depan kaki boss, unit")]
         [SerializeField] float clawVfxAhead = 2.2f;
         [Tooltip("Layer yang menghentikan terjangan dan menjadi pijakan: tanah dan dinding ruang boss")]
         [SerializeField] LayerMask solidMask;
+        [Tooltip("Objek ruang boss yang dilewati boss seolah tidak ada (kolam air mancur, alas patung, atap kios). Tetap padat bagi pemain")]
+        [SerializeField] Collider2D[] passThrough = new Collider2D[0];
         [Tooltip("Titik keluarnya bola spora dari mulut, relatif terhadap kaki boss saat menghadap kanan, unit")]
         [SerializeField] Vector2 mouthOffset = new Vector2(2.6f, 2.9f);
         [SerializeField] Color rageTint = new Color(1f, 0.55f, 0.5f);
@@ -84,12 +94,14 @@ namespace LastResistance.Bosses
         bool hasDeathAnim;
         Coroutine loop;
         readonly Dictionary<string, FrameAnim> lookup = new Dictionary<string, FrameAnim>();
+        readonly HashSet<Collider2D> ignored = new HashSet<Collider2D>();
         int dedupeFrame = -1; HitKind dedupeKind; int dedupeApplied;
 
         FrameAnim anim;
-        int frame, holdFrame = -1;
+        int frame, holdFrame = -1, loopStart = -1, loopEnd = -1;
         float frameStart;
         bool animDone;
+        string lastAttack;
 
         float DamageScale => Phase >= 3 ? data.rageDamageMultiplier : 1f;
         int Dmg(int baseDamage) => GameRound.ToInt(baseDamage * DamageScale);
@@ -109,6 +121,12 @@ namespace LastResistance.Bosses
             player = FindAnyObjectByType<PlayerHealth>();
             playerCollider = player.GetComponent<Collider2D>();
             Physics2D.IgnoreCollision(bodyCollider, playerCollider); // pemain tidak berdiri di atas atau mendorong boss
+            foreach (var c in passThrough)
+            {
+                if (c == null) continue;
+                ignored.Add(c);
+                Physics2D.IgnoreCollision(bodyCollider, c);
+            }
             Dormant();
         }
 
@@ -116,6 +134,7 @@ namespace LastResistance.Bosses
         {
             CurrentAction = "Dormant";
             Facing = -1;
+            lastAttack = null;
             PlayAnim("idle");
         }
 
@@ -140,14 +159,32 @@ namespace LastResistance.Bosses
                 CameraFollow.Shake(0.12f, 0.6f);
                 yield return Wait(common.phaseChangeTime);
             }
+            bool canWalk = lookup.ContainsKey("walk") && data.walkSpeed > 0f;
             while (!IsDefeated)
             {
+                // Jeda antar serangan (GDD 5.2): mendekati pemain dengan berjalan (jika ada animasi jalan), atau diam.
                 CurrentAction = "Idle";
                 PlayAnim("idle");
                 float until = Time.time + common.Cooldown(Phase);
-                while (Time.time < until) { FacePlayer(); yield return null; }
+                while (Time.time < until)
+                {
+                    FacePlayer();
+                    float dist = Mathf.Abs(player.transform.position.x - transform.position.x);
+                    bool walk = canWalk && dist > HalfWidth + data.clawRange * 0.8f && !BlockedAhead() && GroundAhead();
+                    desiredVx = walk ? Facing * data.walkSpeed : 0f;
+                    if (walk) TryClimb();
+                    PlayLoop(walk ? "walk" : "idle");
+                    yield return null;
+                }
+                desiredVx = 0f;
                 yield return ChooseAttack();
             }
+        }
+
+        IEnumerator Pick(string key, Func<IEnumerator> attack)
+        {
+            lastAttack = key;
+            return attack();
         }
 
         IEnumerator ChooseAttack()
@@ -156,14 +193,42 @@ namespace LastResistance.Bosses
             float dx = player.transform.position.x - transform.position.x;
             float dy = player.transform.position.y - transform.position.y;
             float dist = Mathf.Abs(dx);
-            bool canSpit = Phase >= 2;
-            if (dist <= HalfWidth + data.clawRange && dy < 4f) return Claw();
-            // Pemain di platform tinggi: gelombang tanah tidak sampai, jadi sembur atau terjang ke bawahnya.
-            if (dy > 2.5f) return canSpit ? Spit() : Charge();
-            if (dist >= data.farDistance) return canSpit && Random.value < 0.5f ? Spit() : Charge();
-            float r = Random.value;
-            if (canSpit && r < 0.3f) return Spit();
-            return r < 0.65f ? Slam() : Charge();
+            int spitIdx = data.spitCount != null && data.spitCount.Length > 0
+                ? Mathf.Clamp(Phase - 1, 0, data.spitCount.Length - 1) : -1;
+            bool canSpit = spitIdx >= 0 && data.spitCount[spitIdx] > 0 && lookup.ContainsKey("spit") && sporePrefab != null;
+            bool canSlam = lookup.ContainsKey("slam") && shockwavePrefab != null;
+
+            // Serangan khusus (Erupsi Akar Parasit / Ledakan Psikis) diprioritaskan saat masuk jangkauan agar mudah terlihat.
+            if (CanSpecial && SpecialReaches(dist, dy) && (lastAttack == "Claw" || (lastAttack != "Special" && UnityEngine.Random.value < 0.65f)))
+                return Pick("Special", Special);
+
+            // Jarak dekat: cakar bergantian dengan hantam tanah atau serangan khusus.
+            if (dist <= HalfWidth + data.clawRange && dy < 4f)
+            {
+                if (lastAttack != "Claw") return Pick("Claw", Claw);
+                if (CanSpecial && SpecialReaches(dist, dy)) return Pick("Special", Special);
+                if (canSlam) return Pick("Slam", Slam);
+                return Pick("Claw", Claw);
+            }
+
+            // Pemain di platform tinggi: sembur spora sebagai prioritas, lalu terjang/hantam tanpa mengulang terjang terus-menerus.
+            if (dy > 2.5f)
+            {
+                if (canSpit && lastAttack != "Spit") return Pick("Spit", Spit);
+                if (lastAttack != "Charge") return Pick("Charge", Charge);
+                if (canSlam) return Pick("Slam", Slam);
+                return canSpit ? Pick("Spit", Spit) : Pick("Charge", Charge);
+            }
+
+            // Jarak menengah dan jauh: rotasi seimbang antara Hantam (gelombang tanah), Sembur (bola parasit), dan Terjang
+            // tanpa pernah mengulang serangan yang sama dua kali berturut-turut.
+            var pool = new List<(string key, Func<IEnumerator> fn)>(3);
+            if (canSlam && lastAttack != "Slam") pool.Add(("Slam", Slam));
+            if (canSpit && lastAttack != "Spit") pool.Add(("Spit", Spit));
+            if (lastAttack != "Charge") pool.Add(("Charge", Charge));
+            if (pool.Count == 0) return Pick("Charge", Charge);
+            var chosen = pool[UnityEngine.Random.Range(0, pool.Count)];
+            return Pick(chosen.key, chosen.fn);
         }
 
         void FacePlayer()
@@ -208,7 +273,11 @@ namespace LastResistance.Bosses
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Charge";
             ReleaseHold();
-            holdFrame = Hit("lunge", 3); // pose menerjang ditahan selama berlari
+            // Putar siklus langkah kaki lari selama menerjang (frame 2..5 pada sheet 8 frame, atau 2..4 pada sheet 6 frame).
+            int sprintStart = Hit("lunge", 2);
+            int sprintEnd = anim != null && anim.loopEndFrame > 0 ? Mathf.Clamp(anim.loopEndFrame, sprintStart, anim.frames.Length - 1)
+                : anim != null && anim.frames.Length >= 8 ? 5 : (anim != null ? Mathf.Max(sprintStart, anim.frames.Length - 2) : 4);
+            SetSubLoop(sprintStart, sprintEnd);
             GameAudio.Play(SfxId.BruteGrowl);
             IsCharging = true;
             float started = Time.time;
@@ -223,7 +292,13 @@ namespace LastResistance.Bosses
             body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
 
             CurrentAction = "Crash";
+            ClearSubLoop();
             holdFrame = -1;
+            if (anim != null && sprintEnd + 1 < anim.frames.Length)
+            {
+                frame = sprintEnd + 1;
+                sprite.sprite = anim.frames[frame];
+            }
             frameStart = Time.time;
             GameAudio.Play(SfxId.BruteCrash);
             CameraFollow.Shake(0.18f, 0.45f);
@@ -232,7 +307,7 @@ namespace LastResistance.Bosses
             // Terdiam setelah menabrak dinding: celah terbaik menyerang (GDD 5.2, Tabel Data 7: 2 detik).
             CurrentAction = "Stunned";
             IsStunned = true;
-            PlayAnim("idle");
+            PlayAnim(lookup.ContainsKey("stun") ? "stun" : "idle"); // Satpam Mutan: animasi pusing
             yield return Wait(common.stunTime);
             IsStunned = false;
         }
@@ -243,8 +318,17 @@ namespace LastResistance.Bosses
             Vector2 feet = transform.position;
             float dist = HalfWidth + 0.15f;
             foreach (float y in new[] { data.maxClimbHeight + 0.2f, 3f })
-                if (Solid(Physics2D.Raycast(feet + new Vector2(0f, y), new Vector2(Facing, 0f), dist, solidMask))) return true;
+                if (Solid(Cast(feet + new Vector2(0f, y), new Vector2(Facing, 0f), dist))) return true;
             return false;
+        }
+
+        // Raycast ke lantai dan dinding tanpa objek yang dilewati boss (passThrough).
+        RaycastHit2D Cast(Vector2 origin, Vector2 dir, float dist)
+        {
+            if (ignored.Count == 0) return Physics2D.Raycast(origin, dir, dist, solidMask);
+            foreach (var h in Physics2D.RaycastAll(origin, dir, dist, solidMask)) // urut dari yang terdekat
+                if (!ignored.Contains(h.collider)) return h;
+            return default;
         }
 
         static bool Solid(RaycastHit2D hit) => hit.collider != null && !hit.collider.isTrigger && !hit.collider.usedByEffector;
@@ -254,9 +338,9 @@ namespace LastResistance.Bosses
         {
             if (Mathf.Abs(body.linearVelocity.y) > 0.1f) return;
             Vector2 feet = transform.position;
-            var wall = Physics2D.Raycast(feet + new Vector2(0f, 0.15f), new Vector2(Facing, 0f), HalfWidth + 0.3f, solidMask);
+            var wall = Cast(feet + new Vector2(0f, 0.15f), new Vector2(Facing, 0f), HalfWidth + 0.3f);
             if (!Solid(wall)) return;
-            var down = Physics2D.Raycast(new Vector2(wall.point.x + Facing * 0.1f, feet.y + data.maxClimbHeight + 0.1f), Vector2.down, data.maxClimbHeight + 0.2f, solidMask);
+            var down = Cast(new Vector2(wall.point.x + Facing * 0.1f, feet.y + data.maxClimbHeight + 0.1f), Vector2.down, data.maxClimbHeight + 0.2f);
             if (down.collider == null || down.distance <= 0f) return;
             float h = down.point.y - feet.y + 0.3f;
             float g = body.gravityScale * Mathf.Abs(Physics2D.gravity.y);
@@ -323,6 +407,68 @@ namespace LastResistance.Bosses
             yield return WaitAnim();
         }
 
+        // ---------- Serangan khusus ----------
+
+        bool CanSpecial => Phase >= data.specialFromPhase && lookup.ContainsKey("special");
+
+        // Erupsi akar: pemain di depan dan cukup rendah untuk terkena akar dari tanah. Ledakan: pemain di sekitar tubuh.
+        bool SpecialReaches(float dist, float dy) => data.specialRadialNova
+            ? dist <= data.specialRange + 0.5f && Mathf.Abs(dy) < data.specialRange
+            : dist <= HalfWidth + data.specialRange && dy < 2f;
+
+        IEnumerator Special()
+        {
+            FacePlayer();
+            CurrentAction = "SpecialTell";
+            PlayAnim("special", Tell("special")); // tangan terangkat / memegangi kepala = tanda serangan
+            GameAudio.Play(data.specialRadialNova ? SfxId.BruteRoar : SfxId.BruteGrowl);
+            yield return Wait(common.Telegraph(Phase));
+            CurrentAction = "Special";
+            ReleaseHold();
+            int hit = Hit("special", 3);
+            while (frame < hit && !animDone) yield return null;
+            GameAudio.Play(SfxId.BruteSlam);
+            CameraFollow.Shake(0.2f, 0.5f);
+            Vector2 feet = transform.position;
+            int dmg = Dmg(data.specialDamage);
+            if (data.specialRadialNova)
+            {
+                // Ledakan belenggu psikis: radius dari tengah tubuh; kepulan debu kecil menandai ujung jangkauan kiri dan kanan.
+                Vector2 center = bodyCollider.bounds.center;
+                for (int d = -1; d <= 1; d += 2)
+                    Spawn(slamVfxPrefab, feet + new Vector2(d * data.specialRange, 0f), d, MarkerScale);
+                if (Vector2.Distance(playerCollider.ClosestPoint(center), center) <= data.specialRange)
+                    player.TakeDamage(dmg, center);
+            }
+            else
+            {
+                // Erupsi akar parasit: lurus ke depan dari tepi tubuh sepanjang specialRange. Bisa dilompati.
+                if (specialVfxPrefab != null)
+                {
+                    for (int i = 1; i <= 3; i++)
+                        Spawn(specialVfxPrefab, feet + new Vector2(Facing * (HalfWidth + data.specialRange * i / 3f), 0f), Facing, 1f);
+                }
+                else
+                {
+                    for (int i = 2; i <= 3; i++)
+                        Spawn(slamVfxPrefab, feet + new Vector2(Facing * (HalfWidth + data.specialRange * i / 3f), 0f), Facing, MarkerScale);
+                }
+                float dx = (player.transform.position.x - transform.position.x) * Facing;
+                float dy = player.transform.position.y - transform.position.y;
+                if (dx > -0.3f && dx <= HalfWidth + data.specialRange && dy > -1f && dy < 1.5f)
+                    if (player.TakeDamage(dmg, feet + new Vector2(Facing * HalfWidth, 0f)))
+                        Spawn(acidSplashPrefab, playerCollider.bounds.center, Facing);
+            }
+            yield return WaitAnim();
+        }
+
+        // Ada pijakan di depan kaki: boss tidak berjalan keluar dari lantai ruang boss.
+        bool GroundAhead()
+        {
+            Vector2 probe = (Vector2)transform.position + new Vector2(Facing * (HalfWidth + 0.3f), 0.5f);
+            return Cast(probe, Vector2.down, 1.5f).collider != null;
+        }
+
         // ---------- Pindah fase ----------
 
         IEnumerator PhaseChange(int next)
@@ -348,6 +494,7 @@ namespace LastResistance.Bosses
             IsStunned = false;
             desiredVx = 0f;
             holdFrame = -1;
+            ClearSubLoop();
         }
 
         // ---------- Damage ----------
@@ -449,16 +596,33 @@ namespace LastResistance.Bosses
             sprite.color = c;
         }
 
+        void PlayLoop(string name)
+        {
+            if (anim != null && anim.name == name) return;
+            PlayAnim(name);
+        }
+
         void PlayAnim(string name, int hold = -1)
         {
             if (!lookup.TryGetValue(name, out var a) || a.frames.Length == 0) return;
             anim = a;
             frame = 0;
             holdFrame = hold;
+            ClearSubLoop();
             frameStart = Time.time;
             animDone = false;
             sprite.sprite = a.frames[0];
         }
+
+        void SetSubLoop(int start, int end)
+        {
+            if (anim == null || anim.frames.Length == 0) return;
+            loopStart = Mathf.Clamp(start, 0, anim.frames.Length - 1);
+            loopEnd = Mathf.Clamp(end, loopStart, anim.frames.Length - 1);
+            if (frame < loopStart) { frame = loopStart; sprite.sprite = anim.frames[frame]; }
+        }
+
+        void ClearSubLoop() { loopStart = -1; loopEnd = -1; }
 
         // Tanda selesai: lepas frame yang ditahan dan lanjut ke frame berikutnya.
         void ReleaseHold()
@@ -477,7 +641,11 @@ namespace LastResistance.Bosses
             if (Time.time - frameStart >= dur)
             {
                 frameStart += dur;
-                if (frame + 1 < anim.frames.Length) frame++;
+                if (loopStart >= 0 && loopEnd >= loopStart)
+                {
+                    frame = frame >= loopEnd ? loopStart : frame + 1;
+                }
+                else if (frame + 1 < anim.frames.Length) frame++;
                 else if (anim.loop) frame = 0;
                 else animDone = true;
                 sprite.sprite = anim.frames[frame];
@@ -490,11 +658,14 @@ namespace LastResistance.Bosses
         IEnumerator WaitAnim() { while (!animDone) yield return null; }
         IEnumerator Wait(float seconds) { float end = Time.time + seconds; while (Time.time < end) yield return null; }
 
-        static void Spawn(BossVfx prefab, Vector3 at, int facing)
+        // Kepulan debu penanda ujung jangkauan serangan khusus: lebih kecil dari debu hantaman agar pemain tetap terlihat.
+        const float MarkerScale = 0.45f;
+
+        static void Spawn(BossVfx prefab, Vector3 at, int facing, float scale = 1f)
         {
             if (prefab == null) return;
             var v = Instantiate(prefab, at, Quaternion.identity);
-            var sc = v.transform.localScale; sc.x = Mathf.Abs(sc.x) * facing; v.transform.localScale = sc;
+            var sc = v.transform.localScale * scale; sc.x = Mathf.Abs(sc.x) * facing; v.transform.localScale = sc;
         }
 
         // ---------- Respawn ----------

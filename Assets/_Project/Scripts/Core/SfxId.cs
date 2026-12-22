@@ -49,5 +49,7 @@ namespace LastResistance.Core
         BruteDeath,
         BruteGrab,
         BruteStep,
+        // Langkah lari pemain (ditambah di akhir agar indeks SoundLibrary lama tidak bergeser).
+        PlayerStep,
     }
 }

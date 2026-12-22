@@ -26,6 +26,7 @@ namespace LastResistance.Bosses
         Collider2D target;
         bool done;
         float t0;
+        Collider2D[] startedInside = new Collider2D[0]; // objek tempat bola muncul (boss sedang melewati patung) tidak memecahkannya
 
         public void Launch(Vector2 targetPos, float flightTime, float gravityTiles, int dmg, LayerMask ground)
         {
@@ -36,6 +37,7 @@ namespace LastResistance.Bosses
             var p = FindAnyObjectByType<PlayerHealth>();
             if (p != null) target = p.GetComponent<Collider2D>();
             t0 = Time.time;
+            startedInside = Physics2D.OverlapPointAll(from, ground);
         }
 
         void Update()
@@ -56,9 +58,10 @@ namespace LastResistance.Bosses
                 Burst(p, false);
                 return;
             }
-            var hit = Physics2D.Raycast(p, step.normalized, step.magnitude + 0.05f, groundMask);
-            if (hit.collider != null && !hit.collider.isTrigger && (velocity.y < 0f || hit.normal.y < 0.5f))
+            foreach (var hit in Physics2D.RaycastAll(p, step.normalized, step.magnitude + 0.05f, groundMask))
             {
+                if (System.Array.IndexOf(startedInside, hit.collider) >= 0) continue;
+                if (hit.collider.isTrigger || (velocity.y >= 0f && hit.normal.y >= 0.5f)) break;
                 Burst(hit.point, hit.normal.y > 0.5f);
                 return;
             }

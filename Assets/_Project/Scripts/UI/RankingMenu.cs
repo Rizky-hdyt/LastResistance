@@ -86,6 +86,7 @@ namespace LastResistance.UI
                     if (tabs[i].targetGraphic is Image img) img.sprite = i == tab ? tabActive : tabIdle;
                     bool locked = tabLocks != null && i < tabLocks.Length && tabLocks[i] != null && tabLocks[i].activeSelf;
                     tabLabels[i].color = i == tab ? Ink : locked ? Dim : Light;
+                    tabLabels[i].rectTransform.anchoredPosition = new Vector2(locked ? 5f : 0f, 0f);
                 }
                 else if (tabs[i].targetGraphic != null) tabs[i].targetGraphic.color = i == tab ? Color.white : new Color(0.55f, 0.53f, 0.58f);
             }

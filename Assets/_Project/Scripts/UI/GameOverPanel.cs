@@ -55,7 +55,7 @@ namespace LastResistance.UI
 
         void Show()
         {
-            if (AreaContext.Current != null) areaNameText.text = AreaContext.Current.Data.areaName;
+            if (AreaContext.Current != null) areaNameText.text = AreaContext.Current.Data.areaName.ToUpperInvariant();
             panel.SetActive(true);
             retryButton.Select();
         }

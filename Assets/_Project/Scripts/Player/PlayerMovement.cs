@@ -104,7 +104,11 @@ namespace LastResistance.Player
 
             // Suara mendarat (GDD 8.3); lompatan/jatuh sangat singkat tidak berbunyi.
             if (!IsGrounded && wasGrounded) airborneSince = now;
-            if (IsGrounded && !wasGrounded && now - airborneSince > 0.15f) GameAudio.Play(SfxId.PlayerLand);
+            if (IsGrounded && !wasGrounded && now - airborneSince > 0.15f)
+            {
+                GameAudio.Play(SfxId.PlayerLand);
+                nextStepTime = now + 0.22f;
+            }
             wasGrounded = IsGrounded;
 
             bool knockedBack = now < knockbackUntil;
@@ -163,7 +167,23 @@ namespace LastResistance.Player
             }
 
             body.linearVelocity = v;
+
+            // Suara langkah lari pemain berirama saat berlari di tanah.
+            if (IsGrounded && !isJumping && Mathf.Abs(v.x) > 0.5f)
+            {
+                if (now >= nextStepTime)
+                {
+                    GameAudio.Play(SfxId.PlayerStep);
+                    nextStepTime = now + (SlowedByMedkit ? 0.36f : 0.25f);
+                }
+            }
+            else if (nextStepTime > now + 0.08f)
+            {
+                nextStepTime = now + 0.08f;
+            }
         }
+
+        float nextStepTime;
 
         // ---------- Tangga miring ----------
 

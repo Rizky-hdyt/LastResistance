@@ -1,0 +1,146 @@
+{
+  "info": "Koridor Final Area The CORE Facility (2880x540 = asli 1440x270 x2). Menyambung langsung dari pintu LEVEL-4 Lab menuju RUANG INTI The Commander.",
+  "ukuran": [
+    2880,
+    540
+  ],
+  "lantai": [
+    {
+      "x": 0,
+      "y": 480,
+      "w": 720
+    },
+    {
+      "x": 928,
+      "y": 480,
+      "w": 568
+    },
+    {
+      "x": 1704,
+      "y": 480,
+      "w": 448
+    },
+    {
+      "x": 2360,
+      "y": 480,
+      "w": 520
+    }
+  ],
+  "lubang": [
+    {
+      "x": 720,
+      "w": 208,
+      "y_permukaan": 506,
+      "tipe": "hazard_pendingin_core"
+    },
+    {
+      "x": 1496,
+      "w": 208,
+      "y_permukaan": 506,
+      "tipe": "hazard_pendingin_core"
+    },
+    {
+      "x": 2152,
+      "w": 208,
+      "y_permukaan": 506,
+      "tipe": "hazard_pendingin_core"
+    }
+  ],
+  "dinding": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 20,
+      "h": 480
+    },
+    {
+      "x": 2860,
+      "y": 0,
+      "w": 20,
+      "h": 480
+    }
+  ],
+  "platform": [
+    {
+      "nama": "generator_1",
+      "tipe": "one_way",
+      "x": 460,
+      "y": 412,
+      "w": 144
+    },
+    {
+      "nama": "generator_2",
+      "tipe": "one_way",
+      "x": 1112,
+      "y": 412,
+      "w": 144
+    },
+    {
+      "nama": "generator_3",
+      "tipe": "one_way",
+      "x": 2420,
+      "y": 412,
+      "w": 144
+    },
+    {
+      "nama": "catwalk_s1_awal",
+      "tipe": "one_way",
+      "x": 238,
+      "y": 346,
+      "w": 234
+    },
+    {
+      "nama": "catwalk_pit1",
+      "tipe": "one_way",
+      "x": 706,
+      "y": 318,
+      "w": 234
+    },
+    {
+      "nama": "catwalk_s2_kiri",
+      "tipe": "one_way",
+      "x": 1198,
+      "y": 338,
+      "w": 234
+    },
+    {
+      "nama": "catwalk_pit2",
+      "tipe": "one_way",
+      "x": 1482,
+      "y": 294,
+      "w": 234
+    },
+    {
+      "nama": "catwalk_s2_kanan",
+      "tipe": "one_way",
+      "x": 1810,
+      "y": 342,
+      "w": 234
+    },
+    {
+      "nama": "catwalk_pit3",
+      "tipe": "one_way",
+      "x": 2148,
+      "y": 252,
+      "w": 234
+    }
+  ],
+  "pintu_masuk": {
+    "x": 24,
+    "y": 336,
+    "w": 108,
+    "h": 144,
+    "catatan": "pintu dari LEVEL-4 Contaminated Zone"
+  },
+  "pintu_keluar": {
+    "x": 2684,
+    "y": 336,
+    "w": 140,
+    "h": 144,
+    "catatan": "RUANG INTI -> masuk Core/Boss"
+  },
+  "spawn_pemain_saran": {
+    "x": 140,
+    "y": 480
+  }
+}

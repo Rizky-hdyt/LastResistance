@@ -26,7 +26,7 @@ public static class BuildHudKit
 
     static Color32 C(int r, int g, int b, int a = 255) => new Color32((byte)r, (byte)g, (byte)b, (byte)a);
     static Color32 Hex(string h, int a = 255) { ColorUtility.TryParseHtmlString("#" + h, out var c); var c32 = (Color32)c; c32.a = (byte)a; return c32; }
-    static readonly Color32 Panel = Hex("161024", 219), Garis = Hex("0D0916"), Sorot = Hex("3B2E57"), Teks = Hex("F4E9D8");
+    static readonly Color32 Panel = Hex("161024", 242), Garis = Hex("0D0916"), Sorot = Hex("3B2E57"), Teks = Hex("F4E9D8");
     static readonly Color32 Merah = Hex("FF5A5A"), Oranye = Hex("F5B041"), Clear = C(0, 0, 0, 0);
 
     class Img
@@ -305,6 +305,7 @@ public static class BuildHudKit
         var bl = I("KiriBawah", hudT, BL, new Vector2(6, 6), new Vector2(156, 44), S("Kit_Panel"), true).transform;
         I("Slot", bl, BL, new Vector2(4, 4), new Vector2(36, 36), S("Kit_Slot"), true);
         var icon = I("IkonSenjata", bl, BL, new Vector2(6, 6), new Vector2(32, 32), null);
+        icon.preserveAspect = true;
         var label = T("LabelSenjata", bl, TL, new Vector2(46, -5), new Vector2(106, 9), "SHOTGUN COMMON", TextAnchor.UpperLeft);
         var bulletIcon = I("IkonPeluru", bl, TL, new Vector2(46, -16), new Vector2(4, 8), bullet);
         var ammo = T("Amunisi", bl, TL, new Vector2(54, -16), new Vector2(60, 9), "6 / 6", TextAnchor.UpperLeft);

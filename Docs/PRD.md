@@ -176,7 +176,7 @@ Daftar ini adalah satu-satunya daftar keputusan terbuka. Dokumen lain cukup meru
 5. Nomor patch lengkap Unity 6.6 (6000.6.x) yang dipasang tim (GDD Technical Specs).
 6. ~~Layar Pilih Arena (T1).~~ **Diputuskan 9 Desember 2026**, sudah dibuat (GDD 6.13, scene LevelSelect).
 7. ~~Simpan progres arena (T2).~~ **Diputuskan 9 Desember 2026**, GDD A.8 direvisi dan sudah dibuat.
-8. **Sprite, nama, dan serangan boss final** (GDD 5.2). Arena di Final_CoreFacility sudah siap, dan alur menang (timer, Ranking, cutscene ending, layar Ending) sudah dibuat. Yang menunggu hanya boss-nya.
+8. **Sprite, nama, dan serangan boss final** (GDD 5.2). Arena di Final_CoreFacility sudah siap, dan alur menang (timer, Ranking, cutscene ending, layar Ending) sudah dibuat. Yang menunggu hanya boss-nya. **17 Desember 2026:** sheet The Commander buatan tim (85 px) dan map The CORE Facility baru sudah diimpor; pola serangan, angka, dan pemasangannya menunggu The CORE Facility dimunculkan lagi (game tetap 3 map).
 9. **(usulan, 9 Desember 2026)** Secret Mission dibangun di dalam scene level-nya, bukan scene terpisah (4.1, LDD 1.3, 2.3, 3.3).
 10. **(usulan, 9 Desember 2026)** Rancangan Abandoned Factory, Contaminated Zone, dan Final Area di LDD 2–4, termasuk jenis puzzle dan letak musuh.
 11. **(usulan, 9 Desember 2026)** Layar Ending sebagai scene sendiri (`Ending`) setelah `Cutscene_Ending`. Panel cutscene ending memakai ulang gambar cutscene pembuka sampai ada gambar The Commander.

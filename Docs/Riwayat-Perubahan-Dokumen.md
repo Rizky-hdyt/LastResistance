@@ -324,3 +324,33 @@ Catatan:
 | GDD 6.2, 6.7, 6.13 | Tutup tombol ENTER di tombol MULAI dan petunjuk bawah Pilih Map ("ENTER MULAI") serta petunjuk Main Menu ("ENTER PILIH"); petunjuk tombol Pause menggantung di bawah kotak | Semua tulisan ENTER dihapus (tombol tetap bisa diklik atau Enter). Main Menu: "W S PILIH". Petunjuk Pause di dalam kotak. Ranking, Pengaturan, dan HUD (ESC, C, Q) sudah rapi, tidak diubah | Permintaan tim |
 
 Catatan: tutorial dan tombol dibangun `AgentScripts/BuildLayarMenu.cs` (lalu BuildCrosshair dijalankan ulang). Komponen `UI/TutorialHint.cs`; PlayerMovement mengabaikan Spasi yang menutup tutorial. Uji: `AgentScripts/UjiTutorial.cs` (tutorial, lewati, hasil, klik).
+
+## 18. Revisi 17 Desember 2026: boss baru 84–85 px, SUBJECT-07 di Level 3, serangan khusus boss
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1 (revisi 17 Desember), Art Guide 4 dan 8 | Satpam Mutan ronde 3 (96 px) dan Sang Jagal ronde 3 + v2 (99 px); boss Level 3 dan sprite boss final belum ada | Sprite boss dibuat ulang setinggi 84–85 px dengan palet master 51 warna: Satpam Mutan, Sang Jagal, SUBJECT-07 (baru), dan The Commander (diimpor saja). Map The CORE Facility baru diimpor saja | Permintaan tim |
+| GDD A.1, 5.3 (catatan revisi 13 Desember malam); LDD revisi 13–14 Desember, 3.4 (baru) | Pintu EXIT Contaminated Zone langsung terbuka sampai boss Level 3 siap | **SUBJECT-07 dipasang** di ruang boss Lab (pola Satpam Mutan, angka acuan Brute). Pintu EXIT terkunci sampai SUBJECT-07 kalah | Permintaan tim (keputusan 17 Desember 2026) |
+| GDD A.1; Tabel Data 7 (baru: serangan khusus boss area); LDD 3.4 | Belum ada serangan khusus | Satu serangan khusus per boss mulai fase 2: Erupsi Akar Parasit (Satpam), Sembur Uap Limbah (Jagal), Ledakan Belenggu Psikis (SUBJECT-07). 23 damage, jangkauan 3 tile (angka Ground Slam Brute) | Bentuk serangan: permintaan tim. Angka: keputusan 17 Desember 2026 (memakai Ground Slam) |
+| GDD A.1; Tabel Data 7 | Satpam Mutan berdiri di tempat (belum ada animasi jalan) | Satpam Mutan dan SUBJECT-07 berjalan mendekati pemain di sela serangan, 2 tile/detik (angka Brute) | Mengikuti Tabel Data 7 |
+| GDD A.1 (revisi 14 Desember), Art Guide 8 | Efek sulur Satpam saat cakar kena dan 3 efek cakar Jagal | Tidak dipakai: busur tebasan sudah tergambar di sheet baru. Debu hantaman dan jejak debu tetap | Penyesuaian aset |
+| CLAUDE.md aturan 1, PRD 11 butir 8 | The CORE Facility disembunyikan; boss final menunggu sprite | Tetap disembunyikan (game tetap 3 map). Sprite The Commander dan map Core sudah ada di project untuk nanti | Keputusan 17 Desember 2026 |
+
+Catatan:
+- Dipasang `AgentScripts/PasangBossBaru.cs` (impor sheet baru dan map Core; Satpam di Level 1, Jagal di Level 2, SUBJECT-07 di Level 3). Sheet lama Satpam/Jagal yang ukurannya sama tidak diiris ulang. Sheet lama disimpan di `_Cadangan/BossLama_16Des`.
+- Kode: `MutantZombieBoss` (jalan, serangan khusus erupsi/ledakan), `SangJagalBoss` (sembur uap limbah; frame tanda/kena dan rentang tinggi per animasi kini diatur di scene), `MutantBossData` dan `SangJagalData` (angka serangan khusus). Data baru `Data/Boss_Subject07.asset`, proyektil `Prefabs/Bosses/Subject07_BulanSabit.prefab`.
+- Uji: `AgentScripts/UjiBossRevisi.cs` (lawan, khusus, kalahkan untuk Level 1–3), `AgentScripts/UkurFrameBoss.cs` (tinggi badan dan frame terpotong).
+- Lanjutan 17 Desember 2026 (permintaan tim): sheet Satpam Mutan, Sang Jagal, dan SUBJECT-07 dirapikan (`AgentScripts/RapikanSheetBoss.cs`): bintik putih hasil generate di tepi dan tekstur berbintik dihapus, tepi siluet memakai outline #1B1A20, nada terang turun satu tingkat di palet master. Ukuran frame, tinggi badan, dan irisan sprite tidak berubah. GDD A.1 dan Art Guide 8 dicatat.
+
+## 19. Revisi 22 Desember 2026: Satpam Mutan versi pentungan, boss lari lurus di ruang boss mall
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, Art Guide 8 | Satpam Mutan 84 px (parasit sulur) | Versi pentungan 118 px di semua fase, palet master | Disetujui (permintaan tim) |
+| GDD A.1, Tabel Data 7 | Serangan khusus Erupsi Akar Parasit; semburan bola parasit | Hantaman Pentungan; bola dilempar dengan ayunan pentungan. Angka tetap | Penyesuaian aset, pemetaan gerakan **usulan** |
+| GDD A.1, LDD | Boss melompati kolam air mancur dan alas patung | Boss lurus di lantai melewati kolam, alas patung, dan atap kios. Bagi Rex tetap padat | Disetujui (permintaan tim) |
+
+Catatan:
+- Kode: `MutantZombieBoss` (daftar `passThrough`, `loopEndFrame`, animasi `stun`), `BossShockwave` dan `BossSpore` (tidak berhenti di objek tempatnya muncul). SUBJECT-07 tidak memakai daftar itu.
+- Pasang: `AgentScripts/PasangSatpamPentungan.cs` (sheet, pasang). Uji: `AgentScripts/UjiSatpamPentungan.cs` (lari, aksi, tamat). `PasangBossBaru` "level1" memasang sprite lama, jangan dijalankan lagi untuk Level 1.
+- Cadangan scene, data, dan skrip sebelum revisi: `_Cadangan/SatpamMutanLama_22Des`.

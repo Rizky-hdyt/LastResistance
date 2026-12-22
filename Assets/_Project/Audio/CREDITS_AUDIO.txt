@@ -1,0 +1,6 @@
+Last Resistance — Audio SFX Credits
+- Weapon Shots, Explosions, Monster Voices: Michel Baradari (OpenGameArt.org, CC-BY 3.0)
+- Action Weapon & Reload Handling SFX: q009 (OpenGameArt.org, CC-BY 3.0)
+- Assault Rifle Reload: SpringySpringo (OpenGameArt.org, CC0)
+- Impact, Wood/Soft UI & Footstep Foley: Kenney.nl (CC0)
+- Weapon Swishes & General SFX: OpenGameArt.org Community / rubberduck (CC0)

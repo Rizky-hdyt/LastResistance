@@ -51,9 +51,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: bd3cd459215fad243a23eb0b68953f55, type: 3}
   - {fileID: 21300000, guid: 7511a2894fc0e9342ac6d2351481a0cb, type: 3}
   fps: 14
-  lifetime: 0.21428572
-  growTo: 1
-  fadePortion: 0.3
+  lifetime: 0.28
+  growTo: 1.05
+  fadePortion: 0.4
 --- !u!1 &8086491492249468685
 GameObject:
   m_ObjectHideFlags: 0
@@ -140,7 +140,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.5, y: 0.3125}
+  m_Size: {x: 1.25, y: 0.875}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

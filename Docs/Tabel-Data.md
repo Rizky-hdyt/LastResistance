@@ -177,6 +177,17 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 | Grab & Throw | 32 (awal 25) | Mencengkeram pemain dalam jarak 2 tile di depan Brute, lalu melemparnya sejauh 4 tile |
 | Rage Mode (fase 3) | Semua damage ×1,2 | Tanda serangan memakai angka fase 3 di atas |
 
+**Boss area (Satpam Mutan, Sang Jagal, SUBJECT-07):** angka dasarnya dari Brute di atas (HP 480, Charge, Ground Slam, Grab & Throw sebagai cakar, Rage Mode, jalan 2 tile/detik). Angka tambahan yang belum ada di tabel ini (bola spora, cambuk rantai, hujan asam, dan lain-lain) tercatat sebagai usulan di aset data boss (`Assets/_Project/Data/Boss_*.asset`).
+
+**Serangan khusus boss area (keputusan 17 Desember 2026):** satu per boss, memakai angka Ground Slam Brute.
+
+| Serangan khusus | Damage | Data lain |
+| --- | --- | --- |
+| Hantaman Pentungan (Satpam Mutan; sebelum 22 Desember 2026 Erupsi Akar Parasit, angka sama) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh, setinggi pinggang (bisa dilompati) |
+| Sembur Uap Limbah (Sang Jagal) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh, setinggi kepala |
+| Ledakan Belenggu Psikis (SUBJECT-07) | 23 | Radius 3 tile dari tengah tubuh |
+| Berlaku untuk ketiganya | Fase 3: ×1,2 (Rage Mode) | Mulai fase 2. Lama tanda sama dengan serangan lain (tabel "Berlaku untuk semua boss") |
+
 Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander diisi saat level itu dirinci.
 
 ## 8. Rintangan (GDD 5.3)

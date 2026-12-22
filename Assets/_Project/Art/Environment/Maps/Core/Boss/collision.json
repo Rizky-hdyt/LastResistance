@@ -1,0 +1,92 @@
+{
+  "info": "Ruang boss final The CORE Facility – Ruang Inti (960x540 = asli 480x270 x2). Dua blok generator di lantai (solid/one_way tinggi 70 px) sebagai pelindung Charge sesuai GDD 9.5.",
+  "ukuran": [
+    960,
+    540
+  ],
+  "kamera": "terkunci (1 layar penuh)",
+  "lantai": [
+    {
+      "x": 0,
+      "y": 480,
+      "w": 960
+    }
+  ],
+  "dinding": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 20,
+      "h": 480
+    },
+    {
+      "x": 940,
+      "y": 0,
+      "w": 20,
+      "h": 480
+    }
+  ],
+  "platform": [
+    {
+      "nama": "generator_cover_kiri",
+      "tipe": "one_way",
+      "x": 254,
+      "y": 410,
+      "w": 140
+    },
+    {
+      "nama": "generator_cover_kanan",
+      "tipe": "one_way",
+      "x": 566,
+      "y": 410,
+      "w": 140
+    },
+    {
+      "nama": "catwalk_kiri",
+      "tipe": "one_way",
+      "x": 98,
+      "y": 276,
+      "w": 180
+    },
+    {
+      "nama": "catwalk_kanan",
+      "tipe": "one_way",
+      "x": 682,
+      "y": 276,
+      "w": 180
+    },
+    {
+      "nama": "gantry_inti_core",
+      "tipe": "one_way",
+      "x": 334,
+      "y": 188,
+      "w": 288
+    }
+  ],
+  "pintu_masuk": {
+    "x": 24,
+    "y": 336,
+    "w": 96,
+    "h": 144,
+    "catatan": "dari koridor The CORE Facility; terkunci saat masuk"
+  },
+  "pintu_keluar": {
+    "x": 832,
+    "y": 336,
+    "w": 96,
+    "h": 144,
+    "catatan": "KELUAR; terbuka saat The Commander kalah"
+  },
+  "spawn_pemain_saran": {
+    "x": 140,
+    "y": 480
+  },
+  "spawn_boss_saran": {
+    "x": 760,
+    "y": 480
+  },
+  "area_boss_saran": {
+    "x": 180,
+    "w": 600
+  }
+}

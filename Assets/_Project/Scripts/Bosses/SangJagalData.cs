@@ -83,5 +83,13 @@ namespace LastResistance.Bosses
         [Min(0f)] public float hitFlashTime = 0.08f;
         [Tooltip("Lama tubuh memudar setelah animasi mati selesai, detik. Acuan Brute: 2")]
         [Min(0.1f)] public float corpseTime = 2f;
+
+        [Header("Serangan khusus Sembur Uap Limbah (angka Ground Slam Brute, Tabel Data 7; keputusan 17 Desember 2026)")]
+        [Tooltip("Damage semburan uap limbah. Tabel Data 7: 23")]
+        [Min(0)] public int specialDamage = 23;
+        [Tooltip("Jangkauan semburan di depan tubuh (dari tepi tubuh), tile. Tabel Data 7: 3")]
+        [Min(0.5f)] public float specialRange = 3f;
+        [Tooltip("Fase pertama serangan khusus dipakai. Keputusan 17 Desember 2026: fase 2")]
+        [Range(1, 3)] public int specialFromPhase = 2;
     }
 }

@@ -43,12 +43,12 @@ namespace LastResistance.UI
         {
             switch (path)
             {
-                case "<Mouse>/leftButton": return "Klik kiri";
-                case "<Mouse>/rightButton": return "Klik kanan";
-                case "<Mouse>/middleButton": return "Klik tengah";
+                case "<Mouse>/leftButton": return "KLIK KIRI";
+                case "<Mouse>/rightButton": return "KLIK KANAN";
+                case "<Mouse>/middleButton": return "KLIK TENGAH";
             }
             string s = InputControlPath.ToHumanReadableString(path, InputControlPath.HumanReadableStringOptions.OmitDevice);
-            return s.Length <= 1 ? s.ToUpperInvariant() : s;
+            return s.ToUpperInvariant();
         }
 
         void StartRebind()
@@ -58,7 +58,7 @@ namespace LastResistance.UI
             bool wasEnabled = action.enabled;
             action.Disable();
             AnyRebinding = true;
-            bindingText.text = "Tekan tombol...";
+            bindingText.text = "TEKAN TOMBOL...";
             operation = action.PerformInteractiveRebinding(bindingIndex)
                 .WithControlsExcluding("<Pointer>/position")
                 .WithControlsExcluding("<Pointer>/delta")

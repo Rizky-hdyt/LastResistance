@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.MutantBossData
   bossName: Satpam Mutan
   maxHP: 480
+  walkSpeed: 2
   chargeDamage: 26
   chargeSpeed: 9
   slamDamage: 23
@@ -33,3 +34,7 @@ MonoBehaviour:
   maxClimbHeight: 1.5
   hitFlashTime: 0.08
   corpseTime: 2
+  specialDamage: 23
+  specialRange: 3
+  specialFromPhase: 2
+  specialRadialNova: 0

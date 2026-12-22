@@ -22,6 +22,7 @@ namespace LastResistance.Bosses
         int direction = 1, damage;
         float speed, travelled;
         bool hit, ending;
+        Collider2D[] startedInside = new Collider2D[0]; // objek tempat gelombang muncul (boss sedang melewati kolam) tidak menghentikannya
 
         public void Launch(int dir, float tilesPerSecond, int dmg, float height)
         {
@@ -31,6 +32,7 @@ namespace LastResistance.Bosses
             hitBox.size = new Vector2(hitBox.size.x, height);
             hitBox.offset = new Vector2(0f, height * 0.5f);
             var s = transform.localScale; s.x = Mathf.Abs(s.x) * direction; transform.localScale = s;
+            startedInside = Physics2D.OverlapPointAll((Vector2)transform.position + new Vector2(0f, 0.4f), blockers);
         }
 
         void Update()
@@ -42,8 +44,8 @@ namespace LastResistance.Bosses
                 return;
             }
             float step = speed * Time.deltaTime;
-            var block = Physics2D.Raycast((Vector2)transform.position + new Vector2(0f, 0.4f), new Vector2(direction, 0f), hitBox.size.x * 0.5f + step, blockers);
-            if (block.collider != null && !block.collider.isTrigger) { ending = true; return; }
+            foreach (var block in Physics2D.RaycastAll((Vector2)transform.position + new Vector2(0f, 0.4f), new Vector2(direction, 0f), hitBox.size.x * 0.5f + step, blockers))
+                if (!block.collider.isTrigger && System.Array.IndexOf(startedInside, block.collider) < 0) { ending = true; return; }
             transform.position += new Vector3(direction * step, 0f, 0f);
             travelled += step;
             if (frames != null && frames.Length > 1) sprite.sprite = frames[Mathf.FloorToInt(Time.time * fps) % frames.Length];

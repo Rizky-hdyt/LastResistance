@@ -52,9 +52,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 9a93f651c27fc72488af082f3b93c101, type: 3}
   - {fileID: 21300000, guid: 121da5e36ffb8ed4186b8018be8fd953, type: 3}
   fps: 12
-  lifetime: 0.43333334
+  lifetime: 0.42
   growTo: 1.1
-  fadePortion: 0.4
+  fadePortion: 0.45
 --- !u!1 &4065298665271263064
 GameObject:
   m_ObjectHideFlags: 0
@@ -82,7 +82,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.3714286, y: 1.3714286, z: 1.3714286}
+  m_LocalScale: {x: 1.2142857, y: 1.2142857, z: 1.2142857}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2372810094811260941}

@@ -302,8 +302,8 @@ public static class BuildSpriteRonde2
         {
             ("Idle", "rex_diam", R(4), 6f, true),
             ("Run", "rex_lari", R(8), 12f, true),
-            ("Jump", "rex_lompat", new[] { 1, 2 }, 10f, false),
-            ("Fall", "rex_lompat", new[] { 3 }, 8f, false),
+            ("Jump", "rex_lompat", new[] { 1, 2, 3 }, 12f, false),
+            ("Fall", "rex_lompat", new[] { 4, 5, 6, 5 }, 10f, true),
             ("Melee", "rex_pukul_popor", R(6), 6f / meleeCd, false),
             ("Hit", "rex_kena_mati", new[] { 0, 1 }, 10f, false),
             ("Death", "rex_kena_mati", R(8), 10f, false),
@@ -422,5 +422,23 @@ public static class BuildSpriteRonde2
 
         AssetDatabase.SaveAssets();
         return log.ToString();
+    }
+
+    // Pembaruan cepat khusus sheet lompat & jatuh Rex (rex_lompat_96x96_7frame.png) tanpa menyentuh Zombie/Soldier/muzzle.
+    public static string UpdateRexJump()
+    {
+        AssetDatabase.Refresh();
+        var idlePath = RexArt + "rex_diam_96x96_4frame.png";
+        var jumpPath = Directory.GetFiles(RexArt.TrimEnd('/'), "rex_lompat_96x96*.png").Select(p => p.Replace('\\', '/')).First();
+        var pivot = FootPivot(idlePath);
+        ImportSheet(jumpPath, "rex_lompat", pivot);
+        var paths = new Dictionary<string, string> { ["rex_lompat"] = jumpPath };
+        var pdata = AssetDatabase.FindAssets("t:PlayerData").Select(g => AssetDatabase.LoadAssetAtPath<PlayerData>(AssetDatabase.GUIDToAssetPath(g))).First();
+        string animDir = Root + "/Animations/Rex/Ronde2";
+        MakeClip($"{animDir}/Rex_R2_Jump.anim", paths, "rex_lompat", new[] { 1, 2, 3 }, 12f, false);
+        MakeClip($"{animDir}/Rex_R2_Fall.anim", paths, "rex_lompat", new[] { 4, 5, 6, 5 }, 10f, true);
+        MakeClip($"{animDir}/Rex_R2_Medkit.anim", paths, "rex_lompat", new[] { 0, 0, 0, 0, 0, 0 }, 6f / pdata.medkitKneelDuration, false);
+        AssetDatabase.SaveAssets();
+        return $"OK UpdateRexJump: {jumpPath} pivot=({pivot.x},{pivot.y}) Jump=[1,2,3]@12fps Fall=[4,5,6,5]@10fps(loop) Medkit=[0]@kneel";
     }
 }

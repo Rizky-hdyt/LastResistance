@@ -249,13 +249,13 @@ public static class BuildLayarMenu
 
     static Text Fill(Text t)
     {
-        var rt = t.rectTransform; rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.pivot = MID; rt.sizeDelta = Vector2.zero; rt.anchoredPosition = new Vector2(0, 1);
+        var rt = t.rectTransform; rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.pivot = MID; rt.sizeDelta = Vector2.zero; rt.anchoredPosition = Vector2.zero;
         return t;
     }
 
     static float KeyCap(Transform parent, Vector2 anchor, Vector2 pos, string key)
     {
-        float w = key.Length * 6 + 5;
+        float w = key.Length * 6 + 8;
         var cap = I("Tombol_" + key, parent, anchor, pos, new Vector2(w, 11), S("Kit_TutupTombol"), null, true);
         var t = Fill(T("Huruf", cap.transform, MID, Vector2.zero, w, key, TextAnchor.MiddleCenter, Tinta, 1, 0f));
         t.rectTransform.sizeDelta = new Vector2(0, -2); t.rectTransform.anchoredPosition = Vector2.zero;
@@ -265,14 +265,15 @@ public static class BuildLayarMenu
     /// <summary>Deretan petunjuk tombol: (tombol..., keterangan). Lebar teks LR_Pixel ±6 px per huruf.</summary>
     static RectTransform Hints(string name, Transform parent, Vector2 anchor, Vector2 pos, params (string[] keys, string label)[] items)
     {
-        float total = items.Sum(it => it.keys.Sum(k => k.Length * 6 + 5 + 3) + 1 + it.label.Length * 6 + 12) - 12;
+        float total = items.Sum(it => it.keys.Sum(k => k.Length * 6 + 8 + 3) + 2 + it.label.Length * 6 + 12) - 12;
         var row = R(name, parent, anchor, pos, new Vector2(total, 11));
         float x = 0;
         foreach (var (keys, label) in items)
         {
             foreach (var k in keys) x += KeyCap(row, BL, new Vector2(x, 0), k) + 3;
-            x += 1;
-            var t = T("Ket_" + label.Replace(" ", ""), row, BL, new Vector2(x, 2), label.Length * 6 + 4, label, TextAnchor.LowerLeft, Teks);
+            x += 2;
+            var t = T("Ket_" + label.Replace(" ", ""), row, new Vector2(0, 0.5f), new Vector2(x, 0), label.Length * 6 + 4, label, TextAnchor.MiddleLeft, Teks);
+            t.rectTransform.pivot = new Vector2(0, 0.5f);
             x += label.Length * 6 + 12;
         }
         return row;
@@ -390,12 +391,12 @@ public static class BuildLayarMenu
         T("Judul", area, TL, new Vector2(34, -20), 200, "PILIH MAP", TextAnchor.UpperLeft, Oranye, 2, 2f);
         int total = cat.arenas.Length;
         var header = T("JumlahTerbuka", area, TL, new Vector2(34, -46), 200, $"1 DARI {total} MAP TERBUKA", TextAnchor.UpperLeft, Teks);
-        var back = I("Kembali", area, TR, new Vector2(-30, -24), new Vector2(76, 13), S("Kit_Putih"), C(0, 0, 0, 0));
+        var back = I("Kembali", area, TR, new Vector2(-34, -22), new Vector2(88, 19), S("Kit_Panel"), null, true);
         back.raycastTarget = true;
         var backB = back.gameObject.AddComponent<Button>(); backB.targetGraphic = back; backB.transition = Selectable.Transition.None;
         var nav = backB.navigation; nav.mode = Navigation.Mode.None; backB.navigation = nav;
-        KeyCap(back.transform, BL, new Vector2(0, 1), "ESC");
-        T("Label", back.transform, BL, new Vector2(26, 3), 50, "KEMBALI", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL;
+        KeyCap(back.transform, new Vector2(0, 0.5f), new Vector2(6, 0), "ESC");
+        T("Label", back.transform, new Vector2(0, 0.5f), new Vector2(36, 0), 50, "KEMBALI", TextAnchor.MiddleLeft, Teks).rectTransform.pivot = new Vector2(0, 0.5f);
 
         // Kartu map: 132 x 120, sebanyak isi katalog (sejak 14 Desember 2026 tiga map), di tengah layar.
         var cards = new List<(Button b, Image thumb, GameObject lockO, Text num, Text title, Text status, Image icon, GameObject badge)>();
@@ -440,14 +441,15 @@ public static class BuildLayarMenu
         // Revisi 14 Desember 2026 (permintaan tim): tanpa tulisan ENTER di tombol dan petunjuk (Enter tetap bisa memulai).
         var start = OrangeButton("Mulai", detail, TR, new Vector2(-12, -23), new Vector2(110, 28), "MULAI", out _, false);
 
-        // Petunjuk bawah dan New Game (N).
-        Hints("PetunjukTombol", area, BL, new Vector2(34, 12), (new[] { "A", "D" }, "PILIH MAP"));
-        var ng = I("NewGame", area, BR, new Vector2(-34, 12), new Vector2(76, 11), S("Kit_Putih"), C(0, 0, 0, 0));
+        // Petunjuk bawah dan New Game (N) di dalam pil gelap rapi.
+        var hintPill = I("PilPetunjuk", area, BL, new Vector2(34, 10), new Vector2(106, 19), S("Kit_Panel"), null, true).transform;
+        Hints("PetunjukTombol", hintPill, new Vector2(0, 0.5f), new Vector2(6, 0), (new[] { "A", "D" }, "PILIH MAP"));
+        var ng = I("NewGame", area, BR, new Vector2(-34, 10), new Vector2(82, 19), S("Kit_Panel"), null, true);
         ng.raycastTarget = true;
         var ngB = ng.gameObject.AddComponent<Button>(); ngB.targetGraphic = ng; ngB.transition = Selectable.Transition.None;
         nav = ngB.navigation; nav.mode = Navigation.Mode.None; ngB.navigation = nav;
-        KeyCap(ng.transform, BL, Vector2.zero, "N");
-        T("Label", ng.transform, BL, new Vector2(14, 2), 60, "NEW GAME", TextAnchor.LowerLeft, Teks).rectTransform.pivot = BL;
+        KeyCap(ng.transform, new Vector2(0, 0.5f), new Vector2(6, 0), "N");
+        T("Label", ng.transform, new Vector2(0, 0.5f), new Vector2(24, 0), 56, "NEW GAME", TextAnchor.MiddleLeft, Teks).rectTransform.pivot = new Vector2(0, 0.5f);
 
         // Konfirmasi New Game.
         var confirm = I("Konfirmasi", area, MID, Vector2.zero, new Vector2(640, 360), S("Kit_Putih"), C(8, 5, 14, 170), true);
@@ -543,12 +545,12 @@ public static class BuildLayarMenu
         }
         var empty = T("Kosong", list, MID, Vector2.zero, 300, "", TextAnchor.MiddleCenter, Redup);
 
-        var back = I("Kembali", area, BC, new Vector2(0, 34), new Vector2(82, 19), S("Kit_Panel"), null, true);
+        var back = I("Kembali", area, BC, new Vector2(0, 32), new Vector2(92, 19), S("Kit_Panel"), null, true);
         back.raycastTarget = true;
         var backB = back.gameObject.AddComponent<Button>(); backB.targetGraphic = back;
         var nav = backB.navigation; nav.mode = Navigation.Mode.None; backB.navigation = nav;
-        KeyCap(back.transform, new Vector2(0, 0.5f), new Vector2(8, 0), "ESC");
-        T("Label", back.transform, new Vector2(0, 0.5f), new Vector2(32, 0), 50, "KEMBALI", TextAnchor.MiddleLeft, Teks).rectTransform.pivot = new Vector2(0, 0.5f);
+        KeyCap(back.transform, new Vector2(0, 0.5f), new Vector2(6, 0), "ESC");
+        T("Label", back.transform, new Vector2(0, 0.5f), new Vector2(36, 0), 52, "KEMBALI", TextAnchor.MiddleLeft, Teks).rectTransform.pivot = new Vector2(0, 0.5f);
         back.gameObject.AddComponent<UIButtonSound>();
 
         SetRefs(menu, ("tabs", tabs), ("rankTexts", ranks), ("nameTexts", names), ("characterTexts", chars), ("timeTexts", times),
@@ -570,12 +572,14 @@ public static class BuildLayarMenu
         var scene = EditorSceneManager.OpenScene($"{Root}/Scenes/{sceneName}.unity", OpenSceneMode.Single);
         var pause = Object.FindAnyObjectByType<PauseMenu>(FindObjectsInactive.Include);
         var result = Object.FindAnyObjectByType<AreaResultPanel>(FindObjectsInactive.Include);
+        var gameOver = Object.FindAnyObjectByType<GameOverPanel>(FindObjectsInactive.Include);
         if (pause != null) BuildPause(pause);
         if (result != null) BuildResult(result);
+        if (gameOver != null) BuildGameOver(gameOver);
         if (sceneName == "Level1_RuinedCity") BuildTutorial(scene);
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene);
-        log.AppendLine($"{sceneName}: Pause {(pause != null ? "diganti" : "tidak ada")}, Area Selesai {(result != null ? "diganti" : "tidak ada")}");
+        log.AppendLine($"{sceneName}: Pause {(pause != null ? "diganti" : "tidak ada")}, GameOver {(gameOver != null ? "diganti" : "tidak ada")}, Area Selesai {(result != null ? "diganti" : "tidak ada")}");
     }
 
     // Revisi 14 Desember 2026 (permintaan tim, GDD 6.5): tutorial kontrol di bawah tengah layar saat Ruined City dimulai, di antara
@@ -638,18 +642,18 @@ public static class BuildLayarMenu
         foreach (Transform t in panel.Cast<Transform>().ToList()) Object.DestroyImmediate(t.gameObject);
         var panelImg = panel.GetComponent<Image>(); if (panelImg != null) panelImg.color = C(8, 5, 14, 110);
 
-        // Petunjuk tombol di dalam kotak (revisi 14 Desember 2026: sebelumnya menggantung di bawah kotak, di atas tanah game).
-        var box = I("Kotak", panel, MID, new Vector2(0, -1), new Vector2(212, 174), S("Kit_Panel"), null, true).transform;
-        T("Judul", box, TC, new Vector2(0, -14), 160, "PAUSE", TextAnchor.UpperCenter, Teks, 2, 2f);
-        var areaText = T("NamaArea", box, TC, new Vector2(-46, -42), 120, "RUINED CITY", TextAnchor.UpperRight, Redup);
-        I("Pemisah", box, TC, new Vector2(18, -42), new Vector2(1, 9), S("Kit_Putih"), Sorot);
-        I("IkonJam", box, TC, new Vector2(29, -42), new Vector2(9, 9), S("Kit_IkonWaktu"));
-        var timeText = T("Waktu", box, TC, new Vector2(66, -42), 60, "00:00.00", TextAnchor.UpperLeft, Oranye);
-        var buttons = R("Tombol", box, TC, new Vector2(0, -58), new Vector2(176, 84));
-        var resume = MenuButton("Lanjutkan", buttons, TC, new Vector2(0, 0), new Vector2(176, 20), "LANJUTKAN", true, out _);
-        var settings = MenuButton("Pengaturan", buttons, TC, new Vector2(0, -28), new Vector2(176, 20), "PENGATURAN", true, out _);
-        var main = MenuButton("MainMenu", buttons, TC, new Vector2(0, -56), new Vector2(176, 20), "MAIN MENU", true, out _);
-        Hints("PetunjukTombol", box, BC, new Vector2(0, 8), (new[] { "W", "S" }, "PILIH"), (new[] { "ESC" }, "LANJUTKAN"));
+        // Petunjuk tombol di dalam kotak, subjudul & waktu sejajar simetris terhadap garis tengah.
+        var box = I("Kotak", panel, MID, new Vector2(0, -1), new Vector2(228, 178), S("Kit_Panel"), null, true).transform;
+        T("Judul", box, TC, new Vector2(0, -14), 180, "PAUSE", TextAnchor.UpperCenter, Teks, 2, 2f);
+        var areaText = T("NamaArea", box, TC, new Vector2(-68, -42), 120, "RUINED CITY", TextAnchor.UpperRight, Lembut);
+        I("Pemisah", box, TC, new Vector2(0, -42), new Vector2(1, 9), S("Kit_Putih"), Sorot);
+        I("IkonJam", box, TC, new Vector2(12, -42), new Vector2(9, 9), S("Kit_IkonWaktu"));
+        var timeText = T("Waktu", box, TC, new Vector2(52, -42), 62, "00:00.00", TextAnchor.UpperLeft, Oranye);
+        var buttons = R("Tombol", box, TC, new Vector2(0, -60), new Vector2(184, 84));
+        var resume = MenuButton("Lanjutkan", buttons, TC, new Vector2(0, 0), new Vector2(184, 21), "LANJUTKAN", true, out _);
+        var settings = MenuButton("Pengaturan", buttons, TC, new Vector2(0, -28), new Vector2(184, 21), "PENGATURAN", true, out _);
+        var main = MenuButton("MainMenu", buttons, TC, new Vector2(0, -56), new Vector2(184, 21), "MAIN MENU", true, out _);
+        Hints("PetunjukTombol", box, BC, new Vector2(0, 10), (new[] { "W", "S" }, "PILIH"), (new[] { "ESC" }, "LANJUTKAN"));
 
         var confirm = I("Konfirmasi", panel, MID, Vector2.zero, new Vector2(640, 360), S("Kit_Putih"), C(8, 5, 14, 150), true);
         confirm.raycastTarget = true;
@@ -703,5 +707,25 @@ public static class BuildLayarMenu
             ("gameOverText", values[3]), ("noteText", note), ("continueButton", cont), ("areaSubtitle", sub), ("nextBox", next.gameObject),
             ("nextThumbnail", thumb), ("nextLabel", nextLabel), ("nextName", nextName),
             ("catalog", AssetDatabase.LoadAssetAtPath<ArenaCatalog>(Root + "/Data/ArenaCatalog.asset")));
+    }
+
+    static void BuildGameOver(GameOverPanel go)
+    {
+        var soOld = new SerializedObject(go);
+        var panelGo = soOld.FindProperty("panel").objectReferenceValue as GameObject;
+        if (panelGo == null) return;
+        var panel = panelGo.transform;
+        foreach (Transform t in panel.Cast<Transform>().ToList()) Object.DestroyImmediate(t.gameObject);
+        var panelImg = panel.GetComponent<Image>(); if (panelImg != null) panelImg.color = C(8, 5, 14, 175);
+
+        var box = I("Kotak", panel, MID, Vector2.zero, new Vector2(236, 154), S("Kit_Panel"), null, true).transform;
+        T("Judul", box, TC, new Vector2(0, -16), 200, "GAME OVER", TextAnchor.UpperCenter, Hex("FF5A5A"), 2, 2f);
+        var areaText = T("NamaArea", box, TC, new Vector2(0, -44), 200, "RUINED CITY", TextAnchor.UpperCenter, Lembut);
+        I("Pemisah", box, TC, new Vector2(0, -60), new Vector2(188, 1), S("Kit_Putih"), Sorot);
+        var retry = MenuButton("Ulangi", box, TC, new Vector2(0, -74), new Vector2(184, 22), "ULANGI AREA", true, out _);
+        var main = MenuButton("MainMenu", box, TC, new Vector2(0, -104), new Vector2(184, 22), "MAIN MENU", true, out _);
+        Hints("PetunjukTombol", box, BC, new Vector2(0, 10), (new[] { "W", "S" }, "PILIH"));
+
+        SetRefs(go, ("panel", panelGo), ("areaNameText", areaText), ("retryButton", retry), ("mainMenuButton", main));
     }
 }

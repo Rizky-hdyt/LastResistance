@@ -163,7 +163,7 @@ namespace LastResistance.Player
             bool aimingNow = (gun && Time.time < aimUntil) || live;
             int pose = gun && liveAim ? liveAimPose : aimPose;
             if (!movement.IsGrounded)
-                next = aimingNow && hasDirectional ? AimByPose[pose] : v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
+                next = gun && Time.time < aimUntil && hasDirectional ? AimByPose[pose] : v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
             else if (Mathf.Abs(v.x) > 0.01f)
                 next = gun ? (aimingNow && hasDirectional ? RunShotByPose[pose] : aimingNow && hasRunShot ? RunShot : GunRun) : Run;
             else next = gun ? (fullBodyGun && Reloading ? Reload : live ? AimByPose[pose] : GunIdle) : Idle;
