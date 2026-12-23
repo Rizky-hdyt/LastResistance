@@ -32,6 +32,9 @@ public static class BuildLayarMenu
     static Font font;
     static StringBuilder log;
 
+    // Hanya memotong ulang gambar kecil kartu map (setelah gambar map berubah); scene menu tidak disentuh.
+    public static string GambarKecil() { log = new StringBuilder(); Thumbnails(); return log.ToString(); }
+
     public static string Run()
     {
         log = new StringBuilder();

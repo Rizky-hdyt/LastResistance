@@ -415,3 +415,14 @@ Catatan:
 - Prefab baru: `Jagal_GelombangBatu`, `Jagal_SemburanTanah`. `Jagal_UapLimbah` dan `Jagal_Gelombang` tidak dipakai lagi di Level 2.
 - Pasang: `AgentScripts/PasangJagalV4.cs` (sheet, pasang). Uji: `AgentScripts/UjiJagalV4.cs` (aksi, lompat, alami, tamat). `PasangBossBaru` "level2" memasang sprite lama, jangan dijalankan lagi untuk Level 2.
 - Cadangan scene, data, dan skrip sebelum revisi: `_Cadangan/SangJagalLama_23Des`.
+
+## 25. Revisi 23 Desember 2026 (lanjutan): bintik putih dan dither di map dibersihkan
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, Art Guide 5 | Hanya dither berkontras rendah yang dihaluskan; berkas cahaya Lab, kaca toko, kabut, lantai, dan dinding masih bertitik putih | Bintik dan dither berkontras tinggi juga dibersihkan menjadi bidang warna rata, di Level 1–3 termasuk ruang boss, ruang rahasia, dan objek hidup | Permintaan tim |
+
+Catatan:
+- `AgentScripts/HaluskanCahaya.cs` ditulis ulang (versi 2). Hanya isi gambar yang berubah; ukuran gambar, scene, dan collider tetap.
+- Jala hijau bertitik di perancah Kota dihapus. Gambar kartu Pilih Map (`Thumb_*.png`) dipotong ulang dari map yang sudah bersih.
+- Bintang di langit Kota sengaja dibiarkan. Gambar asli paket tetap di `_TinjauMap/cahaya_asli`.
