@@ -380,3 +380,38 @@ Catatan:
 Catatan:
 - Kode: `GameAudio` (musik boss, volume tiap lagu), `SoundLibrary` (musik boss dan daftar lagu), `BossArena`, `AreaExit`, `SplashScreen`, `SfxId.AreaClear`.
 - Pasang: `AgentScripts/PasangMusik.cs`, lalu `AgentScripts/BuildLayarPembuka.cs`. Uji: `AgentScripts/UjiMusik.cs` (menu, 1, 2, 3). Ukur keras-lembut: `AgentScripts/UkurAudio.cs`.
+
+## 22. Revisi 23 Desember 2026: tampilan baru layar pembuka
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 6.14 | Judul teks polos di atas latar yang digelapkan, bar beruas kotak-kotak | Logo bergambar, matahari terbenam, Rex dikejar zombie selama memuat lalu menembak mereka saat siap, bar batang mulus yang menyala | Permintaan tim (terlalu polos, bar terlalu kotak-kotak). Bentuk adegan dan logo: **usulan** |
+| Tabel Data 13 | Bar 1,5 detik, masuk sendiri 3 detik, kedipan 1 detik | 3 detik, 4 detik, 1,2 detik; ditambah angka logo, bar, dan adegan | **Usulan** |
+| Art Guide 8 | — | Gambar layar pembuka | Selesai |
+
+Catatan:
+- Kode baru: `UI/SplashLogo.cs`, `UI/SplashStage.cs`, `UI/SplashBar.cs`, `UI/UiEmbers.cs`. `UI/SplashScreen.cs` tetap mengatur muatan dan perpindahan ke Main Menu.
+- Gambar: `node AgentScripts/pembuka/gambar.js`, lalu pasang dengan `AgentScripts/BuildLayarPembuka.cs`. Latar depan memakai potongan map Ruined City, tokoh memakai sprite ronde 2.
+- Uji: `AgentScripts/UjiLayarPembuka.cs` (mulai, adegan, tombol, klik, kembali). Gambar: `Docs/Screenshots/Layar_Pembuka.png`.
+- Main Menu masih memakai judul teks lama.
+
+## 23. Revisi 23 Desember 2026 (lanjutan): sumber dan lisensi audio
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| Sumber Audio, `CREDITS_AUDIO.txt` | Q009 tertulis CC-BY 3.0, suara ayunan tertulis rubberduck, sumber geraman Mutant dan derau radio belum diketahui | Q009 **CC-BY-SA 3.0**, ayunan artisticdude, geraman Darsycho (CC0), derau radio CC0 (nama pembuat belum ketemu); ditambah tabel klip per sumber | Koreksi |
+| Art Guide 8 | — | SFX yang wajib dikreditkan; `CREDITS_AUDIO.txt` disertakan saat game dibagikan | Disetujui (tanpa layar kredit di game) |
+
+## 24. Revisi 23 Desember 2026 (lanjutan): Sang Jagal v4
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, Art Guide 8, LDD | Sang Jagal 85 px (helm, masker gas, tabung) | Zombie tukang jagal 118 px di semua fase, palet master | Disetujui (permintaan tim) |
+| GDD A.1, Tabel Data 7 | Serangan khusus Sembur Uap Limbah | **Lompat Tebas**, tetap 23 damage dan 3 tile ke depan (dari tempat mendarat), bisa dilompati | Disetujui. Jarak lompat maju, jarak mendarat 1 tile, dan tinggi 3,2 tile: **usulan** |
+| GDD A.1 | Cakar 3 tebasan, ludah dari masker, cambuk rantai, gelombang lumpur, aum | 2 tebasan golok (11 damage per tebasan tetap), racun dilempar dengan ayunan golok, lempar kait (3 tile tetap), gelombang batu, memutar rantai | Pemetaan gerakan disetujui; jumlah tebasan mengikuti sheet (**usulan**) |
+
+Catatan:
+- Kode: `SangJagalBoss` (`LeapSlash` menggantikan `Steam`, lama tiap frame `frameMs`, tanda serangan berulang `tellLoopFrom`, `roarOffset`, animasi terhuyung saat pindah fase di dalam 1 detik yang sama), `SangJagalData` (`specialLandDistance`, `specialJumpHeight`).
+- Prefab baru: `Jagal_GelombangBatu`, `Jagal_SemburanTanah`. `Jagal_UapLimbah` dan `Jagal_Gelombang` tidak dipakai lagi di Level 2.
+- Pasang: `AgentScripts/PasangJagalV4.cs` (sheet, pasang). Uji: `AgentScripts/UjiJagalV4.cs` (aksi, lompat, alami, tamat). `PasangBossBaru` "level2" memasang sprite lama, jangan dijalankan lagi untuk Level 2.
+- Cadangan scene, data, dan skrip sebelum revisi: `_Cadangan/SangJagalLama_23Des`.

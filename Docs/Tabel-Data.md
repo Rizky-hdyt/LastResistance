@@ -184,7 +184,7 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 | Serangan khusus | Damage | Data lain |
 | --- | --- | --- |
 | Hantaman Pentungan (Satpam Mutan; sebelum 22 Desember 2026 Erupsi Akar Parasit, angka sama) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh, setinggi pinggang (bisa dilompati) |
-| Sembur Uap Limbah (Sang Jagal) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh, setinggi kepala |
+| Lompat Tebas (Sang Jagal; sebelum 23 Desember 2026 Sembur Uap Limbah, damage dan jangkauan sama) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh saat mendarat, setinggi pinggang (bisa dilompati). **Usulan:** boss melompat maju sampai pemain 1 tile di depan tepi tubuhnya (paling jauh 3 tile), tinggi lompatan 3,2 tile (dari gambar) |
 | Ledakan Belenggu Psikis (SUBJECT-07) | 23 | Radius 3 tile dari tengah tubuh |
 | Berlaku untuk ketiganya | Fase 3: ×1,2 (Rage Mode) | Mulai fase 2. Lama tanda sama dengan serangan lain (tabel "Berlaku untuk semua boss") |
 
@@ -259,19 +259,27 @@ NPC ikut bertarung melawan zombie penjaga dan bisa gugur. Semua angka **usulan**
 
 Hasil uji (NPC melawan sendirian, pemain tidak menolong): Ruined City ±22 detik (4 Zombie Man), Abandoned Factory ±12 detik, Contaminated Zone ±11 detik. Setelah gugur, key item jatuh dan tetap bisa diambil.
 
-## 13. Layar Pembuka dan Loading (GDD 6.14, revisi 22 Desember 2026, usulan)
+## 13. Layar Pembuka dan Loading (GDD 6.14, revisi 23 Desember 2026, usulan)
 
 Semua angka **usulan**, disimpan di `Data/SplashData.asset`.
 
 | Data | Nilai awal | Catatan |
 | --- | --- | --- |
 | Layar muncul dari gelap | 0,6 detik | — |
-| Bar 0 ke 100% paling cepat | 1,5 detik | Bar tidak pernah mendahului muatan sebenarnya; jika muatan lebih lama, bar ikut menunggu |
-| Masuk Main Menu sendiri setelah bar penuh | 3 detik | Langsung masuk jika tombol atau klik ditekan |
+| Bar 0 ke 100% paling cepat | 3 detik (sebelumnya 1,5) | Memberi waktu untuk adegan lari. Bar tidak pernah mendahului muatan sebenarnya; jika muatan lebih lama, bar ikut menunggu |
+| Masuk Main Menu sendiri setelah bar penuh | 4 detik (sebelumnya 3) | Langsung masuk jika tombol atau klik ditekan |
 | Layar menggelap sebelum Main Menu | 0,4 detik | — |
 | Main Menu muncul dari gelap | 0,6 detik | Tombol menu belum bisa ditekan |
-| Satu kedipan tulisan petunjuk | 1 detik | — |
+| Satu denyut tulisan petunjuk | 1,2 detik (sebelumnya 1) | Terang, redup, terang |
 | Volume suara angin | 0,8 | Dikali volume efek suara di Settings |
+| Logo: jeda sebelum jatuh, lama jatuh tiap kata | 0,3 detik, 0,3 detik | Kata kedua jatuh saat kata pertama mendarat |
+| Logo: getaran saat mendarat | 3 px selama 0,25 detik | — |
+| Logo: kilau | Setiap 3 detik, lama 0,7 detik | — |
+| Bar: kilau melintas, denyut cahaya ujung | 1,4 detik, 9 rad/detik | — |
+| Rex: animasi lari, diam, tembak | 14, 6, 12 frame/detik | — |
+| Zombie: animasi, langkah maju setelah bar penuh | 11 frame/detik, 26 px/detik | Jarak saat memuat mengikuti isi bar |
+| Tembakan: jeda, kecepatan peluru, volume | 0,5 detik, 1100 px/detik, 0,45 | Hanya hiasan, bukan angka senjata Rex |
+| Api tong | 10 frame/detik | — |
 
 ## 14. Musik (GDD 8.2, revisi 22 Desember 2026, usulan)
 

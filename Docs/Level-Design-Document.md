@@ -34,6 +34,8 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 
 **Revisi 22 Desember 2026 (permintaan tim):** Satpam Mutan diganti versi pentungan setinggi 118 px (GDD A.1 revisi 22 Desember). Di ruang boss mall, boss berlari dan berjalan lurus di lantai melewati kolam air mancur, alas patung, dan atap kios; kolider objek itu tidak berubah bagi Rex.
 
+**Revisi 23 Desember 2026 (permintaan tim):** Sang Jagal diganti versi v4 setinggi 118 px dengan serangan khusus Lompat Tebas (GDD A.1 revisi 23 Desember, Tabel Data 7). Tata letak ruang boss Abandoned Factory tidak berubah.
+
 **Fokus belajar (revisi 9 Desember 2026):** gerak, lompat, melee, menembak lurus horizontal (berdiri sejajar atau melompat), peti dan storage, tuas, menyelamatkan NPC, serta menghindari duri, lubang, dan duri jatuh. Platform bergerak dikenalkan sekali di S5 **(usulan)** sebagai persiapan Abandoned Factory.
 
 ### 1.1 Peta Segmen

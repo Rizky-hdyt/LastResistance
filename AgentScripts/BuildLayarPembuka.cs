@@ -9,21 +9,47 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // Layar pembuka dan loading (GDD 6.14, 22 Desember 2026): scene SplashScreen di urutan pertama Build Settings.
-// Disalin dari MainMenu agar kamera, langit, dan kota jauh sama persis, lalu isi menu dilepas dan diberi kabut, judul, dan
-// bar loading gaya HUD kit (palet BuildMenuKit). Scene MainMenu tidak diubah. Bisa dijalankan ulang.
+// Disalin dari MainMenu (kamera, langit, kota jauh), lalu isi menu dilepas dan diganti logo, adegan Rex dan zombie, dan bar
+// loading (revisi 23 Desember 2026). Gambarnya dibuat lebih dulu oleh: node AgentScripts/pembuka/gambar.js
+// Scene MainMenu tidak diubah. Bisa dijalankan ulang.
 public static class BuildLayarPembuka
 {
     const string Root = "Assets/_Project";
-    const string Kit = Root + "/Art/UI/Skin/HudKit/";
+    const string Gambar = Root + "/Art/UI/Pembuka/";
+    const string Ronde2 = "/Ronde2/";
     const string ScenePath = Root + "/Scenes/SplashScreen.unity";
     const string DataPath = Root + "/Data/SplashData.asset";
 
     static Color32 Hex(string h, int a = 255) { ColorUtility.TryParseHtmlString("#" + h, out var c); var c32 = (Color32)c; c32.a = (byte)a; return c32; }
-    static readonly Color32 Garis = Hex("0D0916"), Teks = Hex("F4E9D8"), Oranye = Hex("F5B041"), Lembut = Hex("B8A9D9"), Kosong = Hex("2A2140");
+    static readonly Color32 Garis = Hex("0D0916"), Teks = Hex("F4E9D8"), Oranye = Hex("F5B041"), Lembut = Hex("B8A9D9");
     static readonly Vector2 Mid = new Vector2(0.5f, 0.5f);
+    const float Jalan = -120f; // permukaan jalan di layar 640 x 360, dari tengah
     static Font font;
 
-    static Sprite S(string n) => AssetDatabase.LoadAssetAtPath<Sprite>(Kit + n + ".png");
+    static Sprite S(string n) => AssetDatabase.LoadAssetAtPath<Sprite>(Gambar + n + ".png");
+
+    // Bingkai sheet urut nomor di akhir nama sprite; hanya nomor yang diminta bila ada.
+    static Sprite[] Sheet(string path, params int[] pick)
+    {
+        int No(Sprite s) => int.Parse(s.name.Substring(s.name.LastIndexOf('_') + 1));
+        var all = AssetDatabase.LoadAllAssetsAtPath(Root + path + ".png").OfType<Sprite>().OrderBy(No).ToArray();
+        if (all.Length == 0) throw new System.Exception("Sheet kosong: " + path);
+        return pick.Length == 0 ? all : pick.Select(i => all[i]).ToArray();
+    }
+
+    static void Impor()
+    {
+        foreach (var f in System.IO.Directory.GetFiles(Gambar, "*.png"))
+        {
+            AssetDatabase.ImportAsset(f, ImportAssetOptions.ForceUpdate);
+            var ti = (TextureImporter)AssetImporter.GetAtPath(f);
+            var st = new TextureImporterSettings(); ti.ReadTextureSettings(st);
+            st.textureType = TextureImporterType.Sprite; st.spriteMode = (int)SpriteImportMode.Single; st.spritePixelsPerUnit = 32;
+            st.spriteMeshType = SpriteMeshType.FullRect; st.filterMode = FilterMode.Point; st.mipmapEnabled = false; st.alphaIsTransparency = true;
+            ti.SetTextureSettings(st); ti.textureCompression = TextureImporterCompression.Uncompressed;
+            ti.SaveAndReimport();
+        }
+    }
 
     static RectTransform R(string name, Transform parent, Vector2 pos, Vector2 size)
     {
@@ -40,12 +66,47 @@ public static class BuildLayarPembuka
         return rt;
     }
 
-    static Image I(string name, Transform parent, Vector2 pos, Vector2 size, string sprite, Color32 color)
+    // Gambar UI seukuran sprite-nya (1 piksel gambar = 1 piksel game).
+    static Image I(string name, Transform parent, Vector2 pos, Sprite sprite, float alpha = 1f)
     {
-        var img = R(name, parent, pos, size).gameObject.AddComponent<Image>();
-        img.sprite = S(sprite); img.color = color; img.type = Image.Type.Sliced;
-        img.pixelsPerUnitMultiplier = 100f / 32f; img.raycastTarget = false;
+        if (sprite == null) throw new System.Exception("Sprite tidak ada untuk " + name);
+        var img = R(name, parent, pos, sprite.rect.size).gameObject.AddComponent<Image>();
+        img.sprite = sprite; img.color = new Color(1f, 1f, 1f, alpha); img.raycastTarget = false;
         return img;
+    }
+
+    static Image Tokoh(string name, Transform parent, float x, Sprite sprite)
+    {
+        var img = I(name, parent, new Vector2(x, Jalan), sprite);
+        img.rectTransform.pivot = new Vector2(0.5f, 0f);
+        return img;
+    }
+
+    static void Set(Object target, params (string name, object value)[] fields)
+    {
+        var so = new SerializedObject(target);
+        foreach (var (name, value) in fields)
+        {
+            var p = so.FindProperty(name) ?? throw new System.Exception(target.GetType().Name + "." + name + " tidak ada");
+            if (value is System.Array arr)
+            {
+                p.arraySize = arr.Length;
+                for (int i = 0; i < arr.Length; i++) { var e = p.GetArrayElementAtIndex(i); if (arr.GetValue(i) is Vector2 v) e.vector2Value = v; else e.objectReferenceValue = (Object)arr.GetValue(i); }
+            }
+            else if (value is Vector2 v2) p.vector2Value = v2;
+            else p.objectReferenceValue = (Object)value;
+        }
+        so.ApplyModifiedPropertiesWithoutUndo();
+    }
+
+    // Satu kata logo dengan topeng kilau (sprite muka huruf).
+    static RectTransform Kata(string name, Transform parent, Vector2 pos, string sprite, out RectTransform kilau)
+    {
+        var img = I(name, parent, pos, S(sprite));
+        var muka = I("Topeng", img.transform, Vector2.zero, S(sprite + "_Muka"));
+        muka.gameObject.AddComponent<Mask>().showMaskGraphic = false;
+        kilau = I("Kilau", muka.transform, new Vector2(-400, 0), S("Logo_Kilau"), 0.5f).rectTransform;
+        return img.rectTransform;
     }
 
     static Text T(string name, Transform parent, Vector2 pos, float width, string text, TextAnchor align, Color32 color, int scale, float shadowPx)
@@ -81,6 +142,7 @@ public static class BuildLayarPembuka
             if (EditorSceneManager.GetSceneAt(i).isDirty) return "Ada scene yang belum disimpan: " + EditorSceneManager.GetSceneAt(i).path;
         string before = EditorSceneManager.GetActiveScene().path;
         var log = new StringBuilder();
+        Impor();
 
         if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) == null) AssetDatabase.CopyAsset(Root + "/Scenes/MainMenu.unity", ScenePath);
         else System.IO.File.Copy(Root + "/Scenes/MainMenu.unity", ScenePath, true); // isi diganti, GUID scene tetap
@@ -90,6 +152,11 @@ public static class BuildLayarPembuka
         font = AssetDatabase.LoadAssetAtPath<Font>(Root + "/Art/UI/Fonts/LR_Pixel.fontsettings");
         var data = AssetDatabase.LoadAssetAtPath<SplashData>(DataPath);
         if (data == null) { data = ScriptableObject.CreateInstance<SplashData>(); AssetDatabase.CreateAsset(data, DataPath); log.AppendLine("Data baru " + DataPath); }
+        // Angka lama diganti usulan 23 Desember 2026 hanya jika belum pernah diubah.
+        if (data.minBarTime == 1.5f) data.minBarTime = 3f;
+        if (data.autoContinueTime == 3f) data.autoContinueTime = 4f;
+        if (data.promptBlinkTime == 1f) data.promptBlinkTime = 1.2f;
+        EditorUtility.SetDirty(data);
 
         var roots = scene.GetRootGameObjects();
         GameObject Find(string n) => roots.First(g => g != null && g.name == n);
@@ -98,8 +165,11 @@ public static class BuildLayarPembuka
         var kota = Find("Latar_Kota").transform;
         Object.DestroyImmediate(kota.Find("4_depan_3840x540").gameObject);
         Object.DestroyImmediate(kota.Find("3_level_main_3840x540").gameObject);
-        Fog(kota, "Kabut_Belakang", -1.6f, 0.15f, new Color(0.72f, 0.58f, 0.78f, 0.45f), -70);
-        Fog(kota, "Kabut_Depan", -3.4f, -0.3f, new Color(0.58f, 0.48f, 0.68f, 0.6f), -60);
+        // Bidikan: matahari di kanan tengah, jembatan membingkainya, atap kota di bawah logo.
+        scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<Transform>(true)).First(t => t.name == "BG_Langit").localPosition = new Vector3(-20f, 9.0625f, 20f);
+        kota.Find("1_kota_jauh_1920x540_tileable").position = new Vector3(-20.3125f, 8.28125f, 0f);
+        kota.Find("2_kota_tengah_1920x540_tileable").position = new Vector3(-48.4375f, 10.3125f, 0f);
+        Fog(kota, "Kabut", -5.2f, 0.2f, new Color(0.86f, 0.62f, 0.66f, 0.35f), -85);
 
         // UI: kanvas ini ikut ke Main Menu selama transisi, jadi digambar di atas kanvas menu.
         var ui = Find("UI");
@@ -110,41 +180,64 @@ public static class BuildLayarPembuka
         for (int i = area.childCount - 1; i >= 0; i--) Object.DestroyImmediate(area.GetChild(i).gameObject);
 
         var isi = Stretch("Isi", area);
-        var redup = Stretch("Redup", isi).gameObject.AddComponent<Image>();
-        redup.color = Hex("0D0916", 105); redup.raycastTarget = false;
-        // Geser 4 dan 5 px: jarak kosong 1 px di akhir huruf terakhir ikut diperbesar, jadi teks tampak kurang ke kanan.
-        T("Judul_Last", isi, new Vector2(4, 82), 300, "LAST", TextAnchor.MiddleCenter, Oranye, 8, 3f);
-        T("Judul_Resistance", isi, new Vector2(5, 24), 400, "RESISTANCE", TextAnchor.MiddleCenter, Teks, 5, 3f);
-        I("GarisJudul", isi, new Vector2(0, -8), new Vector2(290, 2), "Kit_Putih", Oranye);
+        isi.gameObject.AddComponent<RectMask2D>(); // tokoh yang masih di luar layar tidak tampil di bilah hitam
 
-        var panel = I("PanelMuat", isi, new Vector2(0, -92), new Vector2(278, 38), "Kit_Panel", Color.white).transform;
-        T("Label", panel, new Vector2(-80, 8), 90, "MEMUAT", TextAnchor.MiddleLeft, Lembut, 1, 1f);
-        var persen = T("Persen", panel, new Vector2(105, 8), 40, "0%", TextAnchor.MiddleRight, Oranye, 1, 1f);
-        var barRt = R("Bar", panel, new Vector2(-125, -3), new Vector2(250, 8));
-        barRt.pivot = new Vector2(0, 1);
-        var bar = barRt.gameObject.AddComponent<SegmentBar>();
-        var bso = new SerializedObject(bar);
-        bso.FindProperty("segment").objectReferenceValue = S("Kit_Putih");
-        bso.FindProperty("fullColor").colorValue = (Color)Oranye;
-        bso.FindProperty("emptyColor").colorValue = (Color)Kosong;
-        bso.FindProperty("maxWidth").intValue = 250; bso.FindProperty("maxPitch").intValue = 9;
-        bso.FindProperty("gap").intValue = 2; bso.FindProperty("height").intValue = 8;
-        bso.ApplyModifiedPropertiesWithoutUndo();
-        var prompt = T("Petunjuk", isi, new Vector2(0, -126), 300, "TEKAN TOMBOL APA SAJA", TextAnchor.MiddleCenter, Teks, 1, 1f);
+        // Adegan: jalan, api, zombie, peluru, Rex
+        var depan = I("Latar_Depan", isi, new Vector2(0, -95), S("Latar_Depan"));
+        const string Hidup = "/Art/Environment/Maps/Kota/ObjekHidup/Level/";
+        Sprite Satu(string p) => AssetDatabase.LoadAssetAtPath<Sprite>(Root + p + ".png");
+        I("Cahaya_Api", isi, new Vector2(169, -82), Satu(Hidup + "cahaya_api_tong_00"));
+        var api = Enumerable.Range(0, 8).Select(i => Satu(Hidup + "api_tong_0" + i)).ToArray();
+        var apiImg = I("Api", isi, new Vector2(169, -69), api[0]);
+        const string Z = "/Art/Enemies/Zombies" + Ronde2, X = "/Art/Characters/Rex" + Ronde2;
+        var jalan = Sheet(Z + "zombie_jalan_96x96_8frame"); var lari = Sheet(X + "rex_lari_96x96_8frame");
+        var jalur = new[] { new Vector2(-440, -72), new Vector2(-500, -130), new Vector2(-545, -186), new Vector2(-605, -240) };
+        var zombie = jalur.Select((p, i) => Tokoh("Zombie_" + (i + 1), isi, p.x, jalan[0])).ToArray();
+        var peluru = R("Peluru", isi, new Vector2(0, Jalan), new Vector2(18, 1)).gameObject.AddComponent<Image>();
+        peluru.color = Hex("FFE9A0"); peluru.raycastTarget = false; peluru.enabled = false;
+        var rex = Tokoh("Rex", isi, -360, lari[0]);
+        var bara = Stretch("Bara_Api", isi).gameObject.AddComponent<UiEmbers>(); bara.raycastTarget = false;
+
+        // Logo
+        var logo = R("Logo", isi, Vector2.zero, new Vector2(344, 120));
+        var sinar = I("Sinar", isi, new Vector2(0, 80), S("Logo_Sinar"), 0.5f).gameObject.AddComponent<CanvasGroup>();
+        sinar.transform.SetSiblingIndex(0); // di belakang jalan dan tokoh
+        var last = Kata("Kata_Last", logo, new Vector2(0, 120), "Logo_Last", out var kilau1);
+        var resistance = Kata("Kata_Resistance", logo, new Vector2(0, 65), "Logo_Resistance", out var kilau2);
+        var splashLogo = logo.gameObject.AddComponent<SplashLogo>();
+        Set(splashLogo, ("data", data), ("words", new Object[] { last, resistance }), ("glints", new Object[] { kilau1, kilau2 }), ("glow", sinar));
+
+        // Bar: batang mulus, isi dipotong jendela RectMask2D
+        var bingkai = I("Bar", isi, new Vector2(0, -145), S("Bar_Bingkai"));
+        var isiSprite = S("Bar_Isi"); float lebar = isiSprite.rect.width, tinggi = isiSprite.rect.height;
+        RectTransform Kiri(RectTransform rt, float x) { rt.anchorMin = rt.anchorMax = new Vector2(0f, 0.5f); rt.pivot = new Vector2(0f, 0.5f); rt.anchoredPosition = new Vector2(x, 0f); return rt; }
+        var jendela = Kiri(R("Jendela", bingkai.transform, Vector2.zero, new Vector2(lebar, tinggi)), 4);
+        jendela.gameObject.AddComponent<RectMask2D>();
+        Kiri(I("Isi", jendela, Vector2.zero, isiSprite).rectTransform, 0);
+        var kilauBar = Kiri(I("Kilau", jendela, Vector2.zero, S("Bar_Kilau")).rectTransform, -36);
+        var ujung = Kiri(I("Ujung", bingkai.transform, Vector2.zero, S("Bar_Ujung")).rectTransform, 4); ujung.pivot = Mid;
+        var bar = bingkai.gameObject.AddComponent<SplashBar>();
+        Set(bar, ("data", data), ("window", jendela), ("tip", ujung.gameObject.AddComponent<CanvasGroup>()), ("glint", kilauBar));
+
+        var memuat = Stretch("Tulisan_Memuat", isi);
+        T("Label", memuat, new Vector2(-168, -163), 100, "MEMUAT", TextAnchor.MiddleLeft, Lembut, 1, 1f);
+        var persen = T("Persen", memuat, new Vector2(198, -163), 40, "0%", TextAnchor.MiddleRight, Oranye, 1, 1f);
+        var prompt = T("Petunjuk", isi, new Vector2(0, -163), 300, "TEKAN TOMBOL APA SAJA", TextAnchor.MiddleCenter, Teks, 1, 1f).gameObject.AddComponent<CanvasGroup>();
+
+        var pistol = ui.AddComponent<AudioSource>(); pistol.playOnAwake = false; pistol.spatialBlend = 0f;
+        var stage = isi.gameObject.AddComponent<SplashStage>();
+        Set(stage, ("data", data), ("rex", rex), ("rexRun", lari), ("rexIdle", Sheet(X + "rex_diam_96x96_4frame")), ("rexShot", Sheet(X + "rex_tembak_96x96_4frame")),
+            ("gun", pistol), ("gunClip", AssetDatabase.LoadAssetAtPath<AudioClip>(Root + "/Audio/SFX/sfx_rifle_fire_01.wav")), ("tracer", peluru),
+            ("zombies", zombie), ("zombiePaths", jalur), ("zombieWalk", jalan), ("zombieDie", Sheet(Z + "zombie_kena_mati_96x96_8frame")), ("fire", apiImg), ("fireFrames", api));
 
         var cover = Stretch("Gelap", area).gameObject.AddComponent<Image>();
         cover.color = Garis; cover.raycastTarget = true;
 
-        var so = new SerializedObject(ui.AddComponent<SplashScreen>());
-        void Ref(string p, Object v) => so.FindProperty(p).objectReferenceValue = v;
-        Ref("data", data); Ref("content", isi.gameObject); Ref("cover", cover); Ref("bar", bar);
-        Ref("percentText", persen); Ref("prompt", prompt.gameObject);
         var angin = ui.AddComponent<AudioSource>();
         angin.clip = AssetDatabase.LoadAssetAtPath<AudioClip>(Root + "/Audio/SFX/Cutscene/amb_opening_wind_loop.wav");
         angin.loop = true; angin.playOnAwake = true; angin.volume = 0f; angin.spatialBlend = 0f;
-        Ref("ambience", angin);
-        so.FindProperty("barSegments").intValue = 28; // 28 ruas x 9 px - 2 = 250 px
-        so.ApplyModifiedPropertiesWithoutUndo();
+        Set(ui.AddComponent<SplashScreen>(), ("data", data), ("content", isi.gameObject), ("cover", cover), ("logo", splashLogo), ("stage", stage), ("bar", bar),
+            ("loadingText", memuat.gameObject), ("percentText", persen), ("prompt", prompt), ("ambience", angin));
 
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene);

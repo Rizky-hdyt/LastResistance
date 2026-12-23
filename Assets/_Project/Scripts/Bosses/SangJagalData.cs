@@ -18,12 +18,12 @@ namespace LastResistance.Bosses
         [Tooltip("Kecepatan jalan di sela serangan, tile/detik. Tabel Data 7 (Brute): 2")]
         [Min(0f)] public float walkSpeed = 2f;
 
-        [Header("Cakar beruntun (3 tebasan; fase 3: 2 kali)")]
-        [Tooltip("Damage tiap tebasan. USULAN: 3 tebasan ≈ Grab & Throw Brute 32, jadi 11 per tebasan")]
+        [Header("Tebasan golok beruntun (dari atas, lalu menyamping; fase 3: 2 rangkaian)")]
+        [Tooltip("Damage tiap tebasan. USULAN: Grab & Throw Brute 32 dibagi 3 tebasan sheet lama, jadi 11 per tebasan")]
         [Min(0)] public int slashDamage = 11;
         [Tooltip("Jangkauan tebasan di depan tubuh, tile. Acuan Grab & Throw: 2")]
         [Min(0f)] public float clawRange = 2f;
-        [Tooltip("Jumlah rangkaian cakar di fase 3. Paket: 2")]
+        [Tooltip("Jumlah rangkaian tebasan di fase 3. Paket: 2")]
         [Min(1)] public int ragedClawCombos = 2;
 
         [Header("Terjang (Charge Attack Brute, Tabel Data 7)")]
@@ -49,13 +49,13 @@ namespace LastResistance.Bosses
         [Min(0f)] public float jumpHeight = 4.2f;
 
         [Header("USULAN (belum ada di Tabel Data)")]
-        [Tooltip("Damage cambuk rantai (sabetan atas–depan–bawah, mulai fase 2). Usulan: acuan Grab & Throw 32")]
+        [Tooltip("Damage lempar kait (mulai fase 2). Usulan: acuan Grab & Throw 32")]
         [Min(0)] public int chainDamage = 32;
-        [Tooltip("Jangkauan cambuk rantai di depan tubuh, tile. Usulan dari kotak serangan paket: 3")]
+        [Tooltip("Jangkauan lempar kait di depan tubuh, tile. Usulan dari kotak serangan paket: 3")]
         [Min(0f)] public float chainRange = 3f;
-        [Tooltip("Damage bola racun (ludah, mulai fase 2). Usulan: sama dengan bola spora Mutant Zombie, 15")]
+        [Tooltip("Damage bola racun (dilempar dengan ayunan golok, mulai fase 2). Usulan: sama dengan bola spora Mutant Zombie, 15")]
         [Min(0)] public int spitDamage = 15;
-        [Tooltip("Jumlah bola racun sekali ludah per fase 1, 2, 3 (0 = belum dipakai). Paket: 3, lalu 5 saat mengamuk")]
+        [Tooltip("Jumlah bola racun sekali lempar per fase 1, 2, 3 (0 = belum dipakai). Paket: 3, lalu 5 saat mengamuk")]
         public int[] spitCount = { 0, 3, 5 };
         [Tooltip("Lama bola racun melayang, detik. Paket: 0,85")]
         [Min(0.1f)] public float spitFlightTime = 0.85f;
@@ -77,19 +77,23 @@ namespace LastResistance.Bosses
         [Min(1f)] public float rageSpeedMultiplier = 1.3f;
         [Tooltip("Pengali semua damage di fase 3. Tabel Data 7 (Rage Mode Brute): ×1,2")]
         [Min(1f)] public float rageDamageMultiplier = 1.2f;
-        [Tooltip("Pemain lebih jauh dari ini → boss cenderung menerjang, melompat, atau meludah, tile. Acuan Brute: 7")]
+        [Tooltip("Pemain lebih jauh dari ini → boss cenderung menerjang, melompat, atau melempar racun, tile. Acuan Brute: 7")]
         [Min(0f)] public float farDistance = 7f;
         [Tooltip("Lama kilasan saat terkena, detik. Acuan Brute: 0,08")]
         [Min(0f)] public float hitFlashTime = 0.08f;
         [Tooltip("Lama tubuh memudar setelah animasi mati selesai, detik. Acuan Brute: 2")]
         [Min(0.1f)] public float corpseTime = 2f;
 
-        [Header("Serangan khusus Sembur Uap Limbah (angka Ground Slam Brute, Tabel Data 7; keputusan 17 Desember 2026)")]
-        [Tooltip("Damage semburan uap limbah. Tabel Data 7: 23")]
+        [Header("Serangan khusus Lompat Tebas (angka Ground Slam Brute, Tabel Data 7; keputusan 17 Desember 2026)")]
+        [Tooltip("Damage tebasan dan pecahan lantai. Tabel Data 7: 23")]
         [Min(0)] public int specialDamage = 23;
-        [Tooltip("Jangkauan semburan di depan tubuh (dari tepi tubuh), tile. Tabel Data 7: 3")]
+        [Tooltip("Jangkauan di depan tubuh saat mendarat (dari tepi tubuh), tile. Juga batas jarak lompat maju. Tabel Data 7: 3")]
         [Min(0.5f)] public float specialRange = 3f;
         [Tooltip("Fase pertama serangan khusus dipakai. Keputusan 17 Desember 2026: fase 2")]
         [Range(1, 3)] public int specialFromPhase = 2;
+        [Tooltip("Boss mendarat dengan pemain sejauh ini di depan tepi tubuhnya, tile. USULAN: jarak jatuh golok di gambar, 1")]
+        [Min(0f)] public float specialLandDistance = 1f;
+        [Tooltip("Tinggi puncak lompatan, tile. Paket sprite v4: 102 px = 3,2")]
+        [Min(0f)] public float specialJumpHeight = 3.2f;
     }
 }

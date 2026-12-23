@@ -13,8 +13,26 @@ MonoBehaviour:
   m_Name: SplashData
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.UI.SplashData
   fadeInTime: 0.6
-  minBarTime: 1.5
-  autoContinueTime: 3
+  minBarTime: 3
+  autoContinueTime: 4
   fadeOutTime: 0.4
   menuFadeInTime: 0.6
-  promptBlinkTime: 1
+  promptBlinkTime: 1.2
+  ambienceVolume: 0.8
+  logoDelay: 0.3
+  logoDropTime: 0.3
+  logoShakeTime: 0.25
+  logoShakePixels: 3
+  logoGlintEvery: 3
+  logoGlintTime: 0.7
+  barGlintTime: 1.4
+  tipPulseSpeed: 9
+  runFps: 14
+  idleFps: 6
+  shotFps: 12
+  zombieFps: 11
+  fireFps: 10
+  zombieWalkSpeed: 26
+  shotInterval: 0.5
+  tracerSpeed: 1100
+  shotVolume: 0.45

@@ -59,6 +59,11 @@ Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan spri
 **Revisi 22 Desember 2026, layar pembuka (permintaan tim):**
 - **Layar pembuka dan loading** tampil satu kali saat game dibuka, sebelum Main Menu: judul LAST RESISTANCE di atas reruntuhan kota berkabut dengan bar loading (6.14). Ini bukan cutscene pembuka; panel cerita tetap dihapus.
 
+**Revisi 23 Desember 2026, Sang Jagal v4 (permintaan tim, menggantikan butir Sang Jagal pada revisi 17 Desember):**
+- **Boss Level 2 Sang Jagal diganti penuh** dengan versi zombie tukang jagal: bertubuh besar, bercelemek berdarah, membawa golok, dengan rantai berkait di tangan mutannya. Tanpa helm, masker gas, dan tabung. Tingginya **118 px**, sama dengan Satpam Mutan (SUBJECT-07 tetap 84–85 px). Dipakai di semua fase. Namanya tetap Sang Jagal.
+- **Angka damage dan jangkauan tidak berubah** (Tabel Data 7), hanya gerakannya: cakar beruntun menjadi **dua tebasan golok** (dari atas, lalu menyamping; sebelumnya tiga), terjang, lompat hantam dengan gelombang batu, lempar kait (menggantikan cambuk rantai, tetap 3 tile), dan bola racun dilempar dengan ayunan golok menyamping (menggantikan ludah). Memutar rantai di atas kepala adalah animasi pembuka pertarungan dan pindah fase, bukan serangan. Hujan asam dan panggilan zombie di fase 3 tetap.
+- **Serangan khusus Lompat Tebas** menggantikan Sembur Uap Limbah, mulai fase 2: Sang Jagal melompat mendekati pemain lalu membelah lantai dengan golok. Tetap 23 damage, 3 tile lurus ke depan dari tepi tubuh saat mendarat, dan pecahan lantainya bisa dilompati. Jarak lompatan dan tinggi lompatan: **usulan** (Tabel Data 7).
+
 ### 2. Objectives
 
 - Utama: menghentikan The Dominion sebelum CORE SYSTEM aktif.
@@ -823,11 +828,16 @@ Aturan lama (tidak berlaku):
 #### 6.14 Layar Pembuka dan Loading (revisi 22 Desember 2026, permintaan tim)
 
 - Tampil satu kali saat game dibuka, sebelum Main Menu. Kembali ke Main Menu dari level, Pilih Arena, Ranking, atau Ending tidak menampilkannya lagi.
-- Judul LAST RESISTANCE di atas latar reruntuhan kota berkabut, dengan bar "MEMUAT" dan angka persen di bawahnya. Bar mengikuti proses muat Main Menu yang sebenarnya dan tidak pernah mendahuluinya.
-- Setelah muatan siap, muncul "TEKAN TOMBOL APA SAJA". Tombol keyboard atau klik mouse langsung masuk ke Main Menu. Tekanan tombol sebelum muatan siap diabaikan.
+- Logo LAST RESISTANCE di atas kota yang hancur saat matahari terbenam, dengan bar loading, tulisan "MEMUAT", dan angka persen di bawahnya. Bar mengikuti proses muat Main Menu yang sebenarnya dan tidak pernah mendahuluinya.
+- **Tampilan (revisi 23 Desember 2026, permintaan tim: layar pertama terlalu polos dan barnya terlalu kotak-kotak):**
+  - Logo bergambar, bukan teks biasa: huruf tebal retak dan berlubang peluru, "LAST" jingga dan "RESISTANCE" putih. Kedua kata jatuh bergantian dengan getaran kecil, lalu sesekali dilewati kilau **(usulan)**.
+  - Selama memuat, Rex berlari dari kiri ke arah matahari dan dikejar 4 zombie. Jarak larinya mengikuti isi bar. Setelah siap, Rex berbalik dan menembak zombie satu per satu **(usulan)**. Adegan ini hanya hiasan, tidak bisa dimainkan.
+  - Bar berupa satu batang mulus berujung bulat, tanpa ruas: merah di kiri sampai kuning di kanan, dengan ujung menyala dan kilau yang bergerak **(usulan)**.
+  - Jalan, kontainer, bus kota, dan tong api diambil dari map Ruined City. Bara api melayang di udara **(usulan)**.
+- Setelah muatan siap, "MEMUAT" dan angka persen diganti "TEKAN TOMBOL APA SAJA". Tombol keyboard atau klik mouse langsung masuk ke Main Menu. Tekanan tombol sebelum muatan siap diabaikan.
 - Tanpa ditekan, game masuk ke Main Menu sendiri setelah beberapa detik **(usulan)**.
 - Pindah ke Main Menu dengan layar menggelap lalu terang lagi **(usulan)**. Selama transisi, tombol Main Menu belum bisa ditekan, supaya tekanan untuk melewati layar tidak ikut memilih Start Game.
-- Tanpa cerita, narasi, dan musik. Hanya ada suara angin pelan yang ikut hilang saat layar menggelap; musik Main Menu mulai saat Main Menu muncul **(usulan)**.
+- Tanpa cerita, narasi, dan musik. Hanya ada suara angin pelan dan tembakan Rex, yang ikut hilang saat layar menggelap; musik Main Menu mulai saat Main Menu muncul **(usulan)**.
 - Semua lama waktu ada di Tabel Data 13 **(usulan)**.
 
 ### 7. Visuals

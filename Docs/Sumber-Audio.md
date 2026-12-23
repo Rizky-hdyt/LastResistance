@@ -16,16 +16,45 @@ Klip yang dipakai game disalin dari folder `Assets/AUDIO PGIM` ke `Assets/_Proje
 | `Factory.ogg` (BGM Abandoned Factory) | yd | CC0 | [Factory ambiance](https://opengameart.org/content/factory-ambiance), diunduh 22 Desember 2026 |
 | `Insistent.ogg` (BGM Contaminated Zone) | yd | CC0 | [Insistent: background loop](https://opengameart.org/content/insistent-background-loop), diunduh 22 Desember 2026 |
 | `heavy_boss_battle_1_bpm200.ogg` (BGM boss) | MintoDog | CC0 | [Heavy Boss Battle 1](https://opengameart.org/content/heavy-boss-battle-1), diunduh 22 Desember 2026 |
+| [2 High Quality Explosions](https://opengameart.org/content/2-high-quality-explosions) | Michel Baradari | **CC-BY 3.0 (wajib kredit)** | `info.txt` di dalam paket |
+| [15 monster grunt/pain/death sounds](https://opengameart.org/content/15-monster-gruntpaindeath-sounds) | Michel Baradari | **CC-BY 3.0 (wajib kredit)** | Halaman OpenGameArt lewat hasil pencarian, ukuran arsip sama (794,6 KB). Paketnya tanpa berkas lisensi |
+| [Q009's weapon sounds](https://opengameart.org/content/q009s-weapon-sounds) | Q009 | **CC-BY-SA 3.0 (wajib kredit, klip ubahan harus berlisensi sama)** | `readme.txt` di dalam paket dan halaman OpenGameArt lewat hasil pencarian. Sebelumnya tertulis CC-BY 3.0, itu keliru |
+| [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) | Ben Jaszczak, dkk. | CC0 | Halaman OpenGameArt lewat hasil pencarian |
+| [Gun reload sounds](https://opengameart.org/content/gun-reload-sounds) | SpringySpringo | CC0 | Halaman OpenGameArt lewat hasil pencarian, nama dan ukuran file sama |
+| [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack) | artisticdude | CC0 | Halaman OpenGameArt lewat hasil pencarian. Sebelumnya tertulis rubberduck, itu keliru |
+| [100 CC0 SFX](https://opengameart.org/content/100-cc0-sfx) | rubberduck | CC0 | Halaman OpenGameArt lewat hasil pencarian |
+| [51 UI sound effects](https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks) | Kenney (kenney.nl) | CC0 | `readme.txt` di dalam paket dan halaman OpenGameArt lewat hasil pencarian |
+| [Monster snarls](https://opengameart.org/content/monster-snarls) (`monster-snarl-5.ogg`, `monster-snarl-attack.ogg`, `monsters-snarls-3.ogg`, `monster-snarls-2.ogg`) | Darsycho | CC0 | Halaman OpenGameArt lewat hasil pencarian, nama file sama |
+| [`radio_noise_loop.wav`](https://opengameart.org/node/140843) | **Nama pembuat belum ketemu** | CC0 | Halaman OpenGameArt lewat hasil pencarian, nama file sama dan ukurannya cocok (sekitar 1,8 MB) |
 | Narasi opening (versi sekarang), pesan radio The Dominion, dan seruan radio Soldier | Dibuat sendiri dengan model TTS lokal **VoxCPM2** (OpenBMB, paket Python `voxcpm` 2.0.3), dijalankan offline di laptop tim | **Apache-2.0**: boleh dipakai, termasuk untuk karya komersial | Model card Hugging Face `openbmb/VoxCPM2` |
 | Narasi opening versi lama (`Voice/Raw/`, `Voice/Raw2/`) | Suara neural Microsoft Edge Read Aloud lewat pustaka npm `msedge-tts` 2.1.1 | **Perlu dicek** (syarat pemakaian layanan Microsoft). Sudah tidak dipakai game | — |
-| `reload.wav`, `pickupCoin.wav`, `radio_noise_loop.wav`, `monsters-snarls-2.ogg` | Tidak diketahui | **Perlu dicek** | — |
-| `monster-snarl-5.ogg`, `monster-snarl-attack.ogg`, `monsters-snarls-3.ogg` | Tidak diketahui | **Perlu dicek** | — |
+| `reload.wav`, `pickupCoin.wav` | Tidak diketahui | **Perlu dicek**. Sudah tidak dipakai game sejak 17 Desember 2026 | — |
 
-CC0 tidak mewajibkan kredit, tetapi menyebut Juhani Junkala dan Kenney di layar kredit tetap disarankan.
+CC0 tidak mewajibkan kredit, tetapi semua pembuatnya tetap disebut di `CREDITS_AUDIO.txt` sebagai terima kasih.
+
+**Saat game dibagikan:** sertakan `Assets/_Project/Audio/CREDITS_AUDIO.txt` di folder game atau halaman unduhannya, karena klip CC-BY dan CC-BY-SA wajib dikreditkan dan game tidak punya layar kredit (keputusan tim, 23 Desember 2026). Jika klip diganti, ubah tabel ini dan berkas itu bersamaan.
+
+Halaman OpenGameArt tidak bisa dibuka otomatis pada 23 Desember 2026, jadi baris "lewat hasil pencarian" sebaiknya dibuka sekali di browser sebelum game dibagikan.
+
+## Klip Efek Suara Sejak 17 Desember 2026
+
+Dibaca dari skrip pemasangnya (`InstallRealAudio.cs`, lalu `BuildArcadePixelAudio.cs`, lalu `BuildStudioArcadeAudio.cs`) dan dicocokkan dengan waktu setiap file. Semua klip dipotong serta diubah nada dan filternya. Tabel ini menggantikan baris file yang sama di "Klip yang Dipakai".
+
+| Sumber | File di `_Project/Audio/SFX` |
+| --- | --- |
+| 2 High Quality Explosions, Michel Baradari (**CC-BY 3.0**) | `sfx_grenade_explode_01`, `sfx_debris_crash_01`, `sfx_brute_slam_01` |
+| 15 monster grunt/pain/death sounds, Michel Baradari (**CC-BY 3.0**) | `sfx_player_death_01`, `sfx_soldier_death_01`, `_02`, `sfx_mutant_hit_01`, `sfx_mutant_death_01`, `sfx_brute_roar_01`, `_growl_01`, `_grab_01`, `_death_01` |
+| Q009's weapon sounds, Q009 (**CC-BY-SA 3.0**) | `sfx_gun_empty_01`, `sfx_item_pickup_weapon_01`, `sfx_soldier_aim_01`, `sfx_brute_crash_01` |
+| The Free Firearm Sound Library | `sfx_rifle_fire_01`, `sfx_pistol_fire_01`, `sfx_shotgun_fire_01`, `sfx_soldier_fire_01`, `_02` |
+| Gun reload sounds, SpringySpringo | `sfx_pistol_reload_01` |
+| Swishes Sound Pack, artisticdude | `sfx_melee_swing_01`, `_02`, `sfx_grenade_throw_01` |
+| 100 CC0 SFX, rubberduck | `sfx_checkpoint_01`, `sfx_medkit_done_01`, `sfx_ui_gameover_01`, `sfx_brute_stomp_01` |
+| 51 UI sound effects, Kenney | `sfx_ui_hover_01`, `sfx_ui_click_01`, `sfx_ui_pause_01`, `sfx_ui_resume_01` |
+| RPG Audio dan Impact Sounds, Kenney | `sfx_player_jump_01`, `sfx_player_step_01` sampai `_03`, `sfx_player_land_01`, `sfx_player_hit_01`, `sfx_bullet_hit_01`, `sfx_soldier_hit_01`, `sfx_brute_hit_01`, `_step_01`, `sfx_medkit_cancel_01` |
 
 ## Klip yang Dipakai
 
-Catatan 22 Desember 2026: sebagian besar klip SFX di tabel ini sudah diganti pada 17 Desember 2026. Sumber barunya ada di `Assets/_Project/Audio/CREDITS_AUDIO.txt`, sebagian berlisensi **CC-BY 3.0 (wajib kredit)**. Baris BGM dan jingle sudah sesuai.
+Catatan 23 Desember 2026: untuk file SFX yang juga ada di "Klip Efek Suara Sejak 17 Desember 2026", tabel itulah yang berlaku. Baris BGM, jingle, dan file lain di bawah ini masih sesuai.
 
 | File di `_Project/Audio` | Dipakai untuk (GDD 8) | Sumber |
 | --- | --- | --- |

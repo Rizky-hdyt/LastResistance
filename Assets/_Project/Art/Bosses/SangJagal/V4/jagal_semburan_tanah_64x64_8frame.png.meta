@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 3a7fbb38ed74b4f4988f26a0751ad826
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3962111004544135539
+    second: jagal_semburan_tanah_64x64_8frame_0
+  - first:
+      213: 8034721978118788356
+    second: jagal_semburan_tanah_64x64_8frame_1
+  - first:
+      213: -3366038246077826348
+    second: jagal_semburan_tanah_64x64_8frame_2
+  - first:
+      213: 4272122466484933919
+    second: jagal_semburan_tanah_64x64_8frame_3
+  - first:
+      213: -438957176055453098
+    second: jagal_semburan_tanah_64x64_8frame_4
+  - first:
+      213: 1516286378303959428
+    second: jagal_semburan_tanah_64x64_8frame_5
+  - first:
+      213: 2055197630212499487
+    second: jagal_semburan_tanah_64x64_8frame_6
+  - first:
+      213: -5847098046538232615
+    second: jagal_semburan_tanah_64x64_8frame_7
+  - first:
+      213: -9155460462164750671
+    second: jagal_semburan_tanah_64x64_8frame_8
+  - first:
+      213: 2281028166318274067
+    second: jagal_semburan_tanah_64x64_8frame_9
+  - first:
+      213: 1289010212049820419
+    second: jagal_semburan_tanah_64x64_8frame_10
+  - first:
+      213: -4137410464706125226
+    second: jagal_semburan_tanah_64x64_8frame_11
+  - first:
+      213: -1275279113546797431
+    second: jagal_semburan_tanah_64x64_8frame_12
+  - first:
+      213: -5668806658376288842
+    second: jagal_semburan_tanah_64x64_8frame_13
+  - first:
+      213: -8704347668233417599
+    second: jagal_semburan_tanah_64x64_8frame_14
+  - first:
+      213: 7412520553984184943
+    second: jagal_semburan_tanah_64x64_8frame_15
+  - first:
+      213: 1881493034594923274
+    second: jagal_semburan_tanah_64x64_8frame_16
+  - first:
+      213: -1917519466903006658
+    second: jagal_semburan_tanah_64x64_8frame_17
+  - first:
+      213: -1813580663865948231
+    second: jagal_semburan_tanah_64x64_8frame_18
+  - first:
+      213: 7182511467575309634
+    second: jagal_semburan_tanah_64x64_8frame_19
+  - first:
+      213: 7482104912726049393
+    second: jagal_semburan_tanah_64x64_8frame_20
+  - first:
+      213: -7058078394148554751
+    second: jagal_semburan_tanah_64x64_8frame_21
+  - first:
+      213: 7883149029807661694
+    second: jagal_semburan_tanah_64x64_8frame_22
+  - first:
+      213: 88562896182413728
+    second: jagal_semburan_tanah_64x64_8frame_23
+  - first:
+      213: 8241361595903493185
+    second: jagal_semburan_tanah_64x64_8frame_24
+  - first:
+      213: -6616162463493874665
+    second: jagal_semburan_tanah_64x64_8frame_25
+  - first:
+      213: 8142854824954158821
+    second: jagal_semburan_tanah_64x64_8frame_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e0b759801c309c0800000000000000
+      internalID: -3962111004544135539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4055bceb111118f60800000000000000
+      internalID: 8034721978118788356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daf62a9c0e6941d0800000000000000
+      internalID: -3366038246077826348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15dcc3afb0a94b30800000000000000
+      internalID: 4272122466484933919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a2b9926c288e9f0800000000000000
+      internalID: -438957176055453098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481329c6d6eea0510800000000000000
+      internalID: 1516286378303959428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f186a041b57858c10800000000000000
+      internalID: 2055197630212499487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_semburan_tanah_64x64_8frame_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc45315e4feadea0800000000000000
+      internalID: -5847098046538232615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_semburan_tanah_64x64_8frame_0: -3962111004544135539
+      jagal_semburan_tanah_64x64_8frame_1: 8034721978118788356
+      jagal_semburan_tanah_64x64_8frame_10: 1289010212049820419
+      jagal_semburan_tanah_64x64_8frame_11: -4137410464706125226
+      jagal_semburan_tanah_64x64_8frame_12: -1275279113546797431
+      jagal_semburan_tanah_64x64_8frame_13: -5668806658376288842
+      jagal_semburan_tanah_64x64_8frame_14: -8704347668233417599
+      jagal_semburan_tanah_64x64_8frame_15: 7412520553984184943
+      jagal_semburan_tanah_64x64_8frame_16: 1881493034594923274
+      jagal_semburan_tanah_64x64_8frame_17: -1917519466903006658
+      jagal_semburan_tanah_64x64_8frame_18: -1813580663865948231
+      jagal_semburan_tanah_64x64_8frame_19: 7182511467575309634
+      jagal_semburan_tanah_64x64_8frame_2: -3366038246077826348
+      jagal_semburan_tanah_64x64_8frame_20: 7482104912726049393
+      jagal_semburan_tanah_64x64_8frame_21: -7058078394148554751
+      jagal_semburan_tanah_64x64_8frame_22: 7883149029807661694
+      jagal_semburan_tanah_64x64_8frame_23: 88562896182413728
+      jagal_semburan_tanah_64x64_8frame_24: 8241361595903493185
+      jagal_semburan_tanah_64x64_8frame_25: -6616162463493874665
+      jagal_semburan_tanah_64x64_8frame_26: 8142854824954158821
+      jagal_semburan_tanah_64x64_8frame_3: 4272122466484933919
+      jagal_semburan_tanah_64x64_8frame_4: -438957176055453098
+      jagal_semburan_tanah_64x64_8frame_5: 1516286378303959428
+      jagal_semburan_tanah_64x64_8frame_6: 2055197630212499487
+      jagal_semburan_tanah_64x64_8frame_7: -5847098046538232615
+      jagal_semburan_tanah_64x64_8frame_8: -9155460462164750671
+      jagal_semburan_tanah_64x64_8frame_9: 2281028166318274067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

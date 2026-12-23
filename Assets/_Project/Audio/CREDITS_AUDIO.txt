@@ -1,6 +1,24 @@
-Last Resistance — Audio SFX Credits
-- Weapon Shots, Explosions, Monster Voices: Michel Baradari (OpenGameArt.org, CC-BY 3.0)
-- Action Weapon & Reload Handling SFX: q009 (OpenGameArt.org, CC-BY 3.0)
-- Assault Rifle Reload: SpringySpringo (OpenGameArt.org, CC0)
-- Impact, Wood/Soft UI & Footstep Foley: Kenney.nl (CC0)
-- Weapon Swishes & General SFX: OpenGameArt.org Community / rubberduck (CC0)
+Last Resistance — Audio Credits
+Per-clip list: Docs/Sumber-Audio.md.
+All SFX below were trimmed, pitch-shifted and filtered.
+
+Attribution required
+- "2 High Quality Explosions" by Michel Baradari, CC-BY 3.0
+  https://opengameart.org/content/2-high-quality-explosions
+- "15 monster grunt/pain/death sounds" by Michel Baradari, CC-BY 3.0
+  https://opengameart.org/content/15-monster-gruntpaindeath-sounds
+- "Q009's weapon sounds" by Q009, CC-BY-SA 3.0 (our modified clips stay CC-BY-SA 3.0)
+  https://opengameart.org/content/q009s-weapon-sounds
+Licenses: https://creativecommons.org/licenses/by/3.0/ and https://creativecommons.org/licenses/by-sa/3.0/
+
+CC0 (credited as thanks)
+- yd: EmptyCity, Factory ambiance, Insistent (music)
+- MintoDog: Heavy Boss Battle 1 (music)
+- Juhani Junkala: Post Apocalyptic Wastelands (music), 512 Sound Effects
+- Kenney: RPG Audio, Impact Sounds, 51 UI sound effects
+- rubberduck: 100 CC0 SFX
+- artisticdude: Swishes Sound Pack
+- SpringySpringo: Gun reload sounds
+- Ben Jaszczak, et al.: The Free Firearm Sound Library
+- Darsycho: Monster snarls
+- OpenGameArt: radio_noise_loop.wav (author name not found yet)

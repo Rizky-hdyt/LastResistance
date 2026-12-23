@@ -1,0 +1,384 @@
+fileFormatVersion: 2
+guid: 314d30e5e8482194a9caf28486c77d18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8902688835342842263
+    second: jagal_lompat_hentak_192x160_8frame_0
+  - first:
+      213: 7397713841053362022
+    second: jagal_lompat_hentak_192x160_8frame_1
+  - first:
+      213: -8119281311529459708
+    second: jagal_lompat_hentak_192x160_8frame_2
+  - first:
+      213: 1110466356305658855
+    second: jagal_lompat_hentak_192x160_8frame_3
+  - first:
+      213: 1618376888217831574
+    second: jagal_lompat_hentak_192x160_8frame_4
+  - first:
+      213: 390897539764369075
+    second: jagal_lompat_hentak_192x160_8frame_5
+  - first:
+      213: 7890856677224565594
+    second: jagal_lompat_hentak_192x160_8frame_6
+  - first:
+      213: -3300760664832290086
+    second: jagal_lompat_hentak_192x160_8frame_7
+  - first:
+      213: -1951762482490845965
+    second: jagal_lompat_hentak_192x160_8frame_8
+  - first:
+      213: -679491601360516441
+    second: jagal_lompat_hentak_192x160_8frame_9
+  - first:
+      213: 6825636436779626330
+    second: jagal_lompat_hentak_192x160_8frame_10
+  - first:
+      213: -4336482246944507264
+    second: jagal_lompat_hentak_192x160_8frame_11
+  - first:
+      213: 4547399669190392403
+    second: jagal_lompat_hentak_192x160_8frame_12
+  - first:
+      213: 2383288297169831811
+    second: jagal_lompat_hentak_192x160_8frame_13
+  - first:
+      213: -4707833790716504596
+    second: jagal_lompat_hentak_192x160_8frame_14
+  - first:
+      213: 249396872961324173
+    second: jagal_lompat_hentak_192x160_8frame_15
+  - first:
+      213: 8950921925609867822
+    second: jagal_lompat_hentak_192x160_8frame_16
+  - first:
+      213: -162855349866005551
+    second: jagal_lompat_hentak_192x160_8frame_17
+  - first:
+      213: -429655955204401957
+    second: jagal_lompat_hentak_192x160_8frame_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966cd873cab437480800000000000000
+      internalID: -8902688835342842263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667e9fd2b85f9a660800000000000000
+      internalID: 7397713841053362022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400a1da3aa4825f80800000000000000
+      internalID: -8119281311529459708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e30f9e744b296f00800000000000000
+      internalID: 1110466356305658855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6980dee8431a57610800000000000000
+      internalID: 1618376888217831574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6ba39cd3fbc6500800000000000000
+      internalID: 390897539764369075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b4d732754f18d60800000000000000
+      internalID: 7890856677224565594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_lompat_hentak_192x160_8frame_7
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2d61cd9a75132d0800000000000000
+      internalID: -3300760664832290086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_lompat_hentak_192x160_8frame_0: -8902688835342842263
+      jagal_lompat_hentak_192x160_8frame_1: 7397713841053362022
+      jagal_lompat_hentak_192x160_8frame_10: 6825636436779626330
+      jagal_lompat_hentak_192x160_8frame_11: -4336482246944507264
+      jagal_lompat_hentak_192x160_8frame_12: 4547399669190392403
+      jagal_lompat_hentak_192x160_8frame_13: 2383288297169831811
+      jagal_lompat_hentak_192x160_8frame_14: -4707833790716504596
+      jagal_lompat_hentak_192x160_8frame_15: 249396872961324173
+      jagal_lompat_hentak_192x160_8frame_16: 8950921925609867822
+      jagal_lompat_hentak_192x160_8frame_17: -162855349866005551
+      jagal_lompat_hentak_192x160_8frame_18: -429655955204401957
+      jagal_lompat_hentak_192x160_8frame_2: -8119281311529459708
+      jagal_lompat_hentak_192x160_8frame_3: 1110466356305658855
+      jagal_lompat_hentak_192x160_8frame_4: 1618376888217831574
+      jagal_lompat_hentak_192x160_8frame_5: 390897539764369075
+      jagal_lompat_hentak_192x160_8frame_6: 7890856677224565594
+      jagal_lompat_hentak_192x160_8frame_7: -3300760664832290086
+      jagal_lompat_hentak_192x160_8frame_8: -1951762482490845965
+      jagal_lompat_hentak_192x160_8frame_9: -679491601360516441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

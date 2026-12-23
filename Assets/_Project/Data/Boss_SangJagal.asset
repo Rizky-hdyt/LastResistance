@@ -47,3 +47,5 @@ MonoBehaviour:
   specialDamage: 23
   specialRange: 3
   specialFromPhase: 2
+  specialLandDistance: 1
+  specialJumpHeight: 3.2

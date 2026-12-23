@@ -23,7 +23,7 @@ using Object = UnityEngine.Object;
 // Efek tebasan tambahan (sulur Satpam, cakar Jagal ronde 3) dilepas: sheet baru sudah menggambar busur tebasannya.
 // The Commander dan map Core hanya diimpor (Final_CoreFacility tetap disembunyikan, keputusan 17 Desember 2026).
 // Jalankan: unity command script run --file AgentScripts/PasangBossBaru.cs --entry PasangBossBaru.Run --args '["all"]'
-// (atau "impor", "level1", "level2", "level3").
+// (atau "impor", "level1", "level2", "level3"). Jangan jalankan "level1" dan "level2" lagi: boss-nya sudah diganti (PasangSatpamPentungan, PasangJagalV4).
 public static class PasangBossBaru
 {
     const string Root = "Assets/_Project";

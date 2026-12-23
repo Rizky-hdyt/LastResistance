@@ -9,7 +9,7 @@ using UnityEngine.UI;
 namespace LastResistance.UI
 {
     /// <summary>
-    /// Layar pembuka dan loading (GDD 6.14, revisi 22 Desember 2026): judul, bar yang mengikuti proses muat Main Menu, lalu
+    /// Layar pembuka dan loading (GDD 6.14, revisi 23 Desember 2026): logo, adegan Rex dan zombie, bar yang mengikuti proses muat Main Menu, lalu
     /// "TEKAN TOMBOL APA SAJA". Scene ini hanya scene pertama di Build Settings dan tidak dimuat dari scene lain, jadi
     /// layar ini hanya tampil saat game dibuka. Kanvasnya ikut ke Main Menu sebentar untuk transisi, lalu dihapus.
     /// </summary>
@@ -21,11 +21,14 @@ namespace LastResistance.UI
         [SerializeField] GameObject content;
         [Tooltip("Lapisan gelap untuk transisi, juga menahan klik ke Main Menu selama transisi")]
         [SerializeField] Image cover;
-        [SerializeField] SegmentBar bar;
-        [Min(1)] [SerializeField] int barSegments = 30;
+        [SerializeField] SplashLogo logo;
+        [SerializeField] SplashStage stage;
+        [SerializeField] SplashBar bar;
+        [Tooltip("\"MEMUAT\" dan angka persen: diganti tulisan petunjuk setelah bar penuh")]
+        [SerializeField] GameObject loadingText;
         [SerializeField] Text percentText;
-        [Tooltip("Tulisan \"TEKAN TOMBOL APA SAJA\": tampil setelah bar penuh")]
-        [SerializeField] GameObject prompt;
+        [Tooltip("Tulisan \"TEKAN TOMBOL APA SAJA\": tampil berdenyut setelah bar penuh")]
+        [SerializeField] CanvasGroup prompt;
         [Tooltip("Suara angin (opsional): ikut hilang saat layar menggelap")]
         [SerializeField] AudioSource ambience;
 
@@ -36,15 +39,15 @@ namespace LastResistance.UI
 
         IEnumerator Start()
         {
-            prompt.SetActive(false);
+            prompt.gameObject.SetActive(false);
             SetCover(1f);
-            ShowProgress(0f);
+            Animate(0f, 0f, false);
             yield return null; // layar pembuka digambar dulu sebelum mulai memuat
 
             var load = SceneManager.LoadSceneAsync(nextScene);
             load.allowSceneActivation = false;
 
-            float dark = 1f, shown = 0f, waited = 0f, blink = 0f;
+            float dark = 1f, shown = 0f, waited = 0f;
             while (true)
             {
                 float dt = Step;
@@ -52,14 +55,15 @@ namespace LastResistance.UI
                 SetCover(dark);
 
                 shown = Mathf.MoveTowards(shown, Mathf.Clamp01(load.progress / ReadyProgress), Rate(dt, data.minBarTime));
-                ShowProgress(shown);
 
                 bool ready = load.progress >= ReadyProgress;
+                Animate(dt, shown, ready && shown >= 1f);
                 if (ready && AnyPress()) break;
                 if (ready && shown >= 1f)
                 {
-                    prompt.SetActive(Mathf.Repeat(blink, data.promptBlinkTime) < data.promptBlinkTime * 0.6f);
-                    blink += dt;
+                    loadingText.SetActive(false);
+                    prompt.gameObject.SetActive(true);
+                    prompt.alpha = 0.65f + 0.35f * Mathf.Cos(waited / data.promptBlinkTime * Mathf.PI * 2f);
                     waited += dt;
                     if (waited >= data.autoContinueTime) break;
                 }
@@ -68,6 +72,7 @@ namespace LastResistance.UI
 
             while (dark < 1f)
             {
+                Animate(Step, shown, shown >= 1f);
                 dark = Mathf.MoveTowards(dark, 1f, Rate(Step, data.fadeOutTime));
                 SetCover(dark);
                 yield return null;
@@ -102,9 +107,11 @@ namespace LastResistance.UI
                 || (m != null && (m.leftButton.wasPressedThisFrame || m.rightButton.wasPressedThisFrame));
         }
 
-        void ShowProgress(float value)
+        void Animate(float dt, float value, bool ready)
         {
-            bar.Set(value, 1f, barSegments);
+            logo.Tick(dt);
+            stage.Tick(dt, value, ready);
+            bar.Tick(dt, value);
             percentText.text = Mathf.FloorToInt(value * 100f) + "%";
         }
 
@@ -113,6 +120,7 @@ namespace LastResistance.UI
             var c = cover.color;
             c.a = alpha * alpha * (3f - 2f * alpha);
             cover.color = c;
+            stage.SoundLevel = 1f - c.a;
             if (ambience != null) ambience.volume = data.ambienceVolume * GameSettings.SfxVolume * (1f - c.a);
         }
     }

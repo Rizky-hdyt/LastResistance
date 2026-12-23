@@ -15,16 +15,17 @@ namespace LastResistance.Bosses
     /// Boss Level 2 Sang Jagal / Spesimen-01 (uji coba boss area, 12 Desember 2026). Pola serangan dari paket map pabrik,
     /// angka dari acuan Brute (Tabel Data 7), tanda serangan dan jeda dari angka umum boss (GDD 5.2).
     /// <list type="bullet">
-    /// <item>Cakar beruntun: 3 tebasan jarak dekat (fase 3: dua rangkaian).</item>
+    /// <item>Tebasan golok beruntun: dari atas lalu menyamping, jarak dekat (fase 3: dua rangkaian).</item>
     /// <item>Terjang: lari sampai menabrak dinding → pusing (celah menyerang, damage titik lemah ×1,5).</item>
-    /// <item>Lompat hantam: mendarat di posisi pemain → damage di sekitar + dua gelombang racun yang bisa dilompati.</item>
-    /// <item>Ludah racun (mulai fase 2): bola melengkung ke sekitar pemain, meninggalkan genangan.</item>
-    /// <item>Cambuk rantai (mulai fase 2): sabetan atas–depan–bawah, jangkauan lebih jauh dari cakar.</item>
-    /// <item>Sembur uap limbah (serangan khusus, mulai fase 2): semburan dari masker gas lurus ke depan setinggi kepala,
-    /// bisa dihindari dengan menjauh. Angka Ground Slam Brute (keputusan 17 Desember 2026).</item>
+    /// <item>Lompat hantam: mendarat di posisi pemain → damage di sekitar + dua gelombang batu yang bisa dilompati.</item>
+    /// <item>Lempar racun (mulai fase 2): bola melengkung ke sekitar pemain dari ayunan golok, meninggalkan genangan.</item>
+    /// <item>Lempar kait (mulai fase 2): rantai diputar lalu dilempar lurus, jangkauan lebih jauh dari golok.</item>
+    /// <item>Lompat tebas (serangan khusus, mulai fase 2): melompat mendekati pemain lalu membelah lantai lurus ke depan,
+    /// bisa dilompati. Angka Ground Slam Brute (keputusan 17 Desember 2026).</item>
     /// <item>Fase 3 (mengamuk): lebih cepat, damage ×1,2, memanggil zombie, hujan asam dari langit-langit.</item>
     /// </list>
     /// Boss hanya berjalan di lantai ruang boss: platform satu arah diabaikan.
+    /// Sprite v4 (zombie tukang jagal, 118 px) dipasang AgentScripts/PasangJagalV4.cs (23 Desember 2026).
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D))]
     public class SangJagalBoss : MonoBehaviour, IArenaBoss, IDamageable, ICheckpointState
@@ -35,9 +36,13 @@ namespace LastResistance.Bosses
             public string name;
             public Sprite[] frames;
             [Min(1f)] public float fps = 8f;
+            [Tooltip("Lama tiap frame, milidetik (opsional, dari panduan paket sprite). Kosong = pakai fps")]
+            public float[] frameMs;
             public bool loop;
             [Tooltip("Frame tanda serangan yang ditahan. -1 = bawaan kode (sheet sebelum 17 Desember 2026)")]
             public int tellFrame = -1;
+            [Tooltip("Selama tanda serangan, ulangi frame ini sampai tellFrame (rantai diputar). 0 atau kurang = tahan satu frame")]
+            public int tellLoopFrom = -1;
             [Tooltip("Frame saat serangan mengenai, berurutan. Kosong = bawaan kode (sheet sebelum 17 Desember 2026)")]
             public int[] hitFrames;
             [Tooltip("Rentang tinggi kaki pemain yang terkena per frame hitFrames, unit dari kaki boss sebelum dikali " +
@@ -64,12 +69,14 @@ namespace LastResistance.Bosses
         [SerializeField] BossVfx dustVfx;
         [Tooltip("Jejak debu saat menerjang (opsional). Kosong = dustVfx")]
         [SerializeField] BossVfx trailVfx;
-        [Tooltip("Kepulan uap limbah untuk serangan khusus Sembur Limbah (opsional, kosong = trailVfx)")]
-        [SerializeField] BossVfx steamVfx;
+        [Tooltip("Semburan tanah penanda ujung jangkauan serangan khusus Lompat Tebas (opsional, kosong = dustVfx)")]
+        [SerializeField] BossVfx specialVfx;
         [SerializeField] BossVfx splashVfx;
         [Tooltip("Penanda merah di lantai sebelum tetes asam jatuh")]
         [SerializeField] BossVfx markerVfx;
         [SerializeField] BossVfx roarVfx;
+        [Tooltip("Letak roarVfx dari kaki boss (x ke arah hadap), unit")]
+        [SerializeField] Vector2 roarOffset = new Vector2(0.5f, 1.85f);
         [Tooltip("Zombie yang dipanggil saat masuk fase 3 (opsional)")]
         [SerializeField] GameObject zombiePrefab;
         [Tooltip("Layer tanah dan dinding: menghentikan terjangan, menjadi sasaran bola racun")]
@@ -193,8 +200,8 @@ namespace LastResistance.Bosses
             float r = Random.value;
 
             if (Raging && Time.time >= nextAcidAt && r < 0.35f) return AcidRain();
-            bool canSteam = Phase >= data.specialFromPhase && lookup.ContainsKey(SteamAnim);
-            if (canSteam && dy < 1.5f && dist <= HalfWidth + data.specialRange && Random.value < 0.3f) return Steam();
+            bool canLeap = Phase >= data.specialFromPhase && lookup.ContainsKey(LeapAnim);
+            if (canLeap && dy < 1.5f && dist <= HalfWidth + data.specialRange && Random.value < 0.3f) return LeapSlash();
             if (dy > 1.5f) // pemain di balkon atau platform: gelombang tanah tidak sampai
             {
                 if (!late) return r < 0.5f ? JumpSlam() : Charge();
@@ -221,7 +228,7 @@ namespace LastResistance.Bosses
             if (Mathf.Abs(dx) > 0.1f) Facing = dx > 0f ? 1 : -1;
         }
 
-        // ---------- Cakar beruntun ----------
+        // ---------- Tebasan golok beruntun ----------
 
         IEnumerator Claw()
         {
@@ -230,19 +237,20 @@ namespace LastResistance.Bosses
             {
                 FacePlayer();
                 CurrentAction = "ClawTell";
-                PlayAnim("cakar", Tell("cakar", 0)); // cakar/golok terangkat = tanda serangan
+                PlayAnim("cakar", Tell("cakar", 0)); // golok terangkat = tanda serangan
                 GameAudio.Play(SfxId.BruteGrowl);
                 yield return Wait(c == 0 ? common.Telegraph(Phase) : common.Telegraph(Phase) * 0.5f);
                 CurrentAction = "Claw";
                 ReleaseHold();
-                // Tiga tebasan: frame 2, 5, 6 (pola paket) atau hitFrames sheet baru.
+                // Satu pemeriksaan kena per tebasan: hitFrames dan hitBands di scene (v4: dari atas, lalu menyamping).
                 int k = 0;
-                foreach (int f in Hits("cakar", 2, 5, 6))
+                var reach = new Vector2(-0.5f, 2.8f);
+                foreach (var (f, band) in Zones("cakar", (2, reach), (5, reach), (6, reach)))
                 {
                     while (frame < f && !animDone) yield return null;
                     var fx = slashCombo != null && slashCombo.Length > 0 ? slashCombo[k++ % slashCombo.Length] : slashVfx;
                     Spawn(fx, Feet + new Vector2(Facing * 1.6f, 1.3f) * spriteScale, Facing);
-                    MeleeHit(data.clawRange, -0.5f, 2.8f * spriteScale, data.slashDamage);
+                    MeleeHit(data.clawRange, band.x * spriteScale, band.y * spriteScale, data.slashDamage);
                 }
                 yield return WaitAnim();
             }
@@ -372,12 +380,12 @@ namespace LastResistance.Bosses
             }
         }
 
-        // ---------- Ludah racun ----------
+        // ---------- Lempar racun ----------
 
         IEnumerator Spit()
         {
             CurrentAction = "SpitTell";
-            PlayAnim("ludah", Tell("ludah", 1)); // kepala menunduk mengumpulkan racun / racun keluar dari masker
+            PlayAnim("ludah", Tell("ludah", 1)); // golok ditarik ke belakang = tanda serangan
             GameAudio.Play(SfxId.BruteGrowl);
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Spit";
@@ -398,18 +406,18 @@ namespace LastResistance.Bosses
             yield return WaitAnim();
         }
 
-        // ---------- Cambuk rantai ----------
+        // ---------- Lempar kait ----------
 
         IEnumerator Chain()
         {
             FacePlayer();
             CurrentAction = "ChainTell";
-            PlayAnim("rantai", Tell("rantai", 0)); // rantai/golok diayun di belakang = tanda serangan
+            PlayAnim("rantai", Tell("rantai", 0)); // rantai diputar di atas kepala = tanda serangan
             GameAudio.Play(SfxId.BruteGrowl);
             yield return Wait(common.Telegraph(Phase));
             CurrentAction = "Chain";
             ReleaseHold();
-            // Sheet lama: sabetan atas (frame 2), depan (3), bawah (4). Sheet baru: hitFrames + hitBands. Paling banyak sekali kena.
+            // Bawaan kode untuk sheet lama; sheet v4 memakai hitFrames + hitBands. Paling banyak sekali kena.
             var zones = Zones("rantai", (2, new Vector2(1.2f, 3.4f)), (3, new Vector2(0.3f, 2.2f)), (4, new Vector2(-0.5f, 1.2f)));
             foreach (var (f, band) in zones)
             {
@@ -419,31 +427,55 @@ namespace LastResistance.Bosses
             yield return WaitAnim();
         }
 
-        // ---------- Sembur uap limbah (serangan khusus) ----------
+        // ---------- Lompat tebas (serangan khusus) ----------
 
-        const string SteamAnim = "sembur_limbah";
+        const string LeapAnim = "lompat_tebas";
 
-        IEnumerator Steam()
+        IEnumerator LeapSlash()
         {
             FacePlayer();
             CurrentAction = "SpecialTell";
-            PlayAnim(SteamAnim, Tell(SteamAnim, 2)); // uap mulai bocor dari masker = tanda serangan
+            int tell = Tell(LeapAnim, 3);
+            PlayAnim(LeapAnim, tell); // merunduk, golok ditarik ke belakang = tanda serangan
             GameAudio.Play(SfxId.BruteGrowl);
             yield return Wait(common.Telegraph(Phase));
+
             CurrentAction = "Special";
+            // Setelah mendarat: lurus ke depan sejauh specialRange dari tepi tubuh, setinggi pinggang (bisa dilompati).
+            var waist = new Vector2(-0.5f, 1.5f);
+            var zones = Zones(LeapAnim, (10, waist), (11, waist), (12, waist));
+            int land = zones[0].Item1;
+            // Lompat maju sampai pemain specialLandDistance di depan tepi tubuh. Lama di udara = lama frame di udara.
+            float x0 = transform.position.x;
+            float ahead = (player.transform.position.x - x0) * Facing - HalfWidth - data.specialLandDistance;
+            float x1 = Mathf.Clamp(x0 + Facing * Mathf.Clamp(ahead, 0f, data.specialRange), arenaLeft + HalfWidth, arenaRight - HalfWidth);
+            float duration = 0f;
+            for (int i = tell + 1; i < land; i++) duration += FrameTime(i);
             ReleaseHold();
-            // Semburan setinggi kepala, lurus ke depan sejauh specialRange dari tepi tubuh. Kepulan uap di sepanjang
-            // jangkauan menandai batasnya. Paling banyak sekali kena.
-            var zones = Zones(SteamAnim, (3, new Vector2(-0.4f, 1.7f)), (4, new Vector2(-0.4f, 1.7f)), (5, new Vector2(-0.4f, 1.7f)));
-            bool hit = false;
+            Spawn(dustVfx, Feet + new Vector2(0f, 0.1f), Facing);
+            body.bodyType = RigidbodyType2D.Kinematic;
+            body.linearVelocity = Vector2.zero;
+            for (float t = 0f; t < duration; t += Time.fixedDeltaTime)
+            {
+                float u = Mathf.Clamp01(t / duration);
+                body.MovePosition(new Vector2(Mathf.Lerp(x0, x1, u), floorY + 4f * data.specialJumpHeight * u * (1f - u)));
+                yield return new WaitForFixedUpdate();
+            }
+            body.MovePosition(new Vector2(x1, floorY));
+            yield return new WaitForFixedUpdate();
+            body.bodyType = RigidbodyType2D.Dynamic;
+
+            bool hit = false; // paling banyak sekali kena
             for (int i = 0; i < zones.Length; i++)
             {
                 var (f, band) = zones[i];
                 while (frame < f && !animDone) yield return null;
-                if (i == 0) { GameAudio.Play(SfxId.BruteSlam); CameraFollow.Shake(0.12f, 0.35f); }
-                float reach = HalfWidth + data.specialRange * (i + 1) / zones.Length;
-                var fx = steamVfx != null ? steamVfx : (trailVfx != null ? trailVfx : dustVfx);
-                Spawn(fx, Feet + new Vector2(Facing * reach, mouthOffset.y - 0.35f), Facing);
+                if (i == 0)
+                {
+                    GameAudio.Play(SfxId.BruteSlam);
+                    CameraFollow.Shake(0.2f, 0.5f);
+                    Spawn(specialVfx != null ? specialVfx : dustVfx, Feet + new Vector2(Facing * (HalfWidth + data.specialRange), 0f), Facing);
+                }
                 if (!hit) hit = MeleeHit(data.specialRange, band.x * spriteScale, band.y * spriteScale, data.specialDamage);
             }
             yield return WaitAnim();
@@ -486,14 +518,19 @@ namespace LastResistance.Bosses
             PlayAnim("aum");
             GameAudio.Play(SfxId.BruteRoar);
             CameraFollow.Shake(0.12f, 0.6f);
-            Spawn(roarVfx, Feet + new Vector2(Facing * 0.5f, 1.85f), Facing);
+            Spawn(roarVfx, Feet + new Vector2(Facing * roarOffset.x, roarOffset.y), Facing);
             yield return Wait(seconds);
         }
 
         IEnumerator PhaseChange(int next)
         {
             IsInvulnerable = true;
-            yield return Roar(common.phaseChangeTime);
+            // Terhuyung lalu aum: jumlah lamanya tetap phaseChangeTime.
+            float until = Time.time + common.phaseChangeTime;
+            CurrentAction = "Hurt";
+            PlayAnim("sakit");
+            yield return WaitAnim();
+            yield return Roar(Mathf.Max(0f, until - Time.time));
             Phase = next;
             if (Raging)
             {
@@ -603,7 +640,7 @@ namespace LastResistance.Bosses
             if (IsDefeated)
             {
                 // Animasi mati (8 frame) selesai → tubuh memudar lalu hilang dari ruang boss.
-                if (!animDone) return;
+                if (!animDone) { if (Time.time >= flashUntil) sprite.color = Color.white; return; } // kilasan terkena tidak menetap
                 if (defeatedAt < 0f) defeatedAt = Time.time;
                 float k = Mathf.Clamp01((Time.time - defeatedAt) / data.corpseTime);
                 sprite.color = new Color(1f, 1f, 1f, 1f - k);
@@ -652,6 +689,7 @@ namespace LastResistance.Bosses
         // Tanda selesai: lepas frame yang ditahan dan lanjut ke frame berikutnya.
         void ReleaseHold()
         {
+            if (holdFrame > frame) frame = holdFrame; // tanda yang berulang bisa sedang di frame sebelum holdFrame
             holdFrame = -1;
             frameStart = Time.time;
             if (anim != null && frame + 1 < anim.frames.Length) { frame++; sprite.sprite = anim.frames[frame]; }
@@ -660,8 +698,14 @@ namespace LastResistance.Bosses
         void StepAnim()
         {
             if (anim == null || anim.frames.Length == 0) return;
-            if (holdFrame >= 0 && frame >= holdFrame) { frame = holdFrame; sprite.sprite = anim.frames[frame]; return; }
-            float dur = 1f / (anim.fps * Speed);
+            float dur = FrameTime(frame);
+            if (holdFrame >= 0 && frame >= holdFrame)
+            {
+                frame = holdFrame;
+                if (anim.tellLoopFrom > 0 && anim.tellLoopFrom < holdFrame && Time.time - frameStart >= dur) { frameStart += dur; frame = anim.tellLoopFrom; }
+                sprite.sprite = anim.frames[frame];
+                return;
+            }
             if (Time.time - frameStart >= dur)
             {
                 frameStart += dur;
@@ -671,6 +715,10 @@ namespace LastResistance.Bosses
                 sprite.sprite = anim.frames[frame];
             }
         }
+
+        // Lama frame ke-i animasi sekarang: frameMs jika diisi, selain itu fps. Fase 3 lebih cepat.
+        float FrameTime(int i) =>
+            (anim.frameMs != null && i < anim.frameMs.Length && anim.frameMs[i] > 0f ? anim.frameMs[i] / 1000f : 1f / anim.fps) / Speed;
 
         int Tell(string name, int fallback) => lookup.TryGetValue(name, out var a) && a.tellFrame >= 0 ? a.tellFrame : fallback;
 

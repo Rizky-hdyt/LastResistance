@@ -12,6 +12,7 @@ using UnityEngine.UI;
 
 // Uji layar pembuka dan loading (GDD 6.14, 22 Desember 2026). Satu mode sekali jalan, hasil dicetak, tidak menyimpan scene.
 // "mulai"   : dari Edit mode, tekan Play sungguhan, tanpa tombol: pembuka -> loading -> Main Menu sendiri. Mengambil foto.
+// "adegan"  : (Play mode) foto logo jatuh dan adegan tembak, lalu periksa semua zombie kalah sebelum masuk Main Menu sendiri.
 // "tombol"  : (Play mode) Enter melewati layar, Enter diulang selama transisi tidak boleh memilih Start Game.
 // "klik"    : (Play mode) klik di tempat Start Game melewati layar tanpa ikut menekan Start Game.
 // "kembali" : (Play mode) kembali ke Main Menu dari Pilih Map, Ranking, dan Pause di level: pembuka tidak tampil lagi.
@@ -24,7 +25,7 @@ public static class UjiLayarPembuka
 
     static SplashScreen Layar => Object.FindAnyObjectByType<SplashScreen>();
     static float Gelap(SplashScreen s) => s.transform.Find("Area/Gelap").GetComponent<Image>().color.a;
-    static string Persen(SplashScreen s) => s.transform.Find("Area/Isi/PanelMuat/Persen")?.GetComponent<Text>().text;
+    static string Persen(SplashScreen s) => s.transform.Find("Area/Isi/Tulisan_Memuat/Persen")?.GetComponent<Text>().text;
     static bool Petunjuk(SplashScreen s) => s.transform.Find("Area/Isi/Petunjuk").gameObject.activeInHierarchy;
     static string Scene => SceneManager.GetActiveScene().name;
 
@@ -64,9 +65,30 @@ public static class UjiLayarPembuka
         {
             var kb = InputSystem.GetDevice<Keyboard>(); var mouse = InputSystem.GetDevice<Mouse>();
             async Task Enter() { InputSystem.QueueStateEvent(kb, new KeyboardState(Key.Enter)); await Wait(0.05f); InputSystem.QueueStateEvent(kb, new KeyboardState()); await Wait(0.05f); }
-            if (mode == "tombol")
+            if (mode == "adegan")
             {
-                SceneManager.LoadScene("SplashScreen"); await Until(() => Layar != null, 5f);
+                SceneManager.LoadScene("SplashScreen"); await Wait(0.1f); await Until(() => Layar != null, 5f);
+                var zombie = Enumerable.Range(1, 4).Select(i => Layar.transform.Find("Area/Isi/Zombie_" + i).GetComponent<Image>()).ToArray();
+                bool Kalah(Image z) => z.sprite.name.Contains("kena_mati");
+                float t0 = Now, siap = -1f, habis = -1f; int foto = 0, tembak = 0; float maju = -999f;
+                float[] saat = { 0.55f, 0.85f, 1.05f }, lawan = { 0.53f, 1.25f, 2.6f };
+                while (Layar != null && Scene == "SplashScreen" && Now - t0 < 15f)
+                {
+                    if (siap < 0f && Petunjuk(Layar)) siap = Now;
+                    if (foto < 3 && Now - t0 >= saat[foto]) ScreenCapture.CaptureScreenshot(Foto + "adegan_" + ++foto + ".png");
+                    else if (foto >= 3 && foto < 6 && siap > 0f && Now - siap >= lawan[foto - 3]) ScreenCapture.CaptureScreenshot(Foto + "adegan_" + ++foto + ".png");
+                    int k = zombie.Count(Kalah);
+                    if (k > tembak) { log.AppendLine($"  zombie {k} kena, {Now - siap:0.00}s setelah siap"); tembak = k; }
+                    if (k == 4 && habis < 0f) habis = Now - siap;
+                    foreach (var z in zombie) if (!Kalah(z)) maju = Mathf.Max(maju, z.rectTransform.anchoredPosition.x);
+                    await Task.Yield();
+                }
+                float rexX = 100f;
+                log.AppendLine($"Semua zombie kalah {habis:0.00}s setelah siap; masuk menu {Now - siap:0.00}s; jarak terdekat ke Rex {rexX - maju:0} px -> {(habis > 0f && maju < rexX - 60f ? "OK" : "GAGAL")}");
+            }
+            else if (mode == "tombol")
+            {
+                SceneManager.LoadScene("SplashScreen"); await Wait(0.1f); await Until(() => Layar != null, 5f);
                 float t0 = Now;
                 await Until(() => Layar != null && Persen(Layar) == "100%", 8f);
                 log.AppendLine($"Bar penuh t {Now - t0:0.00}s"); t0 = Now;
@@ -84,7 +106,7 @@ public static class UjiLayarPembuka
                 var rt = (RectTransform)GameObject.Find("Pilihan_STARTGAME").transform;
                 Vector2 pos = RectTransformUtility.WorldToScreenPoint(null, rt.TransformPoint(rt.rect.center));
                 async Task Klik() { InputSystem.QueueStateEvent(mouse, new MouseState { position = pos }.WithButton(MouseButton.Left)); await Wait(0.05f); InputSystem.QueueStateEvent(mouse, new MouseState { position = pos }); await Wait(0.05f); }
-                SceneManager.LoadScene("SplashScreen"); await Until(() => Layar != null, 5f);
+                SceneManager.LoadScene("SplashScreen"); await Wait(0.1f); await Until(() => Layar != null, 5f);
                 await Until(() => Layar != null && Persen(Layar) == "100%", 8f);
                 float t0 = Now; int n = 0;
                 while (Layar != null && Now - t0 < 6f) { await Klik(); n++; }
