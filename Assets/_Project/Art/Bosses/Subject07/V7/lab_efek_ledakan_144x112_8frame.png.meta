@@ -1,0 +1,588 @@
+fileFormatVersion: 2
+guid: cd870672c7b965247adce36c8c0e0787
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8970776325575112743
+    second: lab_efek_ledakan_144x112_8frame_0
+  - first:
+      213: 6290785218969624468
+    second: lab_efek_ledakan_144x112_8frame_1
+  - first:
+      213: 456599125739389033
+    second: lab_efek_ledakan_144x112_8frame_2
+  - first:
+      213: -3463250176722083843
+    second: lab_efek_ledakan_144x112_8frame_3
+  - first:
+      213: -2219477116482646641
+    second: lab_efek_ledakan_144x112_8frame_4
+  - first:
+      213: -2209205170414055834
+    second: lab_efek_ledakan_144x112_8frame_5
+  - first:
+      213: 2347019427839599655
+    second: lab_efek_ledakan_144x112_8frame_6
+  - first:
+      213: -3365150936349854224
+    second: lab_efek_ledakan_144x112_8frame_7
+  - first:
+      213: -554550942926958462
+    second: lab_efek_ledakan_144x112_8frame_8
+  - first:
+      213: -6379624858486055047
+    second: lab_efek_ledakan_144x112_8frame_9
+  - first:
+      213: 713970130829219971
+    second: lab_efek_ledakan_144x112_8frame_10
+  - first:
+      213: 548049267901190641
+    second: lab_efek_ledakan_144x112_8frame_11
+  - first:
+      213: 1974509263250674621
+    second: lab_efek_ledakan_144x112_8frame_12
+  - first:
+      213: 8950662602091588350
+    second: lab_efek_ledakan_144x112_8frame_13
+  - first:
+      213: 1904654123303332914
+    second: lab_efek_ledakan_144x112_8frame_14
+  - first:
+      213: 8816311825186073804
+    second: lab_efek_ledakan_144x112_8frame_15
+  - first:
+      213: -330776337717023137
+    second: lab_efek_ledakan_144x112_8frame_16
+  - first:
+      213: 6684966166166298753
+    second: lab_efek_ledakan_144x112_8frame_17
+  - first:
+      213: 4975324057939091996
+    second: lab_efek_ledakan_144x112_8frame_18
+  - first:
+      213: -2068963046491419788
+    second: lab_efek_ledakan_144x112_8frame_19
+  - first:
+      213: 1833104074399911979
+    second: lab_efek_ledakan_144x112_8frame_20
+  - first:
+      213: 5226738241606812058
+    second: lab_efek_ledakan_144x112_8frame_21
+  - first:
+      213: -5725710370321177589
+    second: lab_efek_ledakan_144x112_8frame_22
+  - first:
+      213: 1291117923115484091
+    second: lab_efek_ledakan_144x112_8frame_23
+  - first:
+      213: 4278135732345793116
+    second: lab_efek_ledakan_144x112_8frame_24
+  - first:
+      213: 283855326771307398
+    second: lab_efek_ledakan_144x112_8frame_25
+  - first:
+      213: -8544419736041461477
+    second: lab_efek_ledakan_144x112_8frame_26
+  - first:
+      213: 7938364724228870382
+    second: lab_efek_ledakan_144x112_8frame_27
+  - first:
+      213: 2357886299038225847
+    second: lab_efek_ledakan_144x112_8frame_28
+  - first:
+      213: -7951123321771423576
+    second: lab_efek_ledakan_144x112_8frame_29
+  - first:
+      213: 3934671761992935322
+    second: lab_efek_ledakan_144x112_8frame_30
+  - first:
+      213: -8812275946649787728
+    second: lab_efek_ledakan_144x112_8frame_31
+  - first:
+      213: 8536980117669621928
+    second: lab_efek_ledakan_144x112_8frame_32
+  - first:
+      213: 1198318629994308839
+    second: lab_efek_ledakan_144x112_8frame_33
+  - first:
+      213: -7911669479991019025
+    second: lab_efek_ledakan_144x112_8frame_34
+  - first:
+      213: -873388979121729777
+    second: lab_efek_ledakan_144x112_8frame_35
+  - first:
+      213: 8853241491186450519
+    second: lab_efek_ledakan_144x112_8frame_36
+  - first:
+      213: 4893462911132906481
+    second: lab_efek_ledakan_144x112_8frame_37
+  - first:
+      213: -4279332900887163674
+    second: lab_efek_ledakan_144x112_8frame_38
+  - first:
+      213: 7452766125267903272
+    second: lab_efek_ledakan_144x112_8frame_39
+  - first:
+      213: -6165451102690980205
+    second: lab_efek_ledakan_144x112_8frame_40
+  - first:
+      213: 5944856003075443306
+    second: lab_efek_ledakan_144x112_8frame_41
+  - first:
+      213: -533766637537523823
+    second: lab_efek_ledakan_144x112_8frame_42
+  - first:
+      213: 6179080113071110170
+    second: lab_efek_ledakan_144x112_8frame_43
+  - first:
+      213: 1400313959027318819
+    second: lab_efek_ledakan_144x112_8frame_44
+  - first:
+      213: -4566949945315741174
+    second: lab_efek_ledakan_144x112_8frame_45
+  - first:
+      213: -4372506069429943891
+    second: lab_efek_ledakan_144x112_8frame_46
+  - first:
+      213: 1956756118372490315
+    second: lab_efek_ledakan_144x112_8frame_47
+  - first:
+      213: -431481334291494717
+    second: lab_efek_ledakan_144x112_8frame_48
+  - first:
+      213: -3855133870893658347
+    second: lab_efek_ledakan_144x112_8frame_49
+  - first:
+      213: 2491173158884624873
+    second: lab_efek_ledakan_144x112_8frame_50
+  - first:
+      213: 6603181529290754771
+    second: lab_efek_ledakan_144x112_8frame_51
+  - first:
+      213: 8980752438090012643
+    second: lab_efek_ledakan_144x112_8frame_52
+  - first:
+      213: -1305467149578066844
+    second: lab_efek_ledakan_144x112_8frame_53
+  - first:
+      213: -5668996017567956314
+    second: lab_efek_ledakan_144x112_8frame_54
+  - first:
+      213: 1267385075809542737
+    second: lab_efek_ledakan_144x112_8frame_55
+  - first:
+      213: -8651169862239362615
+    second: lab_efek_ledakan_144x112_8frame_56
+  - first:
+      213: 2800237832366970215
+    second: lab_efek_ledakan_144x112_8frame_57
+  - first:
+      213: 1532562924875196229
+    second: lab_efek_ledakan_144x112_8frame_58
+  - first:
+      213: -832533706161407899
+    second: lab_efek_ledakan_144x112_8frame_59
+  - first:
+      213: 1741293023313979001
+    second: lab_efek_ledakan_144x112_8frame_60
+  - first:
+      213: -7377277205989825392
+    second: lab_efek_ledakan_144x112_8frame_61
+  - first:
+      213: -5105492755819398263
+    second: lab_efek_ledakan_144x112_8frame_62
+  - first:
+      213: 5948524187882502654
+    second: lab_efek_ledakan_144x112_8frame_63
+  - first:
+      213: 1484818413315610017
+    second: lab_efek_ledakan_144x112_8frame_64
+  - first:
+      213: 1338228419369062155
+    second: lab_efek_ledakan_144x112_8frame_65
+  - first:
+      213: 8314631294058728485
+    second: lab_efek_ledakan_144x112_8frame_66
+  - first:
+      213: -2334292942047114847
+    second: lab_efek_ledakan_144x112_8frame_67
+  - first:
+      213: 6659805467614433966
+    second: lab_efek_ledakan_144x112_8frame_68
+  - first:
+      213: 595482700150276513
+    second: lab_efek_ledakan_144x112_8frame_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d78c9a0676618380800000000000000
+      internalID: -8970776325575112743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f56fe93db5d4750800000000000000
+      internalID: 6290785218969624468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96043765c7a265600800000000000000
+      internalID: 456599125739389033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffdb28305010ffc0800000000000000
+      internalID: -3463250176722083843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d81f46255d231e0800000000000000
+      internalID: -2219477116482646641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e83853a935751e0800000000000000
+      internalID: -2209205170414055834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_6
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724e15d0cb9429020800000000000000
+      internalID: 2347019427839599655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_efek_ledakan_144x112_8frame_7
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f53b4f7d059c41d0800000000000000
+      internalID: -3365150936349854224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lab_efek_ledakan_144x112_8frame_0: -8970776325575112743
+      lab_efek_ledakan_144x112_8frame_1: 6290785218969624468
+      lab_efek_ledakan_144x112_8frame_10: 713970130829219971
+      lab_efek_ledakan_144x112_8frame_11: 548049267901190641
+      lab_efek_ledakan_144x112_8frame_12: 1974509263250674621
+      lab_efek_ledakan_144x112_8frame_13: 8950662602091588350
+      lab_efek_ledakan_144x112_8frame_14: 1904654123303332914
+      lab_efek_ledakan_144x112_8frame_15: 8816311825186073804
+      lab_efek_ledakan_144x112_8frame_16: -330776337717023137
+      lab_efek_ledakan_144x112_8frame_17: 6684966166166298753
+      lab_efek_ledakan_144x112_8frame_18: 4975324057939091996
+      lab_efek_ledakan_144x112_8frame_19: -2068963046491419788
+      lab_efek_ledakan_144x112_8frame_2: 456599125739389033
+      lab_efek_ledakan_144x112_8frame_20: 1833104074399911979
+      lab_efek_ledakan_144x112_8frame_21: 5226738241606812058
+      lab_efek_ledakan_144x112_8frame_22: -5725710370321177589
+      lab_efek_ledakan_144x112_8frame_23: 1291117923115484091
+      lab_efek_ledakan_144x112_8frame_24: 4278135732345793116
+      lab_efek_ledakan_144x112_8frame_25: 283855326771307398
+      lab_efek_ledakan_144x112_8frame_26: -8544419736041461477
+      lab_efek_ledakan_144x112_8frame_27: 7938364724228870382
+      lab_efek_ledakan_144x112_8frame_28: 2357886299038225847
+      lab_efek_ledakan_144x112_8frame_29: -7951123321771423576
+      lab_efek_ledakan_144x112_8frame_3: -3463250176722083843
+      lab_efek_ledakan_144x112_8frame_30: 3934671761992935322
+      lab_efek_ledakan_144x112_8frame_31: -8812275946649787728
+      lab_efek_ledakan_144x112_8frame_32: 8536980117669621928
+      lab_efek_ledakan_144x112_8frame_33: 1198318629994308839
+      lab_efek_ledakan_144x112_8frame_34: -7911669479991019025
+      lab_efek_ledakan_144x112_8frame_35: -873388979121729777
+      lab_efek_ledakan_144x112_8frame_36: 8853241491186450519
+      lab_efek_ledakan_144x112_8frame_37: 4893462911132906481
+      lab_efek_ledakan_144x112_8frame_38: -4279332900887163674
+      lab_efek_ledakan_144x112_8frame_39: 7452766125267903272
+      lab_efek_ledakan_144x112_8frame_4: -2219477116482646641
+      lab_efek_ledakan_144x112_8frame_40: -6165451102690980205
+      lab_efek_ledakan_144x112_8frame_41: 5944856003075443306
+      lab_efek_ledakan_144x112_8frame_42: -533766637537523823
+      lab_efek_ledakan_144x112_8frame_43: 6179080113071110170
+      lab_efek_ledakan_144x112_8frame_44: 1400313959027318819
+      lab_efek_ledakan_144x112_8frame_45: -4566949945315741174
+      lab_efek_ledakan_144x112_8frame_46: -4372506069429943891
+      lab_efek_ledakan_144x112_8frame_47: 1956756118372490315
+      lab_efek_ledakan_144x112_8frame_48: -431481334291494717
+      lab_efek_ledakan_144x112_8frame_49: -3855133870893658347
+      lab_efek_ledakan_144x112_8frame_5: -2209205170414055834
+      lab_efek_ledakan_144x112_8frame_50: 2491173158884624873
+      lab_efek_ledakan_144x112_8frame_51: 6603181529290754771
+      lab_efek_ledakan_144x112_8frame_52: 8980752438090012643
+      lab_efek_ledakan_144x112_8frame_53: -1305467149578066844
+      lab_efek_ledakan_144x112_8frame_54: -5668996017567956314
+      lab_efek_ledakan_144x112_8frame_55: 1267385075809542737
+      lab_efek_ledakan_144x112_8frame_56: -8651169862239362615
+      lab_efek_ledakan_144x112_8frame_57: 2800237832366970215
+      lab_efek_ledakan_144x112_8frame_58: 1532562924875196229
+      lab_efek_ledakan_144x112_8frame_59: -832533706161407899
+      lab_efek_ledakan_144x112_8frame_6: 2347019427839599655
+      lab_efek_ledakan_144x112_8frame_60: 1741293023313979001
+      lab_efek_ledakan_144x112_8frame_61: -7377277205989825392
+      lab_efek_ledakan_144x112_8frame_62: -5105492755819398263
+      lab_efek_ledakan_144x112_8frame_63: 5948524187882502654
+      lab_efek_ledakan_144x112_8frame_64: 1484818413315610017
+      lab_efek_ledakan_144x112_8frame_65: 1338228419369062155
+      lab_efek_ledakan_144x112_8frame_66: 8314631294058728485
+      lab_efek_ledakan_144x112_8frame_67: -2334292942047114847
+      lab_efek_ledakan_144x112_8frame_68: 6659805467614433966
+      lab_efek_ledakan_144x112_8frame_69: 595482700150276513
+      lab_efek_ledakan_144x112_8frame_7: -3365150936349854224
+      lab_efek_ledakan_144x112_8frame_8: -554550942926958462
+      lab_efek_ledakan_144x112_8frame_9: -6379624858486055047
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

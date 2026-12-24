@@ -16,8 +16,12 @@ namespace LastResistance.UI
         [SerializeField] Text keyText;
         [Tooltip("Label di kanan tutup tombol (opsional)")]
         [SerializeField] RectTransform label;
-        [Tooltip("Lebar satu huruf font pixel + jarak, piksel")]
-        [Min(1)] [SerializeField] int charWidth = 6;
+        [Tooltip("Ruang kosong di kiri dan kanan huruf tombol, piksel")]
+        [Min(0)] [SerializeField] int padding = 3;
+        [Tooltip("Jarak tutup tombol ke label, piksel")]
+        [Min(0)] [SerializeField] int labelGap = 4;
+        [Tooltip("Lebar nama tombol paling panjang, piksel. Nama yang lebih panjang dipendekkan (0 = tanpa batas)")]
+        [Min(0)] [SerializeField] int maxKeyWidth;
 
         InputAction input;
         string shown;
@@ -33,13 +37,14 @@ namespace LastResistance.UI
         {
             if (Time.unscaledTime < nextCheck || input == null) return;
             nextCheck = Time.unscaledTime + 0.5f; // cukup sesekali; binding jarang berubah
-            string key = input.GetBindingDisplayString().ToUpperInvariant();
+            string key = KeyNames.Fit(keyText.font, KeyNames.First(input), maxKeyWidth);
             if (key == shown) return;
             shown = key;
             keyText.text = key;
-            float w = key.Length * charWidth + 5;
+            if (keyCap == null) return; // hanya huruf (pojok slot HUD)
+            float w = KeyNames.CapWidth(keyText.font, key, padding);
             keyCap.sizeDelta = new Vector2(w, keyCap.sizeDelta.y);
-            if (label != null) label.anchoredPosition = new Vector2(keyCap.anchoredPosition.x + w + 3f, label.anchoredPosition.y);
+            if (label != null) label.anchoredPosition = new Vector2(keyCap.anchoredPosition.x + w + labelGap, label.anchoredPosition.y);
         }
     }
 }

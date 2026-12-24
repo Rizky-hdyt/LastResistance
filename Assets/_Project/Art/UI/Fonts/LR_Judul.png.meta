@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: cbad30c5d27d86a4094dbec666dba020
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7105824917594897522
+    second: LR_Judul_0
+  - first:
+      213: -711614029045176505
+    second: LR_Judul_1
+  - first:
+      213: -6807238642571905285
+    second: LR_Judul_2
+  - first:
+      213: -328388803800122465
+    second: LR_Judul_3
+  - first:
+      213: -6975848343077321717
+    second: LR_Judul_4
+  - first:
+      213: -3673928909304681020
+    second: LR_Judul_5
+  - first:
+      213: -1334259372142409141
+    second: LR_Judul_6
+  - first:
+      213: -5574117030587531966
+    second: LR_Judul_7
+  - first:
+      213: 5456993594615444312
+    second: LR_Judul_8
+  - first:
+      213: 5346008331633647563
+    second: LR_Judul_9
+  - first:
+      213: 6486601085244298094
+    second: LR_Judul_10
+  - first:
+      213: 3020865607410917610
+    second: LR_Judul_11
+  - first:
+      213: -2341639876911328579
+    second: LR_Judul_12
+  - first:
+      213: 5132072120995863709
+    second: LR_Judul_13
+  - first:
+      213: -8443526919910442362
+    second: LR_Judul_14
+  - first:
+      213: -1027688310140669283
+    second: LR_Judul_15
+  - first:
+      213: 1291539190155354041
+    second: LR_Judul_16
+  - first:
+      213: 2778814057347601832
+    second: LR_Judul_17
+  - first:
+      213: -7187933608590944612
+    second: LR_Judul_18
+  - first:
+      213: 5743738352135607704
+    second: LR_Judul_19
+  - first:
+      213: -4035978328748793844
+    second: LR_Judul_20
+  - first:
+      213: 6482138159546797667
+    second: LR_Judul_21
+  - first:
+      213: 2941904893543185205
+    second: LR_Judul_22
+  - first:
+      213: -4498639390066035717
+    second: LR_Judul_23
+  - first:
+      213: -4633199782251137166
+    second: LR_Judul_24
+  - first:
+      213: -7030483630944874652
+    second: LR_Judul_25
+  - first:
+      213: 1067552337929396814
+    second: LR_Judul_26
+  - first:
+      213: -8753120664301808757
+    second: LR_Judul_27
+  - first:
+      213: -8798539473954962263
+    second: LR_Judul_28
+  - first:
+      213: 1461525583133598562
+    second: LR_Judul_29
+  - first:
+      213: -3954244768903243732
+    second: LR_Judul_30
+  - first:
+      213: 6146089396974814022
+    second: LR_Judul_31
+  - first:
+      213: 3610744249568164089
+    second: LR_Judul_32
+  - first:
+      213: -3462397108141708772
+    second: LR_Judul_33
+  - first:
+      213: 3398362298667445553
+    second: LR_Judul_34
+  - first:
+      213: 8911047961875657673
+    second: LR_Judul_35
+  - first:
+      213: 7352109133234638370
+    second: LR_Judul_36
+  - first:
+      213: 3243777468126054717
+    second: LR_Judul_37
+  - first:
+      213: 1634734689314783512
+    second: LR_Judul_38
+  - first:
+      213: -3209370205758865960
+    second: LR_Judul_39
+  - first:
+      213: 2527976222457503305
+    second: LR_Judul_40
+  - first:
+      213: 2642351927099251030
+    second: LR_Judul_41
+  - first:
+      213: -8320260567360929220
+    second: LR_Judul_42
+  - first:
+      213: 47707096790379971
+    second: LR_Judul_43
+  - first:
+      213: -8492930134882655979
+    second: LR_Judul_44
+  - first:
+      213: 1240492717841962878
+    second: LR_Judul_45
+  - first:
+      213: 5733807907994394505
+    second: LR_Judul_46
+  - first:
+      213: -4976450033416805465
+    second: LR_Judul_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LR_Judul_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 53
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8303aeb2e9036d90800000000000000
+      internalID: -7105824917594897522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747e3959fc6df16f0800000000000000
+      internalID: -711614029045176505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 47
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf670385584d781a0800000000000000
+      internalID: -6807238642571905285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 47
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b37417f14517bf0800000000000000
+      internalID: -328388803800122465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 29
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0401ef34eec03f90800000000000000
+      internalID: -6975848343077321717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 47
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd2bde4f15930dc0800000000000000
+      internalID: -3673928909304681020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_6
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a47359b22cb7de0800000000000000
+      internalID: -1334259372142409141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_7
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 47
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dff57f712c4a2b0800000000000000
+      internalID: -5574117030587531966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_8
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853b2ac03c22bbb40800000000000000
+      internalID: 5456993594615444312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_9
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf5d45d046d03a40800000000000000
+      internalID: 5346008331633647563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_10
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6356adc159050a50800000000000000
+      internalID: 6486601085244298094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_11
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae02ce3c3454ce920800000000000000
+      internalID: 3020865607410917610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db29fc040f2d08fd0800000000000000
+      internalID: -2341639876911328579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cd4a53768c83740800000000000000
+      internalID: 5132072120995863709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_14
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a3a47800192da80800000000000000
+      internalID: -8443526919910442362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_15
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927e364deaecb1f0800000000000000
+      internalID: -1027688310140669283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf94b2fc087ce110800000000000000
+      internalID: 1291539190155354041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_17
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5d01199a4509620800000000000000
+      internalID: 2778814057347601832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9658de57745f3c90800000000000000
+      internalID: -7187933608590944612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89594d1899bd5bf40800000000000000
+      internalID: 5743738352135607704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00e0c1f7135df7c0800000000000000
+      internalID: -4035978328748793844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_21
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 34
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e8ac0ff4e25f950800000000000000
+      internalID: 6482138159546797667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_22
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bff9ee9eeb3d820800000000000000
+      internalID: 2941904893543185205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_23
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b88e3f4f9191c0800000000000000
+      internalID: -4498639390066035717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277f085885193bfb0800000000000000
+      internalID: -4633199782251137166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_25
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 29
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f05520364be6e90800000000000000
+      internalID: -7030483630944874652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_26
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 29
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e426b69f135b0de00800000000000000
+      internalID: 1067552337929396814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83d820c12ba68680800000000000000
+      internalID: -8753120664301808757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_28
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a489a017fe45e580800000000000000
+      internalID: -8798539473954962263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_29
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 29
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263e2dc36c1684410800000000000000
+      internalID: 1461525583133598562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_30
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 29
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28539a4553bf19c0800000000000000
+      internalID: -3954244768903243732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_31
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6438a704ebb4b4550800000000000000
+      internalID: 6146089396974814022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f87b42b3c0fb1230800000000000000
+      internalID: 3610744249568164089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aafd9bc2813ffc0800000000000000
+      internalID: -3462397108141708772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 11
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d272e5188692f20800000000000000
+      internalID: 3398362298667445553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_35
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 11
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3311898e66aab70800000000000000
+      internalID: 8911047961875657673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e0b54bd40f70660800000000000000
+      internalID: 7352109133234638370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_37
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39c116cb66340d20800000000000000
+      internalID: 3243777468126054717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_38
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811cd9ae98ebfa610800000000000000
+      internalID: 1634734689314783512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_39
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd35054dc60673d0800000000000000
+      internalID: -3209370205758865960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_40
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e96340bfc251320800000000000000
+      internalID: 2527976222457503305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659d152f3158ba420800000000000000
+      internalID: 2642351927099251030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_42
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3203cbb81f788c80800000000000000
+      internalID: -8320260567360929220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_43
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cda47d0a5d79a000800000000000000
+      internalID: 47707096790379971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_44
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 11
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511eb103a0d032a80800000000000000
+      internalID: -8492930134882655979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_45
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77dd61fd8d173110800000000000000
+      internalID: 1240492717841962878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_46
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fd45ec9e3929f40800000000000000
+      internalID: 5733807907994394505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LR_Judul_47
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 11
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3e5bb9f0910fab0800000000000000
+      internalID: -4976450033416805465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LR_Judul_0: -7105824917594897522
+      LR_Judul_1: -711614029045176505
+      LR_Judul_10: 6486601085244298094
+      LR_Judul_11: 3020865607410917610
+      LR_Judul_12: -2341639876911328579
+      LR_Judul_13: 5132072120995863709
+      LR_Judul_14: -8443526919910442362
+      LR_Judul_15: -1027688310140669283
+      LR_Judul_16: 1291539190155354041
+      LR_Judul_17: 2778814057347601832
+      LR_Judul_18: -7187933608590944612
+      LR_Judul_19: 5743738352135607704
+      LR_Judul_2: -6807238642571905285
+      LR_Judul_20: -4035978328748793844
+      LR_Judul_21: 6482138159546797667
+      LR_Judul_22: 2941904893543185205
+      LR_Judul_23: -4498639390066035717
+      LR_Judul_24: -4633199782251137166
+      LR_Judul_25: -7030483630944874652
+      LR_Judul_26: 1067552337929396814
+      LR_Judul_27: -8753120664301808757
+      LR_Judul_28: -8798539473954962263
+      LR_Judul_29: 1461525583133598562
+      LR_Judul_3: -328388803800122465
+      LR_Judul_30: -3954244768903243732
+      LR_Judul_31: 6146089396974814022
+      LR_Judul_32: 3610744249568164089
+      LR_Judul_33: -3462397108141708772
+      LR_Judul_34: 3398362298667445553
+      LR_Judul_35: 8911047961875657673
+      LR_Judul_36: 7352109133234638370
+      LR_Judul_37: 3243777468126054717
+      LR_Judul_38: 1634734689314783512
+      LR_Judul_39: -3209370205758865960
+      LR_Judul_4: -6975848343077321717
+      LR_Judul_40: 2527976222457503305
+      LR_Judul_41: 2642351927099251030
+      LR_Judul_42: -8320260567360929220
+      LR_Judul_43: 47707096790379971
+      LR_Judul_44: -8492930134882655979
+      LR_Judul_45: 1240492717841962878
+      LR_Judul_46: 5733807907994394505
+      LR_Judul_47: -4976450033416805465
+      LR_Judul_5: -3673928909304681020
+      LR_Judul_6: -1334259372142409141
+      LR_Judul_7: -5574117030587531966
+      LR_Judul_8: 5456993594615444312
+      LR_Judul_9: 5346008331633647563
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

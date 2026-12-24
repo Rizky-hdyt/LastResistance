@@ -33,7 +33,13 @@ namespace LastResistance.UI
         {
             icon.enabled = sprite != null;
             icon.sprite = sprite;
-            if (sprite != null) icon.rectTransform.sizeDelta = sprite.rect.size; // 1 piksel sprite = 1 unit UI (layar 640 × 360)
+            if (sprite != null)
+            {
+                // 1 piksel sprite = 1 unit UI (layar 640 × 360). Ikon berukuran ganjil digeser setengah agar tetap tepat di piksel.
+                Vector2 size = sprite.rect.size, slot = ((RectTransform)transform).rect.size;
+                icon.rectTransform.sizeDelta = size;
+                icon.rectTransform.anchoredPosition = new Vector2(Mathf.Abs(slot.x - size.x) % 2f, Mathf.Abs(slot.y - size.y) % 2f) * 0.5f;
+            }
             count.text = amount;
             selection.enabled = selected;
         }

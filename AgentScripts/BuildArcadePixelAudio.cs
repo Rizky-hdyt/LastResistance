@@ -10,6 +10,8 @@ using UnityEngine;
 // tanpa mud/mendem dan tanpa frekuensi cempreng melengking.
 // Fokus khusus pada: Tembakan senjata & reload, UI menu/checkpoint/medkit, langkah/pendaratan, melee, granat, dan hit.
 // (BGM dan suara monster/boss tetap dipertahankan seperti yang sudah ada.)
+// DIGANTIKAN 23 Desember 2026: suara tembakan, kena, dan reload sekarang dari AgentScripts/suara/bentuk.js dan PasangSuaraTembak.cs.
+// Skrip ini menimpa klip baru, jangan dijalankan lagi.
 public static class BuildArcadePixelAudio
 {
     const string Pro = @"C:\Users\Lenovo\.gemini\antigravity-cli\brain\a3a719c1-31e9-4a86-b271-1819c7843b6e\scratch\pro_audio\";

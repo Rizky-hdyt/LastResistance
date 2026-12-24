@@ -35,4 +35,4 @@ MonoBehaviour:
   zombieWalkSpeed: 26
   shotInterval: 0.5
   tracerSpeed: 1100
-  shotVolume: 0.45
+  shotVolume: 0.32

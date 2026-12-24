@@ -426,3 +426,36 @@ Catatan:
 - `AgentScripts/HaluskanCahaya.cs` ditulis ulang (versi 2). Hanya isi gambar yang berubah; ukuran gambar, scene, dan collider tetap.
 - Jala hijau bertitik di perancah Kota dihapus. Gambar kartu Pilih Map (`Thumb_*.png`) dipotong ulang dari map yang sudah bersih.
 - Bintang di langit Kota sengaja dibiarkan. Gambar asli paket tetap di `_TinjauMap/cahaya_asli`.
+
+## 26. Revisi 23 Desember 2026 (lanjutan): suara tembakan, tulisan, dan tampilan UI
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 8.1, Tabel Data 15 (baru), Sumber Audio | Satu suara tembakan rifle, suara kena yang mirip untuk semua sasaran, satu bunyi reload, suara musuh menenggelamkan tembakan | 5 variasi tembakan rifle, suara kena per sasaran, zombie mengerang, reload per tahap, keras-lembut diseimbangkan, puncak suara ditahan pembatas | Permintaan tim (suara menembak tidak cocok). Klip dan semua angka: **usulan** |
+| GDD 6.14, Tabel Data 13 | Volume tembakan layar pembuka 0,45, satu klip | 0,32 dan 3 klip bergantian | **Usulan** (mengikuti klip rifle baru) |
+| GDD 7.5, Art Guide 6 | Bingkai logam berkarat, satu font | Panel ungu gelap HUD kit, tiga font pixel, susunan layar seragam, gambar tutup tombol | Permintaan tim (tulisan dan UI/UX lebih rapi). Rinciannya **usulan** |
+| GDD 6.2, 6.7, 6.8, 6.13 | Start Game, Settings, Exit, New Game | MULAI, PENGATURAN, KELUAR, PERMAINAN BARU | **Usulan** |
+| GDD 6.5, 6.6, 6.11 | Kotak tutorial menutupi panel senjata; key item di bawah storage; waktu total kosong tanpa penjelasan | Kotak tutorial di antara panel; key item di kanan storage; keterangan kapan waktu total dihitung | **Usulan** |
+
+Catatan:
+- Tidak ada fitur, tombol, atau angka gameplay yang berubah. Lama reload dan jeda tembak tetap.
+- UI: `AgentScripts/RapikanUI.cs` membangun ulang tampilan semua scene dan prefab panel; font dari `AgentScripts/BuatHuruf.cs`. Komponen baru `UI/PixelText.cs`, `UI/PixelRow.cs`, `UI/KeyNames.cs`, dan `Interaction/KeyPrompt.cs`.
+- Urutan pembangunan ulang level di catatan bagian sebelumnya tetap berlaku, ditambah `RapikanUI` "semua" di paling akhir (urutan ini belum dicoba ulang).
+- Gambar kartu map sekarang 176 × 80 px dan dipotong `RapikanUI` "gambar". `BuildLayarMenu.GambarKecil` tidak lagi menimpanya, hanya memotong kartu Core Facility.
+- Audio: klip dari `AgentScripts/suara/bentuk.js`, dipasang `AgentScripts/PasangSuaraTembak.cs`. Komponen baru `Core/OutputLimiter.cs`. Penyangga suara proyek 1024 menjadi 512 sampel. `InstallRealAudio`, `BuildArcadePixelAudio`, dan `BuildStudioArcadeAudio` menimpa klip ini, jangan dijalankan lagi.
+- Uji: `AgentScripts/FotoLayar.cs`, `AgentScripts/UjiNavigasi.cs`, `AgentScripts/UjiSuaraTembak.cs`. Suara dinilai dari hasil ukur, jadi masih perlu didengar langsung oleh tim.
+
+## 27. Revisi 24 Desember 2026: tiga serangan khusus per boss
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD A.1, Tabel Data 7, LDD 3.4 | 1 serangan khusus per boss: Hantaman Pentungan, Lompat Tebas, Ledakan Belenggu Psikis | 3 per boss. Satpam Mutan: **Home Run Batu**, **Cakar Bawah Tanah**, **Peluit Anjing**. Sang Jagal: **Golok Membara**, **Laso Kait**, **Seret Golok**. SUBJECT-07: **Lengan Raksasa**, **Bom Kimia**, **Tinju Roket** | Disetujui (permintaan tim) |
+| Tabel Data 7 | Damage 23, jangkauan 3 tile | Damage dari angka yang sudah ada: 23, gelombang 15, kait 32, tinju 26, genangan 4 HP setiap 0,5 detik. Jarak pakai, kecepatan benda, dan peluang 65% bertanda (u) | Damage disetujui. Angka bertanda (u): **usulan** |
+| GDD A.1, Art Guide 8 | SUBJECT-07 84–85 px (helm segel besi) | Subjek percobaan bertangan mutan 118 px, nama tetap. Rex di dua lift samping ikut terjangkau serangan tubuhnya | Disetujui (permintaan tim) |
+| GDD A.1 | Gerakan biasa SUBJECT-07 lama; hantam tanah Satpam dengan kepalan; bisul Satpam jingga | Tusukan suntikan, hantam tangan mutan, terjang, semprotan cairan; hantam tanah Satpam dengan pentungan; bisul kuning pucat. Angka serangan biasa tetap | Mengikuti sheet tim. Pemetaan gerakan: **usulan** |
+
+Catatan:
+- Kode: `BossSpecials` (memilih serangan, tanda, area kena, membersihkan benda) dengan turunan `SatpamSpecials`, `JagalSpecials`, dan `LabSpecials`; angkanya di `Data/Boss_Khusus_*.asset`. Benda serangan: `BossHazard`, `BossDog`, `BossSpore`, dan `BossShockwave`. `IBossBody` = bagian `MutantZombieBoss` dan `SangJagalBoss` yang dipakai serangan khusus. `PlayerMovement.ApplyPull` = seretan Laso Kait. Kode dan angka serangan khusus lama dihapus.
+- Pasang: `AgentScripts/PasangBossKhusus.cs` (sheet, aset, satpam, jagal, lab). Uji: `AgentScripts/UjiBossKhusus.cs` (khusus, biasa, hindar, alami, putus, tamat). `PasangBossBaru`, `PasangJagalV4`, dan `PasangSatpamPentungan` jangan dijalankan lagi.
+- Paket sprite tidak berisi suara, jadi serangan memakai suara boss, reruntuhan, dan granat yang sudah ada.
+- Scene uji `Scenes/Uji/Uji_*` masih memakai boss lama, tanpa serangan khusus.

@@ -228,8 +228,7 @@ public static class BuildAudio
 
         // Suara senjata di data pistol
         var pistol = AssetDatabase.LoadAssetAtPath<RangedWeaponData>(Root + "/Data/Weapon_Pistol_Common.asset");
-        pistol.fireSound = AssetDatabase.LoadAssetAtPath<AudioClip>(SfxDir + "sfx_pistol_fire_01.wav");
-        pistol.reloadSound = AssetDatabase.LoadAssetAtPath<AudioClip>(SfxDir + "sfx_pistol_reload_01.wav");
+        pistol.fireSfx = SfxId.PistolFire; // klipnya dipasang AgentScripts/PasangSuaraTembak.cs
         EditorUtility.SetDirty(pistol);
 
         // GameAudio di scene

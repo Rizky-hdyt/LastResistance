@@ -32,11 +32,14 @@ namespace LastResistance.UI
         [SerializeField] InventorySlotView[] rangedSlots;
         [SerializeField] InventorySlotView[] storageSlots;
         [SerializeField] InventorySlotView[] keySlots;
+        [Tooltip("Nama item yang dipilih")]
+        [SerializeField] Text infoTitle;
+        [Tooltip("Keterangan item yang dipilih")]
         [SerializeField] Text infoText;
         [Tooltip("Ikon yang mengikuti kursor saat item diseret")]
         [SerializeField] Image dragIcon;
 
-        const string DefaultInfo = "Klik item, lalu G untuk membuang. Atau seret keluar panel.";
+        const string DefaultTitle = "Pilih item", DefaultInfo = "Klik item untuk melihat isinya. Seret keluar untuk membuang.";
 
         static InventoryPanel instance;
         InputAction toggleAction, dropAction, useMedkitAction;
@@ -95,7 +98,7 @@ namespace LastResistance.UI
             selected = null;
             dragging = null;
             dragIcon.enabled = false;
-            infoText.text = DefaultInfo;
+            Info((DefaultTitle, DefaultInfo));
             GameAudio.Play(open ? SfxId.UiPause : SfxId.UiResume); // usulan: suara buka/tutup panel sama seperti Pause
             if (open) Refresh();
         }
@@ -120,25 +123,33 @@ namespace LastResistance.UI
                 keySlots[i].Show(i < keys.Count ? keys[i].icon : null, "", selected == keySlots[i]);
         }
 
-        string Describe(InventorySlotView v)
+        void Info((string title, string text) info)
+        {
+            infoTitle.text = info.title;
+            infoText.text = info.text;
+        }
+
+        (string title, string text) Describe(InventorySlotView v)
         {
             switch (v.Kind)
             {
                 case InventorySlotView.SlotKind.Melee:
-                    return $"{weapons.Melee.weaponName}: melee permanen, tidak bisa dibuang";
+                    return (weapons.Melee.weaponName, "Melee permanen, tidak bisa dibuang.");
                 case InventorySlotView.SlotKind.Ranged:
                     var r = weapons.GetRanged(v.Index);
-                    if (r == null) return v.Index == 1 ? "Slot amunisi khusus kosong (dari Secret Mission)" : "Slot senjata kosong";
-                    if (r.special != null) return $"{r.special.displayName} (tombol 3), magazine {r.ammoInMagazine}/{r.data.magazineSize}, cadangan {weapons.GetReserve(r.ammo)}";
-                    return $"{r.data.weaponName} {r.data.rarity} (tombol {v.Index + 2}), magazine {r.ammoInMagazine}/{r.data.magazineSize}. Senjata tetap, tidak bisa dibuang";
+                    if (r == null) return ("Slot kosong", v.Index == 1 ? "Untuk amunisi khusus dari Secret Mission." : "Belum ada senjata.");
+                    string ammo = $"Magazine {r.ammoInMagazine}/{r.data.magazineSize}, cadangan {weapons.GetReserve(r.ammo)}.";
+                    if (r.special != null) return (r.special.displayName, ammo);
+                    return ($"{r.data.weaponName} {r.data.rarity}", ammo + " Tidak bisa dibuang.");
                 case InventorySlotView.SlotKind.Storage:
                     var s = storage.GetSlot(v.Index);
-                    if (s == null) return "Slot storage kosong";
-                    return s.item.kind == ItemKind.Medkit ? $"{s.item.itemName} {s.count}/{s.item.maxStack}. Klik kanan atau C: pakai. G: buang"
-                                                          : $"{s.item.itemName} {s.count}/{s.item.maxStack}. G: buang";
+                    if (s == null) return ("Slot kosong", "Item yang diambil masuk ke sini.");
+                    return ($"{s.item.itemName} {s.count}/{s.item.maxStack}", s.item.kind == ItemKind.Medkit
+                        ? $"Tekan {KeyNames.First(useMedkitAction)} atau klik kanan untuk memakai."
+                        : $"Tekan {KeyNames.First(dropAction)} atau seret keluar panel untuk membuang.");
                 default:
                     var keys = storage.KeyItems;
-                    return v.Index < keys.Count ? $"{keys[v.Index].itemName} (key item)" : "Key item tidak memakai slot storage";
+                    return (v.Index < keys.Count ? keys[v.Index].itemName : "Slot kosong", "Key item tidak memakai slot storage.");
             }
         }
 
@@ -154,7 +165,7 @@ namespace LastResistance.UI
         public void Select(InventorySlotView v)
         {
             selected = v;
-            infoText.text = Describe(v);
+            Info(Describe(v));
             GameAudio.Play(SfxId.UiClick);
         }
 
@@ -176,7 +187,7 @@ namespace LastResistance.UI
         {
             if (!IsMedkit(v))
             {
-                infoText.text = v == null ? "Tidak ada medkit" : "Item ini tidak bisa dipakai dari inventory";
+                Info(v == null ? ("Medkit", "Tidak ada medkit di storage.") : (Describe(v).title, "Tidak bisa dipakai dari inventory."));
                 return;
             }
             if (medkit == null) return;
@@ -188,13 +199,13 @@ namespace LastResistance.UI
         {
             if (!HasContent(v))
             {
-                infoText.text = v.Kind == InventorySlotView.SlotKind.Melee ? "Melee tidak bisa dibuang" : Describe(v);
+                Info(Describe(v));
                 return;
             }
             string what = v.Kind == InventorySlotView.SlotKind.Ranged ? weapons.GetRanged(v.Index).data.weaponName : storage.GetSlot(v.Index).item.itemName;
             bool ok = v.Kind == InventorySlotView.SlotKind.Ranged ? weapons.DropRanged(v.Index) : storage.Drop(v.Index);
             if (!ok) return;
-            infoText.text = $"{what} dibuang";
+            Info((what, "Dibuang."));
             GameAudio.Play(SfxId.UiClick);
             selected = null;
             Refresh();
@@ -205,7 +216,7 @@ namespace LastResistance.UI
             if (e.button != PointerEventData.InputButton.Left || !HasContent(v)) return;
             dragging = v;
             selected = v;
-            infoText.text = Describe(v);
+            Info(Describe(v));
             dragIcon.sprite = v.Kind == InventorySlotView.SlotKind.Ranged ? weapons.GetRanged(v.Index).data.icon : storage.GetSlot(v.Index).item.icon;
             dragIcon.rectTransform.sizeDelta = dragIcon.sprite.rect.size;
             dragIcon.enabled = true;

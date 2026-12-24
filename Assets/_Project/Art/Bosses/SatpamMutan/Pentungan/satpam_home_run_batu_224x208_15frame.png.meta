@@ -1,0 +1,554 @@
+fileFormatVersion: 2
+guid: baf7f0a5f3cb6d84e924d8a214cc6ed4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5907024053489020389
+    second: satpam_home_run_batu_224x208_15frame_0
+  - first:
+      213: -6292447699643585816
+    second: satpam_home_run_batu_224x208_15frame_1
+  - first:
+      213: 2448689549043780349
+    second: satpam_home_run_batu_224x208_15frame_2
+  - first:
+      213: -8895822192182487962
+    second: satpam_home_run_batu_224x208_15frame_3
+  - first:
+      213: 8674693490311691084
+    second: satpam_home_run_batu_224x208_15frame_4
+  - first:
+      213: -3431468619867327278
+    second: satpam_home_run_batu_224x208_15frame_5
+  - first:
+      213: -8942344902758489409
+    second: satpam_home_run_batu_224x208_15frame_6
+  - first:
+      213: 7750102143836653048
+    second: satpam_home_run_batu_224x208_15frame_7
+  - first:
+      213: -2254775061585988994
+    second: satpam_home_run_batu_224x208_15frame_8
+  - first:
+      213: -2501312339586800318
+    second: satpam_home_run_batu_224x208_15frame_9
+  - first:
+      213: 8934660259994378017
+    second: satpam_home_run_batu_224x208_15frame_10
+  - first:
+      213: 736426311975270447
+    second: satpam_home_run_batu_224x208_15frame_11
+  - first:
+      213: -8779208648007444918
+    second: satpam_home_run_batu_224x208_15frame_12
+  - first:
+      213: -6149403945093355355
+    second: satpam_home_run_batu_224x208_15frame_13
+  - first:
+      213: 5717055661347385127
+    second: satpam_home_run_batu_224x208_15frame_14
+  - first:
+      213: 1829762727118683933
+    second: satpam_home_run_batu_224x208_15frame_15
+  - first:
+      213: 2081251339215772731
+    second: satpam_home_run_batu_224x208_15frame_16
+  - first:
+      213: -5833439550366549290
+    second: satpam_home_run_batu_224x208_15frame_17
+  - first:
+      213: -560342995701545758
+    second: satpam_home_run_batu_224x208_15frame_18
+  - first:
+      213: -8062182009740917667
+    second: satpam_home_run_batu_224x208_15frame_19
+  - first:
+      213: -6472128030610430705
+    second: satpam_home_run_batu_224x208_15frame_20
+  - first:
+      213: 8270191167207960201
+    second: satpam_home_run_batu_224x208_15frame_21
+  - first:
+      213: -2148489453791341870
+    second: satpam_home_run_batu_224x208_15frame_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12591c8be8060ea0800000000000000
+      internalID: -5907024053489020389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea250fe72cbca8a0800000000000000
+      internalID: -6292447699643585816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa47ffcb2e7bf120800000000000000
+      internalID: 2448689549043780349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6641de929d0bb8480800000000000000
+      internalID: -8895822192182487962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bfb69d4c3b26870800000000000000
+      internalID: 8674693490311691084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d478ee8879f060d0800000000000000
+      internalID: -3431468619867327278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb22e0480b866e380800000000000000
+      internalID: -8942344902758489409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5806886d4ed8b60800000000000000
+      internalID: 7750102143836653048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72f1cd170e65b0e0800000000000000
+      internalID: -2254775061585988994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_9
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245a0aefdad894dd0800000000000000
+      internalID: -2501312339586800318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_10
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f93c92b2a4efb70800000000000000
+      internalID: 8934660259994378017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_11
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28798834df483a00800000000000000
+      internalID: 736426311975270447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_12
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a469a76bf3cf92680800000000000000
+      internalID: -8779208648007444918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_13
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8235061bde8aaa0800000000000000
+      internalID: -6149403945093355355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_home_run_batu_224x208_15frame_14
+      rect:
+        serializedVersion: 2
+        x: 3136
+        y: 0
+        width: 224
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f2fbf65df075f40800000000000000
+      internalID: 5717055661347385127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satpam_home_run_batu_224x208_15frame_0: -5907024053489020389
+      satpam_home_run_batu_224x208_15frame_1: -6292447699643585816
+      satpam_home_run_batu_224x208_15frame_10: 8934660259994378017
+      satpam_home_run_batu_224x208_15frame_11: 736426311975270447
+      satpam_home_run_batu_224x208_15frame_12: -8779208648007444918
+      satpam_home_run_batu_224x208_15frame_13: -6149403945093355355
+      satpam_home_run_batu_224x208_15frame_14: 5717055661347385127
+      satpam_home_run_batu_224x208_15frame_15: 1829762727118683933
+      satpam_home_run_batu_224x208_15frame_16: 2081251339215772731
+      satpam_home_run_batu_224x208_15frame_17: -5833439550366549290
+      satpam_home_run_batu_224x208_15frame_18: -560342995701545758
+      satpam_home_run_batu_224x208_15frame_19: -8062182009740917667
+      satpam_home_run_batu_224x208_15frame_2: 2448689549043780349
+      satpam_home_run_batu_224x208_15frame_20: -6472128030610430705
+      satpam_home_run_batu_224x208_15frame_21: 8270191167207960201
+      satpam_home_run_batu_224x208_15frame_22: -2148489453791341870
+      satpam_home_run_batu_224x208_15frame_3: -8895822192182487962
+      satpam_home_run_batu_224x208_15frame_4: 8674693490311691084
+      satpam_home_run_batu_224x208_15frame_5: -3431468619867327278
+      satpam_home_run_batu_224x208_15frame_6: -8942344902758489409
+      satpam_home_run_batu_224x208_15frame_7: 7750102143836653048
+      satpam_home_run_batu_224x208_15frame_8: -2254775061585988994
+      satpam_home_run_batu_224x208_15frame_9: -2501312339586800318
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

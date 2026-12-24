@@ -32,6 +32,15 @@ namespace LastResistance.UI
         public Color FullColor { get => fullColor; set => fullColor = value; }
         public bool Blink { get; set; }
 
+        void OnEnable() => ShowFrame(true);
+        void OnDisable() => ShowFrame(false);
+
+        // Bingkai bukan anak bar, jadi ikut disembunyikan saat bar diganti petunjuk lain (misalnya isi ulang).
+        void ShowFrame(bool show)
+        {
+            if (frame != null && frame.TryGetComponent<Image>(out var image)) image.enabled = show;
+        }
+
         /// <summary>Isi bar: <paramref name="value"/> dari <paramref name="max"/>, dibagi <paramref name="segments"/> ruas.</summary>
         public void Set(float value, float max, int segments)
         {

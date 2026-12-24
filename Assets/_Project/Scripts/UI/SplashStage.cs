@@ -21,7 +21,8 @@ namespace LastResistance.UI
         [Tooltip("Posisi Rex saat bar 0% dan 100%, piksel dari tengah layar")]
         [SerializeField] Vector2 rexPath = new Vector2(-360f, 100f);
         [SerializeField] AudioSource gun;
-        [SerializeField] AudioClip gunClip;
+        [Tooltip("Dipakai bergantian, supaya tembakan beruntun tidak terdengar sama persis")]
+        [SerializeField] AudioClip[] gunClips;
 
         [Header("Peluru")]
         [SerializeField] Image tracer;
@@ -87,12 +88,13 @@ namespace LastResistance.UI
 
             if (flying < 0 && shots < zombies.Length && readyTime >= (shots + 1) * data.shotInterval)
             {
+                var clip = gunClips.Length > 0 ? gunClips[shots % gunClips.Length] : null;
                 flying = shots++;
                 shotTime = 0f;
                 tracer.enabled = true;
                 var from = rex.rectTransform.anchoredPosition;
                 tracer.rectTransform.anchoredPosition = new Vector2(rexX - muzzle.x, from.y + muzzle.y);
-                if (gun != null && gunClip != null) gun.PlayOneShot(gunClip, data.shotVolume * GameSettings.SfxVolume);
+                if (gun != null && clip != null) gun.PlayOneShot(clip, data.shotVolume * GameSettings.SfxVolume);
             }
 
             if (flying >= 0)

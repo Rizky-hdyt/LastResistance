@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 144605091092e8449970306093865111, type: 3}
+  m_Name: Boss_Khusus_Jagal
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.JagalSpecialData
+  fromPhase: 2
+  chance: 0.65
+  waveDamage: 15
+  waveSpeed: 7
+  waveHeight: 1
+  fireHeight: 1.5
+  burnDamage: 23
+  burnRange: 2
+  burnMaxDistance: 8
+  lassoDamage: 32
+  lassoHeight: 1
+  lassoMinDistance: 4
+  dragDamage: 23
+  dragSpeed: 9
+  dragStop: 2.5
+  dragRange: 2.3
+  dragMinDistance: 5

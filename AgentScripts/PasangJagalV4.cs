@@ -8,6 +8,8 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
+// DIGANTIKAN 24 Desember 2026 untuk serangan khusus: AgentScripts/PasangBossKhusus.cs mode "jagal". Strip di SangJagal/V4 masih dipakai,
+// tetapi mode "pasang" di sini mengisi field serangan khusus lama yang sudah dihapus. Jangan dijalankan lagi.
 // Boss Level 2 Sang Jagal v4, zombie tukang jagal (23 Desember 2026, permintaan tim: ganti penuh, tinggi 118 px).
 // Sumber: _TinjauMap/BossJagalV4 (hasil ekstrak Assets/Boss_Jagal_v4_Lengkap.zip, tidak diubah).
 //  "sheet"  : baris sheet dipotong jadi strip per animasi, warna dipetakan ke palet master, frame yang melayang 1 px

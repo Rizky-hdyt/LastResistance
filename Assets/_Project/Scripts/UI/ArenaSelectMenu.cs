@@ -62,7 +62,7 @@ namespace LastResistance.UI
         static readonly Color Light = new Color32(0xF4, 0xE9, 0xD8, 0xFF), Dim = new Color32(0x8E, 0x82, 0x99, 0xFF);
         static readonly Color Green = new Color32(0x5B, 0xD1, 0x7A, 0xFF);
         static readonly Color LockedTint = new Color(0.22f, 0.2f, 0.27f);
-        const float StatusX = 6f;
+        const float StatusGap = 5f; // jarak ikon atau lencana ke tulisan status, piksel
 
         static string User => string.IsNullOrEmpty(PlayerSession.Username) ? PlayerSession.DefaultUsername : PlayerSession.Username;
         static string Character => CharacterSelection.Selected != null ? CharacterSelection.Selected.characterName : "Rex";
@@ -153,9 +153,11 @@ namespace LastResistance.UI
                 else if (!ready) { c.status.text = "BELUM TERSEDIA"; c.status.color = Dim; }
                 else if (best >= 0f) c.status.text = $"<color=#5BD17A>SELESAI</color> <color=#F5B041>{AreaTimer.Format(best)}</color>";
                 else c.status.text = "BELUM DIMAINKAN";
-                // Teks status sesudah ikon (12 px) atau lencana BARU (34 px).
+                // Tulisan status mulai sesudah ikon atau lencana BARU.
+                var badge = (RectTransform)c.newBadge.transform;
+                var mark = c.statusIcon.rectTransform;
                 var p = c.status.rectTransform.anchoredPosition;
-                p.x = StatusX + (c.newBadge.activeSelf ? 34f : icon != null ? 13f : 0f);
+                p.x = badge.anchoredPosition.x + (c.newBadge.activeSelf ? badge.sizeDelta.x + StatusGap : icon != null ? mark.sizeDelta.x + StatusGap : 0f);
                 c.status.rectTransform.anchoredPosition = p;
             }
         }
@@ -173,6 +175,8 @@ namespace LastResistance.UI
             recordText.text = best >= 0f ? AreaTimer.Format(best) : "--:--.--";
             secretText.text = SaveSystem.SecretFound(User, Character, a.name) ? "DITEMUKAN" : "BELUM DITEMUKAN";
             startButton.interactable = open && ready;
+            // Dari MULAI, W kembali ke kartu map yang sedang dipilih (bukan ke kartu yang letaknya paling dekat).
+            startButton.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = cards[i].button };
         }
 
         // Map dipilih: sesi baru dengan bekal tersimpan map itu. Hanya permainan dari Ruined City yang dihitung sebagai

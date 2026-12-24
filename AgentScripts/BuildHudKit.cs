@@ -14,6 +14,8 @@ using UnityEngine.UI;
 // tombol isi ulang, slot medkit dan granat, petunjuk, bar boss. Palet kit: panel #161024 (86%), garis #0D0916,
 // sorot #3B2E57, teks #F4E9D8, merah #FF5A5A, oranye #F5B041. Digambar 1:1 piksel (kanvas 640 × 360).
 // Diterapkan ke semua scene level dan scene uji map. Bisa dijalankan ulang.
+// DIGANTIKAN 23 Desember 2026: tampilan layar ini sekarang ditata AgentScripts/RapikanUI.cs. Skrip ini menimpa tampilan baru;
+// bila terpaksa dijalankan, jalankan RapikanUI "semua" sesudahnya.
 public static class BuildHudKit
 {
     const string Root = "Assets/_Project";

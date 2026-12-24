@@ -1,0 +1,464 @@
+fileFormatVersion: 2
+guid: 4dc0e97b0084c094bb5cd105f36d9d0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -779412571731875329
+    second: satpam_efek_pecah_128x64_8frame_0
+  - first:
+      213: -237996059557878998
+    second: satpam_efek_pecah_128x64_8frame_1
+  - first:
+      213: 6712988707483965762
+    second: satpam_efek_pecah_128x64_8frame_2
+  - first:
+      213: 5928519287585888871
+    second: satpam_efek_pecah_128x64_8frame_3
+  - first:
+      213: 7460761067036517831
+    second: satpam_efek_pecah_128x64_8frame_4
+  - first:
+      213: -4120045577811028668
+    second: satpam_efek_pecah_128x64_8frame_5
+  - first:
+      213: 7170661812014571333
+    second: satpam_efek_pecah_128x64_8frame_6
+  - first:
+      213: 8779731773521634482
+    second: satpam_efek_pecah_128x64_8frame_7
+  - first:
+      213: 4260937854580430080
+    second: satpam_efek_pecah_128x64_8frame_8
+  - first:
+      213: -3685733645955246447
+    second: satpam_efek_pecah_128x64_8frame_9
+  - first:
+      213: 733093088867997021
+    second: satpam_efek_pecah_128x64_8frame_10
+  - first:
+      213: 4246892654208435702
+    second: satpam_efek_pecah_128x64_8frame_11
+  - first:
+      213: -5364344824897035773
+    second: satpam_efek_pecah_128x64_8frame_12
+  - first:
+      213: 8765521217451369464
+    second: satpam_efek_pecah_128x64_8frame_13
+  - first:
+      213: -3634464793531955068
+    second: satpam_efek_pecah_128x64_8frame_14
+  - first:
+      213: 1227201923614215473
+    second: satpam_efek_pecah_128x64_8frame_15
+  - first:
+      213: 8437506858081882150
+    second: satpam_efek_pecah_128x64_8frame_16
+  - first:
+      213: -5139122017284881438
+    second: satpam_efek_pecah_128x64_8frame_17
+  - first:
+      213: 4385422388055665247
+    second: satpam_efek_pecah_128x64_8frame_18
+  - first:
+      213: -2650224798529842605
+    second: satpam_efek_pecah_128x64_8frame_19
+  - first:
+      213: -5170554750460197735
+    second: satpam_efek_pecah_128x64_8frame_20
+  - first:
+      213: 5987585692499404606
+    second: satpam_efek_pecah_128x64_8frame_21
+  - first:
+      213: 3314482747476137228
+    second: satpam_efek_pecah_128x64_8frame_22
+  - first:
+      213: 8271361370385334880
+    second: satpam_efek_pecah_128x64_8frame_23
+  - first:
+      213: 187313195352030592
+    second: satpam_efek_pecah_128x64_8frame_24
+  - first:
+      213: 6965020374188879362
+    second: satpam_efek_pecah_128x64_8frame_25
+  - first:
+      213: -566028977419124003
+    second: satpam_efek_pecah_128x64_8frame_26
+  - first:
+      213: -1690735387801484585
+    second: satpam_efek_pecah_128x64_8frame_27
+  - first:
+      213: -6297634161769851944
+    second: satpam_efek_pecah_128x64_8frame_28
+  - first:
+      213: -3521662157182089613
+    second: satpam_efek_pecah_128x64_8frame_29
+  - first:
+      213: 8092762253692332674
+    second: satpam_efek_pecah_128x64_8frame_30
+  - first:
+      213: -7391851701878721717
+    second: satpam_efek_pecah_128x64_8frame_31
+  - first:
+      213: -7765939934212328896
+    second: satpam_efek_pecah_128x64_8frame_32
+  - first:
+      213: 1764818279886095192
+    second: satpam_efek_pecah_128x64_8frame_33
+  - first:
+      213: -2908784680378818638
+    second: satpam_efek_pecah_128x64_8frame_34
+  - first:
+      213: 1514105965104326547
+    second: satpam_efek_pecah_128x64_8frame_35
+  - first:
+      213: 5842301236061372745
+    second: satpam_efek_pecah_128x64_8frame_36
+  - first:
+      213: 8501878763015204918
+    second: satpam_efek_pecah_128x64_8frame_37
+  - first:
+      213: -4244409767879806807
+    second: satpam_efek_pecah_128x64_8frame_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9a2704568fe25f0800000000000000
+      internalID: -779412571731875329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a232c1448d772bcf0800000000000000
+      internalID: -237996059557878998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2495aca99a3592d50800000000000000
+      internalID: 6712988707483965762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76adb94a1e4564250800000000000000
+      internalID: 5928519287585888871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5a6c269a2f98760800000000000000
+      internalID: 7460761067036517831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445972c3068a2d6c0800000000000000
+      internalID: -4120045577811028668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f569d1dee438360800000000000000
+      internalID: 7170661812014571333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_pecah_128x64_8frame_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4a7ffe78fd7d970800000000000000
+      internalID: 8779731773521634482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satpam_efek_pecah_128x64_8frame_0: -779412571731875329
+      satpam_efek_pecah_128x64_8frame_1: -237996059557878998
+      satpam_efek_pecah_128x64_8frame_10: 733093088867997021
+      satpam_efek_pecah_128x64_8frame_11: 4246892654208435702
+      satpam_efek_pecah_128x64_8frame_12: -5364344824897035773
+      satpam_efek_pecah_128x64_8frame_13: 8765521217451369464
+      satpam_efek_pecah_128x64_8frame_14: -3634464793531955068
+      satpam_efek_pecah_128x64_8frame_15: 1227201923614215473
+      satpam_efek_pecah_128x64_8frame_16: 8437506858081882150
+      satpam_efek_pecah_128x64_8frame_17: -5139122017284881438
+      satpam_efek_pecah_128x64_8frame_18: 4385422388055665247
+      satpam_efek_pecah_128x64_8frame_19: -2650224798529842605
+      satpam_efek_pecah_128x64_8frame_2: 6712988707483965762
+      satpam_efek_pecah_128x64_8frame_20: -5170554750460197735
+      satpam_efek_pecah_128x64_8frame_21: 5987585692499404606
+      satpam_efek_pecah_128x64_8frame_22: 3314482747476137228
+      satpam_efek_pecah_128x64_8frame_23: 8271361370385334880
+      satpam_efek_pecah_128x64_8frame_24: 187313195352030592
+      satpam_efek_pecah_128x64_8frame_25: 6965020374188879362
+      satpam_efek_pecah_128x64_8frame_26: -566028977419124003
+      satpam_efek_pecah_128x64_8frame_27: -1690735387801484585
+      satpam_efek_pecah_128x64_8frame_28: -6297634161769851944
+      satpam_efek_pecah_128x64_8frame_29: -3521662157182089613
+      satpam_efek_pecah_128x64_8frame_3: 5928519287585888871
+      satpam_efek_pecah_128x64_8frame_30: 8092762253692332674
+      satpam_efek_pecah_128x64_8frame_31: -7391851701878721717
+      satpam_efek_pecah_128x64_8frame_32: -7765939934212328896
+      satpam_efek_pecah_128x64_8frame_33: 1764818279886095192
+      satpam_efek_pecah_128x64_8frame_34: -2908784680378818638
+      satpam_efek_pecah_128x64_8frame_35: 1514105965104326547
+      satpam_efek_pecah_128x64_8frame_36: 5842301236061372745
+      satpam_efek_pecah_128x64_8frame_37: 8501878763015204918
+      satpam_efek_pecah_128x64_8frame_38: -4244409767879806807
+      satpam_efek_pecah_128x64_8frame_4: 7460761067036517831
+      satpam_efek_pecah_128x64_8frame_5: -4120045577811028668
+      satpam_efek_pecah_128x64_8frame_6: 7170661812014571333
+      satpam_efek_pecah_128x64_8frame_7: 8779731773521634482
+      satpam_efek_pecah_128x64_8frame_8: 4260937854580430080
+      satpam_efek_pecah_128x64_8frame_9: -3685733645955246447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

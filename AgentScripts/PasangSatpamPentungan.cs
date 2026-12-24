@@ -8,6 +8,8 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
+// DIGANTIKAN 24 Desember 2026: AgentScripts/PasangBossKhusus.cs mode "sheet" dan "satpam" (warna sheet v2 dan tiga serangan khusus).
+// Mode "pasang" di sini mengisi field serangan khusus lama yang sudah dihapus. Jangan dijalankan lagi.
 // Boss Level 1 Satpam Mutan versi pentungan (22 Desember 2026, permintaan tim: ganti penuh, tinggi 118 px, frame 192 x 160).
 // Sumber: _TinjauMap/BossMarah (hasil ekstrak Assets/Boss_Marah_Sheet1_sampai_5.zip, tidak diubah).
 //  "sheet"  : baris sheet dipotong jadi strip per animasi, 35 warna dipetakan ke palet master, frame yang melayang diturunkan

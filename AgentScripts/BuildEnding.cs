@@ -12,6 +12,8 @@ using UnityEngine.UI;
 // Cutscene_Opening dan memakai ulang gambarnya: inti CORE (panel 1), jalan kota (panel 4), kamp (panel 2, tanpa mutan).
 // Panel "The Commander berlutut" memakai gambar inti CORE sampai sprite boss final dipilih. Layar Ending disalin dari latar
 // Main Menu. Aset dimuat sesudah scene dibuka (OpenScene membuang aset yang tidak dipakai).
+// DIGANTIKAN 23 Desember 2026: tampilan layar ini sekarang ditata AgentScripts/RapikanUI.cs. Skrip ini menimpa tampilan baru;
+// bila terpaksa dijalankan, jalankan RapikanUI "semua" sesudahnya.
 public static class BuildEnding
 {
     const string Root = "Assets/_Project";

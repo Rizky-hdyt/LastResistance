@@ -14,6 +14,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+// DIGANTIKAN 24 Desember 2026: AgentScripts/UjiBossKhusus.cs. Mode "aksi" dan "lompat" memanggil Lompat Tebas yang sudah dihapus.
 // Uji Play mode boss Level 2 Sang Jagal v4 (23 Desember 2026). Tiap mode di bawah 1 menit.
 //  "aksi"  : fase 2, tiap serangan dipanggil satu kali dengan pemain diam di jarak yang ditentukan: damage, jarak badan,
 //            tinggi kaki, frame yang tampil, dan gambar tiap aksi ke _TinjauMap/BossJagalV4.

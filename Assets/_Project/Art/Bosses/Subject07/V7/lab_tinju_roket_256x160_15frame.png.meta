@@ -1,0 +1,606 @@
+fileFormatVersion: 2
+guid: dc633801fe71eeb43b425a9163fb3536
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4554305170033730702
+    second: lab_tinju_roket_256x160_15frame_0
+  - first:
+      213: 336250410198922749
+    second: lab_tinju_roket_256x160_15frame_1
+  - first:
+      213: -4406590396422649411
+    second: lab_tinju_roket_256x160_15frame_2
+  - first:
+      213: -992874055698071971
+    second: lab_tinju_roket_256x160_15frame_3
+  - first:
+      213: -4506447572125597350
+    second: lab_tinju_roket_256x160_15frame_4
+  - first:
+      213: -113410689745287293
+    second: lab_tinju_roket_256x160_15frame_5
+  - first:
+      213: 8070645050028743336
+    second: lab_tinju_roket_256x160_15frame_6
+  - first:
+      213: -3072970704734835362
+    second: lab_tinju_roket_256x160_15frame_7
+  - first:
+      213: 2337160294295503181
+    second: lab_tinju_roket_256x160_15frame_8
+  - first:
+      213: 6554595572327656717
+    second: lab_tinju_roket_256x160_15frame_9
+  - first:
+      213: -7261572797452214196
+    second: lab_tinju_roket_256x160_15frame_10
+  - first:
+      213: -5382830709073473617
+    second: lab_tinju_roket_256x160_15frame_11
+  - first:
+      213: 3425184089604467476
+    second: lab_tinju_roket_256x160_15frame_12
+  - first:
+      213: 1481687360494609199
+    second: lab_tinju_roket_256x160_15frame_13
+  - first:
+      213: 5557564200613994166
+    second: lab_tinju_roket_256x160_15frame_14
+  - first:
+      213: -2298027072173170691
+    second: lab_tinju_roket_256x160_15frame_15
+  - first:
+      213: 2301880935641880851
+    second: lab_tinju_roket_256x160_15frame_16
+  - first:
+      213: -236372570011709682
+    second: lab_tinju_roket_256x160_15frame_17
+  - first:
+      213: -7720292625354789699
+    second: lab_tinju_roket_256x160_15frame_18
+  - first:
+      213: 3761495732746457511
+    second: lab_tinju_roket_256x160_15frame_19
+  - first:
+      213: 9044369497689992484
+    second: lab_tinju_roket_256x160_15frame_20
+  - first:
+      213: 8525266347980571167
+    second: lab_tinju_roket_256x160_15frame_21
+  - first:
+      213: 2714498592608944290
+    second: lab_tinju_roket_256x160_15frame_22
+  - first:
+      213: -4832379208488165128
+    second: lab_tinju_roket_256x160_15frame_23
+  - first:
+      213: 8008593747064548042
+    second: lab_tinju_roket_256x160_15frame_24
+  - first:
+      213: 3604645060363496662
+    second: lab_tinju_roket_256x160_15frame_25
+  - first:
+      213: 6503405052721998401
+    second: lab_tinju_roket_256x160_15frame_26
+  - first:
+      213: -5567515567738488698
+    second: lab_tinju_roket_256x160_15frame_27
+  - first:
+      213: -2679947136827430376
+    second: lab_tinju_roket_256x160_15frame_28
+  - first:
+      213: -4175677730161682297
+    second: lab_tinju_roket_256x160_15frame_29
+  - first:
+      213: -1069732118113495527
+    second: lab_tinju_roket_256x160_15frame_30
+  - first:
+      213: -1592114416908278242
+    second: lab_tinju_roket_256x160_15frame_31
+  - first:
+      213: -4617046672476295245
+    second: lab_tinju_roket_256x160_15frame_32
+  - first:
+      213: 3039096781196838121
+    second: lab_tinju_roket_256x160_15frame_33
+  - first:
+      213: -6639479757382082414
+    second: lab_tinju_roket_256x160_15frame_34
+  - first:
+      213: -5725713793718281703
+    second: lab_tinju_roket_256x160_15frame_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b1a6dd39bdbc0c0800000000000000
+      internalID: -4554305170033730702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df57c7f67f99aa400800000000000000
+      internalID: 336250410198922749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9849ea165a8d2c0800000000000000
+      internalID: -4406590396422649411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e3a6b8e4a9832f0800000000000000
+      internalID: -992874055698071971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5148803fc1e571c0800000000000000
+      internalID: -4506447572125597350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387000c14951d6ef0800000000000000
+      internalID: -113410689745287293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa5a33b9e0b00070800000000000000
+      internalID: 8070645050028743336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d2913ec6d9a55d0800000000000000
+      internalID: -3072970704734835362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4181a4a7e24f6020800000000000000
+      internalID: 2337160294295503181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d20fef1f996fa50800000000000000
+      internalID: 6554595572327656717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_10
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40a831a306b93b90800000000000000
+      internalID: -7261572797452214196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_11
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf8c935df75c45b0800000000000000
+      internalID: -5382830709073473617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ba13738c2b88f20800000000000000
+      internalID: 3425184089604467476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_13
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23a776ddc2009410800000000000000
+      internalID: 1481687360494609199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lab_tinju_roket_256x160_15frame_14
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 256
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be560af13f602d40800000000000000
+      internalID: 5557564200613994166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lab_tinju_roket_256x160_15frame_0: -4554305170033730702
+      lab_tinju_roket_256x160_15frame_1: 336250410198922749
+      lab_tinju_roket_256x160_15frame_10: -7261572797452214196
+      lab_tinju_roket_256x160_15frame_11: -5382830709073473617
+      lab_tinju_roket_256x160_15frame_12: 3425184089604467476
+      lab_tinju_roket_256x160_15frame_13: 1481687360494609199
+      lab_tinju_roket_256x160_15frame_14: 5557564200613994166
+      lab_tinju_roket_256x160_15frame_15: -2298027072173170691
+      lab_tinju_roket_256x160_15frame_16: 2301880935641880851
+      lab_tinju_roket_256x160_15frame_17: -236372570011709682
+      lab_tinju_roket_256x160_15frame_18: -7720292625354789699
+      lab_tinju_roket_256x160_15frame_19: 3761495732746457511
+      lab_tinju_roket_256x160_15frame_2: -4406590396422649411
+      lab_tinju_roket_256x160_15frame_20: 9044369497689992484
+      lab_tinju_roket_256x160_15frame_21: 8525266347980571167
+      lab_tinju_roket_256x160_15frame_22: 2714498592608944290
+      lab_tinju_roket_256x160_15frame_23: -4832379208488165128
+      lab_tinju_roket_256x160_15frame_24: 8008593747064548042
+      lab_tinju_roket_256x160_15frame_25: 3604645060363496662
+      lab_tinju_roket_256x160_15frame_26: 6503405052721998401
+      lab_tinju_roket_256x160_15frame_27: -5567515567738488698
+      lab_tinju_roket_256x160_15frame_28: -2679947136827430376
+      lab_tinju_roket_256x160_15frame_29: -4175677730161682297
+      lab_tinju_roket_256x160_15frame_3: -992874055698071971
+      lab_tinju_roket_256x160_15frame_30: -1069732118113495527
+      lab_tinju_roket_256x160_15frame_31: -1592114416908278242
+      lab_tinju_roket_256x160_15frame_32: -4617046672476295245
+      lab_tinju_roket_256x160_15frame_33: 3039096781196838121
+      lab_tinju_roket_256x160_15frame_34: -6639479757382082414
+      lab_tinju_roket_256x160_15frame_35: -5725713793718281703
+      lab_tinju_roket_256x160_15frame_4: -4506447572125597350
+      lab_tinju_roket_256x160_15frame_5: -113410689745287293
+      lab_tinju_roket_256x160_15frame_6: 8070645050028743336
+      lab_tinju_roket_256x160_15frame_7: -3072970704734835362
+      lab_tinju_roket_256x160_15frame_8: 2337160294295503181
+      lab_tinju_roket_256x160_15frame_9: 6554595572327656717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

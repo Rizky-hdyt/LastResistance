@@ -53,7 +53,7 @@ namespace LastResistance.Inventory
                     HintBanner.Show($"{item.itemName} penuh");
                     return;
                 case PlayerStorage.AddResult.StorageFull:
-                    HintBanner.Show("Storage penuh! Buang item lewat inventory (Tab)");
+                    HintBanner.Show($"Storage penuh! Buang item lewat inventory ({KeyNames.First("Gameplay/Inventory")})");
                     return;
             }
             amount -= added;

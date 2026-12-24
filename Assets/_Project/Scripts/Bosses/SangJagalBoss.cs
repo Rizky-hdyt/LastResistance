@@ -20,15 +20,14 @@ namespace LastResistance.Bosses
     /// <item>Lompat hantam: mendarat di posisi pemain → damage di sekitar + dua gelombang batu yang bisa dilompati.</item>
     /// <item>Lempar racun (mulai fase 2): bola melengkung ke sekitar pemain dari ayunan golok, meninggalkan genangan.</item>
     /// <item>Lempar kait (mulai fase 2): rantai diputar lalu dilempar lurus, jangkauan lebih jauh dari golok.</item>
-    /// <item>Lompat tebas (serangan khusus, mulai fase 2): melompat mendekati pemain lalu membelah lantai lurus ke depan,
-    /// bisa dilompati. Angka Ground Slam Brute (keputusan 17 Desember 2026).</item>
+    /// <item>Serangan khusus (mulai fase 2): komponen JagalSpecials di objek yang sama, tiga serangan (24 Desember 2026).</item>
     /// <item>Fase 3 (mengamuk): lebih cepat, damage ×1,2, memanggil zombie, hujan asam dari langit-langit.</item>
     /// </list>
     /// Boss hanya berjalan di lantai ruang boss: platform satu arah diabaikan.
-    /// Sprite v4 (zombie tukang jagal, 118 px) dipasang AgentScripts/PasangJagalV4.cs (23 Desember 2026).
+    /// Sprite zombie tukang jagal setinggi 118 px (paket v5) dipasang AgentScripts/PasangBossKhusus.cs (24 Desember 2026).
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D))]
-    public class SangJagalBoss : MonoBehaviour, IArenaBoss, IDamageable, ICheckpointState
+    public class SangJagalBoss : MonoBehaviour, IArenaBoss, IBossBody, IDamageable, ICheckpointState
     {
         [Serializable]
         public class FrameAnim
@@ -48,6 +47,8 @@ namespace LastResistance.Bosses
             [Tooltip("Rentang tinggi kaki pemain yang terkena per frame hitFrames, unit dari kaki boss sebelum dikali " +
                      "spriteScale (x = bawah, y = atas). Kosong = rentang bawaan serangan")]
             public Vector2[] hitBands;
+            [Tooltip("Frame kejadian serangan khusus, berurutan; artinya ditulis di JagalSpecials")]
+            public int[] marks;
         }
 
         [SerializeField] BossData common;
@@ -69,8 +70,6 @@ namespace LastResistance.Bosses
         [SerializeField] BossVfx dustVfx;
         [Tooltip("Jejak debu saat menerjang (opsional). Kosong = dustVfx")]
         [SerializeField] BossVfx trailVfx;
-        [Tooltip("Semburan tanah penanda ujung jangkauan serangan khusus Lompat Tebas (opsional, kosong = dustVfx)")]
-        [SerializeField] BossVfx specialVfx;
         [SerializeField] BossVfx splashVfx;
         [Tooltip("Penanda merah di lantai sebelum tetes asam jatuh")]
         [SerializeField] BossVfx markerVfx;
@@ -109,6 +108,7 @@ namespace LastResistance.Bosses
         Rigidbody2D body;
         PlayerHealth player;
         Collider2D playerCollider;
+        BossSpecials specials;
         Vector3 spawnPosition;
         float floorY, desiredVx, flashUntil, defeatedAt, nextAcidAt;
         Coroutine loop;
@@ -117,7 +117,7 @@ namespace LastResistance.Bosses
         int dedupeFrame = -1; HitKind dedupeKind; int dedupeApplied;
 
         FrameAnim anim;
-        int frame, holdFrame = -1;
+        int frame, holdFrame = -1, loopStart = -1, loopEnd = -1;
         float frameStart;
         bool animDone;
 
@@ -133,6 +133,7 @@ namespace LastResistance.Bosses
             body = GetComponent<Rigidbody2D>();
             spawnPosition = transform.position;
             floorY = spawnPosition.y;
+            specials = GetComponent<BossSpecials>();
             foreach (var a in animations) lookup[a.name] = a;
             HP = data.maxHP;
             if (aura != null) aura.enabled = false;
@@ -200,8 +201,8 @@ namespace LastResistance.Bosses
             float r = Random.value;
 
             if (Raging && Time.time >= nextAcidAt && r < 0.35f) return AcidRain();
-            bool canLeap = Phase >= data.specialFromPhase && lookup.ContainsKey(LeapAnim);
-            if (canLeap && dy < 1.5f && dist <= HalfWidth + data.specialRange && Random.value < 0.3f) return LeapSlash();
+            var special = specials != null ? specials.Choose() : null; // peluang dan syarat jaraknya di komponen specials
+            if (special != null) return special;
             if (dy > 1.5f) // pemain di balkon atau platform: gelombang tanah tidak sampai
             {
                 if (!late) return r < 0.5f ? JumpSlam() : Charge();
@@ -427,60 +428,6 @@ namespace LastResistance.Bosses
             yield return WaitAnim();
         }
 
-        // ---------- Lompat tebas (serangan khusus) ----------
-
-        const string LeapAnim = "lompat_tebas";
-
-        IEnumerator LeapSlash()
-        {
-            FacePlayer();
-            CurrentAction = "SpecialTell";
-            int tell = Tell(LeapAnim, 3);
-            PlayAnim(LeapAnim, tell); // merunduk, golok ditarik ke belakang = tanda serangan
-            GameAudio.Play(SfxId.BruteGrowl);
-            yield return Wait(common.Telegraph(Phase));
-
-            CurrentAction = "Special";
-            // Setelah mendarat: lurus ke depan sejauh specialRange dari tepi tubuh, setinggi pinggang (bisa dilompati).
-            var waist = new Vector2(-0.5f, 1.5f);
-            var zones = Zones(LeapAnim, (10, waist), (11, waist), (12, waist));
-            int land = zones[0].Item1;
-            // Lompat maju sampai pemain specialLandDistance di depan tepi tubuh. Lama di udara = lama frame di udara.
-            float x0 = transform.position.x;
-            float ahead = (player.transform.position.x - x0) * Facing - HalfWidth - data.specialLandDistance;
-            float x1 = Mathf.Clamp(x0 + Facing * Mathf.Clamp(ahead, 0f, data.specialRange), arenaLeft + HalfWidth, arenaRight - HalfWidth);
-            float duration = 0f;
-            for (int i = tell + 1; i < land; i++) duration += FrameTime(i);
-            ReleaseHold();
-            Spawn(dustVfx, Feet + new Vector2(0f, 0.1f), Facing);
-            body.bodyType = RigidbodyType2D.Kinematic;
-            body.linearVelocity = Vector2.zero;
-            for (float t = 0f; t < duration; t += Time.fixedDeltaTime)
-            {
-                float u = Mathf.Clamp01(t / duration);
-                body.MovePosition(new Vector2(Mathf.Lerp(x0, x1, u), floorY + 4f * data.specialJumpHeight * u * (1f - u)));
-                yield return new WaitForFixedUpdate();
-            }
-            body.MovePosition(new Vector2(x1, floorY));
-            yield return new WaitForFixedUpdate();
-            body.bodyType = RigidbodyType2D.Dynamic;
-
-            bool hit = false; // paling banyak sekali kena
-            for (int i = 0; i < zones.Length; i++)
-            {
-                var (f, band) = zones[i];
-                while (frame < f && !animDone) yield return null;
-                if (i == 0)
-                {
-                    GameAudio.Play(SfxId.BruteSlam);
-                    CameraFollow.Shake(0.2f, 0.5f);
-                    Spawn(specialVfx != null ? specialVfx : dustVfx, Feet + new Vector2(Facing * (HalfWidth + data.specialRange), 0f), Facing);
-                }
-                if (!hit) hit = MeleeHit(data.specialRange, band.x * spriteScale, band.y * spriteScale, data.specialDamage);
-            }
-            yield return WaitAnim();
-        }
-
         // ---------- Hujan asam (fase 3) ----------
 
         IEnumerator AcidRain()
@@ -562,6 +509,8 @@ namespace LastResistance.Bosses
             IsStunned = false;
             desiredVx = 0f;
             holdFrame = -1;
+            loopStart = loopEnd = -1;
+            if (specials != null) specials.Cancel();
             if (body.bodyType != RigidbodyType2D.Dynamic)
             {
                 body.bodyType = RigidbodyType2D.Dynamic;
@@ -605,6 +554,7 @@ namespace LastResistance.Bosses
         void Die()
         {
             Interrupt();
+            if (specials != null) specials.Clear();
             IsDefeated = true;
             defeatedAt = -1f;
             InBattle = false;
@@ -681,6 +631,7 @@ namespace LastResistance.Bosses
             anim = a;
             frame = 0;
             holdFrame = hold;
+            loopStart = loopEnd = -1;
             frameStart = Time.time;
             animDone = false;
             sprite.sprite = a.frames[0];
@@ -709,7 +660,8 @@ namespace LastResistance.Bosses
             if (Time.time - frameStart >= dur)
             {
                 frameStart += dur;
-                if (frame + 1 < anim.frames.Length) frame++;
+                if (loopStart >= 0 && frame >= loopEnd) frame = loopStart;
+                else if (frame + 1 < anim.frames.Length) frame++;
                 else if (anim.loop) frame = 0;
                 else animDone = true;
                 sprite.sprite = anim.frames[frame];
@@ -752,6 +704,41 @@ namespace LastResistance.Bosses
             return v;
         }
 
+        // ---------- Dipakai serangan khusus (BossSpecials) ----------
+
+        BossData IBossBody.Common => common;
+        PlayerHealth IBossBody.Target => player;
+        Collider2D IBossBody.TargetBody => playerCollider;
+        LayerMask IBossBody.SolidMask => solidMask;
+        float IBossBody.HalfWidth => HalfWidth;
+        float IBossBody.SpeedScale => Speed;
+        int IBossBody.Frame => frame;
+        bool IBossBody.AnimDone => animDone;
+        bool IBossBody.Blocked => BlockedAhead();
+        string IBossBody.Action { set => CurrentAction = value; }
+        float IBossBody.MoveX { set => desiredVx = value; }
+        bool IBossBody.Charging { set => IsCharging = value; }
+        int IBossBody.Dmg(int damage) => Dmg(damage);
+        void IBossBody.FacePlayer() => FacePlayer();
+        float IBossBody.FrameSeconds(int i) => FrameTime(i);
+        void IBossBody.ReleaseHold() => ReleaseHold();
+        void IBossBody.LoopFrames(int from, int to) { loopStart = from; loopEnd = to; }
+
+        int[] IBossBody.Begin(string name, out int tell)
+        {
+            tell = Tell(name, 0);
+            PlayAnim(name, tell);
+            return lookup[name].marks;
+        }
+
+        void IBossBody.JumpTo(int to)
+        {
+            loopStart = loopEnd = -1;
+            frame = to;
+            frameStart = Time.time;
+            sprite.sprite = anim.frames[frame];
+        }
+
         // ---------- Respawn ----------
 
         public void SaveState() { }
@@ -760,6 +747,7 @@ namespace LastResistance.Bosses
         {
             if (IsDefeated) return; // boss yang sudah kalah tetap kalah
             Interrupt();
+            if (specials != null) specials.Clear();
             foreach (var z in summoned) if (z != null) Destroy(z);
             summoned.Clear();
             InBattle = false;

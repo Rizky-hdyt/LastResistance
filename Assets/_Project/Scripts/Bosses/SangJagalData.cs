@@ -7,6 +7,7 @@ namespace LastResistance.Bosses
     /// Boss area belum ada lagi di GDD, jadi angka damage diambil dari acuan The Mutated Brute di Tabel Data 7, sama seperti
     /// Mutant Zombie. Gerak dan waktu animasi diambil dari AI paket map pabrik (PabrikBoss.cs). Sisanya ditandai USULAN.
     /// Fase paket: "fase 2 saat HP setengah" dipetakan ke fase 3 (Rage Mode) di pola 3 fase GDD 5.2.
+    /// Angka serangan khusus ada di JagalSpecialData.
     /// </summary>
     [CreateAssetMenu(menuName = "Last Resistance/Sang Jagal Data", fileName = "Boss_SangJagal")]
     public class SangJagalData : ScriptableObject
@@ -83,17 +84,5 @@ namespace LastResistance.Bosses
         [Min(0f)] public float hitFlashTime = 0.08f;
         [Tooltip("Lama tubuh memudar setelah animasi mati selesai, detik. Acuan Brute: 2")]
         [Min(0.1f)] public float corpseTime = 2f;
-
-        [Header("Serangan khusus Lompat Tebas (angka Ground Slam Brute, Tabel Data 7; keputusan 17 Desember 2026)")]
-        [Tooltip("Damage tebasan dan pecahan lantai. Tabel Data 7: 23")]
-        [Min(0)] public int specialDamage = 23;
-        [Tooltip("Jangkauan di depan tubuh saat mendarat (dari tepi tubuh), tile. Juga batas jarak lompat maju. Tabel Data 7: 3")]
-        [Min(0.5f)] public float specialRange = 3f;
-        [Tooltip("Fase pertama serangan khusus dipakai. Keputusan 17 Desember 2026: fase 2")]
-        [Range(1, 3)] public int specialFromPhase = 2;
-        [Tooltip("Boss mendarat dengan pemain sejauh ini di depan tepi tubuhnya, tile. USULAN: jarak jatuh golok di gambar, 1")]
-        [Min(0f)] public float specialLandDistance = 1f;
-        [Tooltip("Tinggi puncak lompatan, tile. Paket sprite v4: 102 px = 3,2")]
-        [Min(0f)] public float specialJumpHeight = 3.2f;
     }
 }

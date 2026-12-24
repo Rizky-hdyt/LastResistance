@@ -29,8 +29,9 @@ MonoBehaviour:
   - {x: 0.672, y: 0.891}
   - {x: 0.484, y: 0.609}
   worldSprite: {fileID: 21300000, guid: 3ad831e8f91d16d43848681d943782bb, type: 3}
-  fireSound: {fileID: 8300000, guid: 8e2070a602ff6e748afa833916538872, type: 3}
-  reloadSound: {fileID: 8300000, guid: e7ef3c5d8063c3f428433cadf4d0b9be, type: 3}
+  fireSfx: 46
+  reloadInsertAt: 0.5
+  reloadDoneLead: 0.25
   damagePerProjectile: 16
   projectilesPerShot: 1
   spreadAngle: 0

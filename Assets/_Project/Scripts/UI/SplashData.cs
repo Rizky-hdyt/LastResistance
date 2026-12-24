@@ -57,6 +57,6 @@ namespace LastResistance.UI
         [Min(0.05f)] public float shotInterval = 0.5f;
         [Min(1f)] public float tracerSpeed = 1100f;
         [Tooltip("Volume tembakan, dikali volume efek suara dari Settings")]
-        [Range(0f, 1f)] public float shotVolume = 0.45f;
+        [Range(0f, 1f)] public float shotVolume = 0.32f;
     }
 }

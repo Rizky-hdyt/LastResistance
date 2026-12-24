@@ -1,0 +1,686 @@
+fileFormatVersion: 2
+guid: 2d015f6396a57904ead4380c3ba95737
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6917184483469468947
+    second: jagal_golok_membara_224x160_21frame_0
+  - first:
+      213: 4611826724260367205
+    second: jagal_golok_membara_224x160_21frame_1
+  - first:
+      213: 6374133229657733854
+    second: jagal_golok_membara_224x160_21frame_2
+  - first:
+      213: -6226817127062420799
+    second: jagal_golok_membara_224x160_21frame_3
+  - first:
+      213: -2847585899506031727
+    second: jagal_golok_membara_224x160_21frame_4
+  - first:
+      213: 661513578174602240
+    second: jagal_golok_membara_224x160_21frame_5
+  - first:
+      213: 1322949001548108099
+    second: jagal_golok_membara_224x160_21frame_6
+  - first:
+      213: -5187356281019273542
+    second: jagal_golok_membara_224x160_21frame_7
+  - first:
+      213: 8895680924557390942
+    second: jagal_golok_membara_224x160_21frame_8
+  - first:
+      213: 8870647279348730412
+    second: jagal_golok_membara_224x160_21frame_9
+  - first:
+      213: -1125692910839172402
+    second: jagal_golok_membara_224x160_21frame_10
+  - first:
+      213: -2355235876522548642
+    second: jagal_golok_membara_224x160_21frame_11
+  - first:
+      213: 2035753387677831505
+    second: jagal_golok_membara_224x160_21frame_12
+  - first:
+      213: 3401733821256599094
+    second: jagal_golok_membara_224x160_21frame_13
+  - first:
+      213: -4299517739467079439
+    second: jagal_golok_membara_224x160_21frame_14
+  - first:
+      213: 5657768405015333899
+    second: jagal_golok_membara_224x160_21frame_15
+  - first:
+      213: -192308738349283309
+    second: jagal_golok_membara_224x160_21frame_16
+  - first:
+      213: 6121158917653525485
+    second: jagal_golok_membara_224x160_21frame_17
+  - first:
+      213: 989143743761858408
+    second: jagal_golok_membara_224x160_21frame_18
+  - first:
+      213: 7597672206484700033
+    second: jagal_golok_membara_224x160_21frame_19
+  - first:
+      213: 5025252178418181657
+    second: jagal_golok_membara_224x160_21frame_20
+  - first:
+      213: 7042093408365517320
+    second: jagal_golok_membara_224x160_21frame_21
+  - first:
+      213: -356952581689811057
+    second: jagal_golok_membara_224x160_21frame_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea55f07c593100a0800000000000000
+      internalID: -6917184483469468947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b4131a8ff700040800000000000000
+      internalID: 4611826724260367205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda33c89668757850800000000000000
+      internalID: 6374133229657733854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2402460d6e599a0800000000000000
+      internalID: -6226817127062420799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193288826b75b78d0800000000000000
+      internalID: -2847585899506031727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cd131381b2e2900800000000000000
+      internalID: 661513578174602240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3419b3d8b1f0c5210800000000000000
+      internalID: 1322949001548108099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe647a32fec208b0800000000000000
+      internalID: -5187356281019273542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5436776baec37b70800000000000000
+      internalID: 8895680924557390942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_9
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2acd5da3beda1b70800000000000000
+      internalID: 8870647279348730412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_10
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec27143034cb060f0800000000000000
+      internalID: -1125692910839172402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_11
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e522e99e275805fd0800000000000000
+      internalID: -2355235876522548642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_12
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151d5d29be2704c10800000000000000
+      internalID: 2035753387677831505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_13
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6368e6423e2653f20800000000000000
+      internalID: 3401733821256599094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_14
+      rect:
+        serializedVersion: 2
+        x: 3136
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f00391556b0554c0800000000000000
+      internalID: -4299517739467079439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_15
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c0e52636e648e40800000000000000
+      internalID: 5657768405015333899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_16
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318cc7ba838c45df0800000000000000
+      internalID: -192308738349283309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_17
+      rect:
+        serializedVersion: 2
+        x: 3808
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3f374ba99b2f450800000000000000
+      internalID: 6121158917653525485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_18
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fb9b68ef42abd00800000000000000
+      internalID: 989143743761858408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_19
+      rect:
+        serializedVersion: 2
+        x: 4256
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bf06b1e9a507960800000000000000
+      internalID: 7597672206484700033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_golok_membara_224x160_21frame_20
+      rect:
+        serializedVersion: 2
+        x: 4480
+        y: 0
+        width: 224
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916af593b384db540800000000000000
+      internalID: 5025252178418181657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_golok_membara_224x160_21frame_0: -6917184483469468947
+      jagal_golok_membara_224x160_21frame_1: 4611826724260367205
+      jagal_golok_membara_224x160_21frame_10: -1125692910839172402
+      jagal_golok_membara_224x160_21frame_11: -2355235876522548642
+      jagal_golok_membara_224x160_21frame_12: 2035753387677831505
+      jagal_golok_membara_224x160_21frame_13: 3401733821256599094
+      jagal_golok_membara_224x160_21frame_14: -4299517739467079439
+      jagal_golok_membara_224x160_21frame_15: 5657768405015333899
+      jagal_golok_membara_224x160_21frame_16: -192308738349283309
+      jagal_golok_membara_224x160_21frame_17: 6121158917653525485
+      jagal_golok_membara_224x160_21frame_18: 989143743761858408
+      jagal_golok_membara_224x160_21frame_19: 7597672206484700033
+      jagal_golok_membara_224x160_21frame_2: 6374133229657733854
+      jagal_golok_membara_224x160_21frame_20: 5025252178418181657
+      jagal_golok_membara_224x160_21frame_21: 7042093408365517320
+      jagal_golok_membara_224x160_21frame_22: -356952581689811057
+      jagal_golok_membara_224x160_21frame_3: -6226817127062420799
+      jagal_golok_membara_224x160_21frame_4: -2847585899506031727
+      jagal_golok_membara_224x160_21frame_5: 661513578174602240
+      jagal_golok_membara_224x160_21frame_6: 1322949001548108099
+      jagal_golok_membara_224x160_21frame_7: -5187356281019273542
+      jagal_golok_membara_224x160_21frame_8: 8895680924557390942
+      jagal_golok_membara_224x160_21frame_9: 8870647279348730412
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

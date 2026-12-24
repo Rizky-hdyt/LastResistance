@@ -310,6 +310,16 @@ namespace LastResistance.Player
             knockbackUntil = Time.time + data.knockbackDuration;
         }
 
+        /// <summary>Terseret mendatar dengan kecepatan <paramref name="velocityX"/> selama <paramref name="duration"/> detik, 0 = tertahan
+        /// di tempat (kait Sang Jagal, 24 Desember 2026). Tombol gerak dan lompat diabaikan selama itu.</summary>
+        public void ApplyPull(float velocityX, float duration)
+        {
+            StopClimb();
+            lastJumpPressedTime = float.NegativeInfinity;
+            knockbackVelocityX = velocityX;
+            knockbackUntil = Time.time + duration;
+        }
+
         /// <summary>Pindah langsung ke posisi (tengah badan) dan hentikan semua gerak, misalnya saat respawn.</summary>
         public void Teleport(Vector2 position)
         {

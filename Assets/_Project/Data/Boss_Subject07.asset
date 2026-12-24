@@ -34,7 +34,3 @@ MonoBehaviour:
   maxClimbHeight: 1.5
   hitFlashTime: 0.08
   corpseTime: 2
-  specialDamage: 23
-  specialRange: 3
-  specialFromPhase: 2
-  specialRadialNova: 1

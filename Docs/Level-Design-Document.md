@@ -36,6 +36,8 @@ Ringkasan isi area (musuh, rintangan, peti, Secret Mission, dan boss) ada di GDD
 
 **Revisi 23 Desember 2026 (permintaan tim):** Sang Jagal diganti versi v4 setinggi 118 px dengan serangan khusus Lompat Tebas (GDD A.1 revisi 23 Desember, Tabel Data 7). Tata letak ruang boss Abandoned Factory tidak berubah.
 
+**Revisi 24 Desember 2026 (permintaan tim):** setiap boss area punya 3 serangan khusus, dan SUBJECT-07 memakai sprite baru setinggi 118 px (GDD A.1 revisi 24 Desember, Tabel Data 7). Tata letak ketiga ruang boss tidak berubah. Di ruang boss Lab, tubuh SUBJECT-07 (3,6 tile) kini lebih tinggi dari dua lift samping (2,7 tile), jadi Rex di atas lift masih terjangkau serangan tubuhnya. Boss berjalan melewati lift dan platform tanpa tersangkut.
+
 **Fokus belajar (revisi 9 Desember 2026):** gerak, lompat, melee, menembak lurus horizontal (berdiri sejajar atau melompat), peti dan storage, tuas, menyelamatkan NPC, serta menghindari duri, lubang, dan duri jatuh. Platform bergerak dikenalkan sekali di S5 **(usulan)** sebagai persiapan Abandoned Factory.
 
 ### 1.1 Peta Segmen
@@ -220,7 +222,7 @@ Menggantikan CORE Laboratory (ruang tile 152 tile). Dibangun `AgentScripts/Build
 
 ### 3.4 Boss Level 3 – SUBJECT-07 (17 Desember 2026)
 
-Dipasang di ruang boss Lab (960 × 540 px, 10 unit di kanan level), dimasuki lewat pintu LAB di mezzanine. Dibangun `AgentScripts/PasangBossBaru.cs`.
+Dipasang di ruang boss Lab (960 × 540 px, 10 unit di kanan level), dimasuki lewat pintu LAB di mezzanine. Dibangun `AgentScripts/PasangBossBaru.cs`; sprite dan serangannya sejak 24 Desember 2026 dari `AgentScripts/PasangBossKhusus.cs`.
 
 * **Letak:** boss di x 480 px (saran paket map), menghadap pintu masuk. Pemicu pertarungan mulai x 192 px (4 tile dari checkpoint ruang boss), seperti ruang boss mall Level 1. Checkpoint ruang boss di x 112 px; zona kamera membatasi kamera di ruang itu setelah respawn.
 * **Pintu keluar area:** pintu EXIT kanan ruang (x 896 px), terkunci sampai SUBJECT-07 kalah, lalu Area Result.
@@ -228,9 +230,11 @@ Dipasang di ruang boss Lab (960 × 540 px, 10 unit di kanan level), dimasuki lew
 
 | Fase | Serangan |
 | --- | --- |
-| 1 | Cakar (pemain dekat), terjang sampai menabrak dinding lalu terdiam (titik lemah ×1,5), hantam tanah + 2 gelombang yang bisa dilompati. Berjalan mendekati pemain di sela serangan |
-| 2 | Ditambah lontaran bulan sabit psikis (melengkung ke posisi pemain) dan **Ledakan Belenggu Psikis** (serangan khusus: tanda = memegangi kepala, lalu ledakan di sekeliling tubuh, radius 3 tile, 23 damage) |
-| 3 | Rage Mode: damage ×1,2, hantam dua kali, lontaran tiga bulan sabit |
+| 1 | Tusukan suntikan (pemain dekat), terjang sampai menabrak dinding lalu terdiam (titik lemah ×1,5), hantam tanah + 2 gelombang yang bisa dilompati. Berjalan mendekati pemain di sela serangan |
+| 2 | Ditambah cairan yang disemprotkan dari suntikan (melengkung ke posisi pemain) dan tiga serangan khusus: **Lengan Raksasa**, **Bom Kimia**, dan **Tinju Roket** (24 Desember 2026, menggantikan Ledakan Belenggu Psikis) |
+| 3 | Rage Mode: damage ×1,2, hantam dua kali, semprotan tiga cairan |
+
+* **Tempat aman dari Tinju Roket:** dua platform gantung (5 tile dari lantai). Lift samping tidak aman. Bom Kimia tetap menjangkau platform gantung, dan genangannya tertinggal di sana.
 
 * **Titik lemah:** saat terdiam setelah terjang (GDD 5.2).
 * **Bar HP boss:** "SUBJECT-07" di atas tengah layar selama pertarungan.

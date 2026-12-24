@@ -36,19 +36,7 @@ namespace LastResistance.UI
         {
             var action = InputSystem.actions.FindAction(actionPath);
             if (action == null || bindingIndex >= action.bindings.Count) { bindingText.text = "-"; return; }
-            bindingText.text = DisplayName(action.bindings[bindingIndex].effectivePath);
-        }
-
-        static string DisplayName(string path)
-        {
-            switch (path)
-            {
-                case "<Mouse>/leftButton": return "KLIK KIRI";
-                case "<Mouse>/rightButton": return "KLIK KANAN";
-                case "<Mouse>/middleButton": return "KLIK TENGAH";
-            }
-            string s = InputControlPath.ToHumanReadableString(path, InputControlPath.HumanReadableStringOptions.OmitDevice);
-            return s.ToUpperInvariant();
+            bindingText.text = KeyNames.Of(action.bindings[bindingIndex].effectivePath);
         }
 
         void StartRebind()
@@ -58,7 +46,7 @@ namespace LastResistance.UI
             bool wasEnabled = action.enabled;
             action.Disable();
             AnyRebinding = true;
-            bindingText.text = "TEKAN TOMBOL...";
+            bindingText.text = "TEKAN...";
             operation = action.PerformInteractiveRebinding(bindingIndex)
                 .WithControlsExcluding("<Pointer>/position")
                 .WithControlsExcluding("<Pointer>/delta")

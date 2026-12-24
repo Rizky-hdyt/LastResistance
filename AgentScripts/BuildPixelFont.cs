@@ -7,6 +7,7 @@ using UnityEngine;
 
 // Font pixel Last Resistance (GDD 7.5: "font pixel yang mudah dibaca"): glyph 5×7 digambar per piksel,
 // 2 baris turunan untuk g j p q y, proporsional, 1 piksel jarak. Disimpan sebagai Font kustom untuk UI Text.
+// DIGANTIKAN 23 Desember 2026: font sekarang dibuat AgentScripts/BuatHuruf.cs (bentuk huruf di AgentScripts/huruf/huruf.js). Jangan dijalankan lagi.
 public static class BuildPixelFont
 {
     const string Dir = "Assets/_Project/Art/UI/Fonts/";

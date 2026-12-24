@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d9f06538a2509c49b8695c111ae9413, type: 3}
+  m_Name: Boss_Khusus_Subject07
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Bosses.LabSpecialData
+  fromPhase: 2
+  chance: 0.65
+  armDamage: 23
+  armRange: 3
+  waveDamage: 15
+  waveSpeed: 7
+  waveHeight: 1
+  armMaxDistance: 8
+  bombDamage: 23
+  flaskFlightTime: 0.9
+  flaskGravity: 20
+  poolDamage: 4
+  poolInterval: 0.5
+  poolTime: 3
+  bombMinDistance: 3
+  rocketDamage: 26
+  rocketSpeed: 11.9
+  rocketStop: 2.5
+  rocketMinDistance: 5
+  lowMaxHeight: 3

@@ -59,6 +59,7 @@ namespace LastResistance.Weapons
         PlayerMovement movement;
         float nextFireTime;
         float reloadEndTime;
+        int reloadStage; // bunyi reload terakhir: 0 mulai, 1 magazine masuk, 2 kokang
         float flashUntil;
 
         public bool IsReloading { get; private set; }
@@ -126,7 +127,7 @@ namespace LastResistance.Weapons
             if (LastResistance.UI.InventoryPanel.IsOpen)
             {
                 facing.SetForceCursor(false);
-                if (IsReloading && slot != null && Time.time >= reloadEndTime) FinishReload(slot);
+                if (IsReloading && slot != null) UpdateReload(slot);
                 return;
             }
 
@@ -141,7 +142,7 @@ namespace LastResistance.Weapons
 
             if (IsReloading)
             {
-                if (Time.time >= reloadEndTime) FinishReload(slot);
+                UpdateReload(slot);
                 return;
             }
 
@@ -240,7 +241,7 @@ namespace LastResistance.Weapons
                 if (slot.special != null) p.SetSpecial(slot.special, d.automatic);
             }
             flashUntil = Time.time + muzzleFlashTime;
-            GameAudio.PlayClip(d.fireSound);
+            GameAudio.Play(d.fireSfx);
             weapons.NotifyChanged();
 
             if (slot.ammoInMagazine == 0) TryStartReload(slot); // reload otomatis saat magazine habis
@@ -253,8 +254,17 @@ namespace LastResistance.Weapons
             if (weapons.GetReserve(slot.ammo) <= 0) return;
             IsReloading = true;
             reloadEndTime = Time.time + slot.data.reloadTime;
-            GameAudio.PlayClip(slot.data.reloadSound);
+            reloadStage = 0;
+            GameAudio.Play(SfxId.ReloadStart);
             weapons.NotifyChanged();
+        }
+
+        // Bunyi reload mengikuti lamanya (GDD 8.3): magazine lepas saat mulai, magazine masuk, lalu kokang menjelang senjata siap.
+        void UpdateReload(RangedWeaponSlot slot)
+        {
+            if (reloadStage == 0 && ReloadProgress >= slot.data.reloadInsertAt) { reloadStage = 1; GameAudio.Play(SfxId.ReloadInsert); }
+            if (reloadStage == 1 && Time.time >= reloadEndTime - slot.data.reloadDoneLead) { reloadStage = 2; GameAudio.Play(SfxId.ReloadDone); }
+            if (Time.time >= reloadEndTime) FinishReload(slot);
         }
 
         void FinishReload(RangedWeaponSlot slot)
@@ -268,6 +278,7 @@ namespace LastResistance.Weapons
         {
             if (!IsReloading) return;
             IsReloading = false;
+            GameAudio.Play(SfxId.ReloadCancel);
             weapons.NotifyChanged();
         }
 

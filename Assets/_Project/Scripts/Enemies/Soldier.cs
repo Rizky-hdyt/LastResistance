@@ -279,8 +279,8 @@ namespace LastResistance.Enemies
             if (IsDead) return false;
             HP = Mathf.Max(0, HP - damage);
             flashUntil = Time.time + data.hitFlashTime;
+            GameAudio.Play(SfxId.SoldierHit); // bunyi benturan di setiap serangan, juga yang mematikan
             if (HP == 0) { Die(true); return true; }
-            GameAudio.Play(SfxId.SoldierHit);
             hurtUntil = Time.time + data.hurtTime;
             if (CurrentState == State.Patrol)
             {

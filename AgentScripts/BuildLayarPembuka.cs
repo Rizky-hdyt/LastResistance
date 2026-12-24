@@ -111,11 +111,12 @@ public static class BuildLayarPembuka
 
     static Text T(string name, Transform parent, Vector2 pos, float width, string text, TextAnchor align, Color32 color, int scale, float shadowPx)
     {
-        var rt = R(name, parent, pos, new Vector2(width / scale, 11));
+        var rt = R(name, parent, pos, new Vector2(width / scale, 12)); // tinggi genap: tepat di piksel
         rt.localScale = Vector3.one * scale;
         var t = rt.gameObject.AddComponent<Text>();
         t.font = font; t.fontSize = font.fontSize; t.text = text; t.alignment = align; t.color = color;
         t.horizontalOverflow = HorizontalWrapMode.Overflow; t.verticalOverflow = VerticalWrapMode.Overflow; t.raycastTarget = false;
+        t.gameObject.AddComponent<PixelText>(); // huruf tepat di kisi piksel, harus di atas Shadow
         t.gameObject.AddComponent<Shadow>().effectDistance = new Vector2(shadowPx / scale, -shadowPx / scale);
         return t;
     }
@@ -227,7 +228,7 @@ public static class BuildLayarPembuka
         var pistol = ui.AddComponent<AudioSource>(); pistol.playOnAwake = false; pistol.spatialBlend = 0f;
         var stage = isi.gameObject.AddComponent<SplashStage>();
         Set(stage, ("data", data), ("rex", rex), ("rexRun", lari), ("rexIdle", Sheet(X + "rex_diam_96x96_4frame")), ("rexShot", Sheet(X + "rex_tembak_96x96_4frame")),
-            ("gun", pistol), ("gunClip", AssetDatabase.LoadAssetAtPath<AudioClip>(Root + "/Audio/SFX/sfx_rifle_fire_01.wav")), ("tracer", peluru),
+            ("gun", pistol), ("gunClips", Enumerable.Range(1, 3).Select(i => (Object)AssetDatabase.LoadAssetAtPath<AudioClip>(Root + $"/Audio/SFX/sfx_rifle_fire_0{i}.wav")).ToArray()), ("tracer", peluru),
             ("zombies", zombie), ("zombiePaths", jalur), ("zombieWalk", jalan), ("zombieDie", Sheet(Z + "zombie_kena_mati_96x96_8frame")), ("fire", apiImg), ("fireFrames", api));
 
         var cover = Stretch("Gelap", area).gameObject.AddComponent<Image>();

@@ -40,6 +40,8 @@ namespace LastResistance.UI
         static readonly Color Light = new Color32(0xF4, 0xE9, 0xD8, 0xFF), Dim = new Color32(0x6E, 0x63, 0x80, 0xFF);
         static readonly Color Orange = new Color32(0xF5, 0xB0, 0x41, 0xFF), Ink = new Color32(0x16, 0x10, 0x24, 0xFF);
 
+        const float LockShift = 6f; // tulisan tab bergeser memberi tempat gembok, piksel
+
         int current = -1;
         InputAction cancelAction;
         bool Styled => tabLabels != null && tabLabels.Length == tabs.Length;
@@ -86,7 +88,8 @@ namespace LastResistance.UI
                     if (tabs[i].targetGraphic is Image img) img.sprite = i == tab ? tabActive : tabIdle;
                     bool locked = tabLocks != null && i < tabLocks.Length && tabLocks[i] != null && tabLocks[i].activeSelf;
                     tabLabels[i].color = i == tab ? Ink : locked ? Dim : Light;
-                    tabLabels[i].rectTransform.anchoredPosition = new Vector2(locked ? 5f : 0f, 0f);
+                    var rt = tabLabels[i].rectTransform;
+                    rt.anchoredPosition = new Vector2(locked ? LockShift : 0f, rt.anchoredPosition.y); // tinggi tulisan tetap seperti di scene
                 }
                 else if (tabs[i].targetGraphic != null) tabs[i].targetGraphic.color = i == tab ? Color.white : new Color(0.55f, 0.53f, 0.58f);
             }

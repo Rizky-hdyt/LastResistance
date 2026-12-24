@@ -20,6 +20,8 @@ using Object = UnityEngine.Object;
 // - prefab ItemPickup (item tergeletak / dibuang, [E])
 // - Rex: PlayerStorage, dan storage dihubungkan ke PlayerWeapons, PlayerMedkit, PlayerGrenade
 // - Level 1: panel Inventory (loadout 3, storage 2 × 3, key item 4, info) dan HUD kanan bawah granat + medkit
+// DIGANTIKAN 23 Desember 2026: tampilan layar ini sekarang ditata AgentScripts/RapikanUI.cs. Skrip ini menimpa tampilan baru;
+// bila terpaksa dijalankan, jalankan RapikanUI "semua" sesudahnya.
 public static class BuildInventory
 {
     const string Root = "Assets/_Project";

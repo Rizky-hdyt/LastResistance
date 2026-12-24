@@ -1,0 +1,392 @@
+fileFormatVersion: 2
+guid: b30b1fdafd2077c408b626b298239195
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7075818694341157090
+    second: jagal_efek_gelombang_tanah_112x48_8frame_0
+  - first:
+      213: -386553193557870565
+    second: jagal_efek_gelombang_tanah_112x48_8frame_1
+  - first:
+      213: 6723644547957123139
+    second: jagal_efek_gelombang_tanah_112x48_8frame_2
+  - first:
+      213: -2752378083604765233
+    second: jagal_efek_gelombang_tanah_112x48_8frame_3
+  - first:
+      213: 6904912580467367529
+    second: jagal_efek_gelombang_tanah_112x48_8frame_4
+  - first:
+      213: 2091723594425079799
+    second: jagal_efek_gelombang_tanah_112x48_8frame_5
+  - first:
+      213: 841210586418244966
+    second: jagal_efek_gelombang_tanah_112x48_8frame_6
+  - first:
+      213: 6751542886572043990
+    second: jagal_efek_gelombang_tanah_112x48_8frame_7
+  - first:
+      213: 6662167285512275067
+    second: jagal_efek_gelombang_tanah_112x48_8frame_8
+  - first:
+      213: 5350886635666883765
+    second: jagal_efek_gelombang_tanah_112x48_8frame_9
+  - first:
+      213: 4249844615340972161
+    second: jagal_efek_gelombang_tanah_112x48_8frame_10
+  - first:
+      213: -1988145438826363269
+    second: jagal_efek_gelombang_tanah_112x48_8frame_11
+  - first:
+      213: -3045934809084453559
+    second: jagal_efek_gelombang_tanah_112x48_8frame_12
+  - first:
+      213: -7229546444307095603
+    second: jagal_efek_gelombang_tanah_112x48_8frame_13
+  - first:
+      213: -6189650297777710084
+    second: jagal_efek_gelombang_tanah_112x48_8frame_14
+  - first:
+      213: 7655002134709910824
+    second: jagal_efek_gelombang_tanah_112x48_8frame_15
+  - first:
+      213: 8960297164525409261
+    second: jagal_efek_gelombang_tanah_112x48_8frame_16
+  - first:
+      213: -8022087343628379246
+    second: jagal_efek_gelombang_tanah_112x48_8frame_17
+  - first:
+      213: -3974907444908247005
+    second: jagal_efek_gelombang_tanah_112x48_8frame_18
+  - first:
+      213: -4546361455523966277
+    second: jagal_efek_gelombang_tanah_112x48_8frame_19
+  - first:
+      213: -2601521498333661555
+    second: jagal_efek_gelombang_tanah_112x48_8frame_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f1ab40364adcd90800000000000000
+      internalID: -7075818694341157090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18b0332befa2aaf0800000000000000
+      internalID: -386553193557870565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348e9fcc71f2f4d50800000000000000
+      internalID: 6723644547957123139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5ea2737b69dc9d0800000000000000
+      internalID: -2752378083604765233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_4
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e12eb786d23df50800000000000000
+      internalID: 6904912580467367529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_5
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f79206d68b470d10800000000000000
+      internalID: 2091723594425079799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_6
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66de1c842949cab00800000000000000
+      internalID: 841210586418244966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_efek_gelombang_tanah_112x48_8frame_7
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 112
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de21ffeb7c42bd50800000000000000
+      internalID: 6751542886572043990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_efek_gelombang_tanah_112x48_8frame_0: -7075818694341157090
+      jagal_efek_gelombang_tanah_112x48_8frame_1: -386553193557870565
+      jagal_efek_gelombang_tanah_112x48_8frame_10: 4249844615340972161
+      jagal_efek_gelombang_tanah_112x48_8frame_11: -1988145438826363269
+      jagal_efek_gelombang_tanah_112x48_8frame_12: -3045934809084453559
+      jagal_efek_gelombang_tanah_112x48_8frame_13: -7229546444307095603
+      jagal_efek_gelombang_tanah_112x48_8frame_14: -6189650297777710084
+      jagal_efek_gelombang_tanah_112x48_8frame_15: 7655002134709910824
+      jagal_efek_gelombang_tanah_112x48_8frame_16: 8960297164525409261
+      jagal_efek_gelombang_tanah_112x48_8frame_17: -8022087343628379246
+      jagal_efek_gelombang_tanah_112x48_8frame_18: -3974907444908247005
+      jagal_efek_gelombang_tanah_112x48_8frame_19: -4546361455523966277
+      jagal_efek_gelombang_tanah_112x48_8frame_2: 6723644547957123139
+      jagal_efek_gelombang_tanah_112x48_8frame_20: -2601521498333661555
+      jagal_efek_gelombang_tanah_112x48_8frame_3: -2752378083604765233
+      jagal_efek_gelombang_tanah_112x48_8frame_4: 6904912580467367529
+      jagal_efek_gelombang_tanah_112x48_8frame_5: 2091723594425079799
+      jagal_efek_gelombang_tanah_112x48_8frame_6: 841210586418244966
+      jagal_efek_gelombang_tanah_112x48_8frame_7: 6751542886572043990
+      jagal_efek_gelombang_tanah_112x48_8frame_8: 6662167285512275067
+      jagal_efek_gelombang_tanah_112x48_8frame_9: 5350886635666883765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

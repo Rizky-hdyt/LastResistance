@@ -12,6 +12,8 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
+// DIGANTIKAN 24 Desember 2026: ketiga boss sekarang dipasang AgentScripts/PasangBossKhusus.cs (tiga serangan khusus per boss).
+// Skrip ini mengisi field serangan khusus lama yang sudah dihapus, jadi tidak bisa dikompilasi lagi. Disimpan sebagai catatan.
 // Memasang sprite boss revisi 16-17 Desember 2026 (tinggi badan 84-85 px, palet master 51 warna) ke project:
 // 1. Impor: sheet baru (serangan khusus Satpam dan Jagal, SUBJECT-07, The Commander) dan layer map The CORE Facility
 //    diiris/diatur seperti ImporBossDanMapCore. Sheet lama Satpam/Jagal yang ukurannya sama tidak diiris ulang (rujukan

@@ -10,6 +10,8 @@ using UnityEngine;
 // Memasang suara senjata rekaman studio CC0 asli (AK-47, AR-15, Mossberg 12G, Colt 1911 dari The Free Firearm Sound Library),
 // melengkapi suara yang sebelumnya hilang (lompat PlayerJump & 3 variasi langkah lari PlayerStep),
 // serta mengganti UI kembali ke klik mekanis rekaman asli yang seimbang (tanpa bunyi beep sintetis dan tanpa mendem).
+// DIGANTIKAN 23 Desember 2026: suara tembakan, kena, dan reload sekarang dari AgentScripts/suara/bentuk.js dan PasangSuaraTembak.cs.
+// Skrip ini menimpa klip baru, jangan dijalankan lagi.
 public static class BuildStudioArcadeAudio
 {
     const string Firearms = @"C:\Users\Lenovo\.gemini\antigravity-cli\brain\a3a719c1-31e9-4a86-b271-1819c7843b6e\scratch\studio_audio\firearms\Prepared SFX Library\";

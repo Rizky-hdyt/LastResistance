@@ -36,6 +36,20 @@ CC0 tidak mewajibkan kredit, tetapi semua pembuatnya tetap disebut di `CREDITS_A
 
 Halaman OpenGameArt tidak bisa dibuka otomatis pada 23 Desember 2026, jadi baris "lewat hasil pencarian" sebaiknya dibuka sekali di browser sebelum game dibagikan.
 
+## Klip Tembakan, Kena, dan Reload Sejak 23 Desember 2026
+
+Tabel ini yang berlaku untuk klip di bawah; barisnya di dua tabel berikutnya sudah tidak sesuai. Klip dibuat dari potongan rekaman di `AgentScripts/suara/bahan/` dengan `node AgentScripts/suara/bentuk.js Assets/_Project/Audio/SFX`, lalu dipasang `AgentScripts/PasangSuaraTembak.cs` (Tabel Data 15). Semua sumbernya **CC0**.
+
+| Sumber | File di `_Project/Audio/SFX` |
+| --- | --- |
+| The Free Firearm Sound Library (rekaman AK-47) | `sfx_rifle_fire_01` sampai `_05` |
+| The Free Firearm Sound Library (rekaman AR-15) | `sfx_soldier_fire_01` sampai `_03` |
+| Gun reload sounds, SpringySpringo | `sfx_rifle_reload_start_01`, `_insert_01`, `_done_01`, `_cancel_01`, `sfx_gun_empty_01`, `sfx_soldier_aim_01` |
+| Impact Sounds, Kenney, ditambah derau buatan sendiri | `sfx_bullet_hit_01` sampai `_04`, `sfx_mutant_hit_01` sampai `_03`, `sfx_soldier_hit_01` sampai `_03`, `sfx_brute_hit_01` sampai `_03`, `sfx_player_hit_01` |
+| Monster snarls, Darsycho (`monster-snarl-attack.ogg`) | `sfx_mutant_pain_01` sampai `_03` |
+
+`sfx_pistol_reload_01` tidak dipakai lagi. Q009 (CC-BY-SA 3.0) kini hanya ada di `sfx_item_pickup_weapon_01` dan `sfx_brute_crash_01`, dan Michel Baradari (CC-BY 3.0) tidak lagi di `sfx_mutant_hit_01`. Keduanya masih dipakai di klip lain, jadi kreditnya tetap wajib.
+
 ## Klip Efek Suara Sejak 17 Desember 2026
 
 Dibaca dari skrip pemasangnya (`InstallRealAudio.cs`, lalu `BuildArcadePixelAudio.cs`, lalu `BuildStudioArcadeAudio.cs`) dan dicocokkan dengan waktu setiap file. Semua klip dipotong serta diubah nada dan filternya. Tabel ini menggantikan baris file yang sama di "Klip yang Dipakai".
@@ -110,7 +124,7 @@ Klip geraman Mutant aslinya 17–19 detik, jadi bagian paling kerasnya dipotong 
 
 ## Pengaturan Impor (Art & Audio Guide 7)
 
-- **SFX:** mono, Decompress On Load, ADPCM.
+- **SFX:** mono, Decompress On Load, ADPCM. Klip tembakan, kena, dan reload sejak 23 Desember 2026: PCM, tanpa Force To Mono dan Normalize.
 - **BGM:** stereo, Streaming, Vorbis kualitas 0,6.
 - **Volume:** musik 0,6 dan efek suara 1,0, sebagai nilai bawaan, dan sekarang bisa diubah pemain di Settings (GDD 6.8). Efek suara diberi variasi pitch ±5% agar tidak monoton. Volume tiap lagu disetarakan di `Data/SoundLibrary.asset` (Tabel Data 14).
 

@@ -64,6 +64,23 @@ Karakter hanya **Rex** (sprite buatan tim, revisi 13 Desember 2026; Kai dan spri
 - **Angka damage dan jangkauan tidak berubah** (Tabel Data 7), hanya gerakannya: cakar beruntun menjadi **dua tebasan golok** (dari atas, lalu menyamping; sebelumnya tiga), terjang, lompat hantam dengan gelombang batu, lempar kait (menggantikan cambuk rantai, tetap 3 tile), dan bola racun dilempar dengan ayunan golok menyamping (menggantikan ludah). Memutar rantai di atas kepala adalah animasi pembuka pertarungan dan pindah fase, bukan serangan. Hujan asam dan panggilan zombie di fase 3 tetap.
 - **Serangan khusus Lompat Tebas** menggantikan Sembur Uap Limbah, mulai fase 2: Sang Jagal melompat mendekati pemain lalu membelah lantai dengan golok. Tetap 23 damage, 3 tile lurus ke depan dari tepi tubuh saat mendarat, dan pecahan lantainya bisa dilompati. Jarak lompatan dan tinggi lompatan: **usulan** (Tabel Data 7).
 
+**Revisi 24 Desember 2026, tiga serangan khusus per boss (permintaan tim, menggantikan butir serangan khusus dan sprite SUBJECT-07 pada revisi 17, 22, dan 23 Desember):**
+- **Setiap boss area punya 3 serangan khusus** (sebelumnya 1), dipakai mulai fase 2 dengan tanda serangan biasa (5.2). Boss tidak memakai dua serangan khusus berturut-turut dan tidak mengulang serangan khusus yang sama selama masih ada pilihan lain. Serangan biasa setiap boss tetap ada. Semua angka di Tabel Data 7.
+- **Satpam Mutan** (menggantikan Hantaman Pentungan):
+  - **Home Run Batu:** mencungkil batu dari lantai, melemparnya ke atas, lalu memukulnya dengan pentungan ke arah Rex. Batu pecah saat mengenai lantai atau benda padat, dan pecahannya juga melukai.
+  - **Cakar Bawah Tanah:** cakar dihunjamkan ke lantai (mengenai Rex yang dekat), gundukan tanah merayap mengejar Rex, lalu lantai retak sebagai tanda sebelum cakar raksasa keluar.
+  - **Peluit Anjing:** meniup peluit, lalu seekor anjing penjaga berlari dari tepi layar di belakang boss dan menerkam. Anjing adalah bagian dari serangan ini, bukan jenis musuh baru: tidak punya HP dan pergi sendiri. Bisa dilompati.
+- **Sang Jagal** (menggantikan Lompat Tebas):
+  - **Golok Membara:** golok diasah sampai menyala, lalu tebasan, hantaman ke lantai, dan gelombang api di lantai yang bisa dilompati.
+  - **Laso Kait:** kait dilempar jauh, menancap di lantai, lalu ditarik kembali menyapu lantai. Rex yang kena terseret ke depan boss. Tarikannya bisa dilompati. Lempar kait biasa (3 tile) tetap dipakai saat Rex dekat.
+  - **Seret Golok:** berlari sambil menyeret golok ke tempat Rex berdiri saat boss mulai lari, menebas ke atas, lalu mengirim gelombang tanah.
+- **SUBJECT-07** memakai sprite baru, subjek percobaan gagal bertangan mutan dengan suntikan dan tangki kimia, setinggi **118 px** (sebelumnya 84–85 px). Namanya tetap SUBJECT-07. Serangan khususnya menggantikan Ledakan Belenggu Psikis:
+  - **Lengan Raksasa:** menyuntik lengannya sampai membengkak, lalu menghantam lantai dan mengirim gelombang.
+  - **Bom Kimia:** labu dilempar melengkung ke posisi Rex, meledak, dan meninggalkan genangan yang melukai seperti gas beracun (5.3).
+  - **Tinju Roket:** tangki di punggungnya menyala, lalu ia melesat ke tempat Rex berdiri saat tangki menyala. Rex di dua lift samping ruang boss juga bisa kena; platform gantung di atasnya aman.
+- Serangan biasa SUBJECT-07 hanya berganti gerakan (angka tetap): cakar menjadi tusukan suntikan, hantam tanah dengan tangan mutan, terjang, dan bulan sabit psikis menjadi cairan yang disemprotkan dari suntikan. Menyuntik diri adalah animasi pembuka pertarungan dan pindah fase.
+- Satpam Mutan memakai sheet baru dari tim. Hantam tanah biasanya kini memakai hantaman pentungan (sebelumnya kepalan tangan). Bisul, mata, dan sabetan cakarnya berubah dari jingga ke kuning pucat: di sheet tim warnanya hijau, lalu disesuaikan ke palet master.
+
 ### 2. Objectives
 
 - Utama: menghentikan The Dominion sebelum CORE SYSTEM aktif.
@@ -730,6 +747,10 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 
 - Latar reruntuhan kota pixel art dengan kabut dan logo Last Resistance.
 - Tombol: Start Game, Ranking, Settings, Exit. Dipilih dengan mouse. Start Game mengarah ke Input Username, Pilih Karakter, lalu Pilih Arena (6.13) jika sudah ada progres.
+- **Revisi 23 Desember 2026 (permintaan tim: tulisan dan desain lebih rapi):**
+  - Tulisan tombol memakai bahasa Indonesia: **MULAI**, **RANKING**, **PENGATURAN**, **KELUAR** **(usulan)**. Fungsinya tetap; MULAI membuka Pilih Arena (6.13).
+  - Tombol dipilih dengan mouse atau W/S, lalu klik atau Enter. Petunjuk tombol ada di kiri bawah.
+  - Latar memakai kota Ruined City dengan api jendela dan bara yang bergerak. Logonya sama dengan layar pembuka (6.14).
 
 #### 6.3 Input Username (dihapus 13 Desember 2026)
 
@@ -758,10 +779,15 @@ Aturan lama (tidak berlaku):
 - **Kanan bawah:** jumlah granat dan medkit **(usulan)**. Prototipe baru menampilkan jumlah granat (ikon + "x3"); medkit menyusul bersama storage.
 - **Atas tengah:** bar HP dan nama boss final, hanya muncul saat pertarungan boss final.
 - **Di sekitar karakter:** bar progres reload dan medkit **(usulan)**.
-- **Penanda interaksi:** ikon tombol "\[E\]" muncul di atas peti, pintu, tuas, katup, panel, NPC, pickup, dan pintu Secret Mission saat pemain berada tepat di dekatnya.
+- **Penanda interaksi:** ikon tombol "\[E\]" muncul di atas peti, pintu, tuas, katup, panel, NPC, pickup, dan pintu Secret Mission saat pemain berada tepat di dekatnya. Bentuknya tutup tombol bergambar (revisi 23 Desember 2026), dan hurufnya ikut berubah jika tombol Interaksi diganti di Pengaturan.
 - **Petunjuk tombol:** ~~di awal Ruined City, petunjuk singkat muncul untuk gerak, lompat, tembak, melee, dan interaksi, lalu hilang setelah pemain melakukan aksi itu.~~ **Revisi 14 Desember 2026 (permintaan tim): tutorial di bawah tengah layar** saat Ruined City dimulai, 5 halaman yang berganti sendiri (4 detik per halaman, **usulan**): Bergerak (gerak, lompat, panjat), Menembak (bidik mouse, tembak, isi peluru), Bertarung (pukul, granat, medkit), Lainnya (interaksi, inventory, jeda), dan Tujuan (kalahkan boss lalu masuk pintu KELUAR). Tombol yang tertulis mengikuti pengaturan kontrol. **Spasi melewati seluruh tutorial** (penekanan itu tidak membuat karakter melompat). Tutorial tampil satu kali setiap game dijalankan, jadi tidak muncul lagi saat mengulang area setelah Game Over **(usulan)**. Gameplay dan timer area tetap berjalan selama tutorial.
 - **Petunjuk Soldier bantuan:** saat Soldier pertama kali memakai radio di Ruined City, teks "Kalahkan Soldier sebelum bantuan datang!" muncul satu kali.
 - **Notifikasi singkat di tengah layar:** "storage penuh", "\[nama item\] penuh" **(usulan)**, "Senjata naik ke \[tingkat\]" **(usulan)**, "Pintu terkunci" saat puzzle belum selesai **(usulan)**, dan "Checkpoint".
+- **Revisi 23 Desember 2026 (permintaan tim: lebih rapi), usulan:**
+  - Kiri atas: potret, nama, HP, dan nyawa. Tulisan KRITIS! muncul saat HP menipis. Kanan atas: waktu area dan petunjuk \[ESC\] JEDA.
+  - Kiri bawah: senjata dan amunisi. Saat magazine kosong, batang peluru diganti petunjuk \[R\] ISI ULANG. Kanan bawah: slot medkit dan granat dengan huruf tombolnya.
+  - Kotak tutorial berada di antara panel senjata dan slot item, jadi tidak saling menutupi.
+  - Nama tombol yang panjang dipendekkan di tempat sempit, misalnya SHIFT KIRI menjadi SHIFT dan klik tengah menjadi M3. Nama lengkapnya tetap tertulis di Pengaturan.
 
 *(Posisi elemen HUD adalah usulan dan dapat diubah setelah playtest.)*
 
@@ -773,6 +799,7 @@ Aturan lama (tidak berlaku):
 - **Storage:** grid 6 slot (2 × 3), setiap slot menampilkan ikon item dan jumlah tumpukan.
 - **Key item:** baris terpisah di bawah storage, tidak memakai slot.
 - **Aksi:** pilih item lalu tekan G, atau drag item keluar panel untuk membuangnya. Senjata tidak bisa dibuang.
+- **Revisi 23 Desember 2026 (permintaan tim: lebih rapi), usulan:** panel dibagi tiga kolom, yaitu SENJATA, STORAGE, dan KEY ITEM (sekarang di kanan storage). Di bawahnya ada kotak keterangan berisi nama item terpilih, jumlahnya, dan cara memakai atau membuangnya, lalu petunjuk tombol buang, medkit, dan tutup.
 
 #### 6.7 Pause (Esc)
 
@@ -780,6 +807,7 @@ Aturan lama (tidak berlaku):
 - Tombol: **Lanjutkan**, **Settings**, **Main Menu**.
 - Revisi 14 Desember 2026 (desain tim): di bawah judul PAUSE tampil nama area dan waktu area saat ini; tombol terpilih bergaris oranye; petunjuk W/S pilih dan Esc lanjutkan.
 - Memilih Main Menu memunculkan konfirmasi "Kemajuan di area ini akan hilang. Arena yang sudah terbuka tetap tersimpan. Lanjut?" **(usulan)**.
+- Revisi 23 Desember 2026 (usulan): tombol Settings bertuliskan **PENGATURAN**. Kotak konfirmasi berjudul "KE MAIN MENU?" dengan tombol YA, KELUAR dan BATAL. Pilihan awalnya BATAL, dan keyboard hanya berpindah di antara dua tombol itu.
 
 #### 6.8 Settings
 
@@ -787,6 +815,7 @@ Aturan lama (tidak berlaku):
 - **Audio:** volume musik dan volume efek suara.
 - **Tampilan:** fullscreen atau windowed. Resolusi mengikuti layar laptop (Technical Specs).
 - **Kontrol:** mengubah pemetaan tombol keyboard dan mouse, termasuk tombol tembak cadangan. Tersedia tombol untuk mengembalikan pengaturan default **(usulan)**.
+- Revisi 23 Desember 2026 (permintaan tim: lebih rapi), usulan: layar ini berjudul **PENGATURAN** dengan tiga tab, yaitu AUDIO, TAMPILAN, dan KONTROL. A/D berpindah tab dan isinya langsung berganti. Setiap pengaturan audio dan tampilan punya keterangan satu baris. Daftar tombol dibagi dua kolom: GERAK DAN ITEM, serta SENJATA.
 
 #### 6.9 Area Result
 
@@ -806,6 +835,7 @@ Aturan lama (tidak berlaku):
 
 - Setelah cutscene CORE SYSTEM dihancurkan, layar ending menampilkan waktu total dan waktu setiap area.
 - Tombol: **Lihat Ranking** dan **Main Menu**.
+- Revisi 23 Desember 2026 (usulan): jika permainan tidak dimulai dari Ruined City, waktu total ditulis "--:--.--" dengan keterangan "Waktu total hanya dihitung bila mulai dari Ruined City."
 
 #### 6.12 Ranking
 
@@ -824,6 +854,7 @@ Aturan lama (tidak berlaku):
 - Tombol **New Game** menghapus progres setelah konfirmasi "Progres akan dihapus. Time Record tetap tersimpan. Lanjut?", lalu memulai Ruined City (revisi 14 Desember 2026: tanpa cutscene pembuka; tombol N).
 - Tombol **Kembali** ke Main Menu (Esc).
 - **Revisi 14 Desember 2026 (desain tim "Pilih map"):** kartu berisi gambar kecil map, nomor (MAP 01), nama pendek, dan status: "SELESAI" + waktu terbaik, "BARU – belum dimainkan", atau gembok "Selesaikan map sebelumnya". Panel rincian map yang dipilih menampilkan subjudul, nama, **kesulitan** (1–4 tengkorak, **usulan**), **rekor** (waktu terbaik dari Time Record), dan **ruang rahasia ditemukan atau belum** (**usulan**: dicatat bersama progres arena saat area selesai), serta tombol MULAI. A/D memilih kartu, Enter memulai. Ciri khas arena tidak lagi tampil di kartu.
+- **Revisi 23 Desember 2026 (permintaan tim: lebih rapi), usulan:** tiga kartu map memenuhi lebar layar dengan gambar yang lebih besar (bus kota, forklift, tabung lab). Tombol New Game bertuliskan **PERMAINAN BARU** (tombol N tetap). Kotak konfirmasinya memakai tombol YA, HAPUS dan BATAL dengan pilihan awal BATAL; kalimat konfirmasinya tidak berubah.
 
 #### 6.14 Layar Pembuka dan Loading (revisi 22 Desember 2026, permintaan tim)
 
@@ -837,7 +868,7 @@ Aturan lama (tidak berlaku):
 - Setelah muatan siap, "MEMUAT" dan angka persen diganti "TEKAN TOMBOL APA SAJA". Tombol keyboard atau klik mouse langsung masuk ke Main Menu. Tekanan tombol sebelum muatan siap diabaikan.
 - Tanpa ditekan, game masuk ke Main Menu sendiri setelah beberapa detik **(usulan)**.
 - Pindah ke Main Menu dengan layar menggelap lalu terang lagi **(usulan)**. Selama transisi, tombol Main Menu belum bisa ditekan, supaya tekanan untuk melewati layar tidak ikut memilih Start Game.
-- Tanpa cerita, narasi, dan musik. Hanya ada suara angin pelan dan tembakan Rex, yang ikut hilang saat layar menggelap; musik Main Menu mulai saat Main Menu muncul **(usulan)**.
+- Tanpa cerita, narasi, dan musik. Hanya ada suara angin pelan dan tembakan Rex (suara rifle yang sama dengan di dalam game, lebih pelan), yang ikut hilang saat layar menggelap; musik Main Menu mulai saat Main Menu muncul **(usulan)**.
 - Semua lama waktu ada di Tabel Data 13 **(usulan)**.
 
 ### 7. Visuals
@@ -901,6 +932,13 @@ Kode warna final ditentukan saat membuat tileset Ruined City **(keputusan terbuk
 
 - Panel gelap semi-transparan dengan bingkai logam berkarat dan font pixel yang mudah dibaca **(usulan)**.
 - Warna HUD: bar HP hijau yang berubah merah saat menipis, nyawa berupa ikon, amunisi dan timer berwarna putih, serta bar HP boss merah. Tata letaknya ada di 6.5.
+- **Revisi 23 Desember 2026 (permintaan tim: tulisan dan UI/UX lebih rapi). Menggantikan dua butir di atas, mengikuti HUD kit tim:**
+  - Panel ungu gelap dengan garis tipis, tanpa bingkai logam berkarat. Bar HP merah.
+  - Jingga selalu berarti judul atau pilihan yang sedang disorot. Hijau berarti selesai atau ditemukan, merah berarti bahaya **(usulan)**.
+  - Tiga huruf pixel buatan sendiri: tebal untuk label, tombol, dan angka; tipis untuk keterangan; besar untuk judul layar **(usulan)**. Semua tulisan memakai huruf besar dan tepat di kisi piksel, jadi tidak ada huruf yang kabur atau miring sebelah.
+  - Susunan setiap layar menu sama: judul berikon di kiri atas, \[ESC\] KEMBALI di kanan atas, dan petunjuk tombol di bawah **(usulan)**.
+  - Setiap tombol keyboard ditulis di dalam gambar tutup tombol. Untuk aksi permainan, hurufnya mengikuti tombol yang dipilih pemain di Pengaturan.
+  - Semua layar menu bisa dipakai dengan mouse saja atau keyboard saja (di Inventory, item tetap dipilih dengan mouse). Kotak konfirmasi selalu mulai dari pilihan yang aman (BATAL).
 
 Daftar animasi, ukuran frame, pengaturan impor di Unity, daftar aset, dan status aset ada di Art & Audio Guide.
 
@@ -915,6 +953,12 @@ Daftar animasi, ukuran frame, pengaturan impor di Unity, daftar aset, dan status
   - Nada narasi biasa seperti orang bercerita (tidak diberatkan), dengan tempo sedang. "CORE" diucapkan "kor". Setiap kalimat dibuat 5 kali, lalu dipilih yang pengucapannya paling jelas menurut pengenal suara bahasa Indonesia **(usulan)**.
   - Musik dikecilkan selama narasi berbicara, dan narasi memakai volume efek suara **(usulan)**.
   - Soldier yang memanggil bantuan berseru lewat radio, misalnya "Kontak! Kirim bantuan!" dan "Markas! Butuh bantuan, cepat!" **(usulan)**.
+- **Tembakan (revisi 23 Desember 2026, permintaan tim: suara menembak terasa aneh dan tidak cocok), usulan:**
+  - Tembakan rifle Rex memakai rekaman AK-47 asli yang letupannya langsung terdengar. Ada 5 variasi, dan klip yang sama tidak pernah berbunyi dua kali berturut-turut.
+  - Setiap sasaran punya suara kena sendiri: daging untuk zombie, rompi untuk Soldier, hantaman berat untuk boss, dan pecahan untuk tanah atau dinding. Zombie sesekali mengerang kesakitan.
+  - Reload berbunyi per tahap sesuai gerakannya: magazine dilepas, magazine dipasang, lalu kokang. Reload yang batal punya suara sendiri.
+  - Tembakan Rex selalu paling jelas. Tembakan Soldier, geraman zombie, dan suara boss dibuat lebih pelan supaya tidak menenggelamkannya.
+  - Suara yang berbunyi bersamaan tidak boleh pecah: puncaknya ditahan pembatas otomatis (Tabel Data 15).
 - **Pengaturan:** volume musik dan volume efek suara diatur terpisah di Settings (6.8).
 
 #### 8.2 Musik (BGM)

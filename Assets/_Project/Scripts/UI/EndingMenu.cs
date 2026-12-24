@@ -15,6 +15,8 @@ namespace LastResistance.UI
         [SerializeField] Text totalText;
         [SerializeField] Text[] areaNames;
         [SerializeField] Text[] areaTimes;
+        [Tooltip("Keterangan saat permainan tidak dimulai dari Ruined City: waktu total tidak dihitung (GDD A.8)")]
+        [SerializeField] GameObject partialNote;
         [SerializeField] Button rankingButton;
         [SerializeField] Button menuButton;
         [SerializeField] string rankingScene = "Ranking";
@@ -23,12 +25,13 @@ namespace LastResistance.UI
         void Awake()
         {
             Time.timeScale = 1f;
-            totalText.text = RunSession.FullRun ? AreaTimer.Format(RunSession.TotalTime) : "- (bukan permainan utuh)";
+            totalText.text = RunSession.FullRun ? AreaTimer.Format(RunSession.TotalTime) : "--:--.--";
+            if (partialNote != null) partialNote.SetActive(!RunSession.FullRun);
             for (int i = 0; i < areaNames.Length; i++)
             {
                 bool has = i < RunSession.Splits.Count;
-                areaNames[i].text = has ? RunSession.Splits[i].area : "";
-                areaTimes[i].text = has ? AreaTimer.Format(RunSession.Splits[i].time) : "";
+                areaNames[i].text = has ? RunSession.Splits[i].area.ToUpperInvariant() : "---";
+                areaTimes[i].text = has ? AreaTimer.Format(RunSession.Splits[i].time) : "--:--.--";
             }
             rankingButton.onClick.AddListener(() => SceneManager.LoadScene(rankingScene));
             menuButton.onClick.AddListener(() => SceneManager.LoadScene(menuScene));

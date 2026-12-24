@@ -6,6 +6,7 @@ namespace LastResistance.Bosses
     /// Angka boss Mutant Zombie (boss Level 1 Satpam Mutan, uji coba 12 Desember 2026; sejak 17 Desember 2026 juga boss
     /// Level 3 SUBJECT-07 dengan aset data sendiri). Boss area belum ada lagi di GDD, jadi angka
     /// diambil dari acuan The Mutated Brute di Tabel Data 7. Yang belum ada di Tabel Data ditandai USULAN.
+    /// Angka serangan khusus ada di SatpamSpecialData dan LabSpecialData.
     /// </summary>
     [CreateAssetMenu(menuName = "Last Resistance/Mutant Boss Data", fileName = "Boss_MutantZombie")]
     public class MutantBossData : ScriptableObject
@@ -64,15 +65,5 @@ namespace LastResistance.Bosses
         [Min(0f)] public float hitFlashTime = 0.08f;
         [Tooltip("Lama boss memudar setelah kalah, detik. Acuan Brute: 2")]
         [Min(0.1f)] public float corpseTime = 2f;
-
-        [Header("Serangan khusus (angka Ground Slam Brute, Tabel Data 7; keputusan 17 Desember 2026)")]
-        [Tooltip("Damage serangan khusus: Erupsi Akar Parasit (Satpam Mutan) / Ledakan Belenggu Psikis (SUBJECT-07). Tabel Data 7: 23")]
-        [Min(0)] public int specialDamage = 23;
-        [Tooltip("Jangkauan, tile: lurus ke depan dari tepi tubuh (Satpam) atau radius dari tengah tubuh (SUBJECT-07). Tabel Data 7: 3")]
-        [Min(0.5f)] public float specialRange = 3f;
-        [Tooltip("Fase pertama serangan khusus dipakai. Keputusan 17 Desember 2026: fase 2")]
-        [Range(1, 3)] public int specialFromPhase = 2;
-        [Tooltip("True = ledakan melingkar di sekitar tubuh (SUBJECT-07). False = erupsi akar lurus ke depan (Satpam Mutan)")]
-        public bool specialRadialNova;
     }
 }

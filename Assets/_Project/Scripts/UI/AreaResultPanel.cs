@@ -37,6 +37,8 @@ namespace LastResistance.UI
         [Tooltip("Lama layar muncul perlahan, detik (usulan tampilan)")]
         [SerializeField] float fadeTime = 0.6f;
 
+        static readonly Color Good = new Color32(0x6F, 0xD0, 0x8C, 0xFF), Muted = new Color32(0x8E, 0x82, 0x99, 0xFF), Plain = new Color32(0xF4, 0xE9, 0xD8, 0xFF);
+
         string nextScene;
         bool nextAvailable;
 
@@ -55,11 +57,17 @@ namespace LastResistance.UI
             totalText.text = RunSession.FullRun ? AreaTimer.Format(total) : "-"; // hanya permainan utuh dari Ruined City (GDD 6.9)
             secretText.text = styled ? (secretFound ? "DITEMUKAN" : "TIDAK DITEMUKAN") : (secretFound ? "Ditemukan" : "Tidak ditemukan");
             gameOverText.text = gameOvers.ToString();
+            if (styled)
+            {
+                secretText.color = secretFound ? Good : Muted;
+                gameOverText.color = gameOvers == 0 ? Good : Plain;
+                totalText.color = RunSession.FullRun ? Plain : Muted;
+            }
             nextScene = area != null ? area.nextScene : "";
             nextAvailable = !string.IsNullOrEmpty(nextScene) && Application.CanStreamedLevelBeLoaded(nextScene);
             // Area terakhir: Lanjut membuka layar Ending (waktu total dan waktu tiap area), tanpa kotak area berikutnya.
             bool lastArea = area != null && string.IsNullOrEmpty(area.nextAreaName) && nextAvailable;
-            noteText.text = lastArea ? "SEMUA MAP SELESAI. LANJUT KE LAYAR AKHIR"
+            noteText.text = lastArea ? "SEMUA MAP SELESAI. LANJUT KE LAYAR AKHIR."
                 : nextAvailable ? (styled ? "" : $"Berikutnya: {area.nextAreaName}")
                 : $"{(area != null && !string.IsNullOrEmpty(area.nextAreaName) ? area.nextAreaName : "Area berikutnya")} belum tersedia di prototipe. Lanjut kembali ke Main Menu.";
             if (nextBox != null)

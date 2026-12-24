@@ -1,3 +1,4 @@
+using LastResistance.Core;
 using UnityEngine;
 
 namespace LastResistance.Weapons
@@ -25,9 +26,12 @@ namespace LastResistance.Weapons
         [Tooltip("Gambar senjata tergeletak di tanah (pickup). Jika kosong memakai ikon")]
         public Sprite worldSprite;
 
-        [Header("Audio (GDD 8.3)")]
-        public AudioClip fireSound;
-        public AudioClip reloadSound;
+        [Header("Audio (GDD 8.3, Tabel Data 15). Klip dan volume ada di SoundLibrary")]
+        public SfxId fireSfx = SfxId.RifleFire;
+        [Tooltip("Saat magazine baru masuk, bagian dari lama reload (0 = mulai, 1 = selesai). Usulan: 0,5")]
+        [Range(0f, 1f)] public float reloadInsertAt = 0.5f;
+        [Tooltip("Bunyi kokang mulai sekian detik sebelum reload selesai. Usulan: 0,25")]
+        [Min(0f)] public float reloadDoneLead = 0.25f;
 
         [Header("Tembakan (Tabel Data 3)")]
         [Tooltip("Damage per peluru/butir")]

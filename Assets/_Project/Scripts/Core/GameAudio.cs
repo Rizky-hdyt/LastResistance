@@ -21,6 +21,9 @@ namespace LastResistance.Core
         AudioSource musicSource, bossSource;
         AudioSource[] pool;
         int next;
+        readonly float[] nextAllowed = new float[SfxCount]; // per SfxId: waktu paling cepat boleh berbunyi lagi
+        readonly int[] lastClip = new int[SfxCount];        // per SfxId: nomor klip terakhir, mulai dari 1
+        static readonly int SfxCount = System.Enum.GetValues(typeof(SfxId)).Length;
 
         public float MusicVolume { get => musicVolume; set { musicVolume = Mathf.Clamp01(value); ApplyMusicVolume(); } }
         float duck = 1f;
@@ -74,6 +77,8 @@ namespace LastResistance.Core
             ApplySettings();
             LastResistance.Meta.GameSettings.Changed += ApplySettings;
             if (music != null) { musicSource.clip = music; musicSource.Play(); }
+            var ear = FindAnyObjectByType<AudioListener>();
+            if (ear != null && !ear.TryGetComponent<OutputLimiter>(out _)) ear.gameObject.AddComponent<OutputLimiter>();
         }
 
         // Pergantian musik area dan boss. Sumber yang sudah tidak terdengar dijeda (area) atau dihentikan (boss).
@@ -128,8 +133,20 @@ namespace LastResistance.Core
             if (instance == null || instance.library == null) return;
             var e = instance.library.Get(id);
             if (e == null || e.clips == null || e.clips.Length == 0) return;
+            float now = Time.unscaledTime;
+            if (now < instance.nextAllowed[(int)id]) return;
+            instance.nextAllowed[(int)id] = now + e.minInterval;
             bool ui = id == SfxId.UiClick || id == SfxId.UiGameOver || id == SfxId.UiHover || id == SfxId.UiPause || id == SfxId.UiResume || id == SfxId.AreaClear;
-            instance.PlayInternal(e.clips[Random.Range(0, e.clips.Length)], e.volume, !ui);
+            instance.PlayInternal(instance.NextClip(id, e.clips), e.volume, !ui);
+        }
+
+        // Klip acak yang berbeda dari klip sebelumnya, supaya rentetan tembakan tidak terdengar seperti satu suara yang diulang.
+        AudioClip NextClip(SfxId id, AudioClip[] clips)
+        {
+            int i = Random.Range(0, clips.Length);
+            if (clips.Length > 1 && i + 1 == lastClip[(int)id]) i = (i + 1) % clips.Length;
+            lastClip[(int)id] = i + 1;
+            return clips[i];
         }
 
         /// <summary>
@@ -143,14 +160,7 @@ namespace LastResistance.Core
             var e = instance.library.Get(id);
             if (e == null || e.clips == null || e.clips.Length == 0) return null;
             volume = e.volume * instance.sfxVolume;
-            return e.clips[Random.Range(0, e.clips.Length)];
-        }
-
-        /// <summary>Putar klip langsung (misalnya suara tembak dari data senjata).</summary>
-        public static void PlayClip(AudioClip clip, float volume = 1f)
-        {
-            if (instance == null || clip == null) return;
-            instance.PlayInternal(clip, volume, true);
+            return instance.NextClip(id, e.clips);
         }
 
         public static void StopMusic()
@@ -163,10 +173,18 @@ namespace LastResistance.Core
         void PlayInternal(AudioClip clip, float volume, bool vary)
         {
             if (clip == null) return;
-            var src = pool[next];
-            next = (next + 1) % pool.Length;
+            var src = FreeVoice();
             src.pitch = vary ? 1f + Random.Range(-pitchVariation, pitchVariation) : 1f;
             src.PlayOneShot(clip, volume * sfxVolume);
+        }
+
+        // Sumber yang sedang diam lebih dulu: mengubah pitch sumber yang masih berbunyi ikut mengubah nada bunyi lamanya.
+        AudioSource FreeVoice()
+        {
+            for (int i = 0; i < pool.Length && pool[next].isPlaying; i++) next = (next + 1) % pool.Length;
+            var src = pool[next];
+            next = (next + 1) % pool.Length;
+            return src;
         }
     }
 }

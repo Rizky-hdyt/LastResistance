@@ -17,6 +17,8 @@ using UnityEngine.UI;
 // Latar Main Menu: awal map Kota revisi (tenda, gedung bata TOKO, menara air), seperti latar desain.
 // Prefab SettingsPanel diubah di tempat (root dan komponen SettingsMenu tetap), jadi Main Menu dan menu Pause di semua
 // scene level ikut berubah. Bisa dijalankan ulang.
+// DIGANTIKAN 23 Desember 2026: tampilan layar ini sekarang ditata AgentScripts/RapikanUI.cs. Skrip ini menimpa tampilan baru;
+// bila terpaksa dijalankan, jalankan RapikanUI "semua" sesudahnya.
 public static class BuildMenuKit
 {
     const string Root = "Assets/_Project";

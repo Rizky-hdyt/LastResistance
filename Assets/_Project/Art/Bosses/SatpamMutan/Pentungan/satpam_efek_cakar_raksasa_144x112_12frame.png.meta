@@ -1,0 +1,544 @@
+fileFormatVersion: 2
+guid: 95ca4fbafd40d264c91333c17ebefa4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7028428764491432798
+    second: satpam_efek_cakar_raksasa_144x112_12frame_0
+  - first:
+      213: -4405617776208374146
+    second: satpam_efek_cakar_raksasa_144x112_12frame_1
+  - first:
+      213: -7611424451415905032
+    second: satpam_efek_cakar_raksasa_144x112_12frame_2
+  - first:
+      213: -1904521139873992199
+    second: satpam_efek_cakar_raksasa_144x112_12frame_3
+  - first:
+      213: -6971296980790007551
+    second: satpam_efek_cakar_raksasa_144x112_12frame_4
+  - first:
+      213: 836187921820728684
+    second: satpam_efek_cakar_raksasa_144x112_12frame_5
+  - first:
+      213: -6045081584055649970
+    second: satpam_efek_cakar_raksasa_144x112_12frame_6
+  - first:
+      213: 3447551130353555260
+    second: satpam_efek_cakar_raksasa_144x112_12frame_7
+  - first:
+      213: 469327852566458393
+    second: satpam_efek_cakar_raksasa_144x112_12frame_8
+  - first:
+      213: 1518821456234801575
+    second: satpam_efek_cakar_raksasa_144x112_12frame_9
+  - first:
+      213: 5050200136953631066
+    second: satpam_efek_cakar_raksasa_144x112_12frame_10
+  - first:
+      213: -7718825754755745268
+    second: satpam_efek_cakar_raksasa_144x112_12frame_11
+  - first:
+      213: 7937260591406897175
+    second: satpam_efek_cakar_raksasa_144x112_12frame_12
+  - first:
+      213: 3258564566449959877
+    second: satpam_efek_cakar_raksasa_144x112_12frame_13
+  - first:
+      213: 3947530953777393648
+    second: satpam_efek_cakar_raksasa_144x112_12frame_14
+  - first:
+      213: 5085414276652408449
+    second: satpam_efek_cakar_raksasa_144x112_12frame_15
+  - first:
+      213: 5507463813708704464
+    second: satpam_efek_cakar_raksasa_144x112_12frame_16
+  - first:
+      213: -6371231659457322948
+    second: satpam_efek_cakar_raksasa_144x112_12frame_17
+  - first:
+      213: 2504776687033720114
+    second: satpam_efek_cakar_raksasa_144x112_12frame_18
+  - first:
+      213: 1730874223152853320
+    second: satpam_efek_cakar_raksasa_144x112_12frame_19
+  - first:
+      213: -2431076824775045316
+    second: satpam_efek_cakar_raksasa_144x112_12frame_20
+  - first:
+      213: -5714418290289137752
+    second: satpam_efek_cakar_raksasa_144x112_12frame_21
+  - first:
+      213: 3425177005728224818
+    second: satpam_efek_cakar_raksasa_144x112_12frame_22
+  - first:
+      213: -3837126924867969635
+    second: satpam_efek_cakar_raksasa_144x112_12frame_23
+  - first:
+      213: 642519641019253527
+    second: satpam_efek_cakar_raksasa_144x112_12frame_24
+  - first:
+      213: -3567972716583363603
+    second: satpam_efek_cakar_raksasa_144x112_12frame_25
+  - first:
+      213: -8786652434695992715
+    second: satpam_efek_cakar_raksasa_144x112_12frame_26
+  - first:
+      213: 3583897361816019215
+    second: satpam_efek_cakar_raksasa_144x112_12frame_27
+  - first:
+      213: -6254071463432698892
+    second: satpam_efek_cakar_raksasa_144x112_12frame_28
+  - first:
+      213: 8202822983415332390
+    second: satpam_efek_cakar_raksasa_144x112_12frame_29
+  - first:
+      213: -7169811200186427442
+    second: satpam_efek_cakar_raksasa_144x112_12frame_30
+  - first:
+      213: -857428343263816392
+    second: satpam_efek_cakar_raksasa_144x112_12frame_31
+  - first:
+      213: -6072967411912175361
+    second: satpam_efek_cakar_raksasa_144x112_12frame_32
+  - first:
+      213: -480830525025526853
+    second: satpam_efek_cakar_raksasa_144x112_12frame_33
+  - first:
+      213: -5315737062517329169
+    second: satpam_efek_cakar_raksasa_144x112_12frame_34
+  - first:
+      213: -207059760811548170
+    second: satpam_efek_cakar_raksasa_144x112_12frame_35
+  - first:
+      213: -2576793121258043229
+    second: satpam_efek_cakar_raksasa_144x112_12frame_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acb953e641067e90800000000000000
+      internalID: -7028428764491432798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7614f879f91cd2c0800000000000000
+      internalID: -4405617776208374146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fce1aad9c9ce5690800000000000000
+      internalID: -7611424451415905032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1b6962d18c195e0800000000000000
+      internalID: -1904521139873992199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109224cd45af04f90800000000000000
+      internalID: -6971296980790007551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6db89d0c7cba9b00800000000000000
+      internalID: 836187921820728684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_6
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e497b18d35e8b1ca0800000000000000
+      internalID: -6045081584055649970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_7
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3758b5bc7928df20800000000000000
+      internalID: 3447551130353555260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_8
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910bb6ff133638600800000000000000
+      internalID: 469327852566458393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_9
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9ed104110f31510800000000000000
+      internalID: 1518821456234801575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_10
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5110c7744ae51640800000000000000
+      internalID: 5050200136953631066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_efek_cakar_raksasa_144x112_12frame_11
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 0
+        width: 144
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ab5a44fd831e490800000000000000
+      internalID: -7718825754755745268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satpam_efek_cakar_raksasa_144x112_12frame_0: -7028428764491432798
+      satpam_efek_cakar_raksasa_144x112_12frame_1: -4405617776208374146
+      satpam_efek_cakar_raksasa_144x112_12frame_10: 5050200136953631066
+      satpam_efek_cakar_raksasa_144x112_12frame_11: -7718825754755745268
+      satpam_efek_cakar_raksasa_144x112_12frame_12: 7937260591406897175
+      satpam_efek_cakar_raksasa_144x112_12frame_13: 3258564566449959877
+      satpam_efek_cakar_raksasa_144x112_12frame_14: 3947530953777393648
+      satpam_efek_cakar_raksasa_144x112_12frame_15: 5085414276652408449
+      satpam_efek_cakar_raksasa_144x112_12frame_16: 5507463813708704464
+      satpam_efek_cakar_raksasa_144x112_12frame_17: -6371231659457322948
+      satpam_efek_cakar_raksasa_144x112_12frame_18: 2504776687033720114
+      satpam_efek_cakar_raksasa_144x112_12frame_19: 1730874223152853320
+      satpam_efek_cakar_raksasa_144x112_12frame_2: -7611424451415905032
+      satpam_efek_cakar_raksasa_144x112_12frame_20: -2431076824775045316
+      satpam_efek_cakar_raksasa_144x112_12frame_21: -5714418290289137752
+      satpam_efek_cakar_raksasa_144x112_12frame_22: 3425177005728224818
+      satpam_efek_cakar_raksasa_144x112_12frame_23: -3837126924867969635
+      satpam_efek_cakar_raksasa_144x112_12frame_24: 642519641019253527
+      satpam_efek_cakar_raksasa_144x112_12frame_25: -3567972716583363603
+      satpam_efek_cakar_raksasa_144x112_12frame_26: -8786652434695992715
+      satpam_efek_cakar_raksasa_144x112_12frame_27: 3583897361816019215
+      satpam_efek_cakar_raksasa_144x112_12frame_28: -6254071463432698892
+      satpam_efek_cakar_raksasa_144x112_12frame_29: 8202822983415332390
+      satpam_efek_cakar_raksasa_144x112_12frame_3: -1904521139873992199
+      satpam_efek_cakar_raksasa_144x112_12frame_30: -7169811200186427442
+      satpam_efek_cakar_raksasa_144x112_12frame_31: -857428343263816392
+      satpam_efek_cakar_raksasa_144x112_12frame_32: -6072967411912175361
+      satpam_efek_cakar_raksasa_144x112_12frame_33: -480830525025526853
+      satpam_efek_cakar_raksasa_144x112_12frame_34: -5315737062517329169
+      satpam_efek_cakar_raksasa_144x112_12frame_35: -207059760811548170
+      satpam_efek_cakar_raksasa_144x112_12frame_36: -2576793121258043229
+      satpam_efek_cakar_raksasa_144x112_12frame_4: -6971296980790007551
+      satpam_efek_cakar_raksasa_144x112_12frame_5: 836187921820728684
+      satpam_efek_cakar_raksasa_144x112_12frame_6: -6045081584055649970
+      satpam_efek_cakar_raksasa_144x112_12frame_7: 3447551130353555260
+      satpam_efek_cakar_raksasa_144x112_12frame_8: 469327852566458393
+      satpam_efek_cakar_raksasa_144x112_12frame_9: 1518821456234801575
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -53,5 +53,15 @@ namespace LastResistance.Core
         PlayerStep,
         // Jingle layar Area Result (GDD 8.2).
         AreaClear,
+        // Senjata pemain (GDD 8.3): tembakan, reload tiga tahap, dan reload batal. Erangan Mutant terpisah dari bunyi peluru
+        // mengenai tubuhnya (MutantHit), jadi bisa dibatasi agar tidak berbunyi di setiap peluru.
+        RifleFire,
+        PistolFire,
+        ShotgunFire,
+        ReloadStart,
+        ReloadInsert,
+        ReloadDone,
+        ReloadCancel,
+        MutantPain,
     }
 }

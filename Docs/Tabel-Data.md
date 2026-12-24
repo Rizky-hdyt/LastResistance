@@ -179,14 +179,20 @@ Revisi 9 Desember 2026: Mutant, Robot, dan Monster dihapus. Angka zombie diturun
 
 **Boss area (Satpam Mutan, Sang Jagal, SUBJECT-07):** angka dasarnya dari Brute di atas (HP 480, Charge, Ground Slam, Grab & Throw sebagai cakar, Rage Mode, jalan 2 tile/detik). Angka tambahan yang belum ada di tabel ini (bola spora, cambuk rantai, hujan asam, dan lain-lain) tercatat sebagai usulan di aset data boss (`Assets/_Project/Data/Boss_*.asset`).
 
-**Serangan khusus boss area (keputusan 17 Desember 2026):** satu per boss, memakai angka Ground Slam Brute.
+**Serangan khusus boss area (revisi 24 Desember 2026):** tiga per boss (awal satu per boss, 17 Desember 2026). Damage memakai angka Brute di atas dan gas beracun di bagian 8. Angka bertanda (u) adalah **usulan** untuk playtest; sebagian diambil dari panduan paket sprite. Syarat jarak dihitung dari tengah tubuh boss, jangkauan dari tepi tubuhnya. Asetnya `Assets/_Project/Data/Boss_Khusus_*.asset`.
 
-| Serangan khusus | Damage | Data lain |
-| --- | --- | --- |
-| Hantaman Pentungan (Satpam Mutan; sebelum 22 Desember 2026 Erupsi Akar Parasit, angka sama) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh, setinggi pinggang (bisa dilompati) |
-| Lompat Tebas (Sang Jagal; sebelum 23 Desember 2026 Sembur Uap Limbah, damage dan jangkauan sama) | 23 | Lurus ke depan sejauh 3 tile dari tepi tubuh saat mendarat, setinggi pinggang (bisa dilompati). **Usulan:** boss melompat maju sampai pemain 1 tile di depan tepi tubuhnya (paling jauh 3 tile), tinggi lompatan 3,2 tile (dari gambar) |
-| Ledakan Belenggu Psikis (SUBJECT-07) | 23 | Radius 3 tile dari tengah tubuh |
-| Berlaku untuk ketiganya | Fase 3: ×1,2 (Rage Mode) | Mulai fase 2. Lama tanda sama dengan serangan lain (tabel "Berlaku untuk semua boss") |
+| Serangan khusus | Damage | Dipakai jika | Data lain |
+| --- | --- | --- | --- |
+| **Satpam Mutan:** Home Run Batu | 23, batu atau pecahannya | Rex sejauh 4 tile (u) atau lebih | Batu terbang 0,6 detik (u) dengan gravitasi 10 tile/detik² (u) ke posisi Rex saat batu dipukul. Pecahan selebar 3 dan setinggi 1,5 tile (u) |
+| Cakar Bawah Tanah | 23, hunjaman lalu cakar raksasa | Kaki Rex paling tinggi 3 tile dari lantai (u) | Hunjaman menjangkau 2 tile seperti cakar biasa. Gundukan mengejar 7 tile/detik (kecepatan gelombang) paling lama 2 detik (u). Lantai retak 0,5 detik (u) sebelum cakar melukai |
+| Peluit Anjing | 23 | Kaki Rex paling tinggi 1,2 tile dari lantai (u) | Anjing berlari 9,7 tile/detik (u) dan menerkam satu kali saat Rex 2,6 tile di depannya (u), lalu keluar layar |
+| **Sang Jagal:** Golok Membara | 23, tebasan atau hantaman; gelombang api 15 | Rex di lantai, paling jauh 8 tile (u) | Golok menjangkau 2 tile seperti tebasan biasa. Gelombang api 7 tile/detik, setinggi 1,5 tile (u) |
+| Laso Kait | 32 (Grab & Throw) | Rex di lantai, 4 tile (u) sampai 8,45 tile, tanpa dinding di antaranya | Kait menancap 7,75 tile di depan boss (dari gambar), lalu menyapu lantai setinggi 1 tile (u). Rex yang kena diseret sampai 2,6 tile di depan boss |
+| Seret Golok | 23, sapuan atau tebasan; gelombang tanah 15 | Rex di lantai, sejauh 5 tile (u) atau lebih | Lari 9 tile/detik (Charge) ke posisi Rex saat lari dimulai, menyapu 2,5 tile (u) sebelum titik itu, jangkauan 2,3 tile (u). Gelombang 7 tile/detik, setinggi 1 tile |
+| **SUBJECT-07:** Lengan Raksasa | 23; gelombang 15 | Rex paling jauh 8 tile (u), kakinya paling tinggi 3 tile dari lantai (u) | Lengan menjangkau 3 tile (Ground Slam). Gelombang 7 tile/detik, setinggi 1 tile |
+| Bom Kimia | 23, labu atau ledakan; genangan 4 HP setiap 0,5 detik | Rex sejauh 3 tile (u) atau lebih | Labu melayang 0,9 detik seperti bola biasa. Ledakan selebar 3 dan setinggi 2,2 tile (u). Genangan selebar 2,6 tile, mendidih 3 detik (u) |
+| Tinju Roket | 26 (Charge) | Rex sejauh 5 tile (u) atau lebih, kakinya paling tinggi 3 tile dari lantai (u) | Melesat 11,9 tile/detik (u) ke posisi Rex saat tangki menyala, mendarat 2,5 tile (u) sebelum titik itu |
+| Berlaku untuk semuanya | Fase 3: ×1,2 (Rage Mode) | Mulai fase 2, peluang 65% setiap giliran menyerang (u), tidak pernah dua kali berturut-turut | Lama tanda sama dengan serangan lain (tabel "Berlaku untuk semua boss") |
 
 Angka serangan Iron Beast, The Mutant Guardian, Core Sentinel, dan The Commander diisi saat level itu dirinci.
 
@@ -278,7 +284,7 @@ Semua angka **usulan**, disimpan di `Data/SplashData.asset`.
 | Bar: kilau melintas, denyut cahaya ujung | 1,4 detik, 9 rad/detik | — |
 | Rex: animasi lari, diam, tembak | 14, 6, 12 frame/detik | — |
 | Zombie: animasi, langkah maju setelah bar penuh | 11 frame/detik, 26 px/detik | Jarak saat memuat mengikuti isi bar |
-| Tembakan: jeda, kecepatan peluru, volume | 0,5 detik, 1100 px/detik, 0,45 | Hanya hiasan, bukan angka senjata Rex |
+| Tembakan: jeda, kecepatan peluru, volume | 0,5 detik, 1100 px/detik, 0,32 (sebelumnya 0,45) | Hanya hiasan, bukan angka senjata Rex. Memakai 3 variasi suara rifle bergantian. Volume diturunkan karena klip rifle baru lebih keras (bagian 15) |
 | Api tong | 10 frame/detik | — |
 
 ## 14. Musik (GDD 8.2, revisi 22 Desember 2026, usulan)
@@ -294,3 +300,39 @@ Semua angka **usulan**, disimpan di `Data/SoundLibrary.asset`. Volume lagu dikal
 | Boss area | 0,5 | −14 dB |
 | Pergantian musik area dan boss | 0,8 detik | — |
 | Jingle Area Clear | 0,8 | — |
+
+## 15. Suara Tembakan dan Pertempuran (GDD 8.1, revisi 23 Desember 2026, usulan)
+
+Semua angka **usulan**, disimpan di `Data/SoundLibrary.asset` dan dipasang `AgentScripts/PasangSuaraTembak.cs`. Volume dikali volume efek suara di Settings. Jeda terpendek mencegah suara yang sama menumpuk, misalnya saat satu peluru mengenai beberapa zombie. Nilainya dipilih dari hasil ukur, belum dari playtest.
+
+| Suara | Variasi | Volume | Jeda terpendek |
+| --- | --- | --- | --- |
+| Tembakan rifle | 5 | 0,75 | — |
+| Tembakan pistol, shotgun (belum dipakai Rex) | 1 | 0,75 | — |
+| Tembakan Soldier | 3 | 0,5 | 0,04 detik |
+| Soldier membidik | 1 | 0,6 | 0,05 detik |
+| Peluru kena tanah atau dinding | 4 | 0,4 | 0,05 detik |
+| Zombie kena / Soldier kena | 3 / 3 | 0,5 | 0,05 detik |
+| Boss kena | 3 | 0,55 | 0,05 detik |
+| Zombie mengerang kesakitan | 3 | 0,4 | 0,9 detik |
+| Rex terkena serangan | 1 | 0,8 | — |
+| Amunisi habis | 1 | 0,7 | 0,35 detik |
+| Reload: magazine dilepas | 1 | 0,8 | — |
+| Reload: magazine dipasang / kokang | 1 / 1 | 0,6 | — |
+| Reload batal | 1 | 0,6 | 0,1 detik |
+
+Suara lain yang klipnya tetap, hanya volumenya diseimbangkan:
+
+| Suara | Volume lama | Volume baru | Jeda terpendek |
+| --- | --- | --- | --- |
+| Zombie mulai mengejar | 0,7 | 0,3 | 0,25 detik |
+| Zombie menyerang / mengamuk / mati | 0,8 / 0,9 / 0,8 | 0,4 / 0,6 / 0,45 | 0,08 / 0,1 / 0,08 detik |
+| Soldier mati / seruan radio | 0,8 / 0,95 | 0,55 / 0,5 | 0,08 detik / — |
+| Boss mengaum / menggeram | 1 / 0,9 | 0,8 / 0,8 | — |
+| Boss menghentak / menabrak / mencengkeram / kalah | 1 | 0,6 / 0,55 / 0,7 / 0,75 | — |
+
+| Data lain | Nilai | Catatan |
+| --- | --- | --- |
+| Magazine terpasang | 50% lama reload | `reloadInsertAt` di setiap `Weapon_*.asset` |
+| Kokang | 0,25 detik sebelum reload selesai | `reloadDoneLead`. Lama reload sendiri tidak berubah |
+| Penyangga suara Unity | 512 sampel (sebelumnya 1024) | Jarak antar-tembakan terdengar rata. Diatur di Project Settings, Audio |

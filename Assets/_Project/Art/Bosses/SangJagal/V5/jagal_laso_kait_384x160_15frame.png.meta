@@ -1,0 +1,586 @@
+fileFormatVersion: 2
+guid: 11d3a7fb0046b7743ab067e4fb72d3f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8628864130765492686
+    second: jagal_laso_kait_384x160_15frame_0
+  - first:
+      213: -5125566710425513563
+    second: jagal_laso_kait_384x160_15frame_1
+  - first:
+      213: 3318881689447844639
+    second: jagal_laso_kait_384x160_15frame_2
+  - first:
+      213: 1411193872459270689
+    second: jagal_laso_kait_384x160_15frame_3
+  - first:
+      213: 7004769006466578257
+    second: jagal_laso_kait_384x160_15frame_4
+  - first:
+      213: 1197866856929312232
+    second: jagal_laso_kait_384x160_15frame_5
+  - first:
+      213: -6661498782349499824
+    second: jagal_laso_kait_384x160_15frame_6
+  - first:
+      213: -2639927791140153755
+    second: jagal_laso_kait_384x160_15frame_7
+  - first:
+      213: 3720140412034483320
+    second: jagal_laso_kait_384x160_15frame_8
+  - first:
+      213: -2115239835839485642
+    second: jagal_laso_kait_384x160_15frame_9
+  - first:
+      213: 2069937586993040090
+    second: jagal_laso_kait_384x160_15frame_10
+  - first:
+      213: -8149971868949872107
+    second: jagal_laso_kait_384x160_15frame_11
+  - first:
+      213: -248043816671452151
+    second: jagal_laso_kait_384x160_15frame_12
+  - first:
+      213: -8976430212446582968
+    second: jagal_laso_kait_384x160_15frame_13
+  - first:
+      213: 571013549246852207
+    second: jagal_laso_kait_384x160_15frame_14
+  - first:
+      213: 5833648797058161824
+    second: jagal_laso_kait_384x160_15frame_15
+  - first:
+      213: 4442643803313754563
+    second: jagal_laso_kait_384x160_15frame_16
+  - first:
+      213: -4090980485016098843
+    second: jagal_laso_kait_384x160_15frame_17
+  - first:
+      213: -3962861735613977801
+    second: jagal_laso_kait_384x160_15frame_18
+  - first:
+      213: -3984913194557390492
+    second: jagal_laso_kait_384x160_15frame_19
+  - first:
+      213: 3037051117596401517
+    second: jagal_laso_kait_384x160_15frame_20
+  - first:
+      213: 3133837985540137771
+    second: jagal_laso_kait_384x160_15frame_21
+  - first:
+      213: -5729270970796272086
+    second: jagal_laso_kait_384x160_15frame_22
+  - first:
+      213: 8863155622168257001
+    second: jagal_laso_kait_384x160_15frame_23
+  - first:
+      213: 4741794259600919611
+    second: jagal_laso_kait_384x160_15frame_24
+  - first:
+      213: -5584616562609049779
+    second: jagal_laso_kait_384x160_15frame_25
+  - first:
+      213: 7067186597170616024
+    second: jagal_laso_kait_384x160_15frame_26
+  - first:
+      213: -3285088445224821442
+    second: jagal_laso_kait_384x160_15frame_27
+  - first:
+      213: -799857535040737745
+    second: jagal_laso_kait_384x160_15frame_28
+  - first:
+      213: 6087652739951272079
+    second: jagal_laso_kait_384x160_15frame_29
+  - first:
+      213: 5924160466989407738
+    second: jagal_laso_kait_384x160_15frame_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23eec9e6acd104880800000000000000
+      internalID: -8628864130765492686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a11588bb345ed8b0800000000000000
+      internalID: -5125566710425513563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b4617ff490f0e20800000000000000
+      internalID: 3318881689447844639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a8425a951959310800000000000000
+      internalID: 1411193872459270689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_4
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1573b1c6c40f53160800000000000000
+      internalID: 7004769006466578257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed3c7f4f8daf9010800000000000000
+      internalID: 1197866856929312232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_6
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0526c5ec62a9d83a0800000000000000
+      internalID: -6661498782349499824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_7
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566d86039a71d5bd0800000000000000
+      internalID: -2639927791140153755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_8
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87404ed9ef790a330800000000000000
+      internalID: 3720140412034483320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_9
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639280a839825a2e0800000000000000
+      internalID: -2115239835839485642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_10
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada03f3b445e9bc10800000000000000
+      internalID: 2069937586993040090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_11
+      rect:
+        serializedVersion: 2
+        x: 4224
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51201ddf3cb75ee80800000000000000
+      internalID: -8149971868949872107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_12
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904e0928675ce8cf0800000000000000
+      internalID: -248043816671452151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_13
+      rect:
+        serializedVersion: 2
+        x: 4992
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847890ce7405d6380800000000000000
+      internalID: -8976430212446582968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jagal_laso_kait_384x160_15frame_14
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 0
+        width: 384
+        height: 160
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c2bc43cc5ace700800000000000000
+      internalID: 571013549246852207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jagal_laso_kait_384x160_15frame_0: -8628864130765492686
+      jagal_laso_kait_384x160_15frame_1: -5125566710425513563
+      jagal_laso_kait_384x160_15frame_10: 2069937586993040090
+      jagal_laso_kait_384x160_15frame_11: -8149971868949872107
+      jagal_laso_kait_384x160_15frame_12: -248043816671452151
+      jagal_laso_kait_384x160_15frame_13: -8976430212446582968
+      jagal_laso_kait_384x160_15frame_14: 571013549246852207
+      jagal_laso_kait_384x160_15frame_15: 5833648797058161824
+      jagal_laso_kait_384x160_15frame_16: 4442643803313754563
+      jagal_laso_kait_384x160_15frame_17: -4090980485016098843
+      jagal_laso_kait_384x160_15frame_18: -3962861735613977801
+      jagal_laso_kait_384x160_15frame_19: -3984913194557390492
+      jagal_laso_kait_384x160_15frame_2: 3318881689447844639
+      jagal_laso_kait_384x160_15frame_20: 3037051117596401517
+      jagal_laso_kait_384x160_15frame_21: 3133837985540137771
+      jagal_laso_kait_384x160_15frame_22: -5729270970796272086
+      jagal_laso_kait_384x160_15frame_23: 8863155622168257001
+      jagal_laso_kait_384x160_15frame_24: 4741794259600919611
+      jagal_laso_kait_384x160_15frame_25: -5584616562609049779
+      jagal_laso_kait_384x160_15frame_26: 7067186597170616024
+      jagal_laso_kait_384x160_15frame_27: -3285088445224821442
+      jagal_laso_kait_384x160_15frame_28: -799857535040737745
+      jagal_laso_kait_384x160_15frame_29: 6087652739951272079
+      jagal_laso_kait_384x160_15frame_3: 1411193872459270689
+      jagal_laso_kait_384x160_15frame_30: 5924160466989407738
+      jagal_laso_kait_384x160_15frame_4: 7004769006466578257
+      jagal_laso_kait_384x160_15frame_5: 1197866856929312232
+      jagal_laso_kait_384x160_15frame_6: -6661498782349499824
+      jagal_laso_kait_384x160_15frame_7: -2639927791140153755
+      jagal_laso_kait_384x160_15frame_8: 3720140412034483320
+      jagal_laso_kait_384x160_15frame_9: -2115239835839485642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

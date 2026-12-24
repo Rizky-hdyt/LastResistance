@@ -53,7 +53,16 @@ namespace LastResistance.UI
         [Min(0.01f)] [SerializeField] float fadeTime = 0.25f;
         [SerializeField] Page[] pages;
 
-        const int CharWidth = 6;
+        [Header("Jarak, piksel")]
+        [Tooltip("Ruang kosong di kiri dan kanan huruf di tutup tombol")]
+        [Min(0)] [SerializeField] int capPadding = 3;
+        [Tooltip("Tinggi tutup tombol")]
+        [Min(7)] [SerializeField] int capHeight = 13;
+        [Tooltip("Jarak tutup tombol ke label, dan jarak antar-petunjuk")]
+        [Min(0)] [SerializeField] int labelGap = 5, itemGap = 14;
+        [Tooltip("Jarak antar-petunjuk bila satu baris tidak muat dan nama tombolnya dipendekkan")]
+        [Min(0)] [SerializeField] int tightGap = 7;
+
         static readonly HashSet<string> shownScenes = new HashSet<string>();
         static TutorialHint instance;
 
@@ -79,10 +88,10 @@ namespace LastResistance.UI
             skipAction = InputSystem.actions != null ? InputSystem.actions.FindAction("System/Skip") : null;
             running = true;
             time = -startDelay;
-            string key = KeyText(skipAction, 0);
+            string key = KeyNames.First(skipAction);
             skipKey.text = key;
-            skipCap.sizeDelta = new Vector2(key.Length * CharWidth + 5, skipCap.sizeDelta.y);
-            skipLabel.anchoredPosition = new Vector2(skipCap.anchoredPosition.x - skipCap.sizeDelta.x - 3f, skipLabel.anchoredPosition.y);
+            skipCap.sizeDelta = new Vector2(CapWidth(key), skipCap.sizeDelta.y);
+            skipLabel.anchoredPosition = new Vector2(skipCap.anchoredPosition.x - skipCap.sizeDelta.x - labelGap, skipLabel.anchoredPosition.y);
         }
 
         void OnDestroy() { if (instance == this) instance = null; }
@@ -112,43 +121,57 @@ namespace LastResistance.UI
 
         void Build(Page p, int index)
         {
-            title.text = $"TUTORIAL {index + 1}/{pages.Length}  {p.title}";
+            title.text = $"{index + 1}/{pages.Length}  {p.title}";
             for (int i = row.childCount - 1; i >= 0; i--) Destroy(row.GetChild(i).gameObject);
             bool hasItems = p.items != null && p.items.Length > 0;
             note.gameObject.SetActive(!hasItems);
             row.gameObject.SetActive(hasItems);
             if (!hasItems) { note.text = p.note; return; }
 
+            // Pemain bisa memilih tombol bernama panjang: bila barisnya tidak muat, semua nama tombol di halaman itu dipendekkan.
+            float total = -itemGap;
+            foreach (var it in p.items)
+            {
+                foreach (var k in Keys(it)) total += CapWidth(k) + 2f;
+                total += labelGap - 2f + PixelText.Width(font, it.label) + itemGap;
+            }
+            bool tight = total > row.rect.width;
+            int gap = tight ? tightGap : itemGap;
+
             float x = 0f;
             foreach (var it in p.items)
             {
-                foreach (var k in Keys(it)) x += Cap(k, x) + 3f;
-                x += 1f;
-                var t = MakeText("Ket", row, it.label, labelColor, TextAnchor.LowerLeft, true);
-                t.rectTransform.anchoredPosition = new Vector2(x, 2f);
-                t.rectTransform.sizeDelta = new Vector2(it.label.Length * CharWidth + 4, 11);
-                x += it.label.Length * CharWidth + 12f;
+                foreach (var k in Keys(it)) x += Cap(tight ? KeyNames.Short(k) : k, x) + 2f;
+                x += labelGap - 2f;
+                var t = MakeText("Ket", row, it.label, labelColor, TextAnchor.UpperLeft, true);
+                int width = PixelText.Width(font, it.label);
+                t.rectTransform.anchoredPosition = new Vector2(x, 0f);
+                t.rectTransform.sizeDelta = new Vector2(width, capHeight - 2); // sejajar dengan huruf di tutup tombol
+                x += width + gap;
             }
-            float total = x - 12f;
-            foreach (RectTransform c in row) c.anchoredPosition -= new Vector2(total * 0.5f, 0f); // rata tengah
+            float shift = Mathf.Floor((x - gap) * 0.5f); // rata tengah, tetap di kisi piksel
+            foreach (RectTransform c in row) c.anchoredPosition -= new Vector2(shift, 0f);
         }
 
         float Cap(string key, float x)
         {
-            float w = key.Length * CharWidth + 5;
+            float w = CapWidth(key);
             var go = new GameObject("Tombol_" + key, typeof(RectTransform));
             go.transform.SetParent(row, false);
             var rt = (RectTransform)go.transform;
             rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0f); rt.pivot = Vector2.zero;
-            rt.anchoredPosition = new Vector2(x, 0f); rt.sizeDelta = new Vector2(w, 11);
+            rt.anchoredPosition = new Vector2(x, 0f); rt.sizeDelta = new Vector2(w, capHeight);
             var img = go.AddComponent<Image>();
             img.sprite = keyCapSprite; img.type = Image.Type.Sliced; img.pixelsPerUnitMultiplier = 100f / 32f; img.raycastTarget = false;
-            var t = MakeText("Huruf", rt, key, keyTextColor, TextAnchor.MiddleCenter, false);
+            // Huruf 2 piksel di bawah tepi atas tutup: bagian bawah tutup adalah sisi tombol yang gelap.
+            var t = MakeText("Huruf", rt, key, keyTextColor, TextAnchor.UpperCenter, false);
             var trt = t.rectTransform;
             trt.anchorMin = Vector2.zero; trt.anchorMax = Vector2.one; trt.pivot = new Vector2(0.5f, 0.5f);
-            trt.sizeDelta = new Vector2(0f, -2f); trt.anchoredPosition = Vector2.zero;
+            trt.offsetMin = Vector2.zero; trt.offsetMax = new Vector2(0f, -2f);
             return w;
         }
+
+        float CapWidth(string key) => KeyNames.CapWidth(font, key, capPadding);
 
         Text MakeText(string name, Transform parent, string text, Color color, TextAnchor align, bool shadow)
         {
@@ -160,39 +183,15 @@ namespace LastResistance.UI
             t.font = font; t.fontSize = font != null && font.fontSize > 0 ? font.fontSize : 8; t.text = text; t.color = color;
             t.alignment = align; t.horizontalOverflow = HorizontalWrapMode.Overflow; t.verticalOverflow = VerticalWrapMode.Overflow;
             t.raycastTarget = false;
+            go.AddComponent<PixelText>();
             if (shadow) go.AddComponent<Shadow>().effectDistance = new Vector2(1f, -1f);
             return t;
         }
 
         static IEnumerable<string> Keys(Item it)
         {
-            if (string.IsNullOrEmpty(it.action)) { yield return it.fixedKey; yield break; }
-            var a = InputSystem.actions != null ? InputSystem.actions.FindAction(it.action) : null;
-            if (a == null) { yield return "?"; yield break; }
-            // Komposit (A/D, W/S): semua bagian. Tombol biasa: binding pertama saja (tombol utama).
-            for (int i = 0; i < a.bindings.Count; i++)
-            {
-                var b = a.bindings[i];
-                if (b.isComposite)
-                {
-                    var parts = new List<string>();
-                    for (int j = i + 1; j < a.bindings.Count && a.bindings[j].isPartOfComposite; j++) parts.Add(KeyText(a, j));
-                    if (a.bindings[i].name == "1DAxis" && parts.Count == 2 && it.action.EndsWith("Climb")) parts.Reverse(); // W lalu S
-                    foreach (var p in parts) yield return p;
-                    yield break;
-                }
-                if (!b.isPartOfComposite) { yield return KeyText(a, i); yield break; }
-            }
-        }
-
-        static string KeyText(InputAction a, int binding)
-        {
-            if (a == null) return "SPASI";
-            string path = a.bindings[binding].effectivePath ?? "";
-            if (path.EndsWith("/leftButton")) return "KLIK KIRI";
-            if (path.EndsWith("/rightButton")) return "KLIK KANAN";
-            string s = a.GetBindingDisplayString(binding).ToUpperInvariant();
-            return s == "SPACE" ? "SPASI" : s == "ESCAPE" ? "ESC" : s;
+            if (string.IsNullOrEmpty(it.action)) return new[] { it.fixedKey };
+            return KeyNames.All(InputSystem.actions != null ? InputSystem.actions.FindAction(it.action) : null);
         }
     }
 }

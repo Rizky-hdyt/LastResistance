@@ -1,0 +1,454 @@
+fileFormatVersion: 2
+guid: 32d31f3f525021a44a46b5d76a20cd73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1878554261190161770
+    second: satpam_cakar_tanah_224x144_11frame_0
+  - first:
+      213: 8591534617890329968
+    second: satpam_cakar_tanah_224x144_11frame_1
+  - first:
+      213: 4056519195532563140
+    second: satpam_cakar_tanah_224x144_11frame_2
+  - first:
+      213: 6766271400395289628
+    second: satpam_cakar_tanah_224x144_11frame_3
+  - first:
+      213: -7175481779389137087
+    second: satpam_cakar_tanah_224x144_11frame_4
+  - first:
+      213: 2619556674611665059
+    second: satpam_cakar_tanah_224x144_11frame_5
+  - first:
+      213: 5314879058851367561
+    second: satpam_cakar_tanah_224x144_11frame_6
+  - first:
+      213: 7631324682546544806
+    second: satpam_cakar_tanah_224x144_11frame_7
+  - first:
+      213: 2092472213903213867
+    second: satpam_cakar_tanah_224x144_11frame_8
+  - first:
+      213: 6486678324712258465
+    second: satpam_cakar_tanah_224x144_11frame_9
+  - first:
+      213: -679019763063235033
+    second: satpam_cakar_tanah_224x144_11frame_10
+  - first:
+      213: 1685851458152576975
+    second: satpam_cakar_tanah_224x144_11frame_11
+  - first:
+      213: -4935020912859010872
+    second: satpam_cakar_tanah_224x144_11frame_12
+  - first:
+      213: -6565307973406498074
+    second: satpam_cakar_tanah_224x144_11frame_13
+  - first:
+      213: -2974460833814931111
+    second: satpam_cakar_tanah_224x144_11frame_14
+  - first:
+      213: 3105411263433786146
+    second: satpam_cakar_tanah_224x144_11frame_15
+  - first:
+      213: 2494864841702629542
+    second: satpam_cakar_tanah_224x144_11frame_16
+  - first:
+      213: 5765317759958578867
+    second: satpam_cakar_tanah_224x144_11frame_17
+  - first:
+      213: -8444561916777314260
+    second: satpam_cakar_tanah_224x144_11frame_18
+  - first:
+      213: -1581127749804831662
+    second: satpam_cakar_tanah_224x144_11frame_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a653985c527f11a10800000000000000
+      internalID: 1878554261190161770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07513de07334b3770800000000000000
+      internalID: 8591534617890329968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2954a47b6ab4830800000000000000
+      internalID: 4056519195532563140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14327a4dff96ed50800000000000000
+      internalID: 6766271400395289628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ff837c6519b6c90800000000000000
+      internalID: -7175481779389137087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a85b33aae88a5420800000000000000
+      internalID: 2619556674611665059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a8ff6385e32c940800000000000000
+      internalID: 5314879058851367561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a08bd4cd59e7e960800000000000000
+      internalID: 7631324682546544806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2583146464f90d10800000000000000
+      internalID: 2092472213903213867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_9
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab33b4819f450a50800000000000000
+      internalID: 6486678324712258465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satpam_cakar_tanah_224x144_11frame_10
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 224
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e55238f13a396f0800000000000000
+      internalID: -679019763063235033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satpam_cakar_tanah_224x144_11frame_0: 1878554261190161770
+      satpam_cakar_tanah_224x144_11frame_1: 8591534617890329968
+      satpam_cakar_tanah_224x144_11frame_10: -679019763063235033
+      satpam_cakar_tanah_224x144_11frame_11: 1685851458152576975
+      satpam_cakar_tanah_224x144_11frame_12: -4935020912859010872
+      satpam_cakar_tanah_224x144_11frame_13: -6565307973406498074
+      satpam_cakar_tanah_224x144_11frame_14: -2974460833814931111
+      satpam_cakar_tanah_224x144_11frame_15: 3105411263433786146
+      satpam_cakar_tanah_224x144_11frame_16: 2494864841702629542
+      satpam_cakar_tanah_224x144_11frame_17: 5765317759958578867
+      satpam_cakar_tanah_224x144_11frame_18: -8444561916777314260
+      satpam_cakar_tanah_224x144_11frame_19: -1581127749804831662
+      satpam_cakar_tanah_224x144_11frame_2: 4056519195532563140
+      satpam_cakar_tanah_224x144_11frame_3: 6766271400395289628
+      satpam_cakar_tanah_224x144_11frame_4: -7175481779389137087
+      satpam_cakar_tanah_224x144_11frame_5: 2619556674611665059
+      satpam_cakar_tanah_224x144_11frame_6: 5314879058851367561
+      satpam_cakar_tanah_224x144_11frame_7: 7631324682546544806
+      satpam_cakar_tanah_224x144_11frame_8: 2092472213903213867
+      satpam_cakar_tanah_224x144_11frame_9: 6486678324712258465
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

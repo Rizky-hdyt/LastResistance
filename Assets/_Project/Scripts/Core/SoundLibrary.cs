@@ -5,8 +5,8 @@ using UnityEngine;
 namespace LastResistance.Core
 {
     /// <summary>
-    /// Pemetaan efek suara ke klip audio. Beberapa klip per ID dipilih acak agar tidak monoton. Juga berisi musik boss dan
-    /// volume tiap lagu (GDD 8.2, Tabel Data 14); lagu area dipilih per scene di GameAudio.
+    /// Pemetaan efek suara ke klip audio. Beberapa klip per ID dipilih acak agar tidak monoton (Tabel Data 15). Juga berisi
+    /// musik boss dan volume tiap lagu (GDD 8.2, Tabel Data 14); lagu area dipilih per scene di GameAudio.
     /// </summary>
     [CreateAssetMenu(menuName = "Last Resistance/Sound Library", fileName = "SoundLibrary")]
     public class SoundLibrary : ScriptableObject
@@ -17,6 +17,8 @@ namespace LastResistance.Core
             public SfxId id;
             public AudioClip[] clips;
             [Range(0f, 1f)] public float volume = 1f;
+            [Tooltip("Jeda terpendek antar-bunyi, detik. Bunyi yang datang lebih cepat dilewati. 0 = tanpa batas")]
+            [Min(0f)] public float minInterval;
         }
 
         [Serializable]

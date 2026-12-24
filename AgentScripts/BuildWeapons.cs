@@ -78,7 +78,6 @@ public static class BuildWeapons
 
         var unlitGuid = AssetDatabase.FindAssets("Sprite-Unlit-Default t:Material");
         var unlit = unlitGuid.Length > 0 ? L<Material>(AssetDatabase.GUIDToAssetPath(unlitGuid[0])) : null;
-        var reload = L<AudioClip>(Sfx + "sfx_pistol_reload_01.wav");
 
         // ---- Data senjata (Tabel Data 3) ----
         var pistol = L<RangedWeaponData>(Root + "/Data/Weapon_Pistol_Common.asset");
@@ -89,7 +88,7 @@ public static class BuildWeapons
         {
             d.weaponName = "Rifle"; d.rarity = WeaponRarity.Common; d.ammoType = AmmoType.Rifle;
             d.icon = L<Sprite>(Icons + "Icon_Rifle.png"); d.worldSprite = L<Sprite>(Wpn + "Rifle_World.png");
-            d.fireSound = L<AudioClip>(Sfx + "sfx_rifle_fire_01.wav"); d.reloadSound = reload;
+            d.fireSfx = LastResistance.Core.SfxId.RifleFire;
             d.damagePerProjectile = 8; d.projectilesPerShot = 1; d.spreadAngle = 0f; d.fireInterval = 0.12f; d.automatic = true;
             d.range = 16f; d.projectileSpeed = 28f; d.magazineSize = 30; d.reloadTime = 3f;
         });
@@ -97,7 +96,7 @@ public static class BuildWeapons
         {
             d.weaponName = "Shotgun"; d.rarity = WeaponRarity.Common; d.ammoType = AmmoType.Shotgun;
             d.icon = L<Sprite>(Icons + "Icon_Shotgun.png"); d.worldSprite = L<Sprite>(Wpn + "Shotgun_World.png");
-            d.fireSound = L<AudioClip>(Sfx + "sfx_shotgun_fire_01.wav"); d.reloadSound = reload;
+            d.fireSfx = LastResistance.Core.SfxId.ShotgunFire;
             d.damagePerProjectile = 6; d.projectilesPerShot = 5; d.spreadAngle = 30f; d.fireInterval = 0.7f; d.automatic = false;
             d.range = 6f; d.projectileSpeed = 22f; d.magazineSize = 6; d.reloadTime = 3.5f;
         });

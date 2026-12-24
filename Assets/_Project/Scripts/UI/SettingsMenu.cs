@@ -11,6 +11,7 @@ namespace LastResistance.UI
     /// Layar Settings (GDD 6.8), tampilan dari desain "Pengaturan" (12 Desember 2026): tab Audio (volume musik dan efek
     /// suara), Tampilan (layar penuh atau jendela), dan Kontrol (ubah tombol), tombol Atur Ulang (kembali ke default) dan
     /// Kembali. Perubahan langsung berlaku dan tersimpan. Dipakai dari Main Menu dan menu Pause; Esc juga menutupnya.
+    /// Tab berganti begitu dipilih dengan A/D, sama seperti layar Ranking (revisi 23 Desember 2026).
     /// </summary>
     public class SettingsMenu : MonoBehaviour
     {
@@ -61,6 +62,15 @@ namespace LastResistance.UI
             root.SetActive(false);
         }
 
+        void FollowSelection()
+        {
+            var es = EventSystem.current;
+            if (es == null || RebindRow.AnyRebinding) return;
+            var go = es.currentSelectedGameObject;
+            if (go == null || !go.activeInHierarchy) { es.SetSelectedGameObject(tabButtons[currentTab].gameObject); return; } // klik di tempat kosong: pilihan tidak hilang
+            for (int i = 0; i < tabButtons.Length; i++) if (i != currentTab && tabButtons[i].gameObject == go) ShowTab(i);
+        }
+
         void LoadValues()
         {
             musicStepper.SetValueWithoutNotify(GameSettings.MusicVolume);
@@ -100,7 +110,9 @@ namespace LastResistance.UI
 
         void Update()
         {
-            if (!IsOpen || !pauseAction.WasPressedThisFrame()) return;
+            if (!IsOpen) return;
+            FollowSelection();
+            if (!pauseAction.WasPressedThisFrame()) return;
             if (RebindRow.AnyRebinding || RebindRow.EndedFrame == Time.frameCount) return; // Esc membatalkan ubah tombol, bukan menutup
             Close();
         }

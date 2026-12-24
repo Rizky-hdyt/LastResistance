@@ -1,3 +1,4 @@
+using System;
 using LastResistance.Core;
 using LastResistance.Health;
 using UnityEngine;
@@ -7,6 +8,7 @@ namespace LastResistance.Bosses
     /// <summary>
     /// Bola spora semburan boss Mutant Zombie (usulan, uji coba): terbang melengkung ke posisi pemain saat disembur.
     /// Mengenai pemain → damage; menyentuh tanah atau dinding → pecah dan meninggalkan genangan (hanya tampilan).
+    /// Sejak 24 Desember 2026 juga batu dan labu serangan khusus (<see cref="Landed"/> memunculkan pecahan atau ledakannya).
     /// </summary>
     public class BossSpore : MonoBehaviour
     {
@@ -18,6 +20,12 @@ namespace LastResistance.Bosses
         [SerializeField] BossVfx impactPrefab;
         [Tooltip("Genangan yang tertinggal di tanah (hanya tampilan, opsional)")]
         [SerializeField] BossVfx puddlePrefab;
+        [Tooltip("True = sprite diputar mengikuti arah terbang (bola berekor). False = sprite sudah berputar sendiri (batu, labu)")]
+        [SerializeField] bool faceFlight = true;
+        [SerializeField] SfxId burstSfx = SfxId.GrenadeExplode;
+
+        /// <summary>Pecah: letaknya, dan apakah mengenai lantai (bukan dinding atau pemain).</summary>
+        public event Action<Vector2, bool> Landed;
 
         Vector2 velocity;
         float gravity;
@@ -49,7 +57,7 @@ namespace LastResistance.Bosses
             Vector2 step = velocity * dt;
             velocity.y -= gravity * dt;
             // Ekor bola mengikuti arah terbang (sprite menghadap kanan).
-            transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg);
+            if (faceFlight) transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg);
 
             if (target != null && Vector2.Distance(target.ClosestPoint(p), p) <= hitRadius)
             {
@@ -72,9 +80,10 @@ namespace LastResistance.Bosses
         void Burst(Vector2 at, bool onGround)
         {
             done = true;
-            GameAudio.Play(SfxId.GrenadeExplode);
+            GameAudio.Play(burstSfx);
             if (impactPrefab != null) Instantiate(impactPrefab, at, Quaternion.identity);
             if (onGround && puddlePrefab != null) Instantiate(puddlePrefab, at, Quaternion.identity);
+            Landed?.Invoke(onGround ? at : (Vector2)transform.position, onGround); // di dinding: titik sebelum menyentuh, bukan di dalamnya
             Destroy(gameObject);
         }
     }

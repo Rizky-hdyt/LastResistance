@@ -16,6 +16,8 @@ using UnityEngine.UI;
 // Gambar kecil kartu map dipotong dari layer map (Kota/Lab dilukis 2x lalu dikecilkan tepat 2x, Pabrik 1x dipotong langsung);
 // The CORE Facility belum punya map, sementara memakai ruang lab SUBJECT-07. Pause dan Area Selesai diganti di Level 1–3 dan
 // Final. Jalankan sesudah BuildObjekHidup (BuildUjiMap memulihkan scene level dari cadangan). Bisa dijalankan ulang.
+// DIGANTIKAN 23 Desember 2026: tampilan layar ini sekarang ditata AgentScripts/RapikanUI.cs. Skrip ini menimpa tampilan baru;
+// bila terpaksa dijalankan, jalankan RapikanUI "semua" sesudahnya.
 public static class BuildLayarMenu
 {
     const string Root = "Assets/_Project";
@@ -33,6 +35,7 @@ public static class BuildLayarMenu
     static StringBuilder log;
 
     // Hanya memotong ulang gambar kecil kartu map (setelah gambar map berubah); scene menu tidak disentuh.
+    // Kartu Ruined City, Factory, dan Contaminated: jalankan RapikanUI "gambar".
     public static string GambarKecil() { log = new StringBuilder(); Thumbnails(); return log.ToString(); }
 
     public static string Run()
@@ -149,15 +152,17 @@ public static class BuildLayarMenu
 
     static void Thumbnails()
     {
-        foreach (var t in Thumbs)
+        // Kartu tiga map yang dimainkan berukuran 176 × 80 dan dipotong RapikanUI "gambar" (23 Desember 2026), jadi tidak ditimpa di sini.
+        var lama = Thumbs.Where(t => t.file == "Thumb_CoreFacility").ToArray();
+        foreach (var t in lama)
         {
             var tex = Compose(t.map, t.x, t.y);
             File.WriteAllBytes(Kit + t.file + ".png", tex.EncodeToPNG());
             Object.DestroyImmediate(tex);
         }
         AssetDatabase.Refresh();
-        foreach (var t in Thumbs) ImportUi(Kit + t.file + ".png", Vector4.zero);
-        log.AppendLine("Gambar kecil map: " + string.Join(", ", Thumbs.Select(t => $"{t.file} ({t.map} {t.x},{t.y})")));
+        foreach (var t in lama) ImportUi(Kit + t.file + ".png", Vector4.zero);
+        log.AppendLine("Gambar kecil map: " + string.Join(", ", lama.Select(t => $"{t.file} ({t.map} {t.x},{t.y})")) + ". Kartu lain: RapikanUI \"gambar\"");
     }
 
     static Texture2D Load(string p) { var t = new Texture2D(2, 2, TextureFormat.RGBA32, false); t.LoadImage(File.ReadAllBytes(p)); return t; }

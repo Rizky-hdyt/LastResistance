@@ -1938,6 +1938,7 @@ GameObject:
   - component: {fileID: 711006395}
   - component: {fileID: 711006398}
   - component: {fileID: 711006397}
+  - component: {fileID: 711006399}
   - component: {fileID: 711006396}
   m_Layer: 0
   m_Name: Label
@@ -1963,7 +1964,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -168, y: -163}
-  m_SizeDelta: {x: 100, y: 11}
+  m_SizeDelta: {x: 100, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &711006396
 MonoBehaviour:
@@ -2005,7 +2006,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 3
     m_AlignByGeometry: 0
@@ -2022,6 +2023,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 711006394}
   m_CullTransparentMesh: 1
+--- !u!114 &711006399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 711006394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27567b25e7acf754f82d929e61a1042a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.UI.PixelText
+  descent: 2
+  letterSpacing: 0
 --- !u!1 &756685219
 GameObject:
   m_ObjectHideFlags: 0
@@ -3066,7 +3081,10 @@ MonoBehaviour:
   - {fileID: -3703708173269649267, guid: 1bf99ece87f88b14ea6425aafd5582c9, type: 3}
   rexPath: {x: -360, y: 100}
   gun: {fileID: 415720735}
-  gunClip: {fileID: 8300000, guid: 6540f3c95fdc0ec4fa9040e4d45501e0, type: 3}
+  gunClips:
+  - {fileID: 8300000, guid: 6540f3c95fdc0ec4fa9040e4d45501e0, type: 3}
+  - {fileID: 8300000, guid: e3c720cee67344c4c8f5b0503f66dca6, type: 3}
+  - {fileID: 8300000, guid: 15cdfdcf0e2279d4b9c0123de6965a69, type: 3}
   tracer: {fileID: 1048363388}
   muzzle: {x: 42, y: 50}
   zombies:
@@ -3284,6 +3302,7 @@ GameObject:
   - component: {fileID: 1266258097}
   - component: {fileID: 1266258096}
   - component: {fileID: 1266258095}
+  - component: {fileID: 1266258099}
   - component: {fileID: 1266258094}
   m_Layer: 0
   m_Name: Petunjuk
@@ -3344,7 +3363,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -3378,8 +3397,22 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -163}
-  m_SizeDelta: {x: 300, y: 11}
+  m_SizeDelta: {x: 300, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1266258099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266258093}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27567b25e7acf754f82d929e61a1042a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.UI.PixelText
+  descent: 2
+  letterSpacing: 0
 --- !u!1 &1534972823
 GameObject:
   m_ObjectHideFlags: 0
@@ -4088,6 +4121,7 @@ GameObject:
   - component: {fileID: 2142031381}
   - component: {fileID: 2142031383}
   - component: {fileID: 2142031384}
+  - component: {fileID: 2142031385}
   - component: {fileID: 2142031382}
   m_Layer: 0
   m_Name: Persen
@@ -4113,7 +4147,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 198, y: -163}
-  m_SizeDelta: {x: 40, y: 11}
+  m_SizeDelta: {x: 40, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2142031382
 MonoBehaviour:
@@ -4163,7 +4197,7 @@ MonoBehaviour:
     m_FontSize: 9
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 9
     m_MaxSize: 40
     m_Alignment: 5
     m_AlignByGeometry: 0
@@ -4172,6 +4206,20 @@ MonoBehaviour:
     m_VerticalOverflow: 1
     m_LineSpacing: 1
   m_Text: 0%
+--- !u!114 &2142031385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2142031380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27567b25e7acf754f82d929e61a1042a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LastResistance.UI.PixelText
+  descent: 2
+  letterSpacing: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
