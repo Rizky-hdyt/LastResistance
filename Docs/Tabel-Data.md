@@ -16,9 +16,15 @@
 | --- | --- | --- |
 | Kecepatan gerak | 5,5 tile/detik | Sama untuk Rex dan Kai |
 | Kecepatan gerak saat memakai medkit | 2,75 tile/detik | 50% dari kecepatan normal |
+| Waktu dari diam sampai kecepatan penuh | 0,08 detik **(usulan, 25 Desember 2026)** | Di tanah. Sebelumnya langsung penuh, jadi gerak terasa tersentak. Jarak lompat 4 tile tidak berubah selama ada ancang-ancang ±0,25 tile |
+| Waktu dari kecepatan penuh sampai berhenti | 0,06 detik **(usulan, 25 Desember 2026)** | Di tanah, juga saat berbalik arah |
+| Waktu mengubah kecepatan di udara | 0,12 detik **(usulan, 25 Desember 2026)** | Dari diam sampai penuh atau sebaliknya |
 | Kecepatan memanjat tangga | 3 tile/detik **(usulan, 13 Desember 2026)** | Naik dan turun sama (GDD 4.1 Memanjat tangga). Sekitar 55% kecepatan gerak |
 | Jangkauan meraih tangga | 0,3 tile **(usulan)** | Jarak tengah badan dari tepi tangga yang masih bisa dipanjat dengan W/S |
-| Jangkauan naik tangga miring | 1 tile **(usulan, 14 Desember 2026)** | Jarak dari kaki tangga miring yang masih bisa naik ke lereng dengan W. Di lereng, kecepatan sepanjang lereng = kecepatan gerak biasa |
+| Jangkauan naik tangga miring | 1 tile **(usulan, 14 Desember 2026)** | Jarak dari kaki atau ujung atas tangga miring yang masih bisa mulai naik dengan W atau turun dengan S. Di tangga, kecepatan sepanjang tangga = kecepatan gerak biasa |
+| Tinggi anak tangga miring yang masih bisa dinaiki dari lantai | 1 tile **(usulan, 25 Desember 2026)** | Pemain yang menekan W sedikit di dalam tangga diangkat halus 9 tile/detik (paling lama ±0,1 detik). Bagian tangga di bawah tinggi ini tidak menangkap pemain yang jatuh, jadi lantai di depan kaki tangga tetap bebas dilewati |
+| Kecepatan bergeser ke tengah tangga atau ke pijakan | 6 tile/detik **(usulan, 25 Desember 2026)** | Saat mulai memanjat dan saat melangkah ke pijakan di puncak |
+| Jarak kaki ke pijakan samping yang masih bisa dituju dengan A/D saat memanjat | 0,4 tile **(usulan, 25 Desember 2026)** | Rex naik atau turun sebentar sampai sejajar, lalu melangkah |
 | Lebar badan saat memanjat | 0,6 tile **(usulan, 14 Desember 2026)** | Badan normal 0,9 tile. Tangga ruang rahasia Kota menembus lubang lantai selebar 1 tile; dengan badan penuh, kepala Rex tersangkut di sudut pelat. Lebar normal kembali saat turun dari tangga |
 | Jarak terdorong saat terkena serangan | 1 tile | |
 | Jarak interaksi (E) | 1 tile | Penanda "[E]" muncul dalam jarak ini |

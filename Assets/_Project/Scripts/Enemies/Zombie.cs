@@ -26,6 +26,9 @@ namespace LastResistance.Enemies
         [SerializeField] Transform visual;
         [SerializeField] SpriteRenderer sprite;
         [SerializeField] Animator animator;
+        [Tooltip("Kecepatan jalan yang pas dengan klip Walk, tile/detik. Zombie yang lebih cepat melangkah lebih cepat, jadi kakinya " +
+                 "tidak meluncur di lantai (25 Desember 2026, usulan tampilan)")]
+        [Min(0.1f)] [SerializeField] float walkClipSpeed = 2.2f;
         [Tooltip("Layer yang menghalangi pandangan (tanah, puing)")]
         [SerializeField] LayerMask sightBlockers;
 
@@ -284,6 +287,7 @@ namespace LastResistance.Enemies
                 _ => AnimIdle,
             };
             if (anim != currentAnim) Play(anim);
+            animator.speed = anim == AnimWalk ? Mathf.Clamp(Mathf.Abs(body.linearVelocity.x) / walkClipSpeed, 0.5f, 2f) : 1f;
 
             // Warna: kilasan saat terkena; menyala dan bergetar saat mengamuk (USULAN tampilan, GDD 5.1 tanda mengamuk).
             if (IsDead)

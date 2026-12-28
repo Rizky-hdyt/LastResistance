@@ -106,8 +106,9 @@ public static class BuildSpriteRonde2
         var clip = AssetDatabase.LoadAssetAtPath<AnimationClip>(path);
         if (clip == null) { clip = new AnimationClip(); AssetDatabase.CreateAsset(clip, path); }
         clip.frameRate = fps;
-        var keys = new ObjectReferenceKeyframe[frames.Length + 1];
-        for (int i = 0; i <= frames.Length; i++)
+        int n = loop ? frames.Length : frames.Length + 1; // klip berulang tanpa kunci ganda di akhir (25 Desember 2026), supaya tidak tersendat
+        var keys = new ObjectReferenceKeyframe[n];
+        for (int i = 0; i < n; i++)
             keys[i] = new ObjectReferenceKeyframe { time = i / fps, value = Frm(paths, key, frames[Mathf.Min(i, frames.Length - 1)]) };
         clip.ClearCurves();
         AnimationUtility.SetObjectReferenceCurve(clip, EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"), keys);

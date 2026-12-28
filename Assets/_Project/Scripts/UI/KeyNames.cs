@@ -72,6 +72,13 @@ namespace LastResistance.UI
 
         public static string First(string action) => First(InputSystem.actions != null ? InputSystem.actions.FindAction(action) : null);
 
+        /// <summary>Satu bagian dari aksi gabungan, urutannya sama dengan <see cref="All"/> (misalnya 0 = naik, 1 = turun untuk Climb).</summary>
+        public static string Part(string action, int index)
+        {
+            foreach (string key in All(InputSystem.actions != null ? InputSystem.actions.FindAction(action) : null)) if (index-- == 0) return key;
+            return "?";
+        }
+
         /// <summary>Semua tombol yang perlu ditulis untuk sebuah aksi: bagian-bagian gabungan (A dan D), atau tombol utamanya saja.</summary>
         public static IEnumerable<string> All(InputAction action)
         {

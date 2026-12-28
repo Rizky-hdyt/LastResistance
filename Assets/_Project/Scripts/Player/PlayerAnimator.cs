@@ -23,6 +23,12 @@ namespace LastResistance.Player
         [Tooltip("Lama animasi lempar granat, detik (panjang klip Grenade)")]
         [SerializeField] float grenadeDuration = 0.7f;
 
+        [Header("Gerak halus (25 Desember 2026, usulan)")]
+        [Tooltip("Pengali kecepatan klip lari saat berlari penuh, supaya telapak kaki tidak meluncur di lantai")]
+        [Min(0.1f)] [SerializeField] float runClipRate = 1.42f;
+        [Tooltip("Lama pose jongkok singkat setelah mendarat sambil diam, detik")]
+        [Min(0f)] [SerializeField] float landPoseDuration = 0.08f;
+
         static readonly int Idle = Animator.StringToHash("Idle");
         static readonly int Run = Animator.StringToHash("Run");
         static readonly int Jump = Animator.StringToHash("Jump");
@@ -127,7 +133,7 @@ namespace LastResistance.Player
 
         static bool IsShotState(int s) { if (s == Shot) return true; foreach (var h in ShotByPose) if (h == s) return true; return false; }
 
-        bool StandingStill => movement.IsGrounded && Mathf.Abs(movement.Velocity.x) <= 0.01f;
+        bool StandingStill => movement.OnFloor && Mathf.Abs(movement.StrideSpeed) <= 0.2f;
         /// <summary>Medkit diulang selama <paramref name="duration"/> detik (GDD: 3 detik).</summary>
         public void PlayMedkit(float duration) => PlayAction(Medkit, duration);
         /// <summary>Pose mati ditahan sampai <see cref="PlayRise"/>.</summary>
@@ -154,30 +160,52 @@ namespace LastResistance.Player
                 // klip panjat (Kai) memakai pose diam.
                 RefreshStates();
                 next = hasClimb ? Climb : (gun ? GunIdle : Idle);
-                animator.SetFloat(RunSpeed, movement.ClimbDirection);
-                if (next != current) { animator.Play(next, 0, 0f); current = next; }
+                animator.SetFloat(RunSpeed, 0f);
+                // Satu putaran klip = 1 tile (dua anak tangga), jadi tangan dan kaki selalu tepat di anak tangga, naik maupun turun.
+                animator.Play(next, 0, movement.ClimbPhase);
+                current = next;
                 return;
             }
             RefreshStates();
             bool live = gun && liveAim && hasDirectional && liveAimPose != 2;
             bool aimingNow = (gun && Time.time < aimUntil) || live;
             int pose = gun && liveAim ? liveAimPose : aimPose;
-            if (!movement.IsGrounded)
-                next = gun && Time.time < aimUntil && hasDirectional ? AimByPose[pose] : v.y > 0f ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
-            else if (Mathf.Abs(v.x) > 0.01f)
+            float stride = movement.StrideSpeed;
+            bool airPose = false;
+            if (!movement.OnFloor)
+            {
+                bool aimed = gun && Time.time < aimUntil && hasDirectional;
+                // Naik dan puncak lompatan; sesudahnya klip jatuh sampai menapak (kecepatan yang mendadak 0 saat menyentuh lantai tidak
+                // mengembalikan pose puncak).
+                bool falling = current == Fall || current == GunFall;
+                airPose = !aimed && v.y > (falling ? 1f : -2.5f);
+                next = aimed ? AimByPose[pose] : airPose ? (gun ? GunJump : Jump) : (gun ? GunFall : Fall);
+            }
+            else if (Mathf.Abs(stride) > 0.2f)
                 next = gun ? (aimingNow && hasDirectional ? RunShotByPose[pose] : aimingNow && hasRunShot ? RunShot : GunRun) : Run;
+            else if (fullBodyGun && !Reloading && !live && Time.time - movement.LandedAt < landPoseDuration) next = Medkit; // jongkok mendarat
             else next = gun ? (fullBodyGun && Reloading ? Reload : live ? AimByPose[pose] : GunIdle) : Idle;
 
             // Menembak ke belakang sambil bergerak: badan menghadap kursor, kaki melangkah mundur (animasi lari dibalik).
-            bool backwards = facing != null && Mathf.Abs(v.x) > 0.01f && Mathf.Sign(v.x) != facing.Direction;
-            animator.SetFloat(RunSpeed, backwards ? -1f : 1f);
+            // Irama langkah mengikuti kecepatan sebenarnya.
+            bool backwards = facing != null && Mathf.Abs(stride) > 0.2f && Mathf.Sign(stride) != facing.Direction;
+            float rate = Mathf.Max(0.45f, Mathf.Abs(stride) / movement.Data.moveSpeed * runClipRate);
+            animator.SetFloat(RunSpeed, backwards ? -rate : rate);
+
+            if (airPose)
+            {
+                // Pose lompat mengikuti kecepatan naik: lepas landas, naik, lalu kaki dilipat di puncak, sama untuk lompatan pendek dan tinggi.
+                animator.Play(next, 0, Mathf.Clamp01(1f - v.y / movement.Data.JumpVelocityForHeight(movement.Data.maxJumpHeight, Time.fixedDeltaTime)) * 0.74f);
+                current = next;
+                return;
+            }
 
             if (next != current)
             {
                 // Ganti antara lari biasa, bersenjata, dan membidik di tengah langkah: lanjutkan dari waktu yang sama agar langkah
                 // kaki tidak mulai dari awal (BACA_DULU sprite ronde 2).
                 float t = IsRunState(next) && IsRunState(current)
-                    ? animator.GetCurrentAnimatorStateInfo(0).normalizedTime % 1f : 0f;
+                    ? Mathf.Repeat(animator.GetCurrentAnimatorStateInfo(0).normalizedTime, 1f) : 0f; // bisa minus saat lari mundur
                 animator.Play(next, 0, t);
                 current = next;
             }

@@ -394,7 +394,7 @@ Alur inti di setiap area: **Explore → Fight → Loot → Manage Storage → Fi
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
-| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). W di kaki tangga miring = naik ke tangga miring (14 Desember 2026) |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). Di tangga miring, W di kaki tangga mulai naik; setelah itu A/D atau W/S (25 Desember 2026) |
 | Lompat | Spasi |
 | Bidik dan arah hadap (crosshair, revisi 14 Desember 2026) | Mouse |
 | Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
@@ -547,9 +547,9 @@ Bagian ini direvisi 9 Desember 2026: senjata tetap per karakter, tembakan horizo
 
 | Aksi | Keterangan |
 | --- | --- |
-| Bergerak | Kiri dan kanan. Karakter selalu menghadap sisi crosshair (A.4, revisi 14 Desember 2026); setelah tembakan keyboard J menghadap arah gerak |
+| Bergerak | Kiri dan kanan, dengan percepatan dan pengereman singkat agar gerak halus **(25 Desember 2026, usulan)**; kecepatan penuh tetap 5,5 tile/detik. Karakter selalu menghadap sisi crosshair (A.4, revisi 14 Desember 2026); setelah tembakan keyboard J menghadap arah gerak |
 | Lompat | Tinggi lompat bergantung pada lama tombol ditahan, dengan coyote time dan jump buffer sekitar 0,1 detik (nilai awal). Pemain bisa menembak sambil melompat untuk mengenai musuh di platform yang lebih tinggi |
-| Memanjat tangga | **(revisi 13 Desember 2026, disetujui 12 Desember)** Di depan tangga, W naik dan S turun (dari atas tangga juga bisa turun). Platform satu arah di jalur tangga dilewati. Di puncak, pemain berdiri di pijakan atasnya. Spasi melompat dari tangga. Selama memanjat pemain tidak bisa menembak, melee, melempar granat, atau memakai medkit, dan terlepas dari tangga jika terkena serangan **(usulan)**. Kecepatan panjat di Tabel Data 1. **Tangga miring (14 Desember 2026, usulan):** dijalani seperti lantai miring dengan A/D (bisa menembak dan melompat), diam di tengah tidak meluncur. Lereng mulai 1 tile di atas lantai agar lantai di bawah tangga tetap bisa dilewati; W di kaki tangga langsung naik ke lereng, atau lompat ke lereng |
+| Memanjat tangga | **(revisi 13 Desember 2026, disetujui 12 Desember)** Di depan tangga, W naik dan S turun (dari atas tangga juga bisa turun). Platform satu arah di jalur tangga dilewati. Di puncak, pemain berdiri di pijakan atasnya. Spasi melompat dari tangga. Selama memanjat pemain tidak bisa menembak, melee, melempar granat, atau memakai medkit, dan terlepas dari tangga jika terkena serangan **(usulan)**. Kecepatan panjat di Tabel Data 1. **Turun di lantai tengah (25 Desember 2026, usulan):** A/D saat kaki sejajar dengan pijakan di samping tangga membuat Rex melangkah ke pijakan itu. Badan bergeser halus ke tengah tangga (tidak melompat ke tengah), dan di puncak Rex melangkah penuh ke pijakan. Di tangga palka, W di ujung atas langsung keluar (sama dengan E). **Tangga miring (revisi 25 Desember 2026, usulan):** W di kaki tangga (boleh sambil berjalan ke arah tangga) membuat Rex naik dari lantai anak tangga demi anak tangga, tanpa melompat ke tengah tangga. Di tangga, A/D berjalan naik turun, W/S juga bisa, dan Rex tetap bisa menembak dan melompat. Diam di tengah tidak meluncur. Dari lantai atas, berjalan ke arah tangga atau menekan S langsung menuruninya sampai lantai. Tanpa W, pemain lewat di depan tangga di lantai bawah. Melompat ke tangga tetap bisa. Peluru dan pandangan musuh tidak terhalang tangga |
 | Melee | Tanpa amunisi, jeda 0,4 detik |
 | Tembak | Ke arah kursor, dibulatkan ke 5 arah: atas, serong atas, depan, serong bawah, bawah (bawah hanya di udara). Revisi 13 Desember 2026 |
 | Reload | Manual dengan R atau otomatis saat magazine habis, 2–4 detik. Batal jika ganti slot atau terkena serangan |
@@ -724,7 +724,7 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 | Aksi | Tombol |
 | --- | --- |
 | Bergerak kiri / kanan | A / D |
-| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). W di kaki tangga miring = naik ke tangga miring (14 Desember 2026) |
+| Memanjat tangga naik / turun | W / S (revisi 13 Desember 2026). Di tangga miring, W di kaki tangga mulai naik; setelah itu A/D atau W/S (25 Desember 2026) |
 | Lompat | Spasi |
 | Bidik dan arah hadap (crosshair, revisi 14 Desember 2026) | Mouse |
 | Tembak (5 arah ke kursor) | Klik kiri mouse (cadangan: J ke arah hadap; tahan W = atas, S = serong bawah/bawah) |
@@ -741,7 +741,7 @@ Tangan kiri memegang keyboard untuk gerak dan aksi, tangan kanan memegang mouse 
 
 *Pemetaan tombol masih usulan awal dan dapat berubah setelah playtest.*
 
-**Uji tata letak terburuk:** jika pemain memakai laptop tanpa mouse, game tetap bisa dimainkan dengan keyboard saja. J menembak ke arah hadap karakter; menahan W membidik ke atas (serong atas sambil bergerak) dan S ke serong bawah (lurus bawah saat di udara) (revisi 13 Desember 2026). W dan S juga memanjat tangga jika pemain berdiri di depan tangga. Melee memakai F. Granat (Q) dan medkit (C) berada dekat tombol gerak, jadi bisa ditekan bergantian dengan A/D tanpa melepas mouse. Tanpa mouse, granat dilempar ke arah hadap karakter **(usulan)**. Semua tombol dapat diubah di Settings. Tombol cadangan J masih **(usulan)**.
+**Uji tata letak terburuk:** jika pemain memakai laptop tanpa mouse, game tetap bisa dimainkan dengan keyboard saja. J menembak ke arah hadap karakter; menahan W membidik ke atas (serong atas sambil bergerak) dan S ke serong bawah (lurus bawah saat di udara) (revisi 13 Desember 2026). W dan S juga memanjat tangga jika pemain berdiri di depan tangga. Tanda tombol W atau S muncul di dekat tangga yang bisa dipakai (6.5). Melee memakai F. Granat (Q) dan medkit (C) berada dekat tombol gerak, jadi bisa ditekan bergantian dengan A/D tanpa melepas mouse. Tanpa mouse, granat dilempar ke arah hadap karakter **(usulan)**. Semua tombol dapat diubah di Settings. Tombol cadangan J masih **(usulan)**.
 
 #### 6.2 Main Menu
 
@@ -780,6 +780,7 @@ Aturan lama (tidak berlaku):
 - **Atas tengah:** bar HP dan nama boss final, hanya muncul saat pertarungan boss final.
 - **Di sekitar karakter:** bar progres reload dan medkit **(usulan)**.
 - **Penanda interaksi:** ikon tombol "\[E\]" muncul di atas peti, pintu, tuas, katup, panel, NPC, pickup, dan pintu Secret Mission saat pemain berada tepat di dekatnya. Bentuknya tutup tombol bergambar (revisi 23 Desember 2026), dan hurufnya ikut berubah jika tombol Interaksi diganti di Pengaturan.
+- **Penanda tangga (25 Desember 2026, usulan):** tutup tombol W muncul saat Rex berdiri di kaki tangga (lurus maupun miring), dan S saat ia berdiri di ujung atasnya. Hilang selama memanjat.
 - **Petunjuk tombol:** ~~di awal Ruined City, petunjuk singkat muncul untuk gerak, lompat, tembak, melee, dan interaksi, lalu hilang setelah pemain melakukan aksi itu.~~ **Revisi 14 Desember 2026 (permintaan tim): tutorial di bawah tengah layar** saat Ruined City dimulai, 5 halaman yang berganti sendiri (4 detik per halaman, **usulan**): Bergerak (gerak, lompat, panjat), Menembak (bidik mouse, tembak, isi peluru), Bertarung (pukul, granat, medkit), Lainnya (interaksi, inventory, jeda), dan Tujuan (kalahkan boss lalu masuk pintu KELUAR). Tombol yang tertulis mengikuti pengaturan kontrol. **Spasi melewati seluruh tutorial** (penekanan itu tidak membuat karakter melompat). Tutorial tampil satu kali setiap game dijalankan, jadi tidak muncul lagi saat mengulang area setelah Game Over **(usulan)**. Gameplay dan timer area tetap berjalan selama tutorial.
 - **Petunjuk Soldier bantuan:** saat Soldier pertama kali memakai radio di Ruined City, teks "Kalahkan Soldier sebelum bantuan datang!" muncul satu kali.
 - **Notifikasi singkat di tengah layar:** "storage penuh", "\[nama item\] penuh" **(usulan)**, "Senjata naik ke \[tingkat\]" **(usulan)**, "Pintu terkunci" saat puzzle belum selesai **(usulan)**, dan "Checkpoint".

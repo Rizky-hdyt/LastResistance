@@ -6,6 +6,7 @@ namespace LastResistance.Core
     /// Lapisan latar parallax (Art &amp; Audio Guide 5: latar parallax per area). Lapisan bergerak lebih lambat
     /// dari kamera; tiga salinan berdampingan diulang agar latar tidak habis di level yang panjang.
     /// </summary>
+    [DefaultExecutionOrder(100)] // setelah kamera bergerak di frame yang sama
     public class ParallaxLayer : MonoBehaviour
     {
         [Tooltip("0 = diam di dunia (sejajar level), 1 = menempel di kamera. Lapisan jauh mendekati 1")]

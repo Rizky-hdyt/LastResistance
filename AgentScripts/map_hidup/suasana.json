@@ -1,0 +1,601 @@
+[
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Kipas_kiri",
+  "x": 132,
+  "y": 130,
+  "jenis": "urutan",
+  "frame": [
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_00.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_01.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_02.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_03.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_04.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Kipas_kanan",
+  "x": 720,
+  "y": 130,
+  "jenis": "urutan",
+  "frame": [
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_00.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_01.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_02.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_03.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_04.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_arena_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "rr_1_mesin",
+  "folder": "Pabrik/Rahasia",
+  "nama": "Kipas",
+  "x": 620,
+  "y": 96,
+  "jenis": "urutan",
+  "frame": [
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_00.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_01.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_02.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_03.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_04.png",
+   "Pabrik/ObjekHidup/Suasana/kipas_ruang_pompa_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Kipas",
+  "x": 778,
+  "y": 262,
+  "jenis": "urutan",
+  "frame": [
+   "Lab/ObjekHidup/Suasana/kipas_lab_00.png",
+   "Lab/ObjekHidup/Suasana/kipas_lab_01.png",
+   "Lab/ObjekHidup/Suasana/kipas_lab_02.png",
+   "Lab/ObjekHidup/Suasana/kipas_lab_03.png",
+   "Lab/ObjekHidup/Suasana/kipas_lab_04.png",
+   "Lab/ObjekHidup/Suasana/kipas_lab_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "layer0_dinding",
+  "folder": "Lab/Boss",
+  "nama": "Kipas_kiri",
+  "x": 46,
+  "y": 94,
+  "jenis": "urutan",
+  "frame": [
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_00.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_01.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_02.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_03.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_04.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "layer0_dinding",
+  "folder": "Lab/Boss",
+  "nama": "Kipas_kanan",
+  "x": 858,
+  "y": 94,
+  "jenis": "urutan",
+  "frame": [
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_00.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_01.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_02.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_03.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_04.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_boss_kanan_05.png"
+  ],
+  "fps": 12
+ },
+ {
+  "layer": "layer0_dinding",
+  "folder": "Lab/Rahasia",
+  "nama": "Kipas",
+  "x": 222,
+  "y": 110,
+  "jenis": "urutan",
+  "frame": [
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_00.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_01.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_02.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_03.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_04.png",
+   "Lab/ObjekHidup/Suasana/kipas_ruang_rahasia_05.png"
+  ],
+  "fps": 10
+ },
+ {
+  "layer": "3_level_main_3840x540",
+  "folder": "Kota",
+  "nama": "Bendera",
+  "x": 3402,
+  "y": 204,
+  "jenis": "urutan",
+  "frame": [
+   "Kota/ObjekHidup/Suasana/bendera_00.png",
+   "Kota/ObjekHidup/Suasana/bendera_01.png",
+   "Kota/ObjekHidup/Suasana/bendera_02.png",
+   "Kota/ObjekHidup/Suasana/bendera_03.png",
+   "Kota/ObjekHidup/Suasana/bendera_04.png",
+   "Kota/ObjekHidup/Suasana/bendera_05.png"
+  ],
+  "fps": 9
+ },
+ {
+  "layer": "3_level_main_3840x540",
+  "folder": "Kota",
+  "nama": "Neon_hotel",
+  "x": 2502,
+  "y": 256,
+  "jenis": "neon",
+  "off": "Kota/ObjekHidup/Suasana/neon_hotel_padam.png",
+  "cahaya": "Kota/ObjekHidup/Suasana/neon_hotel_cahaya.png",
+  "dx": -14,
+  "dy": -14
+ },
+ {
+  "layer": "3_level_main_3840x540",
+  "folder": "Kota",
+  "nama": "Neon_plaza",
+  "x": 3632,
+  "y": 226,
+  "jenis": "neon",
+  "off": "Kota/ObjekHidup/Suasana/neon_plaza_padam.png",
+  "cahaya": "Kota/ObjekHidup/Suasana/neon_plaza_cahaya.png",
+  "dx": -16,
+  "dy": -16
+ },
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_1",
+  "x": 82.5,
+  "y": 101.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_2",
+  "x": 282.5,
+  "y": 101.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_3",
+  "x": 634.5,
+  "y": 101.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.74,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_0_dinding",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_4",
+  "x": 834.5,
+  "y": 101.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.10999999999999988,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_3_platform",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_1",
+  "x": 38.5,
+  "y": 277.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_3_platform",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_2",
+  "x": 878.5,
+  "y": 277.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_3_platform",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_3",
+  "x": 10.5,
+  "y": 353.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.74,
+  "periode": 1.6
+ },
+ {
+  "layer": "arena_3_platform",
+  "folder": "Pabrik/Arena",
+  "nama": "Alarm_4",
+  "x": 906.5,
+  "y": 353.5,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.10999999999999988,
+  "periode": 1.6
+ },
+ {
+  "layer": "rr_0_dinding",
+  "folder": "Pabrik/Rahasia",
+  "nama": "Alarm_1",
+  "x": 222,
+  "y": 108,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0,
+  "periode": 2.2
+ },
+ {
+  "layer": "rr_0_dinding",
+  "folder": "Pabrik/Rahasia",
+  "nama": "Alarm_2",
+  "x": 474,
+  "y": 108,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.37,
+  "periode": 2.2
+ },
+ {
+  "layer": "rr_0_dinding",
+  "folder": "Pabrik/Rahasia",
+  "nama": "Alarm_3",
+  "x": 690,
+  "y": 108,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_halus.png"
+  ],
+  "fase": 0.74,
+  "periode": 2.2
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Alarm_1",
+  "x": 721,
+  "y": 281,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0,
+  "periode": 1.8
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Alarm_2",
+  "x": 1997,
+  "y": 281,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.8
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Alarm_3",
+  "x": 2829,
+  "y": 281,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0.74,
+  "periode": 1.8
+ },
+ {
+  "layer": "layer2_platform_gameplay",
+  "folder": "Lab",
+  "nama": "Alarm_1",
+  "x": 2839,
+  "y": 309,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0,
+  "periode": 1.8
+ },
+ {
+  "layer": "layer2_platform_gameplay",
+  "folder": "Lab",
+  "nama": "Alarm_2",
+  "x": 2666,
+  "y": 383,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.8
+ },
+ {
+  "layer": "layer0_dinding",
+  "folder": "Lab/Boss",
+  "nama": "Alarm_1",
+  "x": 184,
+  "y": 180,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0,
+  "periode": 1.2
+ },
+ {
+  "layer": "layer0_dinding",
+  "folder": "Lab/Boss",
+  "nama": "Alarm_2",
+  "x": 728,
+  "y": 180,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.2
+ },
+ {
+  "layer": "layer1_peralatan_eksperimen",
+  "folder": "Lab/Boss",
+  "nama": "Alarm_1",
+  "x": 432,
+  "y": 144,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0,
+  "periode": 1.2,
+  "kedip": true
+ },
+ {
+  "layer": "layer1_peralatan_eksperimen",
+  "folder": "Lab/Boss",
+  "nama": "Alarm_2",
+  "x": 504,
+  "y": 144,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0.37,
+  "periode": 1.2,
+  "kedip": true
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Alarm_1",
+  "x": 71,
+  "y": 158,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0,
+  "periode": 2.4
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Alarm_2",
+  "x": 331,
+  "y": 158,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0.37,
+  "periode": 2.4
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Alarm_3",
+  "x": 591,
+  "y": 158,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0.74,
+  "periode": 2.4
+ },
+ {
+  "layer": "0_latar_960x540",
+  "folder": "Kota/Boss",
+  "nama": "Alarm_1",
+  "x": 109,
+  "y": 55,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0,
+  "periode": 2,
+  "kedip": true
+ },
+ {
+  "layer": "0_latar_960x540",
+  "folder": "Kota/Boss",
+  "nama": "Alarm_2",
+  "x": 829,
+  "y": 55,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0.37,
+  "periode": 2,
+  "kedip": true
+ },
+ {
+  "layer": "0_latar_960x540",
+  "folder": "Kota/Boss",
+  "nama": "Alarm_3",
+  "x": 469,
+  "y": 259,
+  "jenis": "denyut",
+  "frame": [
+   "Bersama/alarm_kecil.png"
+  ],
+  "fase": 0.74,
+  "periode": 2,
+  "kedip": true
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Gelembung_1",
+  "x": 322,
+  "y": 318,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 9,
+  "w": 36,
+  "h": 116
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Gelembung_2",
+  "x": 434,
+  "y": 318,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 9,
+  "w": 36,
+  "h": 118
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Gelembung_3",
+  "x": 1580,
+  "y": 362,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 9,
+  "w": 34,
+  "h": 84
+ },
+ {
+  "layer": "layer1_peralatan_lab",
+  "folder": "Lab",
+  "nama": "Gelembung_4",
+  "x": 2202,
+  "y": 316,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 9,
+  "w": 36,
+  "h": 118
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Gelembung_1",
+  "x": 606,
+  "y": 348,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 8,
+  "w": 28,
+  "h": 106
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Gelembung_2",
+  "x": 702,
+  "y": 348,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 8,
+  "w": 28,
+  "h": 106
+ },
+ {
+  "layer": "layer1_peralatan_rahasia",
+  "folder": "Lab/Rahasia",
+  "nama": "Gelembung_3",
+  "x": 750,
+  "y": 424,
+  "jenis": "butir",
+  "gaya": "gelembung",
+  "jumlah": 4,
+  "w": 28,
+  "h": 30
+ },
+ {
+  "layer": "arena_1_mesin",
+  "folder": "Pabrik/Arena",
+  "nama": "Gelembung",
+  "x": 388,
+  "y": 296,
+  "jenis": "butir",
+  "gaya": "gelembung_halus",
+  "jumlah": 26,
+  "w": 184,
+  "h": 102
+ }
+]

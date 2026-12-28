@@ -4,9 +4,9 @@ using UnityEngine;
 namespace LastResistance.Level
 {
     /// <summary>
-    /// Tangga miring (map revisi, 14 Desember 2026): lereng satu arah (EdgeCollider2D + PlatformEffector2D) yang bisa dijalani
-    /// naik turun tanpa melompat. Lereng mulai 1 tile di atas lantai agar lantai di bawah tangga tetap bisa dilewati; di kaki
-    /// tangga pemain menekan W (aksi Panjat) untuk langsung naik ke lereng, atau melompat ke lereng. Posisi dalam koordinat dunia.
+    /// Tangga miring (GDD 4.1). Revisi 25 Desember 2026: hanya garis dari kaki tangga di lantai bawah ke ujungnya di lantai atas,
+    /// tanpa collider. PlayerMovement menjalankan pemain tepat di garis itu, jadi tidak ada sentakan, celah 1 tile di kaki tangga,
+    /// atau anak tangga tak terlihat yang menahan peluru dan pandangan musuh. Posisi dalam koordinat dunia.
     /// </summary>
     public class StairSlope : MonoBehaviour
     {
@@ -14,35 +14,40 @@ namespace LastResistance.Level
 
         [Tooltip("Kaki tangga di lantai bawah (dunia)")]
         [SerializeField] Vector2 foot;
-        [Tooltip("Ujung bawah lereng yang bisa diinjak (1 tile di atas lantai)")]
-        [SerializeField] Vector2 start;
-        [Tooltip("Ujung atas tangga di lantai atas")]
+        [Tooltip("Ujung atas tangga di lantai atas (dunia)")]
         [SerializeField] Vector2 top;
+        [Tooltip("Kaki tangga ada di ujung pijakan (tidak ada lantai di bawah tangga): berjalan ke arah tangga langsung naik, tanpa W")]
+        [SerializeField] bool autoBoard;
+
+        [Header("Pagar sisi depan (boleh kosong)")]
+        [Tooltip("Digambar di depan pemain hanya selama pemain di tangga. Saat pemain lewat di lantai, pagar ada di belakangnya")]
+        [SerializeField] SpriteRenderer frontRail;
+        [SerializeField] int riderOrder = 15;
+        [SerializeField] int restOrder = -15;
 
         public Vector2 Foot => foot;
-        public Vector2 Start => start;
         public Vector2 Top => top;
+        public bool AutoBoard => autoBoard;
         /// <summary>Arah naik: 1 ke kanan, −1 ke kiri.</summary>
         public int Direction => top.x >= foot.x ? 1 : -1;
+        /// <summary>Panjang mendatar tangga, tile.</summary>
+        public float Run => Mathf.Abs(top.x - foot.x);
+        /// <summary>Bagian mendatar dari kecepatan sepanjang tangga.</summary>
+        public float Cos => Run / Mathf.Max(0.01f, Vector2.Distance(foot, top));
 
         void OnEnable() => All.Add(this);
         void OnDisable() => All.Remove(this);
 
-        /// <summary>Tinggi permukaan lereng di x (dunia), dibatasi ke ujung lereng.</summary>
-        public float SurfaceY(float x) => Mathf.Lerp(foot.y, top.y, Mathf.Clamp01(Mathf.InverseLerp(foot.x, top.x, x)));
+        /// <summary>Jarak mendatar dari kaki tangga ke arah naik (kurang dari 0 = belum sampai kaki, lebih dari Run = lantai atas).</summary>
+        public float Along(float x) => (x - foot.x) * Direction;
 
-        /// <summary>Tangga yang kakinya dekat kaki pemain: lantai sama (±0,3 tile) dan jarak mendatar ke kaki tangga paling jauh
-        /// <paramref name="reach"/>, di sisi bawah lereng (belum melewati ujung bawah lereng).</summary>
-        public static StairSlope FindFoot(Vector2 feet, float reach)
+        /// <summary>Tinggi permukaan tangga di x (dunia). Di luar tangga = tinggi lantai bawah atau lantai atas.</summary>
+        public float SurfaceY(float x) => Mathf.Lerp(foot.y, top.y, Mathf.InverseLerp(foot.x, top.x, x));
+
+        /// <summary>Pemain mulai atau selesai berjalan di tangga ini.</summary>
+        public void SetRider(bool on)
         {
-            foreach (var s in All)
-            {
-                if (Mathf.Abs(feet.y - s.foot.y) > 0.3f) continue;
-                float along = (feet.x - s.foot.x) * s.Direction;          // >0 = ke arah naik
-                float startAlong = (s.start.x - s.foot.x) * s.Direction;
-                if (along >= -reach && along <= startAlong + 0.2f) return s;
-            }
-            return null;
+            if (frontRail != null) frontRail.sortingOrder = on ? riderOrder : restOrder;
         }
     }
 }

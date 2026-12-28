@@ -17,6 +17,15 @@ namespace LastResistance.Player
         [Tooltip("Kecepatan gerak saat memakai medkit, tile/detik. Tabel Data 1: 2,75 (50%)")]
         [Min(0f)] public float medkitMoveSpeed = 2.75f;
 
+        [Tooltip("Waktu dari diam sampai kecepatan penuh di tanah, detik (25 Desember 2026). USULAN, Tabel Data 1: 0,08")]
+        [Min(0f)] public float groundAccelTime = 0.08f;
+
+        [Tooltip("Waktu dari kecepatan penuh sampai berhenti di tanah, detik. USULAN, Tabel Data 1: 0,06")]
+        [Min(0f)] public float groundDecelTime = 0.06f;
+
+        [Tooltip("Waktu mengubah kecepatan dari diam sampai penuh atau sebaliknya di udara, detik. USULAN, Tabel Data 1: 0,12")]
+        [Min(0f)] public float airAccelTime = 0.12f;
+
         [Header("Memanjat tangga (GDD 4.1, revisi 13 Desember 2026)")]
         [Tooltip("Kecepatan naik/turun tangga, tile/detik. USULAN, Tabel Data 1: 3")]
         [Min(0.1f)] public float climbSpeed = 3f;
@@ -29,9 +38,24 @@ namespace LastResistance.Player
                  "patokan paket map)")]
         [Min(0.1f)] public float climbBodyWidth = 0.6f;
 
-        [Tooltip("Jarak dari kaki tangga miring yang masih bisa naik ke lereng dengan W, tile (14 Desember 2026). USULAN, " +
-                 "Tabel Data 1: 1")]
+        [Tooltip("Kecepatan bergeser ke tengah tangga saat mulai memanjat dan melangkah ke pijakan di puncak, tile/detik. USULAN, " +
+                 "Tabel Data 1: 6")]
+        [Min(0.1f)] public float ladderAlignSpeed = 6f;
+
+        [Tooltip("Jarak kaki ke pijakan di samping tangga yang masih bisa dituju dengan A/D saat memanjat, tile. USULAN, " +
+                 "Tabel Data 1: 0,4")]
+        [Min(0f)] public float ladderSideReach = 0.4f;
+
+        [Tooltip("Jarak dari kaki atau ujung atas tangga miring yang masih bisa mulai naik dengan W atau turun dengan S, tile. " +
+                 "USULAN, Tabel Data 1: 1")]
         [Min(0f)] public float stairMountReach = 1f;
+
+        [Tooltip("Tinggi anak tangga miring yang masih bisa dinaiki langsung dari lantai, tile. Bagian tangga di bawah tinggi ini " +
+                 "tidak menangkap pemain yang jatuh. USULAN, Tabel Data 1: 1")]
+        [Min(0f)] public float stairStepUp = 1f;
+
+        [Tooltip("Kecepatan badan diangkat dari lantai ke anak tangga, tile/detik. USULAN, Tabel Data 1: 9")]
+        [Min(0.1f)] public float stairLiftSpeed = 9f;
 
         [Header("Lompat (GDD 4.1 dan 9.1)")]
         [Tooltip("Coyote time, detik. GDD 4.1: sekitar 0,1")]

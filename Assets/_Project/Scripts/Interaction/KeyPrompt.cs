@@ -11,6 +11,8 @@ namespace LastResistance.Interaction
     public class KeyPrompt : MonoBehaviour
     {
         [SerializeField] string action = "Gameplay/Interact";
+        [Tooltip("Bagian aksi gabungan yang ditulis: -1 = tombol utama, 0 = bagian pertama (naik), 1 = bagian kedua (turun)")]
+        [SerializeField] int part = -1;
         [SerializeField] SpriteRenderer cap;
         [Tooltip("Huruf digambar dari font pixel, 1 piksel huruf = 1 piksel gambar")]
         [SerializeField] MeshFilter letters;
@@ -27,7 +29,7 @@ namespace LastResistance.Interaction
 
         void OnEnable()
         {
-            string key = KeyNames.First(action);
+            string key = part < 0 ? KeyNames.First(action) : KeyNames.Short(KeyNames.Part(action, part));
             if (key == shown) return;
             shown = key;
             int text = PixelText.Width(font, key), width = KeyNames.CapWidth(font, key, padding, minWidth);

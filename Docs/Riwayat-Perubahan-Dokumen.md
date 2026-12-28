@@ -459,3 +459,17 @@ Catatan:
 - Pasang: `AgentScripts/PasangBossKhusus.cs` (sheet, aset, satpam, jagal, lab). Uji: `AgentScripts/UjiBossKhusus.cs` (khusus, biasa, hindar, alami, putus, tamat). `PasangBossBaru`, `PasangJagalV4`, dan `PasangSatpamPentungan` jangan dijalankan lagi.
 - Paket sprite tidak berisi suara, jadi serangan memakai suara boss, reruntuhan, dan granat yang sudah ada.
 - Scene uji `Scenes/Uji/Uji_*` masih memakai boss lama, tanpa serangan khusus.
+
+## 28. Revisi 25 Desember 2026: perbaikan tangga, gerak halus, dan suasana map Level 1–3
+
+Permintaan tim: perbaiki error pada tangga dan objek map, haluskan gerakan karakter, dan perbagus suasana map Level 1–3.
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD 4.1 (Memanjat tangga), 6.1, 6.5, Player's Controls; Tabel Data 1 | Tangga miring memakai collider lereng yang menghalangi peluru; tidak ada penanda tombol tangga; turun dari tangga panjat di lantai tengah dan palka kurang mulus | Tangga miring menjadi garis tanpa collider yang dijalankan `PlayerMovement` (peluru dan pandangan musuh lewat), bisa dijalani dengan A/D atau W/S, disertai pagar depan (`Rel_*.png`). Penanda tombol W/S (`LadderPrompt`) muncul di kaki/ujung tangga. Di tangga panjat, badan bergeser halus ke tengah tangga, A/D turun ke pijakan tengah, dan W di ujung tangga palka Level 1 langsung keluar. Saluran ventilasi di atas mezzanine Level 3 dijadikan pijakan satu arah | Perbaikan: permintaan tim. Cara kerja dan angka baru: **usulan** |
+| GDD 4.1 (Bergerak); Tabel Data 1 | Kecepatan gerak langsung penuh saat tombol ditekan; klip loop Ronde 2 mengulang frame terakhir dua kali; kamera menempel langsung | Percepatan/pengereman singkat di darat dan udara (0,08 / 0,06 / 0,12 detik), klip loop Rex/Soldier/Zombie dirapikan (keyframe ganda dibuang), kamera menyusul halus (`CameraFollow`) dan tidak naik saat lompat biasa, visual Rex dikunci ke kisi piksel layar (`PlayerVisual`), kecepatan animasi jalan Zombie mengikuti lajunya | Permintaan tim. Angka gerak dan kamera: **usulan** |
+| Art & Audio Guide 8 (Lingkungan) | Map revisi 5 + objek hidup dasar (api, dll.) | Suasana map Level 1–3 tanpa collider (`PasangMapHidup.cs`): kipas berputar, lampu alarm berdenyut/berkedip (`PulseGlow`), neon korslet (`NeonFlicker`), bendera berkibar, gelembung tabung, bara di atas api, dan partikel debu/abu/spora (`AmbientMotes`). Latar ruang boss mall digelapkan agar pijakan asli menonjol. Checkpoint yang menutupi tangga atau objek map (CP2/CP4 Level 1; CP1/CP4 dan ZombieMan_W4 Level 2) digeser | Permintaan tim. Rincian efek dan posisi: **usulan** |
+
+Catatan:
+- Pasang: `node AgentScripts/tangga/gambar.js` → `AgentScripts/PasangTangga.cs` ("semua"), `AgentScripts/HaluskanGerak.cs`, `node AgentScripts/map_hidup/gambar.js` → `AgentScripts/PasangMapHidup.cs` ("semua").
+- Uji: `AgentScripts/UjiTangga.cs`, `AgentScripts/UjiGerakHalus.cs`, `AgentScripts/FotoGerak.cs`, dan `AgentScripts/FotoPeta.cs`. Verifikasi Play mode Level 1–3 (`_TinjauMap/Revisi25Des/m1`, `m2`, `m3`) menunjukkan 0 error dan 0 warning konsol.

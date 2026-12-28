@@ -14,9 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LastResistance.Player.PlayerData
   moveSpeed: 5.5
   medkitMoveSpeed: 2.75
+  groundAccelTime: 0.08
+  groundDecelTime: 0.06
+  airAccelTime: 0.12
   climbSpeed: 3
   ladderReach: 0.3
   climbBodyWidth: 0.6
+  ladderAlignSpeed: 6
+  ladderSideReach: 0.4
+  stairMountReach: 1
+  stairStepUp: 1
+  stairLiftSpeed: 9
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   maxJumpHeight: 3
