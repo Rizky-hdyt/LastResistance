@@ -473,3 +473,9 @@ Permintaan tim: perbaiki error pada tangga dan objek map, haluskan gerakan karak
 Catatan:
 - Pasang: `node AgentScripts/tangga/gambar.js` → `AgentScripts/PasangTangga.cs` ("semua"), `AgentScripts/HaluskanGerak.cs`, `node AgentScripts/map_hidup/gambar.js` → `AgentScripts/PasangMapHidup.cs` ("semua").
 - Uji: `AgentScripts/UjiTangga.cs`, `AgentScripts/UjiGerakHalus.cs`, `AgentScripts/FotoGerak.cs`, dan `AgentScripts/FotoPeta.cs`. Verifikasi Play mode Level 1–3 (`_TinjauMap/Revisi25Des/m1`, `m2`, `m3`) menunjukkan 0 error dan 0 warning konsol.
+
+## 29. Revisi 28 Desember 2026: penyelarasan menyeluruh isi GDD
+
+| Dokumen / bagian | Sebelum | Sesudah | Status |
+| --- | --- | --- | --- |
+| GDD (seluruh bagian A–C dan Design Document 1–9) | Perubahan terbaru masih menumpuk sebagai blok revisi di A.1, sementara beberapa bagian lain masih menyisakan teks desain lama (Kai, Rex shotgun, input username, pilih karakter, NPC penyintas, puzzle jalur utama, 4 area / The Commander, cutscene pembuka/ending, dan metrik lama) | Seluruh isi GDD diselaraskan 100% dengan kondisi proyek versi 3 map terbaru (Rex rifle 5 arah, 2 musuh biasa, 3 boss area 118 px dengan 3 serangan khusus, 3 Secret Mission ruang rahasia, UI HUD kit berbahasa Indonesia, layar pembuka, audio rifle baru, tangga & gerak halus, serta suasana map Level 1–3). Tidak ada aturan atau angka gameplay baru yang ditambahkan | Disetujui (permintaan tim) |
